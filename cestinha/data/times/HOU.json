@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "10",
     "sigla": "HOU",
-    "posicao": 4,
-    "v": 14,
+    "posicao": 3,
+    "v": 15,
     "d": 5,
-    "pct": ".737",
-    "atras": "1.5",
-    "sequencia": "W2",
-    "casa": "9-1",
+    "pct": ".750",
+    "atras": "1",
+    "sequencia": "W3",
+    "casa": "10-1",
     "fora": "5-4",
-    "ultimos10": "7-3",
-    "pontos_pro": "118.0",
-    "pontos_contra": "109.9",
-    "saldo": "+8.1"
+    "ultimos10": "8-2",
+    "pontos_pro": "118.7",
+    "pontos_contra": "109.1",
+    "saldo": "+9.6"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -305,7 +305,7 @@
       "universidade": "Pittsburgh",
       "pais": "New Zealand",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -828,9 +828,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 131,
+        "adversario": 93
+      },
+      "resultado": "V"
     },
     {
       "id": "401910064",
@@ -1703,5 +1706,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-11-28T20:56:46.321Z"
+  "atualizado_em": "2026-11-29T10:27:59.457Z"
 }

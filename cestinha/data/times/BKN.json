@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "17",
     "sigla": "BKN",
-    "posicao": 14,
-    "v": 4,
+    "posicao": 13,
+    "v": 5,
     "d": 14,
-    "pct": ".222",
-    "atras": "11",
-    "sequencia": "L1",
+    "pct": ".263",
+    "atras": "10",
+    "sequencia": "W1",
     "casa": "1-6",
-    "fora": "3-8",
-    "ultimos10": "2-8",
-    "pontos_pro": "110.2",
-    "pontos_contra": "119.2",
-    "saldo": "-9.0"
+    "fora": "4-8",
+    "ultimos10": "3-7",
+    "pontos_pro": "110.6",
+    "pontos_contra": "119.0",
+    "saldo": "-8.4"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -858,9 +858,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 116
+      },
+      "resultado": "V"
     },
     {
       "id": "401910063",
@@ -1747,5 +1750,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-11-28T20:56:42.352Z"
+  "atualizado_em": "2026-11-29T10:27:55.991Z"
 }

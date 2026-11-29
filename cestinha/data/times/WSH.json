@@ -13,21 +13,21 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 10,
+    "posicao": 11,
     "v": 7,
-    "d": 12,
-    "pct": ".368",
+    "d": 13,
+    "pct": ".350",
     "atras": "8.5",
-    "sequencia": "L1",
-    "casa": "3-6",
+    "sequencia": "L2",
+    "casa": "3-7",
     "fora": "4-6",
     "ultimos10": "3-7",
-    "pontos_pro": "110.6",
+    "pontos_pro": "109.7",
     "pontos_contra": "116.2",
-    "saldo": "-5.6"
+    "saldo": "-6.5"
   },
   "divisao": null,
-  "tecnico": "Brian Keefe",
+  "tecnico": "Adam Caporn",
   "estatisticas": {
     "pts": "110.6",
     "reb": "42.9",
@@ -868,9 +868,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 91,
+        "adversario": 116
+      },
+      "resultado": "D"
     },
     {
       "id": "401910061",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-11-28T20:56:56.456Z"
+  "atualizado_em": "2026-11-29T10:28:08.468Z"
 }

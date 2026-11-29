@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "29",
     "sigla": "MEM",
-    "posicao": 3,
+    "posicao": 4,
     "v": 15,
     "d": 5,
     "pct": ".750",
@@ -285,7 +285,10 @@
       "experiencia": 3,
       "universidade": "Purdue",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "19.8",
@@ -1776,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-11-28T20:56:48.527Z"
+  "atualizado_em": "2026-11-29T10:28:01.371Z"
 }

@@ -17,7 +17,7 @@
     "v": 12,
     "d": 7,
     "pct": ".632",
-    "atras": "3.5",
+    "atras": "3",
     "sequencia": "L1",
     "casa": "7-4",
     "fora": "5-3",
@@ -198,7 +198,10 @@
       "experiencia": 10,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "31.2",
@@ -1741,5 +1744,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-11-28T20:56:51.309Z"
+  "atualizado_em": "2026-11-29T10:28:03.895Z"
 }

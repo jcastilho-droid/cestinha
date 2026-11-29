@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "30",
     "sigla": "CHA",
-    "posicao": 13,
+    "posicao": 14,
     "v": 4,
-    "d": 13,
-    "pct": ".235",
+    "d": 14,
+    "pct": ".222",
     "atras": "10.5",
-    "sequencia": "L6",
-    "casa": "3-6",
+    "sequencia": "L7",
+    "casa": "3-7",
     "fora": "1-7",
     "ultimos10": "1-9",
-    "pontos_pro": "100.9",
-    "pontos_contra": "110.6",
-    "saldo": "-9.7"
+    "pontos_pro": "101.7",
+    "pontos_contra": "111.1",
+    "saldo": "-9.4"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -108,10 +108,7 @@
       "experiencia": 9,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "27.1",
@@ -198,7 +195,10 @@
       "experiencia": 5,
       "universidade": "Michigan",
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 15,
         "min": "30.5",
@@ -831,9 +831,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 118
+      },
+      "resultado": "D"
     },
     {
       "id": "401910061",
@@ -1734,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-11-28T20:56:42.832Z"
+  "atualizado_em": "2026-11-29T10:27:56.462Z"
 }

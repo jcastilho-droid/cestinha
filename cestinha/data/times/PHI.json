@@ -15,16 +15,16 @@
     "sigla": "PHI",
     "posicao": 1,
     "v": 16,
-    "d": 4,
-    "pct": ".800",
+    "d": 5,
+    "pct": ".762",
     "atras": "-",
-    "sequencia": "W2",
+    "sequencia": "L1",
     "casa": "8-3",
-    "fora": "8-1",
-    "ultimos10": "8-2",
-    "pontos_pro": "114.9",
-    "pontos_contra": "111.7",
-    "saldo": "+3.1"
+    "fora": "8-2",
+    "ultimos10": "7-3",
+    "pontos_pro": "113.8",
+    "pontos_contra": "112.6",
+    "saldo": "+1.2"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -84,7 +84,7 @@
       "universidade": "California",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -115,7 +115,7 @@
       "universidade": "Kansas",
       "pais": "Cameroon",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -146,7 +146,7 @@
       "universidade": null,
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -233,7 +233,7 @@
       "universidade": null,
       "pais": null,
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -291,10 +291,7 @@
       "experiencia": 14,
       "universidade": "Georgia",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "23.6",
@@ -323,7 +320,7 @@
       "universidade": "Kansas State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -879,9 +876,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 93,
+        "adversario": 131
+      },
+      "resultado": "D"
     },
     {
       "id": "401910069",
@@ -1726,5 +1726,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-11-28T20:56:52.827Z"
+  "atualizado_em": "2026-11-29T10:28:05.284Z"
 }

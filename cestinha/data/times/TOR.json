@@ -17,7 +17,7 @@
     "v": 7,
     "d": 11,
     "pct": ".389",
-    "atras": "8",
+    "atras": "7.5",
     "sequencia": "W1",
     "casa": "3-7",
     "fora": "4-4",
@@ -145,7 +145,10 @@
       "experiencia": 7,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "32.4",
@@ -204,7 +207,10 @@
       "experiencia": 2,
       "universidade": "South Carolina",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "23.6",
@@ -1709,5 +1715,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-11-28T20:56:55.369Z"
+  "atualizado_em": "2026-11-29T10:28:07.594Z"
 }

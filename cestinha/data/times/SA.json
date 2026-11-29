@@ -220,7 +220,10 @@
       "experiencia": 8,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "24.3",
@@ -1695,5 +1698,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-11-28T20:56:54.858Z"
+  "atualizado_em": "2026-11-29T10:28:07.124Z"
 }

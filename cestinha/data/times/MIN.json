@@ -140,7 +140,7 @@
       "universidade": null,
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -254,7 +254,10 @@
       "experiencia": 14,
       "universidade": null,
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "29.7",
@@ -1728,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-11-28T20:56:50.352Z"
+  "atualizado_em": "2026-11-29T10:28:02.877Z"
 }

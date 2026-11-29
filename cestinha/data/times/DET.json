@@ -17,7 +17,7 @@
     "v": 12,
     "d": 6,
     "pct": ".667",
-    "atras": "3",
+    "atras": "2.5",
     "sequencia": "W2",
     "casa": "4-3",
     "fora": "8-3",
@@ -56,7 +56,7 @@
       "universidade": "Oklahoma State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1742,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-11-28T20:56:45.366Z"
+  "atualizado_em": "2026-11-29T10:27:58.517Z"
 }

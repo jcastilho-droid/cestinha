@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 11,
-    "v": 6,
+    "posicao": 10,
+    "v": 7,
     "d": 12,
-    "pct": ".333",
-    "atras": "9",
-    "sequencia": "W2",
-    "casa": "2-6",
+    "pct": ".368",
+    "atras": "8",
+    "sequencia": "W3",
+    "casa": "3-6",
     "fora": "4-6",
-    "ultimos10": "5-5",
-    "pontos_pro": "116.4",
-    "pontos_contra": "122.6",
-    "saldo": "-6.2"
+    "ultimos10": "6-4",
+    "pontos_pro": "115.9",
+    "pontos_contra": "121.7",
+    "saldo": "-5.8"
   },
   "divisao": {
     "nome": "Central",
@@ -145,10 +145,7 @@
       "experiencia": 7,
       "universidade": "Maryland",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "25.3",
@@ -403,10 +400,7 @@
       "experiencia": 2,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 17,
         "min": "12.3",
@@ -867,9 +861,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 108,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910071",
@@ -1756,5 +1753,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-11-28T20:56:43.350Z"
+  "atualizado_em": "2026-11-29T10:27:56.873Z"
 }

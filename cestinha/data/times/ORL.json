@@ -14,17 +14,17 @@
     "id": "19",
     "sigla": "ORL",
     "posicao": 8,
-    "v": 7,
+    "v": 8,
     "d": 10,
-    "pct": ".412",
-    "atras": "7.5",
-    "sequencia": "L2",
+    "pct": ".444",
+    "atras": "6.5",
+    "sequencia": "W1",
     "casa": "1-6",
-    "fora": "6-4",
-    "ultimos10": "5-5",
-    "pontos_pro": "107.4",
-    "pontos_contra": "112.4",
-    "saldo": "-5.0"
+    "fora": "7-4",
+    "ultimos10": "6-4",
+    "pontos_pro": "107.9",
+    "pontos_contra": "111.2",
+    "saldo": "-3.3"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -140,7 +140,7 @@
       "universidade": "Arkansas",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -505,7 +505,7 @@
       "universidade": "USC",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": null
@@ -811,9 +811,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 91
+      },
+      "resultado": "V"
     },
     {
       "id": "401910055",
@@ -1714,5 +1717,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-11-28T20:56:52.346Z"
+  "atualizado_em": "2026-11-29T10:28:04.865Z"
 }

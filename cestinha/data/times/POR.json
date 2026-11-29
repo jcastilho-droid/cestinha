@@ -81,7 +81,7 @@
       "universidade": "Weber State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -397,7 +397,10 @@
       "experiencia": 2,
       "universidade": null,
       "pais": null,
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 11,
         "min": "8.4",
@@ -1714,5 +1717,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-11-28T20:56:53.927Z"
+  "atualizado_em": "2026-11-29T10:28:06.288Z"
 }
