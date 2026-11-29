@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Rockets atropelam o 76ers desfalcado por 38 pontos",
+  "subtitulo": "Rockets 131 a 93 76ers em Houston",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "76ers"
+  ],
+  "jogadores": [
+    "Alperen Sengun",
+    "Amen Thompson",
+    "Jabari Smith Jr.",
+    "Kevin Durant",
+    "Tyrese Maxey"
+  ],
+  "corpo": "O jogo prometia briga entre dois dos melhores times da liga, mas o 76ers foi a Houston sem suas três principais estrelas, segundo a ESPN, e o Rockets não perdoou: 131 a 93, com vantagem que chegou a 42 e um último quarto de 38 a 18.\n\nAlperen Sengun foi o cestinha, com 21 pts, 7 reb, 4 ast. Amen Thompson fez 20 pts, 5 reb, 5 ast com 8 de 11 nos arremessos, Jabari Smith Jr. somou 17 e Kevin Durant, 16 em 25 minutos.\n\nNo 76ers, Tyrese Maxey fez 17 pts, 2 reb, 7 ast.\n\n**E agora?** O Rockets vai a 15-5. O 76ers cai para 16-5.",
+  "por_que_importa": "O Rockets chega a 15-5 e encosta no 76ers, que cai para 16-5.",
+  "notas": [
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 8,
+      "comentario": "21 pontos com 9 de 15"
+    },
+    {
+      "jogador": "Amen Thompson",
+      "nota": 8,
+      "comentario": "20 pontos, 8 de 11"
+    },
+    {
+      "jogador": "Kevin Durant",
+      "nota": 7,
+      "comentario": "16 pontos em 25 minutos"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 5.5,
+      "comentario": "Sozinho contra o atropelo"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910050",
+    "data_rodada": "2026-11-28"
+  },
+  "escrito_em": "2026-11-29T11:52:06.430Z"
+}

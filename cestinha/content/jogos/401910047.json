@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Nets abre 27, quase entrega, mas segura o Hornets",
+  "subtitulo": "Nets 118 a 116 Hornets em Charlotte",
+  "importancia": 2,
+  "times": [
+    "Nets",
+    "Hornets"
+  ],
+  "jogadores": [
+    "Julius Randle",
+    "Michael Porter Jr.",
+    "Day'Ron Sharpe",
+    "Coby White",
+    "Naz Reid"
+  ],
+  "corpo": "O Nets fez 73 pontos no primeiro tempo, chegou a abrir 27 e quase jogou tudo fora. O Hornets fez 38 no terceiro quarto, encostou no fim, mas o Nets venceu por 118 a 116 em Charlotte. A última cesta foi de Naz Reid, a 12s9 do fim.\n\nJulius Randle liderou o Nets com 28 pts, 6 reb, 3 ast. Michael Porter Jr. fez 23 pts, 7 reb, 3 ast e Day'Ron Sharpe teve duplo-duplo com 19 pts, 12 reb, 5 ast.\n\nNo Hornets, Coby White foi o cestinha da partida, com 37 pts, 3 reb, 4 ast e 12 de 18 nos arremessos. Naz Reid somou 27.\n\n**E agora?** O Nets vai a 5-14 e lidera a série da temporada por 2 a 1. O Hornets cai para 4-14.",
+  "por_que_importa": "O Nets chega a 5-14 e passa a liderar a série da temporada contra o Hornets por 2 a 1.",
+  "notas": [
+    {
+      "jogador": "Julius Randle",
+      "nota": 8,
+      "comentario": "28 pontos com 10 de 17"
+    },
+    {
+      "jogador": "Day'Ron Sharpe",
+      "nota": 8,
+      "comentario": "Duplo-duplo saindo forte no garrafão"
+    },
+    {
+      "jogador": "Coby White",
+      "nota": 8.5,
+      "comentario": "37 pontos e quase uma virada"
+    },
+    {
+      "jogador": "Naz Reid",
+      "nota": 7,
+      "comentario": "27 pontos na reação"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910047",
+    "data_rodada": "2026-11-28"
+  },
+  "escrito_em": "2026-11-29T11:52:06.427Z"
+}

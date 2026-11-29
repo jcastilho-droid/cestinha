@@ -1,0 +1,47 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Jamal Murray faz 36 e decide para o Nuggets contra o Jazz",
+  "subtitulo": "Nuggets 120 a 107 Jazz em Salt Lake City",
+  "importancia": 2,
+  "times": [
+    "Nuggets",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Jamal Murray",
+    "Nikola Jokic",
+    "Christian Braun",
+    "Keyonte George",
+    "Darryn Peterson"
+  ],
+  "corpo": "Foram 20 trocas de liderança e empate em 85 a 85 depois de três quartos. Aí apareceu Jamal Murray: o Nuggets fez 35 a 22 no último período e venceu o Jazz por 120 a 107, pela NBA Cup.\n\nMurray terminou com 36 pts, 5 reb, 1 ast, com 12 de 20 nos arremessos. Na reta final, fez sete pontos seguidos e levou o placar de 113 a 107 para 118 a 107. Nikola Jokic distribuiu o jogo com 17 pts, 9 reb, 15 ast, e Christian Braun somou 20 pts, 8 reb, 3 ast.\n\nNo Jazz, Keyonte George fez 25 pts, 4 reb, 4 ast e Darryn Peterson marcou 20.\n\n**E agora?** O Nuggets vai a 11-6. O Jazz cai para 3-17.",
+  "por_que_importa": "O Nuggets chega a 11-6; o Jazz afunda para 3-17.",
+  "notas": [
+    {
+      "jogador": "Jamal Murray",
+      "nota": 9,
+      "comentario": "36 pontos e o fim de jogo nas costas"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8,
+      "comentario": "15 assistências, quase triplo-duplo"
+    },
+    {
+      "jogador": "Keyonte George",
+      "nota": 7,
+      "comentario": "25 pontos com 5 bolas de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909334",
+    "data_rodada": "2026-11-27"
+  },
+  "escrito_em": "2026-11-29T11:52:06.424Z"
+}

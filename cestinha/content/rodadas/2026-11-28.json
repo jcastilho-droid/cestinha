@@ -1,0 +1,41 @@
+{
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "titulo": "Rockets atropelam o líder do Leste e Bucks derrubam o Thunder",
+  "subtitulo": "O resumo dos 5 jogos de sábado, 28 de novembro",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "76ers",
+    "Bucks",
+    "Thunder",
+    "Bulls",
+    "Pacers",
+    "Nets",
+    "Hornets",
+    "Magic",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Alperen Sengun",
+    "Amen Thompson",
+    "Kel'el Ware",
+    "Ryan Rollins",
+    "Shai Gilgeous-Alexander",
+    "Matas Buzelis",
+    "Julius Randle",
+    "Coby White",
+    "Jevon Carter",
+    "Franz Wagner"
+  ],
+  "corpo": "Sábado curto, com 5 jogos, mas com cara de zebra em Milwaukee e atropelo em Houston.\n\n- **Rockets 131 a 93 76ers**: o líder do Leste foi sem suas três principais estrelas e levou 38 de diferença. Alperen Sengun fez 21 e Amen Thompson, 20.\n- **Bucks 119 a 111 Thunder**: Kel'el Ware fez 30, recorde da carreira, Ryan Rollins marcou 28 e o Thunder caiu para 10-10, apesar dos 31 de Shai Gilgeous-Alexander.\n- **Bulls 108 a 107 Pacers**: Matas Buzelis fez 22 e a cesta da virada a 55s1 do fim. Terceira vitória seguida do Bulls.\n- **Nets 118 a 116 Hornets**: o Nets abriu 27 e quase entregou; Julius Randle fez 28 e Coby White, 37 na derrota.\n- **Magic 116 a 91 Wizards**: Jevon Carter fez 17 sem errar no primeiro tempo e Franz Wagner liderou com 23.\n\n**Destaque da noite:** Kel'el Ware, com 30 pts, 13 reb, 1 ast e 12 de 16 nos arremessos. Tá maluco, o melhor jogo da carreira contra o Thunder.",
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-11-28"
+  },
+  "escrito_em": "2026-11-29T11:52:06.467Z"
+}

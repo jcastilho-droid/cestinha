@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Buzelis vira no último minuto e o Bulls vence a terceira seguida",
+  "subtitulo": "Bulls 108 a 107 Pacers em Chicago",
+  "importancia": 2,
+  "times": [
+    "Bulls",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Matas Buzelis",
+    "Buddy Hield",
+    "Tre Jones",
+    "Aaron Nesmith",
+    "Ivica Zubac"
+  ],
+  "corpo": "Jogo de 11 trocas de liderança e decidido no detalhe. O Pacers chegou a abrir 17, mas o Bulls reagiu e venceu por 108 a 107 em Chicago, a terceira vitória seguida.\n\nMatas Buzelis foi o cestinha, com 22 pts, 7 reb, 0 ast, e fez a cesta da virada a 55s1 do fim, colocando 108 a 107. Buddy Hield fez 19 pts, 6 reb, 8 ast e Tre Jones, 19 pts, 2 reb, 8 ast.\n\nNo Pacers, Aaron Nesmith e Kelly Oubre Jr. fizeram 19 cada. Ivica Zubac teve duplo-duplo com 14 pts, 16 reb, 4 ast.\n\n**E agora?** O Bulls vai a 7-12. O Pacers cai para 6-14.",
+  "por_que_importa": "O Bulls emenda a terceira vitória seguida e chega a 7-12.",
+  "notas": [
+    {
+      "jogador": "Matas Buzelis",
+      "nota": 8.5,
+      "comentario": "22 pontos e a cesta da vitória"
+    },
+    {
+      "jogador": "Buddy Hield",
+      "nota": 7.5,
+      "comentario": "19 pts e 8 ast"
+    },
+    {
+      "jogador": "Tre Jones",
+      "nota": 7.5,
+      "comentario": "19 pts e 8 ast, 8 de 14"
+    },
+    {
+      "jogador": "Ivica Zubac",
+      "nota": 7,
+      "comentario": "16 rebotes na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910048",
+    "data_rodada": "2026-11-28"
+  },
+  "escrito_em": "2026-11-29T11:52:06.428Z"
+}

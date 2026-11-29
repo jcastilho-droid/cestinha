@@ -1,0 +1,53 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Kel'el Ware faz 30, recorde da carreira, e o Bucks derruba o Thunder",
+  "subtitulo": "Bucks 119 a 111 Thunder em Milwaukee",
+  "importancia": 3,
+  "times": [
+    "Bucks",
+    "Thunder"
+  ],
+  "jogadores": [
+    "Kel'el Ware",
+    "Ryan Rollins",
+    "Brayden Burries",
+    "Ousmane Dieng",
+    "Shai Gilgeous-Alexander",
+    "Ajay Mitchell"
+  ],
+  "corpo": "Que isso, Milwaukee. No duelo de times desfalcados, o Bucks, uma das piores campanhas da liga, bateu o Thunder por 119 a 111 em casa.\n\nKel'el Ware fez o melhor jogo da carreira: 30 pts, 13 reb, 1 ast, com 12 de 16 nos arremessos. Ryan Rollins marcou 28 pts, 4 reb, 6 ast, recorde dele na temporada, com 7 bolas de três. Brayden Burries somou 20 e Ousmane Dieng quase teve triplo-duplo, com 13 pts, 9 reb, 9 ast.\n\nNo Thunder, Shai Gilgeous-Alexander foi o cestinha da partida, com 31 pts, 1 reb, 8 ast, e Ajay Mitchell fez 24.\n\n**E agora?** O Thunder cai para 10-10. O Bucks vai a 3-18.",
+  "por_que_importa": "O Thunder cai para 10-10, campanha de 50% de aproveitamento.",
+  "notas": [
+    {
+      "jogador": "Kel'el Ware",
+      "nota": 9,
+      "comentario": "30 pts e 13 reb, recorde da carreira"
+    },
+    {
+      "jogador": "Ryan Rollins",
+      "nota": 8.5,
+      "comentario": "Sete bolas de três"
+    },
+    {
+      "jogador": "Ousmane Dieng",
+      "nota": 7.5,
+      "comentario": "Quase triplo-duplo"
+    },
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 7.5,
+      "comentario": "31 pontos, mas sem companhia suficiente"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910049",
+    "data_rodada": "2026-11-28"
+  },
+  "escrito_em": "2026-11-29T11:52:06.429Z"
+}

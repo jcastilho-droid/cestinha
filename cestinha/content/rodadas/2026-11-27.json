@@ -1,0 +1,62 @@
+{
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "titulo": "Spurs viram sobre o Lakers e Flagg comanda virada de 21 pontos",
+  "subtitulo": "O resumo dos 11 jogos de sexta-feira, 27 de novembro",
+  "importancia": 4,
+  "times": [
+    "Spurs",
+    "Lakers",
+    "Hawks",
+    "Celtics",
+    "Mavericks",
+    "Suns",
+    "Trail Blazers",
+    "Warriors",
+    "Grizzlies",
+    "Timberwolves",
+    "Heat",
+    "Knicks",
+    "Nuggets",
+    "Jazz",
+    "Pelicans",
+    "Clippers",
+    "76ers",
+    "Pacers",
+    "Raptors",
+    "Nets",
+    "Pistons",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Stephon Castle",
+    "Victor Wembanyama",
+    "Luka Doncic",
+    "Jalen Johnson",
+    "Nickeil Alexander-Walker",
+    "Derrick White",
+    "Cooper Flagg",
+    "Devin Booker",
+    "Deni Avdija",
+    "Cedric Coward",
+    "Giannis Antetokounmpo",
+    "Jamal Murray",
+    "Zion Williamson",
+    "Trey Murphy III",
+    "LeBron James",
+    "Scottie Barnes",
+    "Immanuel Quickley",
+    "Brayden Burries",
+    "Isaiah Joe"
+  ],
+  "corpo": "Última noite da fase de grupos da NBA Cup, com 11 jogos e cinco decididos por até 4 pontos. O Spurs bateu o Lakers no duelo do topo do Oeste.\n\n- **Spurs 99 a 96 Lakers**: Lakers abriu 20, mas Stephon Castle (26 pts, 4 reb, 9 ast) e Victor Wembanyama (25 pts, 16 reb, 2 ast) levaram San Antonio ao mata-mata. Luka Doncic fez 31.\n- **Hawks 87 a 86 Celtics**: Jalen Johnson fez 24, Nickeil Alexander-Walker marcou os quatro pontos finais e a bola de três de Derrick White no estouro não adiantou.\n- **Mavericks 113 a 109 Suns**: 35 a 14 no último quarto, com Cooper Flagg comandando a virada; Devin Booker fez 31.\n- **Trail Blazers 116 a 94 Warriors**: 37 a 11 no primeiro quarto e vaga nas quartas da Cup; Deni Avdija fez 26.\n- **Grizzlies 114 a 109 Timberwolves**: Cedric Coward fez 22 e Memphis ganhou o Grupo B do Oeste.\n- **Heat 108 a 105 Knicks**: Giannis Antetokounmpo pegou 23 rebotes e acabou com a sequência do Knicks.\n- **Nuggets 120 a 107 Jazz**: Jamal Murray fez 36 e decidiu no último quarto.\n- **Pelicans 105 a 104 Clippers**: Zion Williamson e Trey Murphy III com 25 cada.\n- **76ers 111 a 87 Pacers**: LeBron James fez 21 e o 76ers liderou de ponta a ponta.\n- **Raptors 124 a 100 Nets**: 34 de Scottie Barnes e triplo-duplo de Immanuel Quickley (24 pts, 10 reb, 14 ast).\n- **Pistons 113 a 98 Bucks**: Isaiah Joe fez 22; Brayden Burries marcou 23 na derrota.\n\n**Destaque da noite:** Cooper Flagg, com 34 pts, 7 reb, 8 ast, 5 roubos e 4 tocos na virada do Mavericks em Phoenix.",
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-11-27"
+  },
+  "escrito_em": "2026-11-29T11:52:06.465Z"
+}

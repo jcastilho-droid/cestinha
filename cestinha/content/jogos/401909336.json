@@ -1,0 +1,54 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Trail Blazers atropelam o Warriors e vão às quartas da NBA Cup",
+  "subtitulo": "Trail Blazers 116 a 94 Warriors em Portland",
+  "importancia": 4,
+  "times": [
+    "Trail Blazers",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Deni Avdija",
+    "Toumani Camara",
+    "Scoot Henderson",
+    "Yaxel Lendeborg",
+    "Gui Santos",
+    "Damian Lillard",
+    "Ja Morant"
+  ],
+  "corpo": "Sem Damian Lillard e Ja Morant, o Trail Blazers nem precisou deles. Abriu 37 a 11 no primeiro quarto, nunca esteve atrás, chegou a liderar por 36 e venceu o Warriors por 116 a 94, garantindo vaga nas quartas de final da NBA Cup.\n\nDeni Avdija foi o cestinha, com 26 pts, 7 reb, 7 ast. Toumani Camara fez 20 pts, 8 reb, 2 ast e Scoot Henderson somou 18 pts, 6 reb, 7 ast.\n\nNo Warriors, Yaxel Lendeborg fez 18 e De'Anthony Melton, 17. O brasileiro Gui Santos jogou e terminou com 5 pts, 2 reb, 0 ast.\n\n**E agora?** O Trail Blazers vai a 13-6 e está nas quartas. O Warriors cai para 10-9.",
+  "por_que_importa": "O Trail Blazers garante vaga nas quartas de final da NBA Cup e chega a 13-6.",
+  "notas": [
+    {
+      "jogador": "Deni Avdija",
+      "nota": 8.5,
+      "comentario": "26 pts, 7 reb e 7 ast"
+    },
+    {
+      "jogador": "Toumani Camara",
+      "nota": 8,
+      "comentario": "20 pontos com 4 bolas de três"
+    },
+    {
+      "jogador": "Scoot Henderson",
+      "nota": 7.5,
+      "comentario": "18 pts e 7 ast"
+    },
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 6,
+      "comentario": "Cestinha do Warriors num jogo perdido cedo"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909336",
+    "data_rodada": "2026-11-27"
+  },
+  "escrito_em": "2026-11-29T11:52:06.426Z"
+}

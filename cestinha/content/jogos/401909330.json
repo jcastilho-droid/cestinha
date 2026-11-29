@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Hawks seguram o Celtics no TD Garden e vencem por 1 ponto",
+  "subtitulo": "Hawks 87 a 86 Celtics em Boston, pela NBA Cup",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Celtics"
+  ],
+  "jogadores": [
+    "Jalen Johnson",
+    "Nickeil Alexander-Walker",
+    "Derrick White",
+    "Jayson Tatum",
+    "Neemias Queta"
+  ],
+  "corpo": "Que jogo truncado. O Hawks venceu o Celtics por 87 a 86 em Boston, no último jogo dos dois na fase de grupos da NBA Cup. O Celtics chegou a abrir 17 de vantagem, mas o Hawks virou com um terceiro quarto de 31 a 18, e os 26 erros de posse do time da casa pesaram.\n\nJalen Johnson foi o cestinha, com 24 pts, 12 reb, 3 ast. Nickeil Alexander-Walker fez 20 pts, 4 reb, 3 ast, incluindo os quatro últimos pontos do Hawks: bandeja a 54s do fim e dois lances livres a 2s6. A bola de três de Derrick White no estouro só fechou o placar em 87 a 86.\n\nNo Celtics, Jayson Tatum fez 20 pts, 9 reb, 5 ast, e Neemias Queta pegou 22 rebotes.\n\n**E agora?** O Hawks chega a 12-6, com cinco vitórias seguidas, e lidera a Divisão Sudeste. O Celtics cai para 12-7.",
+  "por_que_importa": "O Hawks emenda a quinta vitória seguida e lidera a Divisão Sudeste com 12-6.",
+  "notas": [
+    {
+      "jogador": "Jalen Johnson",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo e 6 de 6 nos lances livres"
+    },
+    {
+      "jogador": "Nickeil Alexander-Walker",
+      "nota": 8,
+      "comentario": "Fez os quatro pontos finais do Hawks"
+    },
+    {
+      "jogador": "Neemias Queta",
+      "nota": 7.5,
+      "comentario": "22 rebotes, dono do garrafão"
+    },
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 6.5,
+      "comentario": "20 pontos, mas 8 de 22 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909330",
+    "data_rodada": "2026-11-27"
+  },
+  "escrito_em": "2026-11-29T11:52:06.421Z"
+}

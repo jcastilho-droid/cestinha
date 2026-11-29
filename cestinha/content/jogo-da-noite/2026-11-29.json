@@ -1,0 +1,33 @@
+{
+  "titulo": "Luka contra o embalado Grizzlies em duelo do topo do Oeste",
+  "subtitulo": "Lakers x Grizzlies, 18h00",
+  "corpo": "Domingo cheio de NBA, e o jogo para não perder é em Memphis, logo às 18h00. O Lakers tem 15-4, é o 2º do Oeste, venceu 8 dos últimos 10 e vem de derrota. Luka Doncic tem médias de 36.3 pts, 6.6 reb e 7.7 ast por jogo.\n\nDo outro lado, o Grizzlies tem 15-5, é o 4º do Oeste e chega com 3 vitórias seguidas. O saldo de +9.2 pontos por jogo é o melhor entre os candidatos da noite. Ty Jerome lidera com 24.1 pts por jogo, mas o time joga sem Cameron Boozer, lesionado.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Ty Jerome",
+    "Cameron Boozer"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910051",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase",
+    "Duelo de estrelas"
+  ],
+  "ficar_de_olho": "Luka Doncic contra Ty Jerome, cestinha do Grizzlies na temporada.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-11-29"
+  },
+  "escrito_em": "2026-11-29T11:52:06.463Z"
+}

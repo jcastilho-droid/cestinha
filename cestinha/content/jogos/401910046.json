@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Jevon Carter perfeito no primeiro tempo e Magic atropela o Wizards",
+  "subtitulo": "Magic 116 a 91 Wizards em Washington",
+  "importancia": 2,
+  "times": [
+    "Magic",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Jevon Carter",
+    "Franz Wagner",
+    "Tristan da Silva",
+    "Trae Young",
+    "AJ Dybantsa"
+  ],
+  "corpo": "O Magic resolveu cedo: foi para o intervalo vencendo por 30 e chegou a abrir 37 na vitória por 116 a 91 em Washington.\n\nO nome do primeiro tempo foi Jevon Carter. Ele fez 17 pontos, recorde dele na temporada, todos antes do intervalo e sem errar um arremesso nesse período. Franz Wagner foi o cestinha da partida, com 23 pts, 4 reb, 6 ast, e Tristan da Silva fez 22, com 6 bolas de três. O Magic acertou 18 de 38 de longe.\n\nNo Wizards, Trae Young fez 19 pts, 3 reb, 7 ast e AJ Dybantsa marcou 16.\n\n**E agora?** O Magic vai a 8-10. O Wizards cai para 7-13, mas segue na frente na série da temporada, por 2 a 1.",
+  "por_que_importa": "O Magic chega a 8-10 com vitória larga fora de casa; o Wizards cai para 7-13.",
+  "notas": [
+    {
+      "jogador": "Jevon Carter",
+      "nota": 8.5,
+      "comentario": "17 pontos, todos num primeiro tempo perfeito"
+    },
+    {
+      "jogador": "Franz Wagner",
+      "nota": 8,
+      "comentario": "Cestinha com 23 pts e 6 ast"
+    },
+    {
+      "jogador": "Tristan da Silva",
+      "nota": 8,
+      "comentario": "Seis bolas de três"
+    },
+    {
+      "jogador": "Trae Young",
+      "nota": 6,
+      "comentario": "19 pontos num jogo decidido cedo"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910046",
+    "data_rodada": "2026-11-28"
+  },
+  "escrito_em": "2026-11-29T11:52:06.427Z"
+}

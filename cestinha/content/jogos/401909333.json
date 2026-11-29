@@ -1,0 +1,47 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Spurs tiram 20 de desvantagem, batem o Lakers e vão ao mata-mata da NBA Cup",
+  "subtitulo": "Spurs 99 a 96 Lakers em San Antonio",
+  "importancia": 4,
+  "times": [
+    "Spurs",
+    "Lakers"
+  ],
+  "jogadores": [
+    "Stephon Castle",
+    "Victor Wembanyama",
+    "De'Aaron Fox",
+    "Luka Doncic",
+    "Austin Reaves"
+  ],
+  "corpo": "Duelo de gigantes do Oeste e o Spurs levou. O Lakers chegou a abrir 20 e foi para o intervalo vencendo, mas San Antonio fez 61 pontos no segundo tempo e venceu por 99 a 96, garantindo vaga no mata-mata da NBA Cup.\n\nStephon Castle foi o principal nome, com 26 pts, 4 reb, 9 ast e 10 de 15 nos arremessos. Victor Wembanyama fez 25 pts, 16 reb, 2 ast. No fim, De'Aaron Fox e Wembanyama fecharam o jogo na linha do lance livre.\n\nNo Lakers, Luka Doncic foi o cestinha, com 31 pts, 6 reb, 8 ast, mas acertou só 1 de 13 de três. Austin Reaves fez 21.\n\n**E agora?** O Spurs vai a 16-4 e passa o Lakers, que cai para 15-4.",
+  "por_que_importa": "Spurs garantem o mata-mata da NBA Cup e chegam a 16-4, à frente do Lakers.",
+  "notas": [
+    {
+      "jogador": "Stephon Castle",
+      "nota": 9,
+      "comentario": "26 pts e 9 ast na virada"
+    },
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo com 16 rebotes"
+    },
+    {
+      "jogador": "Luka Doncic",
+      "nota": 7,
+      "comentario": "31 pontos, mas 1 de 13 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909333",
+    "data_rodada": "2026-11-27"
+  },
+  "escrito_em": "2026-11-29T11:52:06.424Z"
+}

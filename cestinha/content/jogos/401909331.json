@@ -1,0 +1,47 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Grizzlies vencem em Minneapolis e levam o Grupo B do Oeste na NBA Cup",
+  "subtitulo": "Grizzlies 114 a 109 Timberwolves em Minneapolis",
+  "importancia": 3,
+  "times": [
+    "Grizzlies",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Cedric Coward",
+    "Javon Small",
+    "Ty Jerome",
+    "Ayo Dosunmu",
+    "Rudy Gobert"
+  ],
+  "corpo": "O Grizzlies bateu o Timberwolves por 114 a 109 fora de casa e ficou com o primeiro lugar do Grupo B do Oeste na NBA Cup. Memphis fez 61 pontos no primeiro tempo, chegou a abrir 14 e segurou a reação no fim.\n\nCedric Coward liderou com 22 pts, 3 reb, 3 ast, acertando 9 de 16. Saindo do banco, Javon Small igualou seu recorde na temporada com 19 pts, 1 reb, 2 ast, sem errar nenhuma das três bolas de três. Ty Jerome somou mais 18.\n\nNo Timberwolves, o cestinha da partida foi Ayo Dosunmu, com 27 pts, 4 reb, 8 ast. Rudy Gobert fez 13 pts, 5 reb, 6 ast.\n\n**E agora?** O Grizzlies vai a 15-5 e passa o Timberwolves, que cai para 14-6. A série da temporada está empatada em 1 a 1.",
+  "por_que_importa": "Grizzlies garantem o Grupo B do Oeste na NBA Cup e chegam a 15-5.",
+  "notas": [
+    {
+      "jogador": "Cedric Coward",
+      "nota": 8,
+      "comentario": "22 pontos com 9 de 16"
+    },
+    {
+      "jogador": "Javon Small",
+      "nota": 8,
+      "comentario": "Perfeito de três saindo do banco"
+    },
+    {
+      "jogador": "Ayo Dosunmu",
+      "nota": 7.5,
+      "comentario": "Cestinha do jogo, 27 pts e 8 ast"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909331",
+    "data_rodada": "2026-11-27"
+  },
+  "escrito_em": "2026-11-29T11:52:06.422Z"
+}

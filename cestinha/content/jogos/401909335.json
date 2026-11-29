@@ -1,0 +1,46 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Zion e Trey Murphy III fazem 25 cada e o Pelicans vence por 1",
+  "subtitulo": "Pelicans 105 a 104 Clippers em Inglewood",
+  "importancia": 2,
+  "times": [
+    "Pelicans",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Zion Williamson",
+    "Trey Murphy III",
+    "Darius Garland",
+    "Brook Lopez"
+  ],
+  "corpo": "O Pelicans venceu o Clippers por 105 a 104 em Inglewood, no último jogo dos dois na fase de grupos da NBA Cup. A bola de três de Brook Lopez no estouro só diminuiu a diferença.\n\nZion Williamson e Trey Murphy III fizeram 25 pontos cada. Zion teve 25 pts, 7 reb, 5 ast, com 11 de 15 nos arremessos, e deu a assistência para o floater de Murphy que colocou 104 a 99 a 42s do fim. Murphy ainda roubou 6 bolas.\n\nNo Clippers, Darius Garland fez 19 pts, 3 reb, 9 ast e Brook Lopez somou 17.\n\n**E agora?** O Pelicans vai a 6-14. O Clippers cai para 4-14, na parte de baixo do Oeste.",
+  "por_que_importa": "O Pelicans chega a 6-14; o Clippers cai para 4-14.",
+  "notas": [
+    {
+      "jogador": "Zion Williamson",
+      "nota": 8.5,
+      "comentario": "Eficiente: 11 de 15 nos arremessos"
+    },
+    {
+      "jogador": "Trey Murphy III",
+      "nota": 8.5,
+      "comentario": "25 pontos e 6 roubos"
+    },
+    {
+      "jogador": "Darius Garland",
+      "nota": 7,
+      "comentario": "19 pts e 9 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909335",
+    "data_rodada": "2026-11-27"
+  },
+  "escrito_em": "2026-11-29T11:52:06.425Z"
+}
