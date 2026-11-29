@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2026-11-28T20:56:40.621Z",
+  "atualizado_em": "2026-11-29T02:06:26.408Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910046",
       "inicio_utc": "2026-11-28T22:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "27",
         "sigla": "WSH",
@@ -14,8 +14,8 @@
         "nome_curto": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
-        "placar": 0,
-        "campanha": "7-12"
+        "placar": 91,
+        "campanha": "7-13"
       },
       "visitante": {
         "id": "19",
@@ -24,8 +24,8 @@
         "nome_curto": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
         "cor": "#0150b5",
-        "placar": 0,
-        "campanha": "7-10"
+        "placar": 116,
+        "campanha": "8-10"
       },
       "data_rodada": "2026-11-28",
       "tv_eua": [
@@ -36,8 +36,8 @@
     {
       "id": "401910047",
       "inicio_utc": "2026-11-28T23:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "30",
         "sigla": "CHA",
@@ -45,8 +45,8 @@
         "nome_curto": "Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "cor": "#008ca8",
-        "placar": 0,
-        "campanha": "4-13"
+        "placar": 116,
+        "campanha": "4-14"
       },
       "visitante": {
         "id": "17",
@@ -55,8 +55,8 @@
         "nome_curto": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "cor": "#000000",
-        "placar": 0,
-        "campanha": "4-14"
+        "placar": 118,
+        "campanha": "5-14"
       },
       "data_rodada": "2026-11-28",
       "tv_eua": [
@@ -66,8 +66,8 @@
     {
       "id": "401910048",
       "inicio_utc": "2026-11-29T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "4",
         "sigla": "CHI",
@@ -75,7 +75,7 @@
         "nome_curto": "Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
         "cor": "#ce1141",
-        "placar": 0,
+        "placar": 50,
         "campanha": "6-12"
       },
       "visitante": {
@@ -85,7 +85,7 @@
         "nome_curto": "Pacers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
         "cor": "#0c2340",
-        "placar": 0,
+        "placar": 58,
         "campanha": "6-13"
       },
       "data_rodada": "2026-11-28",
@@ -96,8 +96,8 @@
     {
       "id": "401910049",
       "inicio_utc": "2026-11-29T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "15",
         "sigla": "MIL",
@@ -105,7 +105,7 @@
         "nome_curto": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
         "cor": "#00471b",
-        "placar": 0,
+        "placar": 58,
         "campanha": "2-18"
       },
       "visitante": {
@@ -115,7 +115,7 @@
         "nome_curto": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
         "cor": "#007ac1",
-        "placar": 0,
+        "placar": 64,
         "campanha": "10-9"
       },
       "data_rodada": "2026-11-28",
@@ -128,8 +128,8 @@
     {
       "id": "401910050",
       "inicio_utc": "2026-11-29T01:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 1,
       "casa": {
         "id": "10",
         "sigla": "HOU",
@@ -137,7 +137,7 @@
         "nome_curto": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "cor": "#ce0e2d",
-        "placar": 0,
+        "placar": 36,
         "campanha": "14-5"
       },
       "visitante": {
@@ -147,7 +147,7 @@
         "nome_curto": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "cor": "#1d428a",
-        "placar": 0,
+        "placar": 26,
         "campanha": "16-4"
       },
       "data_rodada": "2026-11-28",
@@ -304,7 +304,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
         "cor": "#0150b5",
         "placar": 0,
-        "campanha": "7-10"
+        "campanha": "8-10"
       },
       "data_rodada": "2026-11-29",
       "tv_eua": []
@@ -470,7 +470,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "cor": "#008ca8",
         "placar": 0,
-        "campanha": "4-13"
+        "campanha": "4-14"
       },
       "visitante": {
         "id": "27",
@@ -480,7 +480,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
         "placar": 0,
-        "campanha": "7-12"
+        "campanha": "7-13"
       },
       "data_rodada": "2026-11-30",
       "tv_eua": [
@@ -528,7 +528,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "cor": "#000000",
         "placar": 0,
-        "campanha": "4-14"
+        "campanha": "5-14"
       },
       "visitante": {
         "id": "25",
@@ -997,7 +997,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "cor": "#008ca8",
         "placar": 0,
-        "campanha": "4-13"
+        "campanha": "4-14"
       },
       "data_rodada": "2026-12-02",
       "tv_eua": []
@@ -1025,7 +1025,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
         "cor": "#0150b5",
         "placar": 0,
-        "campanha": "7-10"
+        "campanha": "8-10"
       },
       "data_rodada": "2026-12-02",
       "tv_eua": [
@@ -1120,7 +1120,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "cor": "#000000",
         "placar": 0,
-        "campanha": "4-14"
+        "campanha": "5-14"
       },
       "data_rodada": "2026-12-02",
       "tv_eua": [
@@ -1271,7 +1271,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
         "placar": 0,
-        "campanha": "7-12"
+        "campanha": "7-13"
       },
       "data_rodada": "2026-12-03",
       "tv_eua": [
