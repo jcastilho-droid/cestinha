@@ -21,15 +21,20 @@ if(!pessoa||!entry||!elenco)throw Error('Arte nao cadastrada no acervo');
 if(!elenco.elenco.some(p=>String(p.id)===id && p.nome===pessoa.nome))
  throw Error('O jogador nao esta no elenco atual. Revise a associacao antes de aprovar');
 if(entry.nome!==pessoa.nome)throw Error('Nome inconsistente no manifesto');
-const rel=entry.colagem_editorial;
-if(!rel||rel!==('jogadores/'+pessoa.nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+id+'/colagem-editorial.svg'))
- throw Error('Ilustracao esperada nao cadastrada');
+// Nunca aprovar o SVG simplificado do primeiro lote.
+const slug=pessoa.nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+  .toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const rel=entry.colagem_premium;
+const expected='jogadores/'+slug+'-'+id+'/colagem-premium.webp';
+if(rel!==expected)throw Error('Caminho da colagem premium nao cadastrado');
 const file=path.resolve(dir,sigla,rel);
-if(!file.startsWith(path.resolve(dir)+path.sep))throw Error('Caminho fora da biblioteca');
-if(!fs.existsSync(file)||fs.statSync(file).size<100000)throw Error('Ilustracao nao encontrada');
-const svg=fs.readFileSync(file,'utf8');
-if(!svg.startsWith('<svg')||/<script\b|<text(?:\s|>)/i.test(svg))
- throw Error('Arte SVG nao passou na verificacao de seguranca');
+if(!file.startsWith(path.resolve(dir)+path.sep))throw Error('Arquivo fora da biblioteca');
+if(!fs.existsSync(file)||fs.statSync(file).size<65000)
+ throw Error('Arte premium ainda nao carregada: '+rel+'. SVG basico nao e aprovavel.');
+const webp=fs.readFileSync(file);
+if(webp.toString('ascii',0,4)!=='RIFF'||webp.toString('ascii',8,12)!=='WEBP')
+ throw Error('Arquivo nao e WebP valido');
+
 const novo=decision==='aprovar'?'aprovada':'rejeitada';
 const dryRun=process.argv.includes('--dry-run');
 if(!dryRun){
