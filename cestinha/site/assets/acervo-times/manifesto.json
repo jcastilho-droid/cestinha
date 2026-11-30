@@ -18,7 +18,11 @@
           "retrato": "jogadores/jalen-johnson-4701230/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/jalen-johnson-4701230/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/jalen-johnson-4701230/colagem-editorial.svg",
+          "colagem_premium": "jogadores/jalen-johnson-4701230/colagem-premium.webp",
+          "colagem_basica": "jogadores/jalen-johnson-4701230/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Nickeil Alexander-Walker",
@@ -52,7 +56,11 @@
           "retrato": "jogadores/julius-randle-3064514/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/julius-randle-3064514/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/julius-randle-3064514/colagem-editorial.svg",
+          "colagem_premium": "jogadores/julius-randle-3064514/colagem-premium.webp",
+          "colagem_basica": "jogadores/julius-randle-3064514/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Michael Porter Jr.",
@@ -123,7 +131,11 @@
           "retrato": "jogadores/brandon-miller-4433287/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/brandon-miller-4433287/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/brandon-miller-4433287/colagem-editorial.svg",
+          "colagem_premium": "jogadores/brandon-miller-4433287/colagem-premium.webp",
+          "colagem_basica": "jogadores/brandon-miller-4433287/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Naz Reid",
@@ -159,7 +171,11 @@
           "retrato": "jogadores/matas-buzelis-4711294/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/matas-buzelis-4711294/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/matas-buzelis-4711294/colagem-editorial.svg",
+          "colagem_premium": "jogadores/matas-buzelis-4711294/colagem-premium.webp",
+          "colagem_basica": "jogadores/matas-buzelis-4711294/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Norman Powell",
@@ -195,7 +211,11 @@
           "retrato": "jogadores/donovan-mitchell-3908809/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/donovan-mitchell-3908809/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/donovan-mitchell-3908809/colagem-editorial.svg",
+          "colagem_premium": "jogadores/donovan-mitchell-3908809/colagem-premium.webp",
+          "colagem_basica": "jogadores/donovan-mitchell-3908809/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "James Harden",
@@ -231,7 +251,11 @@
           "retrato": "jogadores/cooper-flagg-5041939/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/cooper-flagg-5041939/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/cooper-flagg-5041939/colagem-editorial.svg",
+          "colagem_premium": "jogadores/cooper-flagg-5041939/colagem-premium.webp",
+          "colagem_basica": "jogadores/cooper-flagg-5041939/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Kyrie Irving",
@@ -302,7 +326,11 @@
           "retrato": "jogadores/cade-cunningham-4432166/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/cade-cunningham-4432166/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/cade-cunningham-4432166/colagem-editorial.svg",
+          "colagem_premium": "jogadores/cade-cunningham-4432166/colagem-premium.webp",
+          "colagem_basica": "jogadores/cade-cunningham-4432166/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Jalen Duren",
@@ -338,7 +366,11 @@
           "retrato": "jogadores/stephen-curry-3975/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/stephen-curry-3975/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/stephen-curry-3975/colagem-editorial.svg",
+          "colagem_premium": "jogadores/stephen-curry-3975/colagem-premium.webp",
+          "colagem_basica": "jogadores/stephen-curry-3975/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Jimmy Butler III",
@@ -374,7 +406,11 @@
           "retrato": "jogadores/kevin-durant-3202/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/kevin-durant-3202/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/kevin-durant-3202/colagem-editorial.svg",
+          "colagem_premium": "jogadores/kevin-durant-3202/colagem-premium.webp",
+          "colagem_basica": "jogadores/kevin-durant-3202/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Alperen Sengun",
@@ -408,7 +444,11 @@
           "retrato": "jogadores/tyrese-haliburton-4396993/retrato.svg",
           "colagem_aprovada": null,
           "rascunhos": [],
-          "colagem_editorial": "jogadores/tyrese-haliburton-4396993/colagem-editorial.svg"
+          "colagem_editorial": "jogadores/tyrese-haliburton-4396993/colagem-editorial.svg",
+          "colagem_premium": "jogadores/tyrese-haliburton-4396993/colagem-premium.webp",
+          "colagem_basica": "jogadores/tyrese-haliburton-4396993/colagem-editorial.svg",
+          "revisao": "aguardando_premium",
+          "observacao": "A arte SVG basica nao pode ser aprovada. Aguardar a colagem premium WebP na pasta do jogador e revisao manual."
         },
         {
           "nome": "Pascal Siakam",
@@ -1041,5 +1081,11 @@
         }
       ]
     }
+  },
+  "regras_revisao": {
+    "arquivo_aprovavel": "colagem-premium.webp",
+    "escudo_e_elenco": "Confirmar em data/times/*.json",
+    "numero": "Nao incluir numero datado sem conferencia",
+    "fallback": "SVG basico fica no acervo, mas nao deve ser usado como arte aprovada"
   }
 }
