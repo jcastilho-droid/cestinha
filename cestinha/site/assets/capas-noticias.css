@@ -1,0 +1,90 @@
+/* Cestinha — artes editoriais de confrontos e de franquias.
+   Capas finais usam a imagem inteira, sem corte ou camada foto-realista. */
+.noticia-galeria .capa-editorial{
+  position:relative;width:100%;height:100%;min-height:0;overflow:hidden;
+  background:linear-gradient(135deg,#0f1520,#1d1824);isolation:isolate;
+}
+.noticia-galeria .capa-editorial-pronta{display:flex;justify-content:center;align-items:center}
+.capa-editorial-pronta .capa-editorial-img{
+  display:block;width:100%;height:100%;max-width:100%;max-height:100%;
+  object-fit:contain;object-position:center;filter:none;transform:none;
+}
+.capa-logos-oficiais{
+  position:absolute;right:12px;bottom:11px;z-index:4;display:flex;align-items:center;gap:8px;
+  background:#090e19de;border:1px solid #e7ddc57a;border-radius:12px;
+  padding:8px 10px;box-shadow:0 5px 18px #0009;
+}
+.capa-logos-oficiais img{display:block;width:34px;height:34px;object-fit:contain}
+.capa-editorial-montagem{
+  display:flex;align-items:center;justify-content:center;gap:0;
+  padding:4% 3%;background:
+  radial-gradient(ellipse at 12% 50%,#e3823480,transparent 39%),
+  linear-gradient(128deg,#0f141e,#25202c 60%,#141c26);
+}
+.capa-editorial-montagem:before{
+  content:"";position:absolute;z-index:0;inset:-15%;pointer-events:none;
+  background:repeating-linear-gradient(135deg,#f5e7d00f 0 2px,transparent 3px 24px);
+  transform:rotate(-7deg);
+}
+.capa-editorial-montagem:after{
+  content:"";position:absolute;z-index:8;inset:0;pointer-events:none;
+  opacity:.44;background:
+    radial-gradient(circle,#f8ebd7 0 1.3px,transparent 1.8px) 0 0/12px 12px;
+  mask-image:linear-gradient(90deg,#000b,transparent 35%,transparent 65%,#000b);
+}
+.capa-editorial-time{
+  position:relative;flex:1 1 0;min-width:0;height:97%;display:flex;align-items:center;justify-content:center;
+  background:#111923;box-shadow:9px 10px 0 #0006;overflow:hidden;
+  clip-path:polygon(6% 0,92% 2%,100% 12%,97% 27%,100% 44%,97% 67%,100% 86%,96% 100%,4% 98%,0 87%,3% 59%,0 32%);
+}
+.capa-editorial-time-1{transform:rotate(-7deg) scale(1.03);z-index:2}
+.capa-editorial-time-2{transform:rotate(5deg) scale(1.04);z-index:3}
+.capa-editorial-time-3{transform:rotate(-3deg) scale(1.01);z-index:1}
+.capa-editorial-papel{
+  position:absolute;inset:0;background:
+  radial-gradient(circle at 68% 24%,var(--capa-cor,#ee7925),transparent 65%),
+  linear-gradient(130deg,#1f2836,#080d16 69%);opacity:.95;
+}
+.capa-editorial-time-arte{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;
+  opacity:.98;filter:contrast(1.08) saturate(.92);
+}
+.capa-editorial-logo-central{
+  display:block;position:relative;z-index:5;width:39%;height:39%;object-fit:contain;
+  filter:drop-shadow(0 5px 10px #0009);
+  background:#0c111c79;padding:6px;border:2px solid #faf0de66;border-radius:20px;
+}
+.capa-editorial-time:has(.capa-editorial-time-arte) .capa-editorial-logo-central{
+  position:absolute;right:8%;bottom:7%;width:30%;height:30%;padding:7px;
+}
+.capa-editorial-risco{
+  position:absolute;z-index:7;width:117%;height:5%;left:-9%;bottom:14%;
+  background:linear-gradient(95deg,#f9e8d28c,#f07a29a6,#f7e4d28c);
+  transform:rotate(-8deg);clip-path:polygon(0 40%,30% 0,55% 30%,81% 0,100% 50%,100% 70%,63% 100%,34% 67%,0 98%);
+  pointer-events:none;
+}
+.capa-editorial-var-1 .capa-editorial-time-1{transform:rotate(5deg)}
+.capa-editorial-var-1 .capa-editorial-time-2{transform:rotate(-8deg)}
+.capa-editorial-var-2 .capa-editorial-time-1{transform:rotate(-12deg)}
+.capa-editorial-var-2 .capa-editorial-time-2{transform:rotate(8deg)}
+.capa-editorial-var-3 .capa-editorial-time-1{transform:rotate(-3deg)}
+.capa-editorial-var-3 .capa-editorial-time-2{transform:rotate(11deg)}
+.capa-editorial-rodada .capa-editorial-time{height:89%}
+.noticia-mini-visual .capa-editorial{
+  width:100%;height:100%;aspect-ratio:unset;border-radius:inherit;
+}
+.noticia-mini-visual .capa-editorial-time-arte{object-fit:cover}
+.noticia-mini-visual .capa-editorial-logo-central{
+  width:42%;height:42%;border-radius:8px;padding:3px;border-width:1px;
+}
+.noticia-mini-visual .capa-editorial-time:has(.capa-editorial-time-arte) .capa-editorial-logo-central{
+  right:3%;bottom:3%;width:34%;height:34%;padding:2px;
+}
+@media(max-width:720px){
+  .capa-logos-oficiais{right:7px;bottom:7px;padding:5px 6px;gap:5px;border-radius:9px}
+  .capa-logos-oficiais img{width:24px;height:24px}
+  .capa-editorial-time{height:96%}
+}
+@media(prefers-reduced-motion:reduce){
+ .capa-editorial .capa-editorial-img{transition:none}
+}
