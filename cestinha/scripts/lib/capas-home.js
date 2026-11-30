@@ -32,7 +32,7 @@ const ACERVO_COMPLEMENTAR=Object.freeze({
 });
 // O resumo de 29/11 destaca Gui Santos, Wembanyama e Scottie Barnes.
 // Nao confundir esses clubes com os primeiros da ordem da lista de jogos.
-const TIMES_CAPA_RESUMO=Object.freeze({'rodada-2026-11-29':['GS','SA','TOR']});
+export const TIMES_CAPA_RESUMO=Object.freeze({'rodada-2026-11-29':['GS','SA','TOR']});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const cor=s=>/^#[a-f0-9]{6}$/i.test(s||'')?s:'#df712f';
 const logoConfiavel=t=>typeof t?.logo==='string'&&/^https:\/\/a\.espncdn\.com\//.test(t.logo) ? t.logo:'';
