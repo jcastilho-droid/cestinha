@@ -556,18 +556,20 @@ function blocoRevisaoArtes(raiz) {
   const candidatos=[];
   for(const [sigla,time] of Object.entries(data?.times||{})) {
     for(const j of time.jogadores||[]) {
-      if(!j.colagem_editorial)continue;
-      const arquivo=path.join(RAIZ,'site','assets','acervo-times',sigla,j.colagem_editorial);
-      if(!fs.existsSync(arquivo))continue;
+      if(!j.colagem_premium)continue;
+      const arquivo=path.join(RAIZ,'site','assets','acervo-times',sigla,j.colagem_premium);
+      const disponivel=fs.existsSync(arquivo) && fs.statSync(arquivo).size>=65000;
       candidatos.push({sigla,nome:j.nome,id:j.id,time:time.nome,
-        url:raiz+'/assets/acervo-times/'+sigla+'/'+j.colagem_editorial,
-        status:j.revisao||'pendente'});
+        url:disponivel ? raiz+'/assets/acervo-times/'+sigla+'/'+j.colagem_premium : '',
+        status:disponivel ? (j.revisao||'pendente') : 'aguardando_premium'});
     }
   }
   const action='https://github.com/jcastilho-droid/cestinha/actions/workflows/revisar-arte.yml';
   return '<section class="arte-revisao" aria-label="Revisao de artes editoriais">'+
     '<div class="arte-revisao-intro"><span class="sobretitulo">CURADORIA CESTINHA</span>'+
-    '<h1>Revisar as novas artes</h1>'+
+    '<h1>Revisar as artes premium</h1>'+
+    '<p>As artes basicas SVG foram retiradas da aprovacao. As colagens premium '+ 
+    'precisam ser salvas na pasta de cada jogador antes de aparecer aqui.</p>'+
     '<p>Confira o rosto, o uniforme, o escudo e a identidade da equipe. '+
     'Somente artes <strong>aprovadas</strong> podem entrar automaticamente nas noticias.</p>'+
     '<p>Para aprovar ou rejeitar, abra o GitHub, clique em <b>Run workflow</b>, '+
@@ -575,10 +577,12 @@ function blocoRevisaoArtes(raiz) {
     '<a class="arte-revisao-go" href="'+action+'" target="_blank" rel="noopener noreferrer">'+
     'Abrir painel de aprovacoes no GitHub ↗</a></div>'+
     '<div class="arte-revisao-grade">'+candidatos.map(c=>{
-      const status=c.status==='aprovada'?'Aprovada':c.status==='rejeitada'?'Rejeitada':'Aguardando revisao';
+      const status=c.status==='aprovada'?'Aprovada':c.status==='rejeitada'?'Rejeitada':
+        c.status==='aguardando_premium'?'Arte premium ainda nao enviada':'Aguardando revisao';
       const statusClass=c.status==='aprovada'?'aprovada':c.status==='rejeitada'?'rejeitada':'pendente';
       return '<article class="arte-revisao-card" data-arte-codigo="'+esc(c.sigla+'-'+c.id)+'">'+
-        '<img src="'+esc(c.url)+'" alt="Arte para revisao de '+esc(c.nome)+' do '+esc(c.time)+'" loading="lazy">'+
+        (c.url?'<img src="'+esc(c.url)+'" alt="Arte premium de '+esc(c.nome)+' do '+esc(c.time)+'" loading="lazy">':
+        '<div class="arte-revisao-ausente" role="status">Aguardando imagem premium no GitHub</div>')+
         '<div class="arte-revisao-meta"><span class="arte-revisao-status '+statusClass+'">'+status+'</span>'+
         '<h2>'+esc(c.nome)+'</h2><p>'+esc(c.time)+'</p>'+
         '<code>'+esc(c.sigla+'-'+c.id)+'</code></div></article>';
