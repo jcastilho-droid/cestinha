@@ -220,4 +220,13 @@ for(const [sigla,time] of Object.entries(manifestoNovas.times)){
       'Arte rejeitada nao pode parecer aprovada');
   }
 }
+// O workflow de decisao deve conseguir validar uma arte e nao alterar
+// o manifesto durante um teste automatico.
+const {execFileSync}=await import('node:child_process');
+const antes=fs.readFileSync('site/assets/acervo-times/manifesto.json','utf8');
+execFileSync(process.execPath,['scripts/revisar-arte.js','ATL-4701230','aprovar','--dry-run'],{stdio:'pipe'});
+execFileSync(process.execPath,['scripts/revisar-arte.js','ATL-4701230','rejeitar','--dry-run'],{stdio:'pipe'});
+assert.equal(fs.readFileSync('site/assets/acervo-times/manifesto.json','utf8'),antes,
+  'Simulacao da revisao nao pode modificar estados');
+
 console.log('Atalho Endzone mobile e aprovacao/rejeicao das artes verificados.');
