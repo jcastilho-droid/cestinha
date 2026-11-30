@@ -1327,3 +1327,20 @@ a.termo:hover { color: var(--laranja-2); text-decoration: none; }
   .pm-atalhos small { color: var(--suave); font-size: 10.5px; line-height: 1.2; }
 }
 @media (prefers-reduced-motion: reduce) { .barra-inferior.barra-v2, .painel-mais, .painel-mais-veu { transition: none !important; } }
+
+
+/* Atalho de parceiro no extremo direito do topo — Endzone NFL. */
+.topo-acoes .endzone-atalho{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  color:#f5e8db;background:linear-gradient(135deg,#1a2536,#101b2b);
+  border:1px solid #e7823b9c;border-radius:999px;
+  padding:8px 11px;text-decoration:none;font:800 12px/1 var(--corpo,Arial,sans-serif);
+  letter-spacing:.02em;white-space:nowrap;min-height:35px;flex:0 0 auto;
+  transition:background .18s,border-color .18s,color .18s;
+}
+.topo-acoes .endzone-atalho svg{width:24px;height:18px;display:block;flex:0 0 auto;transform:rotate(-20deg)}
+.topo-acoes .endzone-atalho:hover,
+.topo-acoes .endzone-atalho:focus-visible{background:#283952;color:#fff;border-color:#fcb269}
+.topo-acoes .endzone-atalho:focus-visible{outline:2px solid #ffba70;outline-offset:3px}
+@media(max-width:1150px){.topo-acoes .endzone-atalho span{display:none}.topo-acoes .endzone-atalho{padding:7px 9px}}
+@media(max-width:480px){.topo-acoes{gap:5px}.topo-acoes .endzone-atalho{min-width:37px;padding:8px}}
