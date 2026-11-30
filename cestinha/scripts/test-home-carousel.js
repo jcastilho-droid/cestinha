@@ -134,7 +134,10 @@ for(const sigla of ['NY','MIA','GS','PHX','DEN','DAL','LAL','TOR','BOS','LAC']){
     'WebP da franquia nao publicado: '+sigla);
 }
 
-assert.ok(home.includes('noticias-colecao'),'Link da galeria nao aparece no topo do carrossel');
+assert.ok(!home.includes('class="noticias-colecao"'), 'Nao mostrar galeria no topo do carrossel');
+assert.ok(!home.includes('>Artes</span>'), 'Nao mostrar aba Artes na navegacao publica');
+assert.ok(!home.includes('>Artes editoriais</a>'), 'Nao mostrar colecao no rodape');
+assert.ok(!home.includes('coleção de craques'), 'Nao mostrar Artes no menu Mais');
 assert.ok(home.includes('https://vgrijo-ferr.github.io/endzone/index.html'), 
   'Atalho Endzone nao aparece no topo do site');
 assert.ok(home.includes('class="endzone-atalho"'), 'Link Endzone precisa ter o estilo de parceiro');
