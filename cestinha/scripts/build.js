@@ -10,7 +10,7 @@ import { gerarCartoes } from './cartoes.js';
 import { gerarCestinhaStats } from './stats.js';
 import { gerarMercado } from './mercado.js';
 import { VERBETES, CATEGORIAS, exemplosReais } from './lib/verbetes.js';
-import { montarAcervo } from './lib/acervo.js';
+import { montarAcervo, arteEditorialVerificada, ARTES_APROVADAS } from './lib/acervo.js';
 
 const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda']];
 // Barra de baixo no celular: 4 itens fixos + "Mais" (o resto abre num painel)
@@ -22,6 +22,7 @@ function painelMais(raiz, ativo) {
     ['mercado', 'mercado.html', 'raio', 'Mercado', 'trocas e boatos'],
     ['aprenda', 'aprenda.html', 'cesta', 'Aprenda', 'me explica a NBA'],
     ...(typeof powerRankings !== 'undefined' && powerRankings.length ? [['power', 'power-ranking.html', 'coroa', 'Power ranking', 'toda segunda']] : []),
+    ['artes', 'artes.html', 'estrela', 'Artes editoriais', 'coleção de craques'],
     ['brasileiros', 'brasileiros.html', 'bandeira', 'Brasileiros', 'na NBA'],
     ['meu-time', 'times/index.html', 'estrela', 'Meu time', 'escolher ou trocar'],
   ];
@@ -167,7 +168,7 @@ ${comIcones(corpo)}
       <p class="rodape-marca logo">${LOGO_ARO}<span class="logo-texto">CESTINHA</span></p>
       <p class="rodape-bordao">${esc(SITE.bordao)}</p>
     </div>
-    <p class="rodape-links"><a href="${raiz}/agenda.html">Agenda</a><a href="${raiz}/classificacao.html">Classificação</a><a href="${raiz}/times/index.html">Times</a><a href="${raiz}/mercado.html">Mercado NBA</a><a href="${raiz}/brasileiros.html">Brasileiros na NBA</a><a href="${raiz}/aprenda.html">Me explica essa NBA</a>${powerRankings.length ? `<a href="${raiz}/power-ranking.html">Power ranking</a>` : ''}</p>
+    <p class="rodape-links"><a href="${raiz}/agenda.html">Agenda</a><a href="${raiz}/classificacao.html">Classificação</a><a href="${raiz}/times/index.html">Times</a><a href="${raiz}/mercado.html">Mercado NBA</a><a href="${raiz}/brasileiros.html">Brasileiros na NBA</a><a href="${raiz}/aprenda.html">Me explica essa NBA</a><a href="${raiz}/artes.html">Artes editoriais</a>${powerRankings.length ? `<a href="${raiz}/power-ranking.html">Power ranking</a>` : ''}</p>
     <p>${icone('grafico')} Placar e estatísticas: ESPN. ${icone('raio')} Textos: o Cestinha (IA), com checagem automática dos números.</p>
     <p>${icone('relogio')} Horários de Brasília. Atualizado em ${esc(dataHoraBrasilia(agoraIso()))}. Logos dos times exibidos só para identificação.</p>
     <p class="rodape-autor">Desenvolvido por <b>Jonathan Castilho</b></p>
@@ -493,6 +494,53 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     '<div class="noticia-lista">'+noticias.map(slide).join('')+'</div>'+controles+'</div>' +
     '<p class="noticia-creditos">Colagens editoriais montadas a partir do acervo fixo de escudos e jogadores. Ilustrações baseadas em imagens de referência da ESPN; não são fotografias das partidas.</p>' +
     (destaques?'<div class="noticia-minis" aria-label="Mais histórias da rodada">'+destaques+'</div>':'')+'</section>';
+}
+
+// Vitrine permanente das colagens individuais revisadas. A arte so aparece
+// se o ID, a equipe e a camisa coincidirem com o elenco vigente e a aprovacao.
+function cartasEditorial(raiz) {
+  return Object.values(ARTES_APROVADAS).flatMap(registro=>{
+    const time=[...times.values()].find(t=>t.sigla===registro.sigla);
+    const jogador=time?.elenco?.find(p=>String(p.id)===String(registro.id));
+    const arte=arteEditorialVerificada(time,jogador);
+    if(!arte)return [];
+    return [{
+      nome:jogador.nome,time:time.nome,numero:jogador.numero,
+      sigla:time.sigla,imagem:raiz+'/assets/identidade/atletas-editoriais/'+arte.chave+'.webp',
+      pagina:raiz+'/times/'+slugTime(time)+'.html',
+      chave:arte.chave,
+    }];
+  });
+}
+function cartaEditorial(c,classe='') {
+  return '<a class="arte-vitrine-card '+classe+'" href="'+esc(c.pagina)+'">'+
+    '<span class="arte-vitrine-visual"><img src="'+esc(c.imagem)+'" alt="Colagem editorial de '+esc(c.nome)+
+    ' representando o '+esc(c.time)+'" loading="lazy" decoding="async"></span>'+
+    '<span class="arte-vitrine-info"><b>'+esc(c.nome)+'</b><small>'+
+      esc(c.time)+' · camisa '+esc(c.numero)+'</small></span>'+
+    '</a>';
+}
+function blocoGaleriaEditorial(raiz,compacta=false) {
+  const cartas=cartasEditorial(raiz);
+  if(!cartas.length)return '';
+  return '<section class="arte-vitrine" aria-label="Acervo de artes editoriais dos jogadores">'+
+    '<div class="arte-vitrine-cabecalho"><div><p class="sobretitulo">COLEÇÃO CESTINHA</p>'+
+    '<h2>'+(compacta?'Arte dos craques':'Galeria de artes editoriais')+'</h2>'+
+    '<p>Colagens originais, conferidas com o elenco e a numeração atuais.</p></div>'+
+    (compacta?'<a class="arte-vitrine-mais" href="'+esc(raiz)+'/artes.html">Ver a coleção completa ↗</a>':'')+
+    '</div><div class="arte-vitrine-grade">'+cartas.map(c=>cartaEditorial(c)).join('')+'</div>'+
+    '<p class="arte-vitrine-credito">Artes ilustrativas; não são fotografias das partidas. Nenhuma arte com numeração incorreta é exibida.</p>'+
+    '</section>';
+}
+function blocoArteDoTime(t,raiz) {
+  const carta=cartasEditorial(raiz).find(c=>c.sigla===t.sigla);
+  if(!carta)return '';
+  return '<section class="arte-time-destaque" aria-label="Ilustração editorial do time">'+
+    '<div><p class="sobretitulo">ARTE CESTINHA</p><h2>'+esc(carta.nome)+'</h2>'+
+    '<p>Colagem editorial exclusiva do '+esc(t.nome)+'. Camisa '+esc(carta.numero)+
+    ' confirmada no elenco atual.</p><a href="'+esc(raiz)+'/artes.html">Conheça a coleção ↗</a></div>'+
+    '<div class="arte-time-imagem"><img src="'+esc(carta.imagem)+'" alt="Arte editorial de '+
+      esc(carta.nome)+'" loading="lazy" decoding="async"></div></section>';
 }
 
 function blocoRodada(dia, rodada, raiz, home = false) {
@@ -881,6 +929,7 @@ function paginaTime(t) {
     ${t.arena ? `<span class="chip">${icone('arena')}Arena <b>${esc(t.arena)}</b></span>` : ''}
   </div>
 </section>
+${blocoArteDoTime(t,raiz)}
 
 <h2 class="titulo-secao"><span>Números do time</span><small>médias por jogo na temporada</small></h2>
 <div class="numeros-time">
@@ -1395,7 +1444,7 @@ for (const { dia, rodada } of dias) {
 const comFinal = dias.filter((d) => d.rodada.jogos.some((j) => j.status === 'final'));
 const atual = (comFinal.length ? comFinal : dias).at(-1);
 const corpoHome = atual
-  ? blocoRodada(atual.dia, atual.rodada, '.', true) + listaAnteriores(atual.dia, '.')
+  ? blocoRodada(atual.dia, atual.rodada, '.', true) + blocoGaleriaEditorial('.',true) + listaAnteriores(atual.dia, '.')
   : `<section class="rodada"><article class="hero"><p class="sobretitulo">${esc(SITE.slogan)}</p><h1>${esc(SITE.bordao)}</h1><p class="subtitulo">Assim que rolar jogo, os resumos aparecem aqui.</p></article></section>`;
 fs.writeFileSync(path.join(P.site, 'index.html'), pagina({
   titulo: 'Cestinha | A NBA pra quem dormiu',
@@ -1414,6 +1463,12 @@ if (indiceTimes && times.size) {
   fs.writeFileSync(path.join(P.site, 'times', 'index.html'), pagina({ titulo: 'Times | Cestinha', descricao: 'Times da NBA.', raiz: '..', ativo: 'times',
     corpo: '<section class="hero"><p class="sobretitulo">Times</p><h1>Chegando já já</h1><p class="subtitulo">Os dados dos times aparecem depois da próxima coleta.</p></section>' }));
 }
+fs.writeFileSync(path.join(P.site,'artes.html'),pagina({
+  titulo:'Artes editoriais | Cestinha',
+  descricao:'Coleção de colagens editoriais ilustradas de jogadores da NBA, revisadas por elenco e numeração.',
+  corpo:blocoGaleriaEditorial('.') || '<section class="hero"><h1>Artes em preparação</h1></section>',
+  canonical:'/artes.html',ativo:'artes',
+}));
 fs.writeFileSync(path.join(P.site, 'agenda.html'), paginaAgenda());
 fs.writeFileSync(path.join(P.site, 'aprenda.html'), paginaAprenda());
 if (times.size) fs.writeFileSync(path.join(P.site, 'assets', 'meu-time.json'), JSON.stringify(dadosMeuTime()));
