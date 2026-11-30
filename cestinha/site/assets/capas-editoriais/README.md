@@ -21,9 +21,13 @@ As imagens abaixo têm escudos oficiais embutidos nos arquivos SVG, com elemento
 | Arquivo | Conteúdo |
 | --- | --- |
 | `rodada-2026-11-29.webp` | Cidades da rodada + escudos Warriors / Spurs / Raptors |
-| `jogo-401910052.svg` | Spurs × Celtics |
+| `jogo-401910052.webp` | Spurs × Celtics — **arte final ilustrada** (prioritária no site) |
+| `jogo-401910052.svg` | Spurs × Celtics — SVG anterior, mantido como reserva |
 | `jogo-401910059.svg` | Warriors × Clippers |
 | `jogo-401910054.svg` | Heat × Cavaliers |
-| `jogo-401910051.svg` | Lakers × Grizzlies |
+| `jogo-401910051.webp` | Lakers × Grizzlies — **arte final ilustrada** (prioritária no site) |
+| `jogo-401910051.svg` | Lakers × Grizzlies — SVG anterior, mantido como reserva |
 
 **Não reutilizar** um arquivo de jogo em confronto de outros times. Os quatro SVGs referenciam emblemas incorporados e correspondentes às equipes da notícia.
+
+As artes finais de Spurs × Celtics e Lakers × Grizzlies foram reaproveitadas da conversa em 30/11/2026, convertidas para WebP e adicionadas ao repositório. O gerador da página `scripts/lib/capas-home.js` escolhe WebP antes de SVG e usa o ID original de cada partida para impedir troca de confrontos. A folha `assets/capas-noticias.css` preserva a composição inteira e mantém os escudos originais visíveis. Os logos oficiais continuam como referência adicional discreta.
