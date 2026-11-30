@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Wembanyama faz 40 pontos e 7 tocos e o Spurs atropela o Celtics",
+  "subtitulo": "Spurs 126 a 105 Celtics em San Antonio",
+  "importancia": 4,
+  "times": [
+    "Spurs",
+    "Celtics"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "Stephon Castle",
+    "Jayson Tatum"
+  ],
+  "corpo": "Tá maluco. Victor Wembanyama fez 40 pts, 10 reb, 3 ast e ainda distribuiu 7 tocos em 31 minutos, e o Spurs passou pelo Celtics por 126 a 105 em San Antonio.\n\nO jogo estava parelho no começo, mas o Spurs ganhou o segundo quarto por 36 a 31, o terceiro por 34 a 29 e abriu até 23 pontos. O time deu 34 assistências e acertou 17 bolas de três.\n\nDylan Harper saiu do banco com 21 pts, 5 reb, 6 ast e Stephon Castle fez 17 pts, 4 reb, 9 ast. No Celtics, Jayson Tatum somou 23 pts, 7 reb, 7 ast.\n\n**E agora?** O Spurs vai a 17-4 e segue na ponta da divisão Sudoeste. O Celtics cai para 12-8, com duas derrotas seguidas.",
+  "por_que_importa": "O Spurs chega a 17-4 e mantém a liderança da divisão Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 10,
+      "comentario": "40 pontos, 10 rebotes e 7 tocos"
+    },
+    {
+      "jogador": "Dylan Harper",
+      "nota": 8,
+      "comentario": "21 pontos com 9 de 15"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 7.5,
+      "comentario": "9 assistências organizando o ataque"
+    },
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 6,
+      "comentario": "23 pontos, mas 1 de 7 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910052",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.251Z"
+}

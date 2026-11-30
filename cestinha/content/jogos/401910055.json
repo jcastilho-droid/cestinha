@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Franz Wagner e Desmond Bane somam 58 e o Magic vence em Detroit",
+  "subtitulo": "Magic 108 a 101 Pistons",
+  "importancia": 3,
+  "times": [
+    "Magic",
+    "Pistons"
+  ],
+  "jogadores": [
+    "Franz Wagner",
+    "Desmond Bane",
+    "Wendell Carter Jr.",
+    "Isaiah Joe"
+  ],
+  "corpo": "O Magic foi a Detroit e venceu o líder da divisão Central por 108 a 101. A dupla Franz Wagner e Desmond Bane carregou o ataque.\n\nWagner foi o cestinha, com 31 pts, 6 reb, 7 ast, e ainda converteu os lances livres que garantiram o 107 a 101 nos segundos finais. Bane somou 27 pts, 6 reb, 2 ast e Wendell Carter Jr. fez duplo-duplo com 11 pts, 10 reb, 2 ast.\n\nNo Pistons, Isaiah Joe fez 23 pts, 2 reb, 4 ast, com 4 bolas de três, mas o time começou mal, com só 18 pontos no primeiro quarto, e não conseguiu virar.\n\n**E agora?** O Magic chega a 9-10, com duas vitórias seguidas. O Pistons cai para 12-7, mas segue na ponta da Central.",
+  "por_que_importa": "O Magic emenda a segunda vitória seguida e chega a 9-10; o Pistons segue líder da Central.",
+  "notas": [
+    {
+      "jogador": "Franz Wagner",
+      "nota": 8.5,
+      "comentario": "31 pontos e 7 assistências"
+    },
+    {
+      "jogador": "Desmond Bane",
+      "nota": 8,
+      "comentario": "27 pontos com 4 bolas de três"
+    },
+    {
+      "jogador": "Wendell Carter Jr.",
+      "nota": 7,
+      "comentario": "Duplo-duplo com 4 de 6"
+    },
+    {
+      "jogador": "Isaiah Joe",
+      "nota": 6.5,
+      "comentario": "23 pontos saindo do banco"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910055",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.254Z"
+}

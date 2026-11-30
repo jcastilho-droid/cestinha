@@ -1,0 +1,232 @@
+{
+  "tipo": "power_ranking",
+  "status": "N/A",
+  "fontes": [
+    "ESPN (campanhas e resultados)"
+  ],
+  "alertas": [],
+  "titulo": "Spurs seguem no topo; Hawks e Blazers embalados",
+  "subtitulo": "Power ranking do Cestinha, semana de 30 de novembro",
+  "importancia": 3,
+  "times": [
+    "SA",
+    "LAL",
+    "HOU",
+    "MIN",
+    "PHI",
+    "ATL",
+    "MEM",
+    "POR",
+    "MIA",
+    "DET",
+    "DAL",
+    "BOS",
+    "NY",
+    "DEN",
+    "GS",
+    "OKC",
+    "ORL",
+    "TOR",
+    "PHX",
+    "CLE",
+    "CHI",
+    "WSH",
+    "IND",
+    "NO",
+    "BKN",
+    "LAC",
+    "UTAH",
+    "CHA",
+    "MIL",
+    "SAC"
+  ],
+  "jogadores": [],
+  "corpo": "O Spurs segue no trono com o melhor saldo da liga, e o Lakers continua na cola. A semana foi dos embalados: Hawks com seis vitórias seguidas, Mavericks com cinco e Blazers com quatro. Do outro lado, Thunder, Clippers e Hornets afundaram.",
+  "ranking": [
+    {
+      "posicao": 1,
+      "time": "SA",
+      "tendencia": "igual",
+      "comentario": "17-4 e o melhor saldo da liga. Wembanyama fez 40 contra o Celtics e o trono segue em San Antonio."
+    },
+    {
+      "posicao": 2,
+      "time": "LAL",
+      "tendencia": "igual",
+      "comentario": "16-4 e vitória em Memphis com Doncic decidindo. Perdeu o duelo de cima em San Antonio."
+    },
+    {
+      "posicao": 3,
+      "time": "HOU",
+      "tendencia": "sobe",
+      "comentario": "Três vitórias seguidas, incluindo o atropelo de 38 pontos sobre o 76ers. Segundo melhor saldo do Oeste."
+    },
+    {
+      "posicao": 4,
+      "time": "MIN",
+      "tendencia": "igual",
+      "comentario": "15-6, líder do Noroeste e saldo de +10.1 por jogo. Venceu quatro dos últimos cinco."
+    },
+    {
+      "posicao": 5,
+      "time": "PHI",
+      "tendencia": "desce",
+      "comentario": "Segue líder do Leste com 16-5, mas levou 38 de diferença em Houston. Saldo de só +1.2."
+    },
+    {
+      "posicao": 6,
+      "time": "ATL",
+      "tendencia": "sobe",
+      "comentario": "Seis vitórias seguidas, com direito a passeio no Madison Square Garden. Líder do Sudeste."
+    },
+    {
+      "posicao": 7,
+      "time": "MEM",
+      "tendencia": "desce",
+      "comentario": "15-6, mas perdeu dois dos últimos cinco, ambos em casa contra rivais do topo."
+    },
+    {
+      "posicao": 8,
+      "time": "POR",
+      "tendencia": "sobe",
+      "comentario": "Quatro vitórias seguidas e Ja Morant de volta. A meio jogo da liderança do Noroeste."
+    },
+    {
+      "posicao": 9,
+      "time": "MIA",
+      "tendencia": "sobe",
+      "comentario": "9-1 nos últimos 10 jogos. O Heat ganha de todo jeito, até com Giannis saindo do banco."
+    },
+    {
+      "posicao": 10,
+      "time": "DET",
+      "tendencia": "sobe",
+      "comentario": "Líder da Central com o melhor saldo do Leste, mas perdeu três dos últimos cinco."
+    },
+    {
+      "posicao": 11,
+      "time": "DAL",
+      "tendencia": "sobe",
+      "comentario": "Cinco vitórias seguidas. Quem tava dormindo no Mavs precisa acordar."
+    },
+    {
+      "posicao": 12,
+      "time": "BOS",
+      "tendencia": "desce",
+      "comentario": "4-6 nos últimos 10, com três derrotas por um ponto. Saldo bom, resultado nem tanto."
+    },
+    {
+      "posicao": 13,
+      "time": "NY",
+      "tendencia": "desce",
+      "comentario": "Duas derrotas seguidas, a última por 24 em casa para o Hawks. Semana para esquecer."
+    },
+    {
+      "posicao": 14,
+      "time": "DEN",
+      "tendencia": "desce",
+      "comentario": "11-7, mas caiu em Toronto e levou 19 do Mavs em casa. Defesa preocupa."
+    },
+    {
+      "posicao": 15,
+      "time": "GS",
+      "tendencia": "sobe",
+      "comentario": "11-9 e vitória no estouro com o brasileiro Gui Santos. Três vitórias nos últimos cinco."
+    },
+    {
+      "posicao": 16,
+      "time": "OKC",
+      "tendencia": "desce",
+      "comentario": "Quatro derrotas seguidas e 2-8 nos últimos 10. O 10-10 assusta."
+    },
+    {
+      "posicao": 17,
+      "time": "ORL",
+      "tendencia": "sobe",
+      "comentario": "Duas vitórias seguidas, incluindo em Detroit. Franz Wagner puxando a fila."
+    },
+    {
+      "posicao": 18,
+      "time": "TOR",
+      "tendencia": "sobe",
+      "comentario": "Duas vitórias seguidas e Scottie Barnes com 41 contra o Nuggets. Subindo."
+    },
+    {
+      "posicao": 19,
+      "time": "PHX",
+      "tendencia": "desce",
+      "comentario": "Três derrotas seguidas, a última para o Jazz. O 9-10 incomoda."
+    },
+    {
+      "posicao": 20,
+      "time": "CLE",
+      "tendencia": "desce",
+      "comentario": "Três derrotas seguidas e 9-11. Algo não encaixa em Cleveland."
+    },
+    {
+      "posicao": 21,
+      "time": "CHI",
+      "tendencia": "sobe",
+      "comentario": "Três vitórias seguidas, duas delas por dois pontos ou menos. Tá vivo."
+    },
+    {
+      "posicao": 22,
+      "time": "WSH",
+      "tendencia": "desce",
+      "comentario": "Começou a semana bem, mas perdeu as duas últimas, uma por 25 para o Magic."
+    },
+    {
+      "posicao": 23,
+      "time": "IND",
+      "tendencia": "desce",
+      "comentario": "6-14 e uma derrota por um ponto em Chicago. Pouca coisa funcionando."
+    },
+    {
+      "posicao": 24,
+      "time": "NO",
+      "tendencia": "igual",
+      "comentario": "6-15, perdeu no fim em Portland depois de abrir 15. Trey Murphy III segurando as pontas."
+    },
+    {
+      "posicao": 25,
+      "time": "BKN",
+      "tendencia": "sobe",
+      "comentario": "Duas vitórias fora de casa nos últimos cinco, mas o saldo de -8.4 não engana."
+    },
+    {
+      "posicao": 26,
+      "time": "LAC",
+      "tendencia": "desce",
+      "comentario": "Sete derrotas seguidas, a última no estouro do cronômetro. Fase dura."
+    },
+    {
+      "posicao": 27,
+      "time": "UTAH",
+      "tendencia": "sobe",
+      "comentario": "Encerrou quatro derrotas seguidas contra o Suns. Pequeno respiro no 4-17."
+    },
+    {
+      "posicao": 28,
+      "time": "CHA",
+      "tendencia": "desce",
+      "comentario": "Sete derrotas seguidas, três delas por quatro pontos ou menos. Sem sorte e sem vitória."
+    },
+    {
+      "posicao": 29,
+      "time": "MIL",
+      "tendencia": "sobe",
+      "comentario": "3-18, mas ganhou do Thunder. Sai da lanterna do ranking por uma semana."
+    },
+    {
+      "posicao": 30,
+      "time": "SAC",
+      "tendencia": "desce",
+      "comentario": "2-17 e o pior saldo da liga. A vitória sobre o Celtics ficou lá atrás."
+    }
+  ],
+  "ref": {
+    "tipo": "power",
+    "data": "2026-11-30"
+  },
+  "escrito_em": "2026-11-30T11:51:10.277Z"
+}

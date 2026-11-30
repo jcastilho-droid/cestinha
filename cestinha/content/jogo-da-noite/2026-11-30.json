@@ -1,0 +1,31 @@
+{
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910064",
+  "titulo": "Lakers e Rockets, briga de gente grande no topo do Oeste",
+  "subtitulo": "Lakers x Rockets, 21h30",
+  "times": [
+    "Lakers",
+    "Rockets"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Alperen Sengun"
+  ],
+  "corpo": "Se você só puder ver um jogo hoje, é esse. O Lakers chega com 16-4, segundo no Oeste, e visita o Rockets, terceiro, com 15-5 e três vitórias seguidas. Os dois venceram 8 dos últimos 10 jogos.\n\nDe um lado, Luka Doncic e suas médias de 36.4 pts, 6.6 reb, 7.6 ast por jogo. Do outro, Alperen Sengun, com 21.9 pts, 9.2 reb, 7.1 ast, comandando o time de saldo +9.6 por jogo. Nenhum dos dois tem desfalque listado. Papo reto: é briga direta por posição.",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "O duelo de armação entre Luka Doncic e Alperen Sengun, os dois perto de 7 assistências por jogo.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-11-30"
+  },
+  "escrito_em": "2026-11-30T11:51:10.277Z"
+}

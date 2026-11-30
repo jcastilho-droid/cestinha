@@ -1,0 +1,55 @@
+{
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "titulo": "Gui Santos decide no estouro, Wemby faz 40 e Barnes chega a 41",
+  "subtitulo": "O resumo dos 10 jogos de domingo, 29 de novembro",
+  "importancia": 4,
+  "times": [
+    "Warriors",
+    "Clippers",
+    "Spurs",
+    "Celtics",
+    "Lakers",
+    "Grizzlies",
+    "Raptors",
+    "Nuggets",
+    "Heat",
+    "Cavaliers",
+    "Hawks",
+    "Knicks",
+    "Trail Blazers",
+    "Pelicans",
+    "Magic",
+    "Pistons",
+    "Jazz",
+    "Suns",
+    "Timberwolves",
+    "Kings"
+  ],
+  "jogadores": [
+    "Gui Santos",
+    "Yaxel Lendeborg",
+    "Victor Wembanyama",
+    "Luka Doncic",
+    "Scottie Barnes",
+    "Giannis Antetokounmpo",
+    "Davion Mitchell",
+    "Jalen Johnson",
+    "Ja Morant",
+    "Jrue Holiday",
+    "Franz Wagner",
+    "Desmond Bane",
+    "Jusuf Nurkic",
+    "Ayo Dosunmu"
+  ],
+  "corpo": "Domingo cheio, com 10 jogos, e teve brasileiro decidindo no estouro em San Francisco.\n\n- **Warriors 105 a 103 Clippers**: Gui Santos fez a bandeja da vitória faltando 0,3 segundo, com passe de Yaxel Lendeborg (26 pts). O Clippers perdeu a sétima seguida.\n- **Spurs 126 a 105 Celtics**: Victor Wembanyama fez 40 pts, 10 reb, 3 ast e 7 tocos. O Spurs vai a 17-4.\n- **Lakers 103 a 95 Grizzlies**: Luka Doncic fez 38 e fechou o jogo quando o Grizzlies encostou. Lakers 16-4.\n- **Raptors 118 a 105 Nuggets**: Scottie Barnes igualou seu recorde com 41 e o Raptors quebrou sete derrotas seguidas para o Nuggets.\n- **Heat 124 a 119 Cavaliers**: Giannis Antetokounmpo saiu do banco e fez 36; Davion Mitchell matou a bola de três decisiva.\n- **Hawks 132 a 108 Knicks**: passeio no Madison Square Garden, com Jalen Johnson fazendo 26 e o Hawks emendando seis vitórias.\n- **Trail Blazers 112 a 109 Pelicans**: na volta de Ja Morant (24 pts e 10 ast), Jrue Holiday fez a cesta da virada.\n- **Magic 108 a 101 Pistons**: Franz Wagner (31) e Desmond Bane (27) derrubaram o líder da Central.\n- **Jazz 112 a 105 Suns**: Jusuf Nurkic fez triplo-duplo e o Jazz encerrou quatro derrotas seguidas.\n- **Timberwolves 116 a 98 Kings**: Ayo Dosunmu fez 34, melhor marca dele na temporada.\n\n**Destaque da noite:** Victor Wembanyama, com 40 pts, 10 reb, 3 ast e 7 tocos em 31 minutos. Scottie Barnes fez um ponto a mais, mas os 7 tocos de Wembanyama pesam na balança.",
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.279Z"
+}

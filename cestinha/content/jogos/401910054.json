@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Giannis sai do banco, faz 36 e o Heat vence o Cavaliers em Cleveland",
+  "subtitulo": "Heat 124 a 119 Cavaliers",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Davion Mitchell",
+    "Bam Adebayo",
+    "Donovan Mitchell",
+    "Jarrett Allen"
+  ],
+  "corpo": "Que isso, Giannis. Saindo do banco pela primeira vez em 11 anos, segundo a ESPN, Giannis Antetokounmpo meteu 36 pts, 9 reb, 4 ast e levou o Heat a vencer o Cavaliers por 124 a 119 em Cleveland, num jogo com 13 trocas de liderança.\n\nO lance decisivo veio de Davion Mitchell: com tudo empatado em 118 a 118, ele acertou a bola de três a 37 segundos do fim. Bam Adebayo somou 19 pts, 9 reb, 3 ast.\n\nNo Cavaliers, Donovan Mitchell fez 27 pts, 4 reb, 9 ast e Jarrett Allen, 21 pts, 11 reb, 2 ast, mas o último quarto de 41 pontos não bastou.\n\n**E agora?** O Heat chega a 12-7, a uma vitória do líder Hawks na divisão. O Cavaliers cai para 9-11 e soma três derrotas seguidas.",
+  "por_que_importa": "O Heat vai a 12-7 e encosta no Hawks; o Cavaliers perde a terceira seguida.",
+  "notas": [
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 9,
+      "comentario": "36 pontos saindo do banco, 13 de 23"
+    },
+    {
+      "jogador": "Davion Mitchell",
+      "nota": 7.5,
+      "comentario": "Bola de três que decidiu, 9 assistências"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 7,
+      "comentario": "27 pontos e 9 assistências na derrota"
+    },
+    {
+      "jogador": "Jarrett Allen",
+      "nota": 7,
+      "comentario": "Duplo-duplo com 8 de 10 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910054",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.253Z"
+}

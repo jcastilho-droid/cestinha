@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Keyonte George chove de três e o Jazz quebra jejum contra o Suns",
+  "subtitulo": "Jazz 112 a 105 Suns em Salt Lake City",
+  "importancia": 2,
+  "times": [
+    "Jazz",
+    "Suns"
+  ],
+  "jogadores": [
+    "Keyonte George",
+    "Jusuf Nurkic",
+    "Ace Bailey",
+    "Devin Booker"
+  ],
+  "corpo": "O Jazz respirou. Em casa, venceu o Suns por 112 a 105 e encerrou uma sequência de quatro derrotas, num jogo com 15 trocas de liderança.\n\nKeyonte George foi o cestinha da noite em Salt Lake City, com 7 de 12 nas bolas de três e uma enterrada que fez 111 a 103 nos segundos finais. Jusuf Nurkic fez um triplo-duplo daqueles: 10 pts, 13 reb, 13 ast em só 21 minutos. Ace Bailey somou 18 pts, 6 reb, 3 ast e o time acertou 19 de 35 de três.\n\nNo Suns, Devin Booker fez 23 pts, 4 reb, 2 ast.\n\n**E agora?** O Jazz vai a 4-17, ainda lanterna da divisão Noroeste. O Suns cai para 9-10 e soma três derrotas seguidas.",
+  "por_que_importa": "O Jazz encerra uma sequência de quatro derrotas; o Suns perde a terceira seguida.",
+  "notas": [
+    {
+      "jogador": "Keyonte George",
+      "nota": 8.5,
+      "comentario": "7 bolas de três e enterrada decisiva"
+    },
+    {
+      "jogador": "Jusuf Nurkic",
+      "nota": 8.5,
+      "comentario": "Triplo-duplo em 21 minutos"
+    },
+    {
+      "jogador": "Ace Bailey",
+      "nota": 7.5,
+      "comentario": "18 pontos e saldo de +19"
+    },
+    {
+      "jogador": "Devin Booker",
+      "nota": 6,
+      "comentario": "23 pontos, pouco para segurar o Jazz"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910053",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.252Z"
+}

@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Dosunmu faz 34, melhor marca na temporada, e o Wolves passa pelo Kings",
+  "subtitulo": "Timberwolves 116 a 98 Kings em Sacramento",
+  "importancia": 2,
+  "times": [
+    "Timberwolves",
+    "Kings"
+  ],
+  "jogadores": [
+    "Ayo Dosunmu",
+    "Rudy Gobert",
+    "Bones Hyland",
+    "Darius Acuff Jr.",
+    "Domantas Sabonis"
+  ],
+  "corpo": "O Timberwolves não deu chance ao Kings em Sacramento: 116 a 98, com vantagem que chegou a 24 pontos. O segundo quarto de 36 a 20 resolveu a parada.\n\nAyo Dosunmu fez sua melhor marca na temporada, segundo a ESPN: 34 pts, 6 reb, 6 ast, com 14 de 20 nos arremessos e saldo de +29. Rudy Gobert somou 15 pts, 11 reb, 2 ast e Bones Hyland fez 15 pts, 4 reb, 4 ast.\n\nNo Kings, Darius Acuff Jr. foi o cestinha com 31 pts, 6 reb, 5 ast e Domantas Sabonis pegou 19 rebotes, mas acertou só 4 de 15 arremessos.\n\n**E agora?** O Wolves vai a 15-6 e lidera a divisão Noroeste. O Kings cai para 2-17, com três derrotas seguidas.",
+  "por_que_importa": "O Wolves chega a 15-6 e segue líder do Noroeste; o Kings vai a 2-17.",
+  "notas": [
+    {
+      "jogador": "Ayo Dosunmu",
+      "nota": 9,
+      "comentario": "34 pontos com 14 de 20"
+    },
+    {
+      "jogador": "Rudy Gobert",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo eficiente em 26 minutos"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 7,
+      "comentario": "31 pontos no meio da derrota"
+    },
+    {
+      "jogador": "Domantas Sabonis",
+      "nota": 5.5,
+      "comentario": "19 rebotes, mas 4 de 15"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910060",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.258Z"
+}

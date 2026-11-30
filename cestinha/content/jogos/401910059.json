@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Gui Santos decide no estouro e o Warriors vence o Clippers",
+  "subtitulo": "Warriors 105 a 103 Clippers em San Francisco",
+  "importancia": 4,
+  "times": [
+    "Warriors",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Gui Santos",
+    "Yaxel Lendeborg",
+    "Brandin Podziemski",
+    "Charles Bassey",
+    "Rui Hachimura"
+  ],
+  "corpo": "Que isso, Gui Santos! O brasileiro fez a bandeja no estouro do cronômetro e deu ao Warriors a vitória por 105 a 103 sobre o Clippers em San Francisco. O time chegou a perder por 16 no começo e foi buscando aos poucos.\n\nCom tudo empatado em 103 a 103, Santos recebeu passe de Yaxel Lendeborg e finalizou faltando 0,3 segundo. Terminou com 4 pts, 0 reb, 2 ast, mas a cesta foi a que importou. Lendeborg foi o cestinha com 26 pts, 8 reb, 6 ast, Brandin Podziemski fez 24 pts, 2 reb, 2 ast e Charles Bassey, 17 pts, 12 reb, 0 ast.\n\nNo Clippers, Rui Hachimura somou 19 pts, 7 reb, 2 ast.\n\n**E agora?** O Warriors vai a 11-9. O Clippers cai para 4-15, com sete derrotas seguidas.",
+  "por_que_importa": "Cesta de brasileiro no estouro; o Warriors vai a 11-9 e o Clippers perde a sétima seguida.",
+  "notas": [
+    {
+      "jogador": "Gui Santos",
+      "nota": 8,
+      "comentario": "A bandeja da vitória no estouro"
+    },
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 8.5,
+      "comentario": "26 pontos e a assistência decisiva"
+    },
+    {
+      "jogador": "Brandin Podziemski",
+      "nota": 8,
+      "comentario": "24 pontos com 5 bolas de três"
+    },
+    {
+      "jogador": "Charles Bassey",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo com 8 de 12"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910059",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.258Z"
+}

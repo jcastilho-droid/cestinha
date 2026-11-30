@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Doncic faz 38, fecha o jogo e o Lakers segura o Grizzlies",
+  "subtitulo": "Lakers 103 a 95 Grizzlies em Memphis",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "Walker Kessler",
+    "Cedric Coward"
+  ],
+  "corpo": "Duelo de dois times do topo do Oeste e deu Lakers: 103 a 95 em Memphis. O time chegou a abrir 23 pontos, viu o Grizzlies reagir e encostar em 91 a 90 no último quarto, mas aí apareceu Luka Doncic.\n\nDoncic terminou com 38 pts, 7 reb, 6 ast, com 10 pontos nos minutos finais, segundo a ESPN, incluindo uma bola de três que fez 99 a 93. Austin Reaves somou 27 pts, 8 reb, 6 ast e Walker Kessler pegou tudo: 11 pts, 16 reb, 2 ast.\n\nNo Grizzlies, Cedric Coward fez 16 pts, 13 reb, 4 ast, mas o time acertou só 12 de 47 bolas de três.\n\n**E agora?** O Lakers vai a 16-4 e segue líder da divisão do Pacífico. O Grizzlies cai para 15-6.",
+  "por_que_importa": "O Lakers chega a 16-4 e vence um rival direto do topo do Oeste.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 9,
+      "comentario": "38 pontos e decidiu no fim"
+    },
+    {
+      "jogador": "Austin Reaves",
+      "nota": 8,
+      "comentario": "27 pontos, 14 de 16 nos lances livres"
+    },
+    {
+      "jogador": "Walker Kessler",
+      "nota": 7.5,
+      "comentario": "16 rebotes de presença no garrafão"
+    },
+    {
+      "jogador": "Cedric Coward",
+      "nota": 6,
+      "comentario": "Duplo-duplo, mas 4 de 14 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910051",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.248Z"
+}

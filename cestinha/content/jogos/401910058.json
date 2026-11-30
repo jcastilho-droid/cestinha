@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Morant volta, Blazers vira no fim e vence o Pelicans",
+  "subtitulo": "Trail Blazers 112 a 109 Pelicans em Portland",
+  "importancia": 3,
+  "times": [
+    "Trail Blazers",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Ja Morant",
+    "Jrue Holiday",
+    "Donovan Clingan",
+    "Scoot Henderson",
+    "Trey Murphy III"
+  ],
+  "corpo": "Ja Morant voltou de lesão com 24 pts, 3 reb, 10 ast e o Trail Blazers buscou a virada para vencer o Pelicans por 112 a 109 em Portland. O time chegou a perder por 15 e ganhou o último quarto por 37 a 27.\n\nCom o placar em 108 a 108, Jrue Holiday fez a bandeja que colocou o Blazers na frente a 22 segundos do fim, com assistência de Morant. Donovan Clingan fechou nos lances livres e terminou com 11 pts, 13 reb, 2 ast e 5 tocos. Scoot Henderson somou 20 pts, 5 reb, 4 ast.\n\nNo Pelicans, Trey Murphy III fez 30 pts, 5 reb, 3 ast.\n\n**E agora?** O Blazers chega a 14-6, com quatro vitórias seguidas, a meio jogo do líder Timberwolves. O Pelicans cai para 6-15.",
+  "por_que_importa": "O Blazers emenda a quarta vitória e fica a meio jogo da liderança da divisão Noroeste.",
+  "notas": [
+    {
+      "jogador": "Ja Morant",
+      "nota": 8.5,
+      "comentario": "Volta com 24 pontos e 10 assistências"
+    },
+    {
+      "jogador": "Jrue Holiday",
+      "nota": 7.5,
+      "comentario": "A cesta da virada no fim"
+    },
+    {
+      "jogador": "Donovan Clingan",
+      "nota": 7.5,
+      "comentario": "13 rebotes, 5 tocos e lances livres finais"
+    },
+    {
+      "jogador": "Trey Murphy III",
+      "nota": 7.5,
+      "comentario": "30 pontos, mas acabou derrotado"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910058",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.257Z"
+}

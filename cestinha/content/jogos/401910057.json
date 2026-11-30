@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Scottie Barnes iguala seu recorde com 41 e o Raptors derruba o Nuggets",
+  "subtitulo": "Raptors 118 a 105 Nuggets em Toronto",
+  "importancia": 3,
+  "times": [
+    "Raptors",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Scottie Barnes",
+    "Immanuel Quickley",
+    "Collin Murray-Boyles",
+    "Nikola Jokic",
+    "Jamal Murray"
+  ],
+  "corpo": "Noite de Scottie Barnes em Toronto. Ele igualou o recorde da carreira com 41 pts, 10 reb, 4 ast, segundo a ESPN, e o Raptors venceu o Nuggets por 118 a 105, quebrando uma sequência de sete derrotas para o time de Denver.\n\nO jogo foi decidido no último quarto, vencido por 31 a 18. Immanuel Quickley distribuiu o jogo com 18 pts, 1 reb, 14 ast e Collin Murray-Boyles foi eficiente: 18 pts, 5 reb, 0 ast com 6 de 7 nos arremessos.\n\nNo Nuggets, Nikola Jokic fez 24 pts, 8 reb, 4 ast e Jamal Murray, 18 pts, 3 reb, 4 ast. O time acertou só 7 de 30 de três.\n\n**E agora?** O Raptors chega a 8-11, com duas vitórias seguidas. O Nuggets cai para 11-7.",
+  "por_que_importa": "O Raptors quebra uma série de sete derrotas para o Nuggets e emenda a segunda vitória.",
+  "notas": [
+    {
+      "jogador": "Scottie Barnes",
+      "nota": 9.5,
+      "comentario": "41 pontos, igualando o recorde da carreira"
+    },
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 8.5,
+      "comentario": "14 assistências e saldo de +19"
+    },
+    {
+      "jogador": "Collin Murray-Boyles",
+      "nota": 8,
+      "comentario": "6 de 7 nos arremessos"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 6.5,
+      "comentario": "24 pontos, mas pouca ajuda de fora"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910057",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.256Z"
+}

@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Hawks passeia no Madison Square Garden e chega a seis vitórias seguidas",
+  "subtitulo": "Hawks 132 a 108 Knicks em Nova York",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Jalen Johnson",
+    "Dyson Daniels",
+    "Nickeil Alexander-Walker",
+    "Karl-Anthony Towns",
+    "Jalen Brunson"
+  ],
+  "corpo": "Não teve jogo em Nova York. O Hawks liderou do começo ao fim e bateu o Knicks por 132 a 108, com vantagem que chegou a 30 pontos. O primeiro quarto de 37 a 22 já encaminhou tudo.\n\nJalen Johnson foi o cestinha visitante com 26 pts, 12 reb, 7 ast. Dyson Daniels acertou as 4 bolas de três que tentou e terminou com 17 pts, 9 reb, 6 ast. Nickeil Alexander-Walker somou 19 pts, 2 reb, 2 ast.\n\nNo Knicks, Karl-Anthony Towns fez 27 pts, 11 reb, 4 ast e Jalen Brunson, 20 pts, 2 reb, 3 ast, mas o time acertou só 11 de 39 de três.\n\n**E agora?** O Hawks vai a 13-6, com seis vitórias seguidas, e lidera a divisão Sudeste. O Knicks cai para 12-8.",
+  "por_que_importa": "O Hawks chega a seis vitórias seguidas e lidera o Sudeste com 13-6.",
+  "notas": [
+    {
+      "jogador": "Jalen Johnson",
+      "nota": 9,
+      "comentario": "Quase triplo-duplo em 29 minutos"
+    },
+    {
+      "jogador": "Dyson Daniels",
+      "nota": 8.5,
+      "comentario": "Perfeito de três e saldo de +20"
+    },
+    {
+      "jogador": "Karl-Anthony Towns",
+      "nota": 6,
+      "comentario": "Duplo-duplo, mas 2 de 10 de três"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 5,
+      "comentario": "20 pontos e saldo de -24"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910056",
+    "data_rodada": "2026-11-29"
+  },
+  "escrito_em": "2026-11-30T11:51:10.255Z"
+}
