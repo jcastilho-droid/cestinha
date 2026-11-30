@@ -13,7 +13,7 @@ import { VERBETES, CATEGORIAS, exemplosReais } from './lib/verbetes.js';
 import { montarAcervo, arteEditorialVerificada, ARTES_APROVADAS } from './lib/acervo.js';
 import { renderizarCapaEditorial, ARTES_TIMES, arteDoTime, TIMES_CAPA_RESUMO } from './lib/capas-home.js';
 
-const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda'], ['artes', 'artes.html', 'estrela', 'Artes']];
+const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda']];
 // Barra de baixo no celular: 4 itens fixos + "Mais" (o resto abre num painel)
 const BARRA_FIXA = ['rodada', 'agenda', 'classificacao', 'times'];
 const ICONE_MAIS = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7" fill="currentColor"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/><circle cx="19" cy="12" r="1.7" fill="currentColor"/></svg>';
@@ -23,7 +23,6 @@ function painelMais(raiz, ativo) {
     ['mercado', 'mercado.html', 'raio', 'Mercado', 'trocas e boatos'],
     ['aprenda', 'aprenda.html', 'cesta', 'Aprenda', 'me explica a NBA'],
     ...(typeof powerRankings !== 'undefined' && powerRankings.length ? [['power', 'power-ranking.html', 'coroa', 'Power ranking', 'toda segunda']] : []),
-    ['artes', 'artes.html', 'estrela', 'Artes editoriais', 'coleção de craques'],
     ['brasileiros', 'brasileiros.html', 'bandeira', 'Brasileiros', 'na NBA'],
     ['meu-time', 'times/index.html', 'estrela', 'Meu time', 'escolher ou trocar'],
   ];
@@ -174,7 +173,7 @@ ${comIcones(corpo)}
       <p class="rodape-marca logo">${LOGO_ARO}<span class="logo-texto">CESTINHA</span></p>
       <p class="rodape-bordao">${esc(SITE.bordao)}</p>
     </div>
-    <p class="rodape-links"><a href="${raiz}/agenda.html">Agenda</a><a href="${raiz}/classificacao.html">Classificação</a><a href="${raiz}/times/index.html">Times</a><a href="${raiz}/mercado.html">Mercado NBA</a><a href="${raiz}/brasileiros.html">Brasileiros na NBA</a><a href="${raiz}/aprenda.html">Me explica essa NBA</a><a href="${raiz}/artes.html">Artes editoriais</a>${powerRankings.length ? `<a href="${raiz}/power-ranking.html">Power ranking</a>` : ''}</p>
+    <p class="rodape-links"><a href="${raiz}/agenda.html">Agenda</a><a href="${raiz}/classificacao.html">Classificação</a><a href="${raiz}/times/index.html">Times</a><a href="${raiz}/mercado.html">Mercado NBA</a><a href="${raiz}/brasileiros.html">Brasileiros na NBA</a><a href="${raiz}/aprenda.html">Me explica essa NBA</a>${powerRankings.length ? `<a href="${raiz}/power-ranking.html">Power ranking</a>` : ''}</p>
     <p>${icone('grafico')} Placar e estatísticas: ESPN. ${icone('raio')} Textos: o Cestinha (IA), com checagem automática dos números.</p>
     <p>${icone('relogio')} Horários de Brasília. Atualizado em ${esc(dataHoraBrasilia(agoraIso()))}. Logos dos times exibidos só para identificação.</p>
     <p class="rodape-autor">Desenvolvido por <b>Jonathan Castilho</b></p>
@@ -505,7 +504,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
   return '<section class="noticias-home" aria-label="Principais notícias da NBA">' +
     '<div class="noticias-intro"><div><span class="noticias-selo">🏀 NA CESTINHA</span>' +
     '<h2>O que movimentou a NBA</h2></div><div class="noticias-acesso">'+
-    '<a class="noticias-colecao" href="'+esc(raiz)+'/artes.html">Ver artes editoriais ↗</a>'+
+
     '<span class="noticias-contagem">'+noticias.length+' destaques</span></div></div>' +
     '<div class="noticias-carrossel" data-cestinha-carrossel aria-roledescription="carrossel">' +
     '<div class="noticia-lista">'+noticias.map(slide).join('')+'</div>'+controles+'</div>' +
