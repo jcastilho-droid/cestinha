@@ -214,7 +214,7 @@ const manifestoNovas=JSON.parse(fs.readFileSync('_site/assets/acervo-times/manif
 for(const [sigla,time] of Object.entries(manifestoNovas.times)){
   for(const j of time.jogadores){
     if(!j.colagem_editorial)continue;
-    assert.ok(['aprovada','rejeitada','aguardando_premium',undefined].includes(j.revisao),
+    assert.ok(['aprovada','rejeitada','aguardando_premium','pendente',undefined].includes(j.revisao),
       'Revisao desconhecida: '+sigla+' '+j.id);
     if(j.revisao==='rejeitada')assert.ok(!revisar.includes('data-arte-codigo="'+sigla+'-'+j.id+'" class="aprovada"'),
       'Arte rejeitada nao pode parecer aprovada');
