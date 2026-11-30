@@ -182,3 +182,42 @@ assert.ok(cssCapas.includes('.capa-editorial-time'),'Fallback dos times nao esti
 assert.ok(css.includes('.acervo-composicao'),'Layout antigo de reserva nao encontrado');
 assert.ok(css.includes('.acervo-atleta') && css.includes('.acervo-escudo'),'Camadas de colagem ausentes');
 assert.ok(css.includes('@media(max-width:720px)'),'Layout mobile da galeria nao encontrado');
+
+
+// Endzone: alvo grande para toque no celular, sem janela pop-up bloqueada.
+const markupEndzone=home.match(/<a class="endzone-atalho"[^>]+>/);
+assert.ok(markupEndzone,'Endzone ausente da home');
+assert.ok(markupEndzone[0].includes('href="https://vgrijo-ferr.github.io/endzone/index.html"'),
+  'URL Endzone incorreta');
+assert.ok(!markupEndzone[0].includes('target="_blank"'),
+  'Endzone nao deve depender de pop-up/aba nova no celular');
+const estiloGlobal=fs.readFileSync('_site/assets/estilo.css','utf8');
+assert.ok(estiloGlobal.includes('.painel-mais-veu[hidden]{display:none !important'),
+  'Backdrop invisivel do menu Mais intercepta toques no celular');
+assert.ok(estiloGlobal.includes('min-width:44px;min-height:44px'),
+  'Endzone deve ter ao menos 44px de area de toque');
+
+// Revisao editorial: nenhuma das dez SVG deve entrar no carrossel
+// automaticamente antes de um workflow autorizar o estado aprovada.
+const revisar=fs.readFileSync('_site/revisar-artes.html','utf8');
+const codigos=['ATL-4701230','BKN-3064514','CHA-4433287','CHI-4711294',
+  'CLE-3908809','DAL-5041939','DET-4432166','GS-3975','HOU-3202','IND-4396993'];
+assert.equal((revisar.match(/class="arte-revisao-card"/g)||[]).length,10,
+  'Pagina de revisao deve conter dez artes');
+for(const codigo of codigos){
+  assert.ok(revisar.includes('data-arte-codigo="'+codigo+'"'),
+    'Faltou codigo de revisao '+codigo);
+}
+assert.ok(revisar.includes('actions/workflows/revisar-arte.yml'),
+  'Pagina de revisao sem acesso ao fluxo seguro do GitHub');
+const manifestoNovas=JSON.parse(fs.readFileSync('_site/assets/acervo-times/manifesto.json','utf8'));
+for(const [sigla,time] of Object.entries(manifestoNovas.times)){
+  for(const j of time.jogadores){
+    if(!j.colagem_editorial)continue;
+    assert.ok(['aprovada','rejeitada',undefined].includes(j.revisao),
+      'Revisao desconhecida: '+sigla+' '+j.id);
+    if(j.revisao==='rejeitada')assert.ok(!revisar.includes('data-arte-codigo="'+sigla+'-'+j.id+'" class="aprovada"'),
+      'Arte rejeitada nao pode parecer aprovada');
+  }
+}
+console.log('Atalho Endzone mobile e aprovacao/rejeicao das artes verificados.');
