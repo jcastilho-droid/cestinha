@@ -131,6 +131,7 @@ ${canonical && SITE.url ? `<link rel="canonical" href="${esc(SITE.url + canonica
 <link rel="stylesheet" href="${raiz}/assets/stats.css?v=${VERSAO}">
 <script src="${raiz}/assets/stats.js?v=${VERSAO}" defer></script>
 <link rel="stylesheet" href="${raiz}/assets/carrossel-home.css?v=${VERSAO}">
+<link rel="stylesheet" href="${raiz}/assets/galeria-artes.css?v=${VERSAO}">
 <script src="${raiz}/assets/carrossel-home.js?v=${VERSAO}" defer></script>
 ${ativo === 'mercado' ? `<link rel="stylesheet" href="${raiz}/assets/mercado.css?v=${VERSAO}"><script src="${raiz}/assets/mercado.js?v=${VERSAO}" defer></script>` : ''}
 </head>
