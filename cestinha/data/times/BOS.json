@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "2",
     "sigla": "BOS",
-    "posicao": 4,
+    "posicao": 5,
     "v": 12,
-    "d": 7,
-    "pct": ".632",
-    "atras": "3",
-    "sequencia": "L1",
+    "d": 8,
+    "pct": ".600",
+    "atras": "3.5",
+    "sequencia": "L2",
     "casa": "6-2",
-    "fora": "6-5",
-    "ultimos10": "5-5",
-    "pontos_pro": "110.9",
-    "pontos_contra": "102.1",
-    "saldo": "+8.8"
+    "fora": "6-6",
+    "ultimos10": "4-6",
+    "pontos_pro": "110.7",
+    "pontos_contra": "103.3",
+    "saldo": "+7.4"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -844,9 +844,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 126
+      },
+      "resultado": "D"
     },
     {
       "id": "401910065",
@@ -1705,5 +1708,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-11-29T19:16:27.421Z"
+  "atualizado_em": "2026-11-30T01:27:52.017Z"
 }

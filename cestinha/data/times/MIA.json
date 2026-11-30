@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 6,
-    "v": 11,
+    "posicao": 4,
+    "v": 12,
     "d": 7,
-    "pct": ".611",
-    "atras": "3.5",
-    "sequencia": "W1",
+    "pct": ".632",
+    "atras": "3",
+    "sequencia": "W2",
     "casa": "6-3",
-    "fora": "5-4",
-    "ultimos10": "8-2",
-    "pontos_pro": "119.1",
+    "fora": "6-4",
+    "ultimos10": "9-1",
+    "pontos_pro": "119.3",
     "pontos_contra": "118.2",
-    "saldo": "+0.9"
+    "saldo": "+1.1"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -821,9 +821,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 124,
+        "adversario": 119
+      },
+      "resultado": "V"
     },
     {
       "id": "401910070",
@@ -1710,5 +1713,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-11-29T19:16:36.833Z"
+  "atualizado_em": "2026-11-30T01:27:59.021Z"
 }

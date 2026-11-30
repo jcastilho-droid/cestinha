@@ -14,16 +14,16 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 2,
-    "v": 15,
+    "v": 16,
     "d": 4,
-    "pct": ".789",
+    "pct": ".800",
     "atras": "0.5",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "8-2",
-    "fora": "7-2",
+    "fora": "8-2",
     "ultimos10": "8-2",
-    "pontos_pro": "118.2",
-    "pontos_contra": "112.0",
+    "pontos_pro": "117.4",
+    "pontos_contra": "111.2",
     "saldo": "+6.2"
   },
   "divisao": {
@@ -884,9 +884,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 103,
+        "adversario": 95
+      },
+      "resultado": "V"
     },
     {
       "id": "401910064",
@@ -1759,5 +1762,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-11-29T19:16:35.435Z"
+  "atualizado_em": "2026-11-30T01:27:58.053Z"
 }

@@ -17,7 +17,7 @@
     "v": 4,
     "d": 14,
     "pct": ".222",
-    "atras": "11",
+    "atras": "11.5",
     "sequencia": "L6",
     "casa": "4-5",
     "fora": "0-9",
@@ -392,7 +392,7 @@
       "universidade": "Penn State",
       "pais": "Switzerland",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1765,5 +1765,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-11-29T19:16:34.817Z"
+  "atualizado_em": "2026-11-30T01:27:57.611Z"
 }

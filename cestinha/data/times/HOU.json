@@ -17,7 +17,7 @@
     "v": 15,
     "d": 5,
     "pct": ".750",
-    "atras": "1",
+    "atras": "1.5",
     "sequencia": "W3",
     "casa": "10-1",
     "fora": "5-4",
@@ -305,7 +305,7 @@
       "universidade": "Pittsburgh",
       "pais": "New Zealand",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1706,5 +1706,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-11-29T19:16:33.416Z"
+  "atualizado_em": "2026-11-30T01:27:56.525Z"
 }

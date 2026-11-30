@@ -145,10 +145,7 @@
       "experiencia": 7,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "32.4",
@@ -176,10 +173,7 @@
       "experiencia": 3,
       "universidade": "Baylor",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "31.2",
@@ -207,10 +201,7 @@
       "experiencia": 2,
       "universidade": "South Carolina",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "23.6",
@@ -1715,5 +1706,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-11-29T19:16:44.745Z"
+  "atualizado_em": "2026-11-30T01:28:04.334Z"
 }

@@ -17,7 +17,7 @@
     "v": 13,
     "d": 6,
     "pct": ".684",
-    "atras": "2.5",
+    "atras": "3",
     "sequencia": "W3",
     "casa": "5-2",
     "fora": "8-4",
@@ -52,7 +52,10 @@
       "experiencia": 7,
       "universidade": null,
       "pais": "Israel",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "32.9",
@@ -111,10 +114,7 @@
       "experiencia": 8,
       "universidade": "Murray State",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 4,
         "min": "25.8",
@@ -282,7 +282,10 @@
       "experiencia": 9,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "16.6",
@@ -1717,5 +1720,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-11-29T19:16:42.822Z"
+  "atualizado_em": "2026-11-30T01:28:03.061Z"
 }

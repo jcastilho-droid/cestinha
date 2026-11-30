@@ -17,7 +17,7 @@
     "v": 10,
     "d": 9,
     "pct": ".526",
-    "atras": "5.5",
+    "atras": "6",
     "sequencia": "L1",
     "casa": "8-1",
     "fora": "2-8",
@@ -226,10 +226,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "Brazil",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "18.8",
@@ -1733,5 +1730,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-11-29T19:16:32.885Z"
+  "atualizado_em": "2026-11-30T01:27:55.699Z"
 }

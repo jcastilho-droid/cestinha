@@ -14,17 +14,17 @@
     "id": "1",
     "sigla": "ATL",
     "posicao": 2,
-    "v": 12,
+    "v": 13,
     "d": 6,
-    "pct": ".667",
-    "atras": "2.5",
-    "sequencia": "W5",
+    "pct": ".684",
+    "atras": "2",
+    "sequencia": "W6",
     "casa": "5-3",
-    "fora": "7-3",
+    "fora": "8-3",
     "ultimos10": "8-2",
-    "pontos_pro": "115.1",
-    "pontos_contra": "112.1",
-    "saldo": "+3.0"
+    "pontos_pro": "115.9",
+    "pontos_contra": "111.8",
+    "saldo": "+4.1"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -825,9 +825,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 132,
+        "adversario": 108
+      },
+      "resultado": "V"
     },
     {
       "id": "401910070",
@@ -1700,5 +1703,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-11-29T19:16:26.696Z"
+  "atualizado_em": "2026-11-30T01:27:51.588Z"
 }

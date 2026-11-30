@@ -17,7 +17,7 @@
     "v": 12,
     "d": 7,
     "pct": ".632",
-    "atras": "3.5",
+    "atras": "4",
     "sequencia": "W5",
     "casa": "7-2",
     "fora": "5-5",
@@ -80,10 +80,7 @@
       "experiencia": 15,
       "universidade": "Duke",
       "pais": "Australia",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "30.9",
@@ -195,7 +192,10 @@
       "experiencia": 8,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "22.3",
@@ -1732,5 +1732,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-11-29T19:16:31.015Z"
+  "atualizado_em": "2026-11-30T01:27:54.338Z"
 }

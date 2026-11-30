@@ -17,7 +17,7 @@
     "v": 14,
     "d": 6,
     "pct": ".700",
-    "atras": "2",
+    "atras": "2.5",
     "sequencia": "L1",
     "casa": "9-4",
     "fora": "5-2",
@@ -254,10 +254,7 @@
       "experiencia": 14,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "29.7",
@@ -1734,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-11-29T19:16:38.052Z"
+  "atualizado_em": "2026-11-30T01:27:59.869Z"
 }

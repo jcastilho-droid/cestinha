@@ -17,7 +17,7 @@
     "v": 2,
     "d": 16,
     "pct": ".111",
-    "atras": "13",
+    "atras": "13.5",
     "sequencia": "L2",
     "casa": "1-10",
     "fora": "1-6",
@@ -84,7 +84,7 @@
       "universidade": "UCLA",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1724,5 +1724,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-11-29T19:16:43.426Z"
+  "atualizado_em": "2026-11-30T01:28:03.482Z"
 }

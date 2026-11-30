@@ -52,10 +52,7 @@
       "experiencia": 15,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 17,
         "min": "34.0",
@@ -450,7 +447,10 @@
       "experiencia": 0,
       "universidade": "Tennessee",
       "pais": "Nigeria",
-      "lesao": null,
+      "lesao": {
+        "status": "Suspension",
+        "tipo": null
+      },
       "medias": {
         "jogos": 3,
         "min": "1.7",
@@ -1746,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-11-29T19:16:45.906Z"
+  "atualizado_em": "2026-11-30T01:28:05.301Z"
 }
