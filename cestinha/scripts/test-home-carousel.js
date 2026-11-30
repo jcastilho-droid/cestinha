@@ -26,18 +26,35 @@ if (match) {
   }
   assert.ok(html.includes('noticia-galeria-editorial'),'Galeria editorial nao encontrada');
   const artes=[...html.matchAll(/data-arte-id="([^"]+)"/g)].map(m=>m[1]);
-  assert.equal(artes.length,slides,'Todos os slides devem ter identificador de arte');
-  assert.equal(new Set(artes).size,artes.length,'Identificador repetido entre slides');
-  assert.equal((html.match(/class="acervo-composicao/g)||[]).length>=slides,true,
-    'Todos os slides devem usar o motor de colagens do acervo');
-  assert.ok(html.includes('acervo-equipe-a'),'Escudos de equipe nao encontrados no carrossel');
-  assert.ok(html.includes('acervo-escudo'),'Logos do acervo nao foram usados');
-  assert.ok(!html.includes('src="./assets/colagens/'),'Arte por noticia ainda ativa');
-  assert.ok(!html.includes('class="noticia-arte-publicada"'),'Nao deve usar WebPs antigos');
+  assert.equal(artes.length,slides,'Cada slide deve ter uma arte/ID');
+  assert.equal(new Set(artes).size,artes.length,'Artigos repetidos no carrossel');
+  const capas=[...html.matchAll(/data-capa-id="([^"]+)" data-capa-tipo="(original|acervo)"/g)];
+  assert.ok(capas.length>=slides,'Todo destaque precisa de capa editorial');
+  for(const [_,id,tipo] of capas){
+    assert.ok(id && ['original','acervo'].includes(tipo),'Tipo de arte invalido');
+  }
   assert.ok(!html.includes('colagem-foto') && !html.includes('noticia-arena-foto'),
-    'Foto generica inserida indevidamente no carrossel');
-  assert.ok(html.includes('Colagens editoriais montadas a partir do acervo fixo'),
-    'Credito de imagens permanentes ausente');
+    'Uma foto realista generica apareceu no carrossel');
+  assert.ok(html.includes('Artes editoriais ilustrativas das equipes'),
+    'Credito editorial dos destaques ausente');
+  if(html.includes('data-arte-id="rodada-2026-11-25"')){
+    const esperadas=[
+      'rodada-2026-11-25','jogo-401909325','jogo-401909317',
+      'jogo-401909319','jogo-401909320'
+    ];
+    assert.equal(slides,5,'A rodada 25/11 deve ter os cinco destaques originais');
+    for(const id of esperadas){
+      const caminho=path.join('_site','assets','capas-editoriais',id+'.webp');
+      assert.ok(fs.existsSync(caminho)&&fs.statSync(caminho).size>30000,
+        'Arte editorial faltante ou pequena: '+id);
+      assert.ok(html.includes('data-capa-id="'+id+'" data-capa-tipo="original"'),
+        'A noticia nao recebeu a arte especifica: '+id);
+      assert.ok(html.includes('/capas-editoriais/'+id+'.webp'),
+        'Imagem nao usada no destaque: '+id);
+    }
+    assert.ok(html.includes('capa-logos-oficiais'),
+      'Logotipos oficiais dos confrontos ausentes');
+  }
   assert.ok(html.includes('noticia-creditos'),'Creditos editoriais ausentes');
   if(slides>1)assert.ok(html.includes('data-noticia-indice'),'Carrossel sem dots');
   console.log('Carrossel validado: '+slides+' noticias, '+links.length+' links internos existentes.');
@@ -94,6 +111,11 @@ assert.ok(visual.includes('v6-pick-photo'),'Mini-cards de exploracao sem area de
 assert.ok(!visual.includes("$('.sec-jogos',zone)?.before(section)"),'Modulo Explore ainda precede jogos');
 console.log('Rodape e modulo Explore validados.');
 
-assert.ok(css.includes('.acervo-composicao'),'Layout do acervo editorial nao encontrado');
+assert.ok(fs.existsSync('_site/assets/capas-noticias.css'),'CSS das capas nao copiado');
+const cssCapas=fs.readFileSync('_site/assets/capas-noticias.css','utf8');
+assert.ok(cssCapas.includes('.capa-editorial-pronta') && cssCapas.includes('object-fit:contain'),
+  'Capa ilustrativa deve ser exibida por inteiro');
+assert.ok(cssCapas.includes('.capa-editorial-time'),'Fallback dos times nao estilizado');
+assert.ok(css.includes('.acervo-composicao'),'Layout antigo de reserva nao encontrado');
 assert.ok(css.includes('.acervo-atleta') && css.includes('.acervo-escudo'),'Camadas de colagem ausentes');
 assert.ok(css.includes('@media(max-width:720px)'),'Layout mobile da galeria nao encontrado');
