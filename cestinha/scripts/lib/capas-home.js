@@ -90,8 +90,11 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
   const unica=mini ? '' : capaEspecifica(id,raiz);
   const variations=(hash(id||noticia.titulo||indice)%4);
   if(unica){
-    return '<div class="capa-editorial capa-editorial-pronta" data-capa-id="'+esc(id)+
-      '" data-capa-tipo="original">'+
+    const identidadeGrande=['jogo-401910052','jogo-401910051'].includes(id);
+    return '<div class="capa-editorial capa-editorial-pronta'+
+      (identidadeGrande?' capa-editorial-escudos-ilustrados':'')+
+      '" data-capa-id="'+esc(id)+'" data-capa-tipo="original"'+
+      ' style="--capa-fundo:url(&quot;'+esc(unica)+'&quot;)">'+
       '<img class="capa-editorial-img" src="'+esc(unica)+'" alt=""'+
       ' loading="'+(indice===0?'eager':'lazy')+'" decoding="async">'+
       (unica.includes('.svg')?'':escudos(logosDaCapa(id,teams),resumo))+
