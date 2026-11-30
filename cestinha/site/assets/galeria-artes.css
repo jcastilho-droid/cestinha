@@ -138,3 +138,6 @@
 @media(max-width:480px){.arte-revisao{width:calc(100% - 20px)}.arte-revisao-grade{gap:10px}
  .arte-revisao-meta{padding:10px}.arte-revisao-intro{padding:17px}
  .arte-revisao-meta h2{font-size:17px}}
+
+/* Arte premium ainda nao carregada: exibicao honesta, sem SVG basico de reserva. */
+.arte-revisao-ausente{display:flex;align-items:center;justify-content:center;min-height:240px;aspect-ratio:4/5;padding:24px;text-align:center;font-size:15px;font-weight:700;line-height:1.45;color:#ffd4ac;background:repeating-linear-gradient(135deg,#132032,#132032 14px,#1b2738 14px,#1b2738 28px);border-bottom:1px solid #c49b713c}
