@@ -11,6 +11,7 @@ import { gerarCestinhaStats } from './stats.js';
 import { gerarMercado } from './mercado.js';
 import { VERBETES, CATEGORIAS, exemplosReais } from './lib/verbetes.js';
 import { montarAcervo, arteEditorialVerificada, ARTES_APROVADAS } from './lib/acervo.js';
+import { renderizarCapaEditorial } from './lib/capas-home.js';
 
 const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda'], ['artes', 'artes.html', 'estrela', 'Artes']];
 // Barra de baixo no celular: 4 itens fixos + "Mais" (o resto abre num painel)
@@ -451,7 +452,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     const arteId = item.arteId || ('noticia-'+i);
     const galeria = '<div class="noticia-galeria noticia-galeria-editorial acervo-galeria" data-arte-id="' +
       esc(arteId) + '" aria-hidden="true">' +
-      montarAcervo({noticia:item,raiz,timesPorId:times}) + '</div>';
+      renderizarCapaEditorial(item,raiz,{indice:i}) + '</div>';
     const duelo = item.visitante && item.casa ?
       '<span class="noticia-duelo">' +
       logo(item.visitante,35) + '<span>×</span>' + logo(item.casa,35) +
@@ -479,10 +480,8 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     return '<a href="'+raiz+'/jogo/'+j.id+'.html" class="noticia-mini" style="--noticia-cor1:'+
       cor(j.visitante)+';--noticia-cor2:'+cor(j.casa)+'">' +
       '<span class="noticia-mini-visual">'+
-      montarAcervo({noticia:{
-        tipo:'NA RODADA',titulo:texto.titulo,arteId:'mini-jogo-'+j.id,
-        visitante:j.visitante,casa:j.casa
-      },raiz,timesPorId:times}) + '</span>' +
+      renderizarCapaEditorial({tipo:'NA RODADA',titulo:texto.titulo,arteId:'jogo-'+j.id,
+        visitante:j.visitante,casa:j.casa},raiz,{mini:true,indice:i}) + '</span>' +
       '<span class="noticia-mini-texto"><small>'+esc(i===0?'EM ALTA':i===1?'OUTRA HISTÓRIA':'MAIS DA RODADA')+
       '</small><strong>'+esc(texto.titulo)+'</strong><span>'+esc(j.visitante.sigla+' '+
       j.visitante.placar+' × '+j.casa.placar+' '+j.casa.sigla)+'</span></span></a>';
@@ -494,7 +493,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     '<span class="noticias-contagem">'+noticias.length+' destaques</span></div></div>' +
     '<div class="noticias-carrossel" data-cestinha-carrossel aria-roledescription="carrossel">' +
     '<div class="noticia-lista">'+noticias.map(slide).join('')+'</div>'+controles+'</div>' +
-    '<p class="noticia-creditos">Colagens editoriais montadas a partir do acervo fixo de escudos e jogadores. Ilustrações baseadas em imagens de referência da ESPN; não são fotografias das partidas.</p>' +
+    '<p class="noticia-creditos">Artes editoriais ilustrativas das equipes: capas específicas para cada confronto ou composições de escudos oficiais e arte das franquias. Não são fotografias das partidas.</p>' +
     (destaques?'<div class="noticia-minis" aria-label="Mais histórias da rodada">'+destaques+'</div>':'')+'</section>';
 }
 
