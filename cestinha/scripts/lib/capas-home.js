@@ -8,6 +8,27 @@ import { RAIZ } from './util.js';
 import { arteEditorialVerificada, ARTES_APROVADAS, normalizarNome } from './acervo.js';
 
 const PASTA=path.join(RAIZ,'site','assets');
+const REVISOES_PATH=path.join(PASTA,'acervo-times','manifesto.json');
+// As novas artes nao estao aprovadas so por existirem no GitHub.
+// Apenas revisoes manuais registradas pelo owner no workflow autorizam uso.
+const REVISOES=fs.existsSync(REVISOES_PATH)
+  ? JSON.parse(fs.readFileSync(REVISOES_PATH,'utf8')) : {times:{}};
+function arteNovaAprovada(elenco,jogador){
+  if(!elenco?.sigla||!jogador?.nome)return null;
+  const entry=REVISOES.times?.[elenco.sigla]?.jogadores?.find(
+    e=>String(e.id)===String(jogador.id)&&
+      normalizarNome(e.nome)===normalizarNome(jogador.nome));
+  if(!entry || entry.revisao!=='aprovada')return null;
+  const slug=normalizarNome(jogador.nome).replace(/\s+/g,'-');
+  const expected='jogadores/'+slug+'-'+jogador.id+'/colagem-editorial.svg';
+  if(entry.colagem_editorial!==expected)return null;
+  if(!elenco.elenco?.some(p=>String(p.id)===String(jogador.id) &&
+      normalizarNome(p.nome)===normalizarNome(jogador.nome)))return null;
+  const arquivo=path.join(PASTA,'acervo-times',elenco.sigla,expected);
+  if(!fs.existsSync(arquivo)||fs.statSync(arquivo).size<100000)return null;
+  return {chave:elenco.sigla+'-'+jogador.id,arquivo,
+    url:'/assets/acervo-times/'+elenco.sigla+'/'+expected,tipo:'svg'};
+}
 const ARTE_ID=/^(?:jogo-\d+|rodada-\d{4}-\d{2}-\d{2})$/;
 // Arquivos de franquias que foram produzidos individualmente no estilo
 // editorial e estao guardados no acervo historico. Artes antigas com
@@ -102,14 +123,14 @@ function jogadorAprovado(noticia,teams,timesPorId){
       [...(timesPorId?.values()||[])].find(r=>r.sigla===t.sigla);
     if(!elenco?.elenco)continue;
     for(const j of elenco.elenco) {
-      if(!ARTES_APROVADAS[elenco.sigla+'-'+j.id])continue;
+      if(!ARTES_APROVADAS[elenco.sigla+'-'+j.id] && !arteNovaAprovada(elenco,j))continue;
       const nome=normalizarNome(j.nome);
       const ultimo=nome.split(' ').at(-1)||'';
       const aparece=emTexto.has(nome) ||
         (ultimo.length>5 && manchete.includes(ultimo)) ||
         manchete.includes(nome);
       if(!aparece)continue;
-      const validada=arteEditorialVerificada(elenco,j);
+      const validada=arteEditorialVerificada(elenco,j) || arteNovaAprovada(elenco,j);
       if(validada)achados.push({time:t,jogador:j,arte:validada,
         peso:manchete.includes(nome)?5:
           (ultimo.length>5&&manchete.includes(ultimo))?4:1});
@@ -144,8 +165,10 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
     '" data-estilo-aplicado="'+d.aplicado+'"';
   if(d.atleta){
     const outro=teams.find(t=>t.sigla!==d.atleta.time.sigla)||teams[0];
-    const retrato=raiz+'/assets/identidade/atletas-editoriais/'+d.atleta.arte.chave+'.webp'+
-      versao(d.atleta.arte.arquivo);
+    const retrato=d.atleta.arte.url
+      ? raiz+d.atleta.arte.url+versao(d.atleta.arte.arquivo)
+      : raiz+'/assets/identidade/atletas-editoriais/'+d.atleta.arte.chave+'.webp'+
+        versao(d.atleta.arte.arquivo);
     const ilustracao=outro?arteDoTime(outro.sigla,raiz):'';
     const logoOutro=outro?logoConfiavel(outro):'';
     return '<div class="capa-editorial capa-editorial-jogadores"'+baseAttrs+
