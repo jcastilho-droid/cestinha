@@ -116,13 +116,16 @@ jobs:
             fi
           fi
 
-      - name: Montar a home usando exclusivamente o acervo
+      - name: Montar a home com artes editoriais e biblioteca de times
         run: node scripts/build.js
         env:
           SITE_URL: ${{ vars.SITE_URL }}
 
       - name: Testar os 30 times e o algoritmo de composicao
         run: node scripts/testar-acervo.js
+
+      - name: Verificar capas novas e fallback sem jogadores
+        run: node scripts/testar-capas-editoriais.js
 
       - name: Validar carrossel e artes exclusivas
         run: node scripts/test-home-carousel.js
