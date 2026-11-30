@@ -55,6 +55,28 @@ if (match) {
     assert.ok(html.includes('capa-logos-oficiais'),
       'Logotipos oficiais dos confrontos ausentes');
   }
+  if(html.includes('data-arte-id="rodada-2026-11-29"')){
+    const esperado=['rodada-2026-11-29','jogo-401910052','jogo-401910059',
+      'jogo-401910054','jogo-401910051'];
+    assert.equal(slides,5,'Resumo 29/11 + quatro destaques devem gerar cinco slides');
+    for(const id of esperado){
+      assert.ok(html.includes('data-capa-id="'+id+'"'),
+        'A imagem/colagem nao foi associada a noticia: '+id);
+    }
+    const capaResumo=path.join('_site','assets','capas-editoriais','rodada-2026-11-29.webp');
+    assert.ok(fs.existsSync(capaResumo)&&fs.statSync(capaResumo).size>30000,
+      'Arte do resumo da rodada 29/11 nao encontrada');
+    assert.ok(html.includes('data-capa-id="rodada-2026-11-29" data-capa-tipo="original"'),
+      'Resumo ainda mostra fundo generico sem a arte pronta');
+    for(const sigla of ['gs','sa','tor']){
+      assert.ok(html.includes('/teamlogos/nba/500/scoreboard/'+sigla+'.png'),
+        'Faltou logo oficial na arte da rodada: '+sigla);
+    }
+    assert.ok(html.includes('capa-logos-resumo'),
+      'Escudos oficiais devem estar dentro da composicao do resumo');
+    assert.ok(html.includes('capa-editorial-logo-central'),
+      'Confrontos sem capa dedicada devem mostrar ambos escudos oficiais');
+  }
   assert.ok(html.includes('noticia-creditos'),'Creditos editoriais ausentes');
   if(slides>1)assert.ok(html.includes('data-noticia-indice'),'Carrossel sem dots');
   console.log('Carrossel validado: '+slides+' noticias, '+links.length+' links internos existentes.');
@@ -123,6 +145,7 @@ assert.ok(!visual.includes("$('.sec-jogos',zone)?.before(section)"),'Modulo Expl
 console.log('Rodape e modulo Explore validados.');
 
 assert.ok(fs.existsSync('_site/assets/capas-noticias.css'),'CSS das capas nao copiado');
+assert.ok(fs.readFileSync('_site/assets/capas-noticias.css','utf8').includes('.capa-logo-medalhao'),'Escudo oficial em destaque ausente do layout');
 const cssCapas=fs.readFileSync('_site/assets/capas-noticias.css','utf8');
 assert.ok(cssCapas.includes('.capa-editorial-pronta') && cssCapas.includes('object-fit:contain'),
   'Capa ilustrativa deve ser exibida por inteiro');
