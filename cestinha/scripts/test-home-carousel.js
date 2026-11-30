@@ -45,6 +45,21 @@ if (match) {
   // Pode ocorrer em uma coleta inicial sem resenhas nem jogos.
   console.log('Sem conteudo editorial suficiente nesta coleta: fallback da home preservado.');
 }
+
+const galeria=fs.readFileSync('_site/artes.html','utf8');
+assert.ok(galeria.includes('Galeria de artes editoriais'),'Pagina de artes nao gerada');
+assert.equal((galeria.match(/class="arte-vitrine-card /g)||[]).length,4,
+  'A galeria deve mostrar as quatro artes aprovadas');
+for(const equipe of ['BOS-4065648','DEN-3112335','OKC-4278073','ORL-4432573']){
+  assert.ok(galeria.includes(equipe+'.webp'),'Colagem nao apareceu na pagina de artes: '+equipe);
+  assert.ok(fs.statSync(path.join('_site','assets','identidade','atletas-editoriais',equipe+'.webp')).size>20000,
+    'Imagem nao publicada no build: '+equipe);
+}
+assert.ok(home.includes('arte-vitrine-grade'),'Home nao mostra a colecao de artes');
+assert.ok(galeria.includes('galeria-artes.css'),'CSS da galeria nao foi carregado');
+assert.ok(!galeria.includes('MIA-3032977.webp'),'Giannis com numeracao errada nao pode aparecer');
+console.log('Galeria editorial validada: 4 artes vinculadas a atletas e camisas atualizados.');
+
 console.log('Agenda validada: prefixo Brasil e canais americanos ausentes.');
 
 const js=fs.readFileSync('_site/assets/carrossel-home.js','utf8');
