@@ -121,7 +121,7 @@ for(const equipe of ['BOS-4065648','DEN-3112335','OKC-4278073','ORL-4432573']){
   assert.ok(fs.statSync(path.join('_site','assets','identidade','atletas-editoriais',equipe+'.webp')).size>20000,
     'Imagem nao publicada no build: '+equipe);
 }
-assert.ok(home.includes('arte-vitrine-grade'),'Home nao mostra a colecao de artes');
+assert.ok(!home.includes('class="arte-vitrine"'), 'A galeria dos craques nao deve aparecer na pagina inicial');
 assert.ok(galeria.includes('galeria-artes.css'),'CSS da galeria nao foi carregado');
 
 assert.ok(galeria.includes('id="times"'),'Secao de escudos premium ausente');
@@ -135,8 +135,10 @@ for(const sigla of ['NY','MIA','GS','PHX','DEN','DAL','LAL','TOR','BOS','LAC']){
 }
 
 assert.ok(home.includes('noticias-colecao'),'Link da galeria nao aparece no topo do carrossel');
-assert.ok(home.indexOf('arte-vitrine-grade')<home.indexOf('Em 30 segundos'),
-  'Galeria aprovada deve aparecer logo apos carrossel, nao no fim da home');
+assert.ok(home.includes('https://vgrijo-ferr.github.io/endzone/index.html'), 
+  'Atalho Endzone nao aparece no topo do site');
+assert.ok(home.includes('class="endzone-atalho"'), 'Link Endzone precisa ter o estilo de parceiro');
+assert.ok(home.includes('aria-label="Visitar Endzone'), 'Link Endzone precisa ser acessivel');
 const historico=fs.readFileSync('_site/acervo.html','utf8');
 assert.ok(historico.includes('Arquivo de colagens do Cestinha'),'Pagina do acervo nao publicada');
 assert.equal((historico.match(/class="arte-arquivo-card"/g)||[]).length,59,
