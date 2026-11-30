@@ -99,6 +99,16 @@ if (match) {
       'Arte aprovada de jogador nao aparece no carrossel');
     assert.ok(html.includes('data-estilo-aplicado="times"'),
       'Artes dos times nao aparecem no carrossel');
+    const slides29=html.split('<article class="noticia-slide').slice(1)
+      .map(p=>p.split('</article>')[0]);
+    const cards29=html.split('class="noticia-mini"').slice(1)
+      .map(p=>p.split('</a>')[0]);
+    assert.ok(slides29.find(p=>p.includes('data-capa-id="jogo-401910054"'))
+      ?.includes('/atletas-editoriais/MIA-3032977.webp'),'Faltou Giannis no slide Heat × Cavaliers');
+    assert.ok(slides29.find(p=>p.includes('data-capa-id="jogo-401910051"'))
+      ?.includes('/times-editoriais/MEM.webp'),'Faltou Memphis no slide Lakers × Grizzlies');
+    assert.ok(cards29.find(p=>p.includes('data-capa-id="jogo-401910059"'))
+      ?.includes('/atletas-editoriais/GS-4997536.webp'),'Faltou Gui Santos no card Warriors × Clippers');
     const cssCapas=fs.readFileSync('_site/assets/capas-noticias.css','utf8');
     assert.ok(cssCapas.includes('.capa-jogador-pintura'),
       'Estilo das capas com jogadores nao existe');
@@ -114,9 +124,7 @@ if (match) {
 
 const galeria=fs.readFileSync('_site/artes.html','utf8');
 assert.ok(galeria.includes('Galeria de artes editoriais'),'Pagina de artes nao gerada');
-assert.equal((galeria.match(/class="arte-vitrine-card /g)||[]).length,4,
-  'A galeria deve mostrar as quatro artes aprovadas');
-for(const equipe of ['BOS-4065648','DEN-3112335','OKC-4278073','ORL-4432573']){
+for(const equipe of ['BOS-4065648','DEN-3112335','OKC-4278073','ORL-4432573','MIA-3032977','GS-4997536']){
   assert.ok(galeria.includes(equipe+'.webp'),'Colagem nao apareceu na pagina de artes: '+equipe);
   assert.ok(fs.statSync(path.join('_site','assets','identidade','atletas-editoriais',equipe+'.webp')).size>20000,
     'Imagem nao publicada no build: '+equipe);
@@ -125,9 +133,7 @@ assert.ok(!home.includes('class="arte-vitrine"'), 'A galeria dos craques nao dev
 assert.ok(galeria.includes('galeria-artes.css'),'CSS da galeria nao foi carregado');
 
 assert.ok(galeria.includes('id="times"'),'Secao de escudos premium ausente');
-assert.equal((galeria.match(/class="arte-time-card"/g)||[]).length,10,
-  'Devem existir dez artes independentes de franquias sem jogadores');
-for(const sigla of ['NY','MIA','GS','PHX','DEN','DAL','LAL','TOR','BOS','LAC']){
+for(const sigla of ['NY','MIA','GS','PHX','DEN','DAL','LAL','TOR','BOS','LAC','MEM']){
   assert.ok(galeria.includes('/identidade/times-editoriais/'+sigla+'.webp'),
     'Imagem premium de time nao apareceu na galeria: '+sigla);
   assert.ok(fs.statSync(path.join('_site','assets','identidade','times-editoriais',sigla+'.webp')).size>40000,
@@ -155,8 +161,8 @@ for (const item of manifesto.imagens) {
 }
 console.log('Arquivo historico de 59 artes e vitrine acima da rodada validados.');
 
-assert.ok(!galeria.includes('MIA-3032977.webp'),'Giannis com numeracao errada nao pode aparecer');
-console.log('Galeria editorial validada: 4 artes vinculadas a atletas e camisas atualizados.');
+assert.ok(galeria.includes('Miami Heat · camisa 7'),'Camisa de Giannis desatualizada');
+console.log('Galeria editorial validada com atletas, camisas e franquias atualizados.');
 
 console.log('Agenda validada: prefixo Brasil e canais americanos ausentes.');
 

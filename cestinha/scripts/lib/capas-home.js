@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { RAIZ } from './util.js';
-import { arteEditorialVerificada, ARTES_APROVADAS, normalizarNome } from './acervo.js';
+import { arteEditorialVerificada, ARTES_APROVADAS, normalizarNome, SIGLAS } from './acervo.js';
 
 const PASTA=path.join(RAIZ,'site','assets');
 const REVISOES_PATH=path.join(PASTA,'acervo-times','manifesto.json');
@@ -30,21 +30,11 @@ function arteNovaAprovada(elenco,jogador){
     url:'/assets/acervo-times/'+elenco.sigla+'/'+expected,tipo:'webp'};
 }
 const ARTE_ID=/^(?:jogo-\d+|rodada-\d{4}-\d{2}-\d{2})$/;
-// Arquivos de franquias que foram produzidos individualmente no estilo
-// editorial e estao guardados no acervo historico. Artes antigas com
-// emblemas sabidamente imprecisos ficam fora da selecao automatica.
-export const ARTES_TIMES=Object.freeze({
-  NY:'NY.webp',
-  MIA:'MIA.webp',
-  GS:'GS.webp',
-  PHX:'PHX.webp',
-  DEN:'DEN.webp',
-  DAL:'DAL.webp',
-  LAL:'LAL.webp',
-  TOR:'TOR.webp',
-  BOS:'BOS.webp',
-  LAC:'LAC.webp'
-});
+const PASTA_TIMES=path.join(PASTA,'identidade','times-editoriais');
+// Esta pasta recebe somente as colagens de franquia prontas para uso.
+export const ARTES_TIMES=Object.freeze(Object.fromEntries(SIGLAS
+  .map(sigla=>[sigla,sigla+'.webp'])
+  .filter(([,nome])=>fs.statSync(path.join(PASTA_TIMES,nome),{throwIfNoEntry:false})?.isFile())));
 // Artes antigas de franquias, usadas somente para compor o fundo de confrontos
 // ainda sem imagem dedicada. O escudo oficial e sobreposto independentemente.
 const ACERVO_COMPLEMENTAR=Object.freeze({
@@ -72,7 +62,7 @@ export function capaEspecifica(arteId,raiz='.') {
 export function arteDoTime(sigla,raiz='.') {
   const nome=ARTES_TIMES[String(sigla)||''];
   if(nome){
-    const arquivo=path.join(PASTA,'identidade','times-editoriais',nome);
+    const arquivo=path.join(PASTA_TIMES,nome);
     if(fs.existsSync(arquivo))return raiz+'/assets/identidade/times-editoriais/'+nome+versao(arquivo);
   }
   const outro=ACERVO_COMPLEMENTAR[String(sigla)||''];
@@ -147,7 +137,7 @@ export function diagnosticarArteEditorial(noticia,opcoes={}){
   const preferido=resumo?'times':estiloPreferido(indice,mini);
   const atleta=preferido==='jogadores' ?
     jogadorAprovado(noticia,teams,opcoes.timesPorId) : null;
-  const especifica=mini?'':capaEspecifica(id,opcoes.raiz||'.');
+  const especifica=capaEspecifica(id,opcoes.raiz||'.');
   const artesTimes=teams.filter(t=>Boolean(arteDoTime(t.sigla,opcoes.raiz||'.')));
   const faltamTimes=teams.filter(t=>!arteDoTime(t.sigla,opcoes.raiz||'.')).map(t=>t.sigla);
   return {
@@ -159,7 +149,7 @@ export function diagnosticarArteEditorial(noticia,opcoes={}){
 }
 export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
   const d=diagnosticarArteEditorial(noticia,{...opcoes,raiz});
-  const id=d.id, teams=d.teams,mini=d.mini;
+  const id=d.id, teams=d.teams;
   const variation=(hash(id||noticia.titulo||0)%4);
   const baseAttrs=' data-capa-id="'+esc(id)+'" data-estilo-preferido="'+d.preferido+
     '" data-estilo-aplicado="'+d.aplicado+'"';
@@ -181,10 +171,9 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
       '</span><span class="capa-jogador-rasgo"></span>'+
       '</div>';
   }
-  // Um confronto com duas colagens de equipe prontas deve MOSTRAR as duas,
-  // mesmo se houver uma capa antiga apenas com um dos logos. Mini-cards
-  // usam sempre a mesma biblioteca do carrossel, sem desaparecer o segundo time.
-  const ilustracoesPrimeiro=mini || (!d.resumo && d.composicaoCompleta && teams.length===2);
+  // Com duas colagens de franquia prontas, a composição mostra os dois times.
+  // Caso contrário, a capa específica é usada também nos cards menores.
+  const ilustracoesPrimeiro=!d.resumo && d.composicaoCompleta && teams.length===2;
   if(d.especifica&&!ilustracoesPrimeiro){
     const identidadeGrande=['jogo-401910052','jogo-401910051'].includes(id);
     return '<div class="capa-editorial capa-editorial-pronta'+

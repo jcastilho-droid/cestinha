@@ -6,7 +6,7 @@
 ## Como selecionar
 O carrossel alterna a preferência pela posição da notícia: **arte dos times → arte dos jogadores → arte dos times → arte dos jogadores**. O mesmo vale para os cards menores.
 
-**Arte dos times:** prioriza colagens premium de cada franquia com escudos oficiais. Se as duas artes individuais estiverem prontas, monta um duelo com ambas. Se não, usa uma capa específica do confronto já existente; na falta dela, monta um visual temporário com os escudos oficiais.
+**Arte dos times:** carrega as colagens premium salvas na pasta `site/assets/identidade/times-editoriais/`, pelo nome `<SIGLA>.webp`. Se as duas artes individuais estiverem prontas, monta um duelo com ambas. Se faltar alguma, usa a capa específica do confronto quando disponível, no carrossel e nos cards menores. Na falta dela, monta um visual com os escudos oficiais.
 
 **Arte de jogadores:** somente usa colagens de atleta previamente aprovadas em `config/artes-editoriais-aprovadas.json`. Além de existir o arquivo, a rotina valida equipe, ID, nome e número de camisa contra o elenco atual em `data/times`. O jogador deve ser citado na notícia. Se não houver jogador adequado, o site mostra os times, **sem inventar protagonista**.
 

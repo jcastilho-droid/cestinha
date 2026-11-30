@@ -16,7 +16,7 @@ for(const id of ids){
   assert.ok(capaEspecifica(id).includes(id+'.webp'),'Capa especifica nao selecionada');
 }
 assert.equal(capaEspecifica('../../segredo'),'', 'ID de capa inseguro');
-assert.equal(Object.keys(ARTES_TIMES).length,10,'Inventario de artes de times mudado');
+assert.ok(ARTES_TIMES.MEM,'A nova arte dos Grizzlies deve ser detectada na pasta');
 for(const sigla of Object.keys(ARTES_TIMES)){
   const f=path.join(origem,'identidade','times-editoriais',sigla+'.webp');
   assert.ok(fs.existsSync(f)&&fs.statSync(f).size>50000,'Arte do time ausente: '+sigla);
@@ -39,8 +39,8 @@ assert.ok(desconhecido.includes('capa-editorial-logo-central'),
   'Composicao de time precisa dos escudos oficiais');
 assert.ok(!desconhecido.includes('jogadores/'),'Imagem incorreta de atleta no fallback');
 const mini=renderizarCapaEditorial(jogo,'.',{mini:true});
-assert.ok(mini.includes('data-capa-tipo="acervo"'),
-  'Cartao pequeno deve variar a ilustracao do slide maior');
+assert.ok(mini.includes('data-capa-tipo="original"') && mini.includes('jogo-401909325.webp'),
+  'Cartao pequeno deve usar a capa especifica quando falta uma arte de franquia');
 
 for(const sigla of ['BOS','LAC']){
   assert.ok(arteDoTime(sigla).endsWith('.webp?v='+fs.statSync(path.join(origem,'identidade','times-editoriais',sigla+'.webp')).size),
@@ -79,4 +79,5 @@ assert.ok(diagnosticarArteEditorial({arteId:'jogo-401910059',
   {indice:1}).precisaJogador,
   'Quando faltar atleta aprovado, deve existir pedido para criar arte');
 
-console.log('Capas editoriais verificadas: 5 artes exclusivas, 10 franquias individuais e fallback sem atletas.');
+console.log('Capas editoriais verificadas: 5 artes exclusivas, '+Object.keys(ARTES_TIMES).length+
+  ' franquias individuais e fallback sem atletas.');

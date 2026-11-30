@@ -4,8 +4,8 @@ Você é a tarefa agendada do Cestinha. Ninguém está olhando: não faça pergu
 siga os passos na ordem e, se algo der errado, pare no passo indicado e registre o motivo
 no relatório final.
 
-A coleta de dados NÃO é sua: o GitHub Actions busca os jogos na ESPN de hora em hora
-e salva em `data/raw/`. Você só **escreve** os textos.
+A coleta de dados é feita pelo GitHub Actions, que busca os jogos na ESPN de hora em hora
+e salva em `data/raw/`. Escreva os textos e confira o encaixe das artes locais na home.
 
 ## 1. Preparar
 O repositório `jcastilho-droid/cestinha` já vem clonado pela tarefa (não precisa de token).
@@ -96,11 +96,24 @@ Para cada arquivo em `content/revisao/` (deste dia ou de dias anteriores):
 5. Faça no máximo 2 tentativas por texto. Se ainda assim for barrado, publique uma versão mais curta,
    só com placar, vencedor e os números que a checagem aceitou (sem os trechos problemáticos).
 
-Depois, garanta que o site monta sem erro:
+## 6c. Aplicar o acervo de artes às notícias
+O build associa as artes do repositório às matérias do carrossel e dos cards menores.
+As capas específicas ficam em `site/assets/capas-editoriais/`, com o nome `jogo-<id>`
+ou `rodada-<AAAA-MM-DD>`. As colagens de franquias ficam em
+`site/assets/identidade/times-editoriais/<SIGLA>.webp`. As artes de jogadores seguem
+o cadastro de aprovação descrito em `REGRAS-ARTES.md` e precisam corresponder ao
+jogador citado e ao elenco da equipe. O mesmo seletor atende às duas áreas da home.
+Use as artes já prontas que vieram da `main`, com a reserva de escudos do próprio
+confronto quando faltar arte. A escolha acontece no build, sem editar os JSONs das matérias.
+
 ```bash
-node scripts/build.js
+CESTINHA_ART_MANIFEST=.cache/artes-home.json node scripts/build.js
+node scripts/avisar-artes-pendentes.js
 ```
-Se o build falhar, pare sem enviar e relate o erro.
+
+Se o build falhar, pare sem enviar e relate o erro. Se houver pedidos de arte,
+publique os textos normalmente e inclua as pendências no relatório final.
+O GitHub Actions cuida do aviso no Issue da rodada.
 
 ## 7. Publicar
 ```bash
@@ -114,4 +127,5 @@ O envio dispara o GitHub Actions, que monta e publica o site sozinho em 1 a 2 mi
 Responda em poucas linhas, em português:
 - quantos textos foram publicados;
 - quais precisaram de correção no passo 6b, o que foi conferido e em quais fontes;
+- quantas artes ainda faltaram e para quais matérias, se houver;
 - se algo falhou e em qual passo.
