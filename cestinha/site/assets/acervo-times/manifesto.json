@@ -371,8 +371,9 @@
           "colagem_editorial": "jogadores/stephen-curry-3975/colagem-editorial.svg",
           "colagem_premium": "jogadores/stephen-curry-3975/colagem-premium.webp",
           "colagem_basica": "jogadores/stephen-curry-3975/colagem-editorial.svg",
-          "revisao": "pendente",
-          "observacao": "Nova arte premium WebP publicada. Aguardando aprovacao visual do usuario antes de uso nas noticias."
+          "revisao": "aprovada",
+          "observacao": "Revisao manual confirmada. Disponivel para noticias com jogador e time correspondentes.",
+          "revisado_em": "2026-11-30T17:51:58.271Z"
         },
         {
           "nome": "Jimmy Butler III",
