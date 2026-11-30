@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { RAIZ } from './util.js';
+import { arteEditorialVerificada, ARTES_APROVADAS, normalizarNome } from './acervo.js';
 
 const PASTA=path.join(RAIZ,'site','assets');
 const ARTE_ID=/^(?:jogo-\d+|rodada-\d{4}-\d{2}-\d{2})$/;
@@ -19,7 +20,9 @@ export const ARTES_TIMES=Object.freeze({
   DEN:'DEN.webp',
   DAL:'DAL.webp',
   LAL:'LAL.webp',
-  TOR:'TOR.webp'
+  TOR:'TOR.webp',
+  BOS:'BOS.webp',
+  LAC:'LAC.webp'
 });
 // Artes antigas de franquias, usadas somente para compor o fundo de confrontos
 // ainda sem imagem dedicada. O escudo oficial e sobreposto independentemente.
@@ -82,27 +85,94 @@ function selecionarTimes(noticia) {
   }
   return {resumo,teams:saida};
 }
-export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
+// Alternancia deterministica: ao longo da home (e nos mini-cards), as
+// preferencias sao TIMES / JOGADORES / TIMES / JOGADORES. Se nao existir
+// jogador validado, cai para TIMES sem mostrar um atleta de outra noticia.
+export function estiloPreferido(indice=0,mini=false) {
+  return (Math.abs(Number(indice)||0)+(mini?0:0))%2===0 ? 'times' : 'jogadores';
+}
+function jogadorAprovado(noticia,teams,timesPorId){
+  const citados=Array.isArray(noticia.jogadores)?noticia.jogadores:[];
+  if(!citados.length && !noticia.titulo)return null;
+  const emTexto=new Set(citados.map(normalizarNome));
+  const manchete=normalizarNome(noticia.titulo);
+  const achados=[];
+  for(const t of teams){
+    const elenco=timesPorId?.get(String(t.id))||
+      [...(timesPorId?.values()||[])].find(r=>r.sigla===t.sigla);
+    if(!elenco?.elenco)continue;
+    for(const j of elenco.elenco) {
+      if(!ARTES_APROVADAS[elenco.sigla+'-'+j.id])continue;
+      const nome=normalizarNome(j.nome);
+      const ultimo=nome.split(' ').at(-1)||'';
+      const aparece=emTexto.has(nome) ||
+        (ultimo.length>5 && manchete.includes(ultimo)) ||
+        manchete.includes(nome);
+      if(!aparece)continue;
+      const validada=arteEditorialVerificada(elenco,j);
+      if(validada)achados.push({time:t,jogador:j,arte:validada,
+        peso:manchete.includes(nome)?5:
+          (ultimo.length>5&&manchete.includes(ultimo))?4:1});
+    }
+  }
+  achados.sort((a,b)=>b.peso-a.peso);
+  return achados[0]||null;
+}
+export function diagnosticarArteEditorial(noticia,opcoes={}){
   const id=noticia.arteId||'';
   const {resumo,teams}=selecionarTimes(noticia);
   const mini=Boolean(opcoes.mini);
   const indice=Number(opcoes.indice)||0;
-  const unica=mini ? '' : capaEspecifica(id,raiz);
-  const variations=(hash(id||noticia.titulo||indice)%4);
-  if(unica){
+  const preferido=resumo?'times':estiloPreferido(indice,mini);
+  const atleta=preferido==='jogadores' ?
+    jogadorAprovado(noticia,teams,opcoes.timesPorId) : null;
+  const especifica=mini?'':capaEspecifica(id,opcoes.raiz||'.');
+  const artesTimes=teams.filter(t=>Boolean(arteDoTime(t.sigla,opcoes.raiz||'.')));
+  const faltamTimes=teams.filter(t=>!arteDoTime(t.sigla,opcoes.raiz||'.')).map(t=>t.sigla);
+  return {
+    id,preferido,aplicado:atleta?'jogadores':'times',atleta,teams,
+    resumo,especifica,composicaoCompleta:artesTimes.length===teams.length&&teams.length>0,
+    faltamTimes,precisaJogador:preferido==='jogadores'&&!atleta,
+    mini
+  };
+}
+export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
+  const d=diagnosticarArteEditorial(noticia,{...opcoes,raiz});
+  const id=d.id, teams=d.teams,mini=d.mini;
+  const variation=(hash(id||noticia.titulo||0)%4);
+  const baseAttrs=' data-capa-id="'+esc(id)+'" data-estilo-preferido="'+d.preferido+
+    '" data-estilo-aplicado="'+d.aplicado+'"';
+  if(d.atleta){
+    const outro=teams.find(t=>t.sigla!==d.atleta.time.sigla)||teams[0];
+    const retrato=raiz+'/assets/identidade/atletas-editoriais/'+d.atleta.arte.chave+'.webp'+
+      versao(d.atleta.arte.arquivo);
+    const ilustracao=outro?arteDoTime(outro.sigla,raiz):'';
+    const logoOutro=outro?logoConfiavel(outro):'';
+    return '<div class="capa-editorial capa-editorial-jogadores"'+baseAttrs+
+      ' data-capa-tipo="jogadores">'+
+      '<span class="capa-jogador-pintura"><img src="'+esc(retrato)+
+      '" alt="" loading="lazy" decoding="async"></span>'+
+      '<span class="capa-jogador-oponente" style="--capa-cor:'+cor(outro?.cor)+'">'+
+      (ilustracao?'<img class="capa-oponente-fundo" src="'+esc(ilustracao)+'" alt="" loading="lazy">':'')+
+      (logoOutro?'<img class="capa-oponente-escudo" src="'+esc(logoOutro)+'" alt="" loading="lazy">':'')+
+      '</span><span class="capa-jogador-rasgo"></span>'+
+      '</div>';
+  }
+  // Um confronto com duas colagens de equipe prontas deve MOSTRAR as duas,
+  // mesmo se houver uma capa antiga apenas com um dos logos. Mini-cards
+  // usam sempre a mesma biblioteca do carrossel, sem desaparecer o segundo time.
+  const ilustracoesPrimeiro=d.composicaoCompleta || mini;
+  if(d.especifica&&!ilustracoesPrimeiro){
     const identidadeGrande=['jogo-401910052','jogo-401910051'].includes(id);
     return '<div class="capa-editorial capa-editorial-pronta'+
       (identidadeGrande?' capa-editorial-escudos-ilustrados':'')+
-      '" data-capa-id="'+esc(id)+'" data-capa-tipo="original"'+
-      ' style="--capa-fundo:url(&quot;'+esc(unica)+'&quot;)">'+
-      '<img class="capa-editorial-img" src="'+esc(unica)+'" alt=""'+
-      ' loading="'+(indice===0?'eager':'lazy')+'" decoding="async">'+
-      (unica.includes('.svg')?'':escudos(logosDaCapa(id,teams),resumo))+
+      '"'+baseAttrs+' data-capa-tipo="original"'+
+      ' style="--capa-fundo:url(&quot;'+esc(d.especifica)+'&quot;)">'+
+      '<img class="capa-editorial-img" src="'+esc(d.especifica)+'" alt=""'+
+      ' loading="'+(Number(opcoes.indice)===0?'eager':'lazy')+'" decoding="async">'+
+      (d.especifica.includes('.svg')?'':escudos(logosDaCapa(id,teams),d.resumo))+
       '</div>';
   }
-  // Fallback livre de imagens com atletas e dados datados. Mesmo quando a
-  // noticia menciona um jogador novo, somente marcas oficiais de seus times
-  // e ilustrações permanentes de franquias sao mostradas.
   const items=teams.map((t,i)=>{
     const arte=arteDoTime(t.sigla,raiz);
     const logo=logoConfiavel(t);
@@ -115,11 +185,9 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
         '" alt="" loading="lazy" decoding="async">':'')+
       '</span>';
   }).join('');
-  return '<div class="capa-editorial capa-editorial-montagem capa-editorial-var-'+variations+
-    (resumo?' capa-editorial-rodada':'')+'" data-capa-id="'+esc(id)+
-    '" data-capa-tipo="acervo">'+
-    '<span class="capa-editorial-textura"></span>'+
-    items+
+  return '<div class="capa-editorial capa-editorial-montagem capa-editorial-var-'+variation+
+    (d.resumo?' capa-editorial-rodada':'')+'"'+baseAttrs+' data-capa-tipo="acervo">'+
+    '<span class="capa-editorial-textura"></span>'+items+
     '<span class="capa-editorial-risco"></span>'+
     '</div>';
 }
