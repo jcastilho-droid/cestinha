@@ -88,3 +88,45 @@
 @media(prefers-reduced-motion:reduce){
  .capa-editorial .capa-editorial-img{transition:none}
 }
+
+/* Escudos oficiais inseridos COMO PARTE da capa, nao como detalhe discreto.
+   A IA desenha apenas a paisagem/textura: o logotipo vem da fonte oficial. */
+.noticia-galeria .capa-editorial-pronta .capa-logos-oficiais{
+  position:absolute;inset:11% 6% auto 6%;z-index:10;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:15%;padding:0;border:0;border-radius:0;
+  background:none;box-shadow:none;pointer-events:none;
+}
+.noticia-galeria .capa-logo-medalhao{
+  display:flex;align-items:center;justify-content:center;
+  flex:0 0 auto;width:clamp(75px,11vw,152px);
+  aspect-ratio:1/1;
+  background:#0b121be8;
+  border:5px solid #f4e9d5;
+  border-radius:19% 23% 16% 25%;
+  box-shadow:0 9px 1px #17151aba,0 18px 28px #05080cbf;
+  transform:rotate(-7deg);
+  outline:2px solid #10151dc9;
+}
+.noticia-galeria .capa-logo-medalhao:nth-child(2){transform:rotate(7deg)}
+.noticia-galeria .capa-logo-medalhao:nth-child(3){transform:rotate(-4deg)}
+.noticia-galeria .capa-logo-medalhao img{
+  display:block;width:85%;height:85%;max-width:85%;max-height:85%;
+  object-fit:contain;filter:drop-shadow(0 3px 4px #03040880);
+  border-radius:4px;
+}
+.noticia-galeria .capa-logos-oficiais.capa-logos-resumo{
+  inset:11% 7% auto 7%;
+  gap:6%;
+}
+.noticia-galeria .capa-logos-resumo .capa-logo-medalhao{
+  width:clamp(58px,9vw,112px);border-width:4px;
+}
+.noticia-mini-visual .capa-logos-oficiais{inset:5% 7% auto 7%!important;gap:8%!important}
+.noticia-mini-visual .capa-logo-medalhao{width:30px!important;border-width:2px!important;border-radius:7px!important}
+.noticia-mini-visual .capa-logo-medalhao img{width:85%!important;height:85%!important}
+@media(max-width:720px){
+  .noticia-galeria .capa-editorial-pronta .capa-logos-oficiais{inset:7% 5% auto 5%;gap:5%}
+  .noticia-galeria .capa-logo-medalhao{width:clamp(56px,20vw,88px);border-width:3px}
+  .noticia-galeria .capa-logos-resumo .capa-logo-medalhao{width:clamp(49px,17vw,72px)}
+}
