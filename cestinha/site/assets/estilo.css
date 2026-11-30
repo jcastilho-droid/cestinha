@@ -1344,3 +1344,17 @@ a.termo:hover { color: var(--laranja-2); text-decoration: none; }
 .topo-acoes .endzone-atalho:focus-visible{outline:2px solid #ffba70;outline-offset:3px}
 @media(max-width:1150px){.topo-acoes .endzone-atalho span{display:none}.topo-acoes .endzone-atalho{padding:7px 9px}}
 @media(max-width:480px){.topo-acoes{gap:5px}.topo-acoes .endzone-atalho{min-width:37px;padding:8px}}
+
+/* Correção mobile: o véu invisível do menu Mais não pode capturar toques.
+   O atributo hidden tem prioridade sobre .painel-mais-veu{display:block}. */
+.painel-mais-veu[hidden]{display:none !important;pointer-events:none !important}
+.painel-mais-veu:not(.aberto){pointer-events:none}
+.painel-mais-veu.aberto:not([hidden]){pointer-events:auto}
+.topo .topo-dentro{position:relative;z-index:1}
+.topo-acoes .endzone-atalho{position:relative;z-index:2;pointer-events:auto;touch-action:manipulation;-webkit-tap-highlight-color:rgba(255,146,70,.25)}
+@media(max-width:879px){
+ .topo-acoes .endzone-atalho{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:9px!important;flex:none}
+ .topo-acoes .endzone-atalho svg{width:26px;height:22px;pointer-events:none}
+ .topo-acoes .endzone-atalho span{display:none}
+ .topo-acoes .botao-spoiler{min-width:40px;min-height:40px}
+}
