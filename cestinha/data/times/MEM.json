@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "29",
     "sigla": "MEM",
-    "posicao": 4,
+    "posicao": 5,
     "v": 15,
     "d": 6,
     "pct": ".714",
@@ -54,16 +54,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 15,
-        "min": "29.6",
-        "pts": "24.1",
+        "jogos": 16,
+        "min": "29.5",
+        "pts": "23.3",
         "reb": "3.4",
         "ast": "5.1",
-        "rb": "1.1",
+        "rb": "1.0",
         "toco": "0.2",
-        "fg_pct": "47.1",
-        "tres_pct": "36.3",
-        "ll_pct": "91.2",
+        "fg_pct": "46.0",
+        "tres_pct": "35.0",
+        "ll_pct": "91.4",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -1779,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-11-30T01:27:58.514Z"
+  "atualizado_em": "2026-11-30T11:39:25.000Z"
 }

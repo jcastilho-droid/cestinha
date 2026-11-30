@@ -14,17 +14,17 @@
     "id": "28",
     "sigla": "TOR",
     "posicao": 9,
-    "v": 7,
+    "v": 8,
     "d": 11,
-    "pct": ".389",
-    "atras": "7.5",
-    "sequencia": "W1",
-    "casa": "3-7",
+    "pct": ".421",
+    "atras": "7",
+    "sequencia": "W2",
+    "casa": "4-7",
     "fora": "4-4",
     "ultimos10": "3-7",
-    "pontos_pro": "112.2",
-    "pontos_contra": "111.0",
-    "saldo": "+1.2"
+    "pontos_pro": "112.5",
+    "pontos_contra": "110.7",
+    "saldo": "+1.8"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -147,17 +147,17 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 16,
+        "jogos": 17,
         "min": "32.4",
         "pts": "17.9",
-        "reb": "3.9",
-        "ast": "6.5",
+        "reb": "3.7",
+        "ast": "6.9",
         "rb": "0.9",
         "toco": "0.1",
-        "fg_pct": "41.8",
-        "tres_pct": "34.7",
-        "ll_pct": "80.3",
-        "duplos_duplos": 2,
+        "fg_pct": "42.4",
+        "tres_pct": "35.1",
+        "ll_pct": "80.6",
+        "duplos_duplos": 3,
         "triplos_duplos": 1
       }
     },
@@ -218,34 +218,6 @@
       }
     },
     {
-      "id": "4431893",
-      "nome": "Jamison Battle",
-      "numero": "77",
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 25,
-      "altura_m": "2.01",
-      "peso_kg": 100,
-      "experiencia": 3,
-      "universidade": "Ohio State",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 18,
-        "min": "18.7",
-        "pts": "9.3",
-        "reb": "2.1",
-        "ast": "0.3",
-        "rb": "0.5",
-        "toco": "0.1",
-        "fg_pct": "48.4",
-        "tres_pct": "42.0",
-        "ll_pct": "80.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "3134908",
       "nome": "Jakob Poeltl",
       "numero": "19",
@@ -259,17 +231,45 @@
       "pais": "Austria",
       "lesao": null,
       "medias": {
-        "jogos": 16,
-        "min": "24.9",
-        "pts": "9.2",
+        "jogos": 17,
+        "min": "25.0",
+        "pts": "9.0",
         "reb": "7.1",
-        "ast": "1.8",
+        "ast": "1.9",
         "rb": "1.1",
         "toco": "0.8",
-        "fg_pct": "58.9",
+        "fg_pct": "58.2",
         "tres_pct": "0.0",
-        "ll_pct": "65.6",
+        "ll_pct": "69.4",
         "duplos_duplos": 3,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "4431893",
+      "nome": "Jamison Battle",
+      "numero": "77",
+      "posicao": "Ala",
+      "posicao_sigla": "F",
+      "idade": 25,
+      "altura_m": "2.01",
+      "peso_kg": 100,
+      "experiencia": 3,
+      "universidade": "Ohio State",
+      "pais": "USA",
+      "lesao": null,
+      "medias": {
+        "jogos": 19,
+        "min": "18.8",
+        "pts": "8.9",
+        "reb": "2.2",
+        "ast": "0.4",
+        "rb": "0.5",
+        "toco": "0.1",
+        "fg_pct": "48.4",
+        "tres_pct": "41.6",
+        "ll_pct": "80.0",
+        "duplos_duplos": 0,
         "triplos_duplos": 0
       }
     },
@@ -287,15 +287,15 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 18,
-        "min": "23.2",
-        "pts": "7.7",
+        "jogos": 19,
+        "min": "22.9",
+        "pts": "7.5",
         "reb": "1.9",
         "ast": "6.3",
         "rb": "0.9",
         "toco": "0.2",
-        "fg_pct": "38.1",
-        "tres_pct": "29.5",
+        "fg_pct": "38.2",
+        "tres_pct": "29.0",
         "ll_pct": "75.0",
         "duplos_duplos": 2,
         "triplos_duplos": 0
@@ -371,16 +371,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 12,
-        "min": "8.7",
-        "pts": "3.3",
+        "jogos": 13,
+        "min": "8.9",
+        "pts": "3.5",
         "reb": "2.9",
         "ast": "0.5",
         "rb": "0.8",
-        "toco": "0.4",
-        "fg_pct": "65.4",
+        "toco": "0.5",
+        "fg_pct": "69.0",
         "tres_pct": "0.0",
-        "ll_pct": "71.4",
+        "ll_pct": "66.7",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -817,9 +817,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 105
+      },
+      "resultado": "V"
     },
     {
       "id": "401910072",
@@ -1706,5 +1709,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-11-30T01:28:04.334Z"
+  "atualizado_em": "2026-11-30T11:39:37.639Z"
 }

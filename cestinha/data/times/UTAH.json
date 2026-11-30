@@ -29,15 +29,15 @@
   "divisao": null,
   "tecnico": "Will Hardy",
   "estatisticas": {
-    "pts": "107.8",
+    "pts": "108.0",
     "reb": "44.8",
-    "ast": "25.1",
+    "ast": "25.4",
     "rb": "7.0",
-    "toco": "5.4",
-    "err": "16.4",
-    "fg_pct": "44.9",
-    "tres_pct": "34.1",
-    "ll_pct": "74.5"
+    "toco": "5.2",
+    "err": "16.3",
+    "fg_pct": "45.1",
+    "tres_pct": "35.0",
+    "ll_pct": "73.9"
   },
   "elenco": [
     {
@@ -228,16 +228,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 16,
-        "min": "23.6",
-        "pts": "9.4",
+        "jogos": 17,
+        "min": "23.4",
+        "pts": "8.9",
         "reb": "6.3",
-        "ast": "1.4",
+        "ast": "1.5",
         "rb": "0.8",
         "toco": "1.1",
-        "fg_pct": "65.9",
+        "fg_pct": "63.0",
         "tres_pct": "0.0",
-        "ll_pct": "72.3",
+        "ll_pct": "71.4",
         "duplos_duplos": 1,
         "triplos_duplos": 0
       }
@@ -256,18 +256,46 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 15,
-        "min": "21.3",
-        "pts": "8.5",
-        "reb": "6.9",
-        "ast": "1.1",
+        "jogos": 16,
+        "min": "20.3",
+        "pts": "8.1",
+        "reb": "6.6",
+        "ast": "1.0",
         "rb": "0.3",
-        "toco": "1.7",
-        "fg_pct": "68.4",
+        "toco": "1.6",
+        "fg_pct": "68.8",
         "tres_pct": "53.8",
         "ll_pct": "56.5",
         "duplos_duplos": 1,
         "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "3102530",
+      "nome": "Jusuf Nurkic",
+      "numero": "30",
+      "posicao": "Pivô",
+      "posicao_sigla": "C",
+      "idade": 32,
+      "altura_m": "2.11",
+      "peso_kg": 132,
+      "experiencia": 13,
+      "universidade": null,
+      "pais": "Bosnia & Herzegovina",
+      "lesao": null,
+      "medias": {
+        "jogos": 2,
+        "min": "19.5",
+        "pts": "7.5",
+        "reb": "9.5",
+        "ast": "12.0",
+        "rb": "1.0",
+        "toco": "0.0",
+        "fg_pct": "46.2",
+        "tres_pct": "60.0",
+        "ll_pct": "0.0",
+        "duplos_duplos": 1,
+        "triplos_duplos": 1
       }
     },
     {
@@ -325,34 +353,6 @@
         "fg_pct": "44.3",
         "tres_pct": "41.2",
         "ll_pct": "57.8",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
-      "id": "3102530",
-      "nome": "Jusuf Nurkic",
-      "numero": "30",
-      "posicao": "Pivô",
-      "posicao_sigla": "C",
-      "idade": 32,
-      "altura_m": "2.11",
-      "peso_kg": 132,
-      "experiencia": 13,
-      "universidade": null,
-      "pais": "Bosnia & Herzegovina",
-      "lesao": null,
-      "medias": {
-        "jogos": 1,
-        "min": "18.0",
-        "pts": "5.0",
-        "reb": "6.0",
-        "ast": "11.0",
-        "rb": "1.0",
-        "toco": "0.0",
-        "fg_pct": "50.0",
-        "tres_pct": "100.0",
-        "ll_pct": "0.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -427,16 +427,16 @@
       "pais": "Nigeria",
       "lesao": null,
       "medias": {
-        "jogos": 19,
-        "min": "17.9",
-        "pts": "3.9",
+        "jogos": 20,
+        "min": "18.1",
+        "pts": "4.2",
         "reb": "2.7",
         "ast": "1.0",
-        "rb": "0.8",
+        "rb": "0.9",
         "toco": "0.2",
-        "fg_pct": "30.0",
-        "tres_pct": "27.5",
-        "ll_pct": "75.9",
+        "fg_pct": "32.0",
+        "tres_pct": "28.6",
+        "ll_pct": "74.2",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -1769,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-11-30T01:28:04.837Z"
+  "atualizado_em": "2026-11-30T11:39:39.879Z"
 }
