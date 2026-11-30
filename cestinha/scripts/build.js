@@ -11,7 +11,7 @@ import { gerarCestinhaStats } from './stats.js';
 import { gerarMercado } from './mercado.js';
 import { VERBETES, CATEGORIAS, exemplosReais } from './lib/verbetes.js';
 import { montarAcervo, arteEditorialVerificada, ARTES_APROVADAS } from './lib/acervo.js';
-import { renderizarCapaEditorial, ARTES_TIMES, arteDoTime } from './lib/capas-home.js';
+import { renderizarCapaEditorial, ARTES_TIMES, arteDoTime, TIMES_CAPA_RESUMO } from './lib/capas-home.js';
 
 const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda'], ['artes', 'artes.html', 'estrela', 'Artes']];
 // Barra de baixo no celular: 4 itens fixos + "Mais" (o resto abre num painel)
@@ -441,7 +441,9 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
         jogadores:item.jogadores || [],
         times:[item.visitante?.nome || item.visitante?.nome_curto || '',
                item.casa?.nome || item.casa?.nome_curto || ''].filter(Boolean),
-        siglas:[item.visitante?.sigla || '', item.casa?.sigla || ''].filter(Boolean),
+        siglas:item.tipo==='RESUMO DA RODADA'
+          ? (TIMES_CAPA_RESUMO[item.arteId] || (item.timesResumo||[]).map(t=>t.sigla)).slice(0,3)
+          : [item.visitante?.sigla || '', item.casa?.sigla || ''].filter(Boolean),
         cores:[cor(item.visitante),cor(item.casa)],
         contexto:item.contexto || '',
       })),
