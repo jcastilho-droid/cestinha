@@ -7,6 +7,8 @@ import { RAIZ } from './util.js';
 export const PASTA_ACERVO = path.join(RAIZ,'site','assets','identidade');
 const ARQUIVO_CONFIG = path.join(RAIZ,'config','arte-times.json');
 const config = JSON.parse(fs.readFileSync(ARQUIVO_CONFIG,'utf8'));
+const aprovacao = JSON.parse(fs.readFileSync(path.join(RAIZ,'config','artes-editoriais-aprovadas.json'),'utf8'));
+export const ARTES_APROVADAS = Object.freeze(aprovacao.artes);
 export const SIGLAS = Object.keys(config.times).sort();
 
 export function normalizarNome(v) {
@@ -36,6 +38,22 @@ export function caminhosDestaque(sigla,id) {
     jogadorUrl:'/assets/identidade/jogadores/'+sigla+'-'+id+'.svg'
   };
 }
+// Apenas artes aprovadas visualmente, vinculadas a ID, clube e numero atuais.
+// Um arquivo de Giannis com camisa 34, por exemplo, jamais passa nessa validacao.
+export function arteEditorialVerificada(time,jogador){
+  if(!time || !jogador || !/^[A-Z]{2,5}$/.test(String(time.sigla)))return null;
+  const chave=time.sigla+'-'+jogador.id;
+  const registro=ARTES_APROVADAS[chave];
+  if(!registro||registro.sigla!==time.sigla||String(registro.id)!==String(jogador.id) ||
+    normalizarNome(registro.nome)!==normalizarNome(jogador.nome) ||
+    String(registro.numero)!==String(jogador.numero??'') ||
+    registro.numero_visivel_na_arte!==false)return null;
+  if(!Array.isArray(time.elenco)||!time.elenco.some(p=>String(p.id)===String(jogador.id) &&
+    normalizarNome(p.nome)===normalizarNome(jogador.nome)))return null;
+  const arquivo=path.join(PASTA_ACERVO,'atletas-editoriais',chave+'.webp');
+  if(!fs.existsSync(arquivo) || fs.statSync(arquivo).size<10000)return null;
+  return {...registro,arquivo,chave};
+}
 const esc = s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const corValida = (s,fallback)=>/^#[0-9a-f]{6}$/i.test(s||'') ? s : fallback;
 const versao = arquivo => { try {return '?v='+fs.statSync(arquivo).size;}catch{return '';} };
@@ -63,10 +81,10 @@ function informacaoEquipe(team,roster,titulo,raiz){
   const protagonistaDeOutro = citados.length>0 && !citados.some(p=>String(p.id)===String(jogador?.id));
   // Prioriza a colagem editorial feita para o atleta; os SVGs simples
   // permanecem como reserva, sem requisicoes pagas e sem trocar jogadores.
-  const arteEditorial = jogador && m && !protagonistaDeOutro
-    ? path.join(PASTA_ACERVO,'atletas-editoriais',team.sigla+'-'+jogador.id+'.webp') : '';
-  const editorialLocal = arteEditorial && fs.existsSync(arteEditorial)
-    ? url(raiz,arteEditorial,'/assets/identidade/atletas-editoriais/'+team.sigla+'-'+jogador.id+'.webp')
+  const aprovada=(!protagonistaDeOutro && m && jogador)
+    ? arteEditorialVerificada(completo,jogador) : null;
+  const editorialLocal = aprovada
+    ? url(raiz,aprovada.arquivo,'/assets/identidade/atletas-editoriais/'+aprovada.chave+'.webp')
     : '';
   const jogadorLocal=editorialLocal || ((!protagonistaDeOutro&&m&&jogador)
     ? url(raiz,m.jogador,m.jogadorUrl) : '');
