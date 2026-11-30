@@ -444,7 +444,16 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
         siglas:[item.visitante?.sigla || '', item.casa?.sigla || ''].filter(Boolean),
         cores:[cor(item.visitante),cor(item.casa)],
         contexto:item.contexto || '',
-      }))
+      })),
+      minis:comResenha.slice(0,3).map((j,i)=>{
+        const texto=textosJogo.get(String(j.id))||{};
+        return {
+          arteId:'jogo-'+j.id,ordem:i,tipo:'MINI CARD',
+          titulo:texto.titulo||'',jogadores:texto.jogadores||[],
+          times:[j.visitante?.nome||'',j.casa?.nome||''].filter(Boolean),
+          siglas:[j.visitante?.sigla||'',j.casa?.sigla||''].filter(Boolean)
+        };
+      })
     },null,2));
   }
   // Biblioteca fixa de 30 times, um jogador validado por elenco.
@@ -453,7 +462,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     const arteId = item.arteId || ('noticia-'+i);
     const galeria = '<div class="noticia-galeria noticia-galeria-editorial acervo-galeria" data-arte-id="' +
       esc(arteId) + '" aria-hidden="true">' +
-      renderizarCapaEditorial(item,raiz,{indice:i}) + '</div>';
+      renderizarCapaEditorial(item,raiz,{indice:i,timesPorId:times}) + '</div>';
     const duelo = item.visitante && item.casa ?
       '<span class="noticia-duelo">' +
       logo(item.visitante,35) + '<span>×</span>' + logo(item.casa,35) +
@@ -482,7 +491,8 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
       cor(j.visitante)+';--noticia-cor2:'+cor(j.casa)+'">' +
       '<span class="noticia-mini-visual">'+
       renderizarCapaEditorial({tipo:'NA RODADA',titulo:texto.titulo,arteId:'jogo-'+j.id,
-        visitante:j.visitante,casa:j.casa},raiz,{mini:true,indice:i}) + '</span>' +
+        jogadores:texto.jogadores||[],visitante:j.visitante,casa:j.casa},
+        raiz,{mini:true,indice:i,timesPorId:times}) + '</span>' +
       '<span class="noticia-mini-texto"><small>'+esc(i===0?'EM ALTA':i===1?'OUTRA HISTÓRIA':'MAIS DA RODADA')+
       '</small><strong>'+esc(texto.titulo)+'</strong><span>'+esc(j.visitante.sigla+' '+
       j.visitante.placar+' × '+j.casa.placar+' '+j.casa.sigla)+'</span></span></a>';
