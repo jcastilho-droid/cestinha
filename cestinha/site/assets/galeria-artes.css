@@ -106,3 +106,35 @@
   .arte-time-card-legenda img{width:22px;height:22px}
 }
 @media(prefers-reduced-motion:reduce){.arte-time-card{transition:none}}
+
+
+/* Revisao manual de artes: a pagina mostra previas, decisao exige GitHub. */
+.arte-revisao{width:min(100% - 32px,1250px);margin:28px auto 70px;display:block;color:#f4e9d7}
+.arte-revisao-intro{border-radius:20px;background:linear-gradient(130deg,#121b29,#161922);
+  padding:clamp(18px,4vw,38px);border:1px solid #e9d5b13d;margin-bottom:22px}
+.arte-revisao-intro .sobretitulo{color:#ff9f53;font-size:12px;letter-spacing:2px;font-weight:800}
+.arte-revisao-intro h1{font:900 clamp(31px,4vw,54px)/1.08 'Anton','Barlow Condensed',sans-serif;margin:10px 0 18px}
+.arte-revisao-intro p{max-width:810px;color:#c4cdda;line-height:1.6;font-size:14px}
+.arte-revisao-intro b,.arte-revisao-intro strong{color:#fff5e9}
+.arte-revisao-go{display:inline-flex;align-items:center;justify-content:center;
+  min-height:43px;padding:11px 18px;border:1px solid #f08d46;border-radius:11px;
+  color:#ffb982!important;text-decoration:none;font-weight:800;margin-top:14px}
+.arte-revisao-go:focus-visible,.arte-revisao-go:hover{background:#f48c2b22;outline-offset:3px}
+.arte-revisao-grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.arte-revisao-card{min-width:0;overflow:hidden;border-radius:14px;border:1px solid #e9d6ba35;
+  background:#0b121e}
+.arte-revisao-card>img{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;
+  background:linear-gradient(150deg,#192333,#0a101c)}
+.arte-revisao-meta{padding:14px}
+.arte-revisao-meta h2{font:700 19px/1.15 'Barlow Condensed',sans-serif;margin:9px 0 4px;color:#fff3e4}
+.arte-revisao-meta p{font-size:12px;color:#bfccd8;margin:0 0 11px}
+.arte-revisao-meta code{font-size:12px;color:#f9bb88;background:#26303b;
+  padding:5px 7px;border-radius:6px}
+.arte-revisao-status{display:inline-flex;font-size:11px;color:#d2dce5;padding:5px 9px;
+  border-radius:999px;border:1px solid #606b79}
+.arte-revisao-status.aprovada{color:#a9e4b7;border-color:#39835b}
+.arte-revisao-status.rejeitada{color:#f9ac9b;border-color:#a94b4b}
+@media(max-width:950px){.arte-revisao-grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.arte-revisao{width:calc(100% - 20px)}.arte-revisao-grade{gap:10px}
+ .arte-revisao-meta{padding:10px}.arte-revisao-intro{padding:17px}
+ .arte-revisao-meta h2{font-size:17px}}
