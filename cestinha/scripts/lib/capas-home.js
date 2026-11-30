@@ -84,7 +84,7 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
   const {resumo,teams}=selecionarTimes(noticia);
   const mini=Boolean(opcoes.mini);
   const indice=Number(opcoes.indice)||0;
-  const unica=capaEspecifica(id,raiz);
+  const unica=mini ? '' : capaEspecifica(id,raiz);
   const variations=(hash(id||noticia.titulo||indice)%4);
   if(unica){
     return '<div class="capa-editorial capa-editorial-pronta" data-capa-id="'+esc(id)+
