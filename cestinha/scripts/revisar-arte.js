@@ -31,10 +31,13 @@ const svg=fs.readFileSync(file,'utf8');
 if(!svg.startsWith('<svg')||/<script\b|<text(?:\s|>)/i.test(svg))
  throw Error('Arte SVG nao passou na verificacao de seguranca');
 const novo=decision==='aprovar'?'aprovada':'rejeitada';
-entry.revisao=novo;
-entry.revisado_em=new Date().toISOString();
-entry.observacao=novo==='aprovada'
- ?'Revisao manual confirmada. Disponivel para noticias com jogador e time correspondentes.'
- :'Reprovada; manter no acervo, mas nao usar automaticamente no site.';
-fs.writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+'\n');
-console.log(key+' | '+entry.nome+' | '+novo);
+const dryRun=process.argv.includes('--dry-run');
+if(!dryRun){
+  entry.revisao=novo;
+  entry.revisado_em=new Date().toISOString();
+  entry.observacao=novo==='aprovada'
+    ?'Revisao manual confirmada. Disponivel para noticias com jogador e time correspondentes.'
+    :'Reprovada; manter no acervo, mas nao usar automaticamente no site.';
+  fs.writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+'\n');
+}
+console.log(key+' | '+entry.nome+' | '+novo+(dryRun?' (simulacao sem salvar)':''));
