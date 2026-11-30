@@ -21,6 +21,15 @@ export const ARTES_TIMES=Object.freeze({
   LAL:'LAL.webp',
   TOR:'TOR.webp'
 });
+// Artes antigas de franquias, usadas somente para compor o fundo de confrontos
+// ainda sem imagem dedicada. O escudo oficial e sobreposto independentemente.
+const ACERVO_COMPLEMENTAR=Object.freeze({
+ SA:'043-colagem-spurs-san-antonio-em-movimento.webp',
+ CLE:'017-a-highly-detailed-collage-poster-for-the-cleveland.webp'
+});
+// O resumo de 29/11 destaca Gui Santos, Wembanyama e Scottie Barnes.
+// Nao confundir esses clubes com os primeiros da ordem da lista de jogos.
+const TIMES_CAPA_RESUMO=Object.freeze({'rodada-2026-11-29':['GS','SA','TOR']});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const cor=s=>/^#[a-f0-9]{6}$/i.test(s||'')?s:'#df712f';
 const logoConfiavel=t=>typeof t?.logo==='string'&&/^https:\/\/a\.espncdn\.com\//.test(t.logo) ? t.logo:'';
@@ -35,16 +44,29 @@ export function capaEspecifica(arteId,raiz='.') {
 }
 export function arteDoTime(sigla,raiz='.') {
   const nome=ARTES_TIMES[String(sigla)||''];
-  if(!nome)return '';
-  const arquivo=path.join(PASTA,'identidade','times-editoriais',nome);
-  return fs.existsSync(arquivo) ? raiz+'/assets/identidade/times-editoriais/'+nome+versao(arquivo):'';
+  if(nome){
+    const arquivo=path.join(PASTA,'identidade','times-editoriais',nome);
+    if(fs.existsSync(arquivo))return raiz+'/assets/identidade/times-editoriais/'+nome+versao(arquivo);
+  }
+  const outro=ACERVO_COMPLEMENTAR[String(sigla)||''];
+  if(!outro)return '';
+  const arquivo=path.join(PASTA,'acervo-conversa','artes',outro);
+  return fs.existsSync(arquivo) ? raiz+'/assets/acervo-conversa/artes/'+outro+versao(arquivo):'';
 }
 function escudos(teams,extra=false) {
   if(!teams?.length)return '';
+  const logos=teams.filter(t=>logoConfiavel(t)).slice(0,3);
+  if(!logos.length)return '';
   return '<span class="capa-logos-oficiais'+(extra?' capa-logos-resumo':'')+'">'+
-    teams.filter(t=>logoConfiavel(t)).slice(0,3).map(t=>
-      '<img src="'+esc(logoConfiavel(t))+'" loading="lazy" decoding="async" alt="" title="'+
-      esc(t.nome||t.nome_curto||t.sigla||'')+'">').join('')+'</span>';
+    logos.map(t=>'<span class="capa-logo-medalhao"><img src="'+esc(logoConfiavel(t))+
+      '" loading="lazy" decoding="async" alt="" title="'+
+      esc(t.nome||t.nome_curto||t.sigla||'')+'"></span>').join('')+'</span>';
+}
+function logosDaCapa(id,teams) {
+  const siglas=TIMES_CAPA_RESUMO[id];
+  if(!siglas)return teams;
+  return siglas.map(s=>({sigla:s,nome:s,
+    logo:'https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/'+s.toLowerCase()+'.png'}));
 }
 function selecionarTimes(noticia) {
   const resumo=String(noticia.arteId||'').startsWith('rodada-')||
@@ -62,14 +84,14 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
   const {resumo,teams}=selecionarTimes(noticia);
   const mini=Boolean(opcoes.mini);
   const indice=Number(opcoes.indice)||0;
-  const unica=mini?'':capaEspecifica(id,raiz);
+  const unica=capaEspecifica(id,raiz);
   const variations=(hash(id||noticia.titulo||indice)%4);
   if(unica){
     return '<div class="capa-editorial capa-editorial-pronta" data-capa-id="'+esc(id)+
       '" data-capa-tipo="original">'+
       '<img class="capa-editorial-img" src="'+esc(unica)+'" alt=""'+
       ' loading="'+(indice===0?'eager':'lazy')+'" decoding="async">'+
-      (!resumo?escudos(teams):'')+
+      escudos(logosDaCapa(id,teams),resumo)+
       '</div>';
   }
   // Fallback livre de imagens com atletas e dados datados. Mesmo quando a
