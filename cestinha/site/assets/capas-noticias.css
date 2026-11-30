@@ -130,3 +130,38 @@
   .noticia-galeria .capa-logo-medalhao{width:clamp(56px,20vw,88px);border-width:3px}
   .noticia-galeria .capa-logos-resumo .capa-logo-medalhao{width:clamp(49px,17vw,72px)}
 }
+
+
+/* Capas finais da conversa: manter logos grandes DESENHADOS na colagem.
+   O escudo oficial adicional fica pequeno no rodape, sem cobrir a pintura. */
+.noticia-galeria .capa-editorial-pronta[style*="--capa-fundo"]::before{
+  content:"";position:absolute;z-index:0;inset:-12%;
+  background-image:var(--capa-fundo);
+  background-position:center;background-repeat:no-repeat;background-size:cover;
+  filter:blur(22px) brightness(.5) saturate(.85);
+  pointer-events:none;
+}
+.noticia-galeria .capa-editorial-pronta .capa-editorial-img{
+  position:relative;z-index:1;width:100%;height:100%;
+  object-fit:contain;object-position:center;
+}
+.noticia-galeria .capa-editorial-escudos-ilustrados .capa-logos-oficiais{
+  inset:auto 11px 9px auto;z-index:5;gap:7px;
+  padding:5px 7px;border-radius:9px;
+  border:1px solid #f5e8d578;background:#0a111be6;
+}
+.noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao,
+.noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao:nth-child(2){
+  flex:0 0 auto;width:38px;height:38px;aspect-ratio:1;transform:none;
+  border:1px solid #e9dfd1a8;border-radius:7px;outline:0;
+  box-shadow:0 2px 8px #0007;
+}
+@media(max-width:720px){
+  .noticia-galeria .capa-editorial-escudos-ilustrados .capa-logos-oficiais{
+    inset:auto 7px 6px auto;gap:4px;padding:3px 4px;
+  }
+  .noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao,
+  .noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao:nth-child(2){
+    width:25px;height:25px;border-width:1px;
+  }
+}
