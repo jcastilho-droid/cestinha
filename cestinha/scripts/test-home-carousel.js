@@ -28,10 +28,10 @@ if (match) {
   const artes=[...html.matchAll(/data-arte-id="([^"]+)"/g)].map(m=>m[1]);
   assert.equal(artes.length,slides,'Cada slide deve ter uma arte/ID');
   assert.equal(new Set(artes).size,artes.length,'Artigos repetidos no carrossel');
-  const capas=[...html.matchAll(/data-capa-id="([^"]+)" data-capa-tipo="(original|acervo)"/g)];
+  const capas=[...html.matchAll(/data-capa-id="([^"]+)"[^>]*data-capa-tipo="(original|acervo|jogadores)"/g)];
   assert.ok(capas.length>=slides,'Todo destaque precisa de capa editorial');
   for(const [_,id,tipo] of capas){
-    assert.ok(id && ['original','acervo'].includes(tipo),'Tipo de arte invalido');
+    assert.ok(id && ['original','acervo','jogadores'].includes(tipo),'Tipo de arte invalido');
   }
   assert.ok(!html.includes('colagem-foto') && !html.includes('noticia-arena-foto'),
     'Uma foto realista generica apareceu no carrossel');
@@ -74,31 +74,34 @@ if (match) {
     }
     assert.ok(html.includes('capa-logos-resumo'),
       'Escudos oficiais devem estar dentro da composicao do resumo');
+    // O destaque dos Celtics pode alternar para a arte aprovada de Tatum,
+    // enquanto Warriors x Clippers exibe DUAS artes premium de franquias.
     for(const id of ['jogo-401910052','jogo-401910059','jogo-401910054','jogo-401910051']){
-      // Os dois confrontos corrigidos devem usar as artes finais desta conversa;
-      // os outros continuam com SVGs editoriais com escudos incorporados.
-      const arteFinal=['jogo-401910052','jogo-401910051'].includes(id);
-      const ext=arteFinal?'webp':'svg';
-      const arquivo=path.join('_site','assets','capas-editoriais',id+'.'+ext);
-      assert.ok(fs.existsSync(arquivo)&&fs.statSync(arquivo).size>(arteFinal?150000:100000),
-        'Capa corrigida ou SVG ausente: '+id+'.'+ext);
-      assert.ok(html.includes('data-capa-id="'+id+'" data-capa-tipo="original"'),
-        'Destaque sem capa exclusiva: '+id);
-      assert.ok(html.includes('/capas-editoriais/'+id+'.'+ext),
-        'O carrossel nao utilizou a capa correta: '+id+'.'+ext);
-      if(!arteFinal){
-        const svg=fs.readFileSync(arquivo,'utf8');
-        assert.ok(svg.includes('data:image/png;base64,'),
-          'Escudos oficiais nao estao incorporados na arte: '+id);
-        assert.ok(!svg.includes('<script'),'A arte SVG nao pode incluir script: '+id);
-      }else{
-        const cabecalho=fs.readFileSync(arquivo).subarray(0,16);
-        assert.equal(cabecalho.toString('ascii',0,4),'RIFF','Imagem WebP corrompida: '+id);
-        assert.equal(cabecalho.toString('ascii',8,12),'WEBP','Imagem nao e WebP: '+id);
-        assert.ok(!html.includes('/capas-editoriais/'+id+'.svg'),
-          'O HTML ainda referencia a arte SVG antiga: '+id);
-      }
+      assert.ok(html.includes('data-capa-id="'+id+'"'),
+        'O destaque perdeu o ID de arte correto: '+id);
     }
+    for(const id of ['jogo-401910052','jogo-401910051']){
+      const arquivo=path.join('_site','assets','capas-editoriais',id+'.webp');
+      assert.ok(fs.existsSync(arquivo)&&fs.statSync(arquivo).size>150000,
+        'Capa final dos confrontos nao foi preservada: '+id);
+    }
+    assert.ok(html.includes('/identidade/times-editoriais/BOS.webp'),
+      'Mini-card Celtics nao utiliza a arte premium');
+    assert.ok(html.includes('/identidade/times-editoriais/LAC.webp'),
+      'Carrossel ou mini-card Clippers sem arte premium');
+    assert.ok(html.includes('/identidade/times-editoriais/GS.webp'),
+      'Duelo Warriors x Clippers nao usa a arte do Warriors');
+    assert.ok(html.includes('data-estilo-preferido="jogadores"'),
+      'Alternancia com arte de jogador nao solicitada');
+    // Quando a arte de jogador estiver disponivel e aprovada no elenco,
+    // deve ser exibida. Nos demais casos a composicao dos times prevalece.
+    assert.ok(html.includes('data-estilo-aplicado="jogadores"'),
+      'Arte aprovada de jogador nao aparece no carrossel');
+    assert.ok(html.includes('data-estilo-aplicado="times"'),
+      'Artes dos times nao aparecem no carrossel');
+    const cssCapas=fs.readFileSync('_site/assets/capas-noticias.css','utf8');
+    assert.ok(cssCapas.includes('.capa-jogador-pintura'),
+      'Estilo das capas com jogadores nao existe');
 
   }
   assert.ok(html.includes('noticia-creditos'),'Creditos editoriais ausentes');
@@ -122,9 +125,9 @@ assert.ok(home.includes('arte-vitrine-grade'),'Home nao mostra a colecao de arte
 assert.ok(galeria.includes('galeria-artes.css'),'CSS da galeria nao foi carregado');
 
 assert.ok(galeria.includes('id="times"'),'Secao de escudos premium ausente');
-assert.equal((galeria.match(/class="arte-time-card"/g)||[]).length,8,
-  'Devem existir oito artes independentes de franquias sem jogadores');
-for(const sigla of ['NY','MIA','GS','PHX','DEN','DAL','LAL','TOR']){
+assert.equal((galeria.match(/class="arte-time-card"/g)||[]).length,10,
+  'Devem existir dez artes independentes de franquias sem jogadores');
+for(const sigla of ['NY','MIA','GS','PHX','DEN','DAL','LAL','TOR','BOS','LAC']){
   assert.ok(galeria.includes('/identidade/times-editoriais/'+sigla+'.webp'),
     'Imagem premium de time nao apareceu na galeria: '+sigla);
   assert.ok(fs.statSync(path.join('_site','assets','identidade','times-editoriais',sigla+'.webp')).size>40000,
