@@ -84,3 +84,25 @@
 .noticias-acesso{gap:7px}
 .noticias-colecao{font-size:11px;padding:7px}
 .arte-arquivo-card figcaption{padding:9px 9px 12px}}
+
+
+/* Artes de franquias (sem retratos de atletas) */
+.arte-vitrine-times{margin-top:24px}
+.arte-vitrine-grade-times{grid-template-columns:repeat(4,minmax(0,1fr))}
+.arte-time-card{display:block;min-width:0;overflow:hidden;color:#f5eee3;
+  background:#0b111b;border:1px solid #f3e4d22b;border-radius:15px;
+  text-decoration:none;transition:transform .2s,border-color .2s}
+.arte-time-card:hover{transform:translateY(-4px);border-color:#ee8b45}
+.arte-time-card-imagem{display:flex;align-items:center;justify-content:center;
+  background:#0e1520;aspect-ratio:4/3;overflow:hidden}
+.arte-time-card-imagem img{display:block;width:100%;height:100%;object-fit:contain}
+.arte-time-card-legenda{display:flex;align-items:center;gap:10px;
+  padding:14px 12px 17px;font:800 20px/1.12 'Barlow Condensed',sans-serif}
+.arte-time-card-legenda img{width:27px;height:27px;object-fit:contain;flex:none}
+@media(max-width:950px){.arte-vitrine-grade-times{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  .arte-vitrine-grade-times{gap:10px}
+  .arte-time-card-legenda{font-size:16px;gap:6px;padding:11px 8px 13px}
+  .arte-time-card-legenda img{width:22px;height:22px}
+}
+@media(prefers-reduced-motion:reduce){.arte-time-card{transition:none}}
