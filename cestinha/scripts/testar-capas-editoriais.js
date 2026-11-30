@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { RAIZ } from './lib/util.js';
-import { ARTES_TIMES, arteDoTime, capaEspecifica, renderizarCapaEditorial } from './lib/capas-home.js';
+import { ARTES_TIMES, arteDoTime, capaEspecifica, renderizarCapaEditorial, estiloPreferido, diagnosticarArteEditorial } from './lib/capas-home.js';
 
 const ids=['rodada-2026-11-25','jogo-401909325','jogo-401909317',
   'jogo-401909319','jogo-401909320'];
@@ -16,7 +16,7 @@ for(const id of ids){
   assert.ok(capaEspecifica(id).includes(id+'.webp'),'Capa especifica nao selecionada');
 }
 assert.equal(capaEspecifica('../../segredo'),'', 'ID de capa inseguro');
-assert.equal(Object.keys(ARTES_TIMES).length,8,'Inventario de artes de times mudado');
+assert.equal(Object.keys(ARTES_TIMES).length,10,'Inventario de artes de times mudado');
 for(const sigla of Object.keys(ARTES_TIMES)){
   const f=path.join(origem,'identidade','times-editoriais',sigla+'.webp');
   assert.ok(fs.existsSync(f)&&fs.statSync(f).size>50000,'Arte do time ausente: '+sigla);
@@ -41,4 +41,42 @@ assert.ok(!desconhecido.includes('jogadores/'),'Imagem incorreta de atleta no fa
 const mini=renderizarCapaEditorial(jogo,'.',{mini:true});
 assert.ok(mini.includes('data-capa-tipo="acervo"'),
   'Cartao pequeno deve variar a ilustracao do slide maior');
-console.log('Capas editoriais verificadas: 5 artes exclusivas, 8 franquias individuais e fallback sem atletas.');
+
+for(const sigla of ['BOS','LAC']){
+  assert.ok(arteDoTime(sigla).endsWith('.webp?v='+fs.statSync(path.join(origem,'identidade','times-editoriais',sigla+'.webp')).size),
+    'Arte premium ausente para '+sigla);
+}
+assert.equal(estiloPreferido(0),'times');
+assert.equal(estiloPreferido(1),'jogadores');
+assert.equal(estiloPreferido(2),'times');
+assert.equal(estiloPreferido(3),'jogadores');
+const BOS={sigla:'BOS',id:'2',nome:'Boston Celtics',
+  cor:'#008348',logo:'https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png'};
+const LAC={sigla:'LAC',id:'12',nome:'LA Clippers',
+  cor:'#12173f',logo:'https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png'};
+const GS={sigla:'GS',id:'9',nome:'Golden State Warriors',
+  cor:'#fdb927',logo:'https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png'};
+const casoClippers=renderizarCapaEditorial({
+  arteId:'jogo-401910059',titulo:'Warriors derrota Clippers',
+  visitante:LAC,casa:GS,tipo:'NA RODADA'
+},'.',{indice:2,timesPorId:new Map()});
+assert.ok(casoClippers.includes('times-editoriais/LAC.webp'),
+  'Arte premium dos Clippers nao foi incorporada ao carrossel');
+assert.ok(casoClippers.includes('times-editoriais/GS.webp'),
+  'Arte premium dos Warriors nao foi incorporada ao carrossel');
+const miniCeltics=renderizarCapaEditorial({arteId:'jogo-401910052',
+  titulo:'Wembanyama faz 40 e Spurs vence Celtics',
+  visitante:SA,casa:BOS},'.',{mini:true,indice:0});
+assert.ok(miniCeltics.includes('times-editoriais/BOS.webp'),
+  'Mini-card nao exibe a arte premium dos Celtics');
+const miniClippers=renderizarCapaEditorial({arteId:'jogo-401910059',
+  titulo:'Gui Santos decide diante do Clippers',
+  visitante:GS,casa:LAC},'.',{mini:true,indice:1});
+assert.ok(miniClippers.includes('times-editoriais/LAC.webp'),
+  'Mini-card nao exibe a arte premium dos Clippers');
+assert.ok(diagnosticarArteEditorial({arteId:'jogo-401910059',
+  titulo:'Gui Santos decide diante do Clippers',visitante:GS,casa:LAC},
+  {indice:1}).precisaJogador,
+  'Quando faltar atleta aprovado, deve existir pedido para criar arte');
+
+console.log('Capas editoriais verificadas: 5 artes exclusivas, 10 franquias individuais e fallback sem atletas.');
