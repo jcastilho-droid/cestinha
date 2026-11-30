@@ -12,15 +12,14 @@ const ARTE_ID=/^(?:jogo-\d+|rodada-\d{4}-\d{2}-\d{2})$/;
 // editorial e estao guardados no acervo historico. Artes antigas com
 // emblemas sabidamente imprecisos ficam fora da selecao automatica.
 export const ARTES_TIMES=Object.freeze({
-  NY:'045-colagem-urbana-dos-knicks-em-nova-york.webp',
-  MIA:'042-colagem-miami-heat-ao-por-do-sol.webp',
-  GS:'048-colagem-warriors-energia-da-baia-de-sao-francisco.webp',
-  PHX:'047-colagem-vibrante-phoenix-suns-no-deserto.webp',
-  DEN:'051-colagem-epica-dos-denver-nuggets.webp',
-  DAL:'041-colagem-gritty-dos-dallas-mavericks.webp',
-  LAL:'038-colagem-cinematica-dos-lakers-em-los-angeles.webp',
-  TOR:'046-colagem-urbana-dos-raptors-em-toronto.webp',
-  OKC:'050-colagem-epica-do-thunder-em-oklahoma-city.webp',
+  NY:'NY.webp',
+  MIA:'MIA.webp',
+  GS:'GS.webp',
+  PHX:'PHX.webp',
+  DEN:'DEN.webp',
+  DAL:'DAL.webp',
+  LAL:'LAL.webp',
+  TOR:'TOR.webp'
 });
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const cor=s=>/^#[a-f0-9]{6}$/i.test(s||'')?s:'#df712f';
@@ -37,8 +36,8 @@ export function capaEspecifica(arteId,raiz='.') {
 export function arteDoTime(sigla,raiz='.') {
   const nome=ARTES_TIMES[String(sigla)||''];
   if(!nome)return '';
-  const arquivo=path.join(PASTA,'acervo-conversa','artes',nome);
-  return fs.existsSync(arquivo) ? raiz+'/assets/acervo-conversa/artes/'+nome+versao(arquivo):'';
+  const arquivo=path.join(PASTA,'identidade','times-editoriais',nome);
+  return fs.existsSync(arquivo) ? raiz+'/assets/identidade/times-editoriais/'+nome+versao(arquivo):'';
 }
 function escudos(teams,extra=false) {
   if(!teams?.length)return '';
