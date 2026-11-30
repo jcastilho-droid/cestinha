@@ -75,18 +75,29 @@ if (match) {
     assert.ok(html.includes('capa-logos-resumo'),
       'Escudos oficiais devem estar dentro da composicao do resumo');
     for(const id of ['jogo-401910052','jogo-401910059','jogo-401910054','jogo-401910051']){
-      const arquivo=path.join('_site','assets','capas-editoriais',id+'.svg');
-      assert.ok(fs.existsSync(arquivo)&&fs.statSync(arquivo).size>100000,
-        'Capa SVG com escudos oficiais ausente: '+id);
+      // Os dois confrontos corrigidos devem usar as artes finais desta conversa;
+      // os outros continuam com SVGs editoriais com escudos incorporados.
+      const arteFinal=['jogo-401910052','jogo-401910051'].includes(id);
+      const ext=arteFinal?'webp':'svg';
+      const arquivo=path.join('_site','assets','capas-editoriais',id+'.'+ext);
+      assert.ok(fs.existsSync(arquivo)&&fs.statSync(arquivo).size>(arteFinal?150000:100000),
+        'Capa corrigida ou SVG ausente: '+id+'.'+ext);
       assert.ok(html.includes('data-capa-id="'+id+'" data-capa-tipo="original"'),
         'Destaque sem capa exclusiva: '+id);
-      assert.ok(html.includes('/capas-editoriais/'+id+'.svg'),
-        'Imagem do confronto nao vinculada: '+id);
-      const svg=fs.readFileSync(arquivo,'utf8');
-      assert.ok(svg.includes('data:image/png;base64,'),
-        'Escudos oficiais nao estao incorporados na arte: '+id);
-      assert.ok(!svg.includes('<script'),
-        'A arte SVG nao pode incluir script: '+id);
+      assert.ok(html.includes('/capas-editoriais/'+id+'.'+ext),
+        'O carrossel nao utilizou a capa correta: '+id+'.'+ext);
+      if(!arteFinal){
+        const svg=fs.readFileSync(arquivo,'utf8');
+        assert.ok(svg.includes('data:image/png;base64,'),
+          'Escudos oficiais nao estao incorporados na arte: '+id);
+        assert.ok(!svg.includes('<script'),'A arte SVG nao pode incluir script: '+id);
+      }else{
+        const cabecalho=fs.readFileSync(arquivo).subarray(0,16);
+        assert.equal(cabecalho.toString('ascii',0,4),'RIFF','Imagem WebP corrompida: '+id);
+        assert.equal(cabecalho.toString('ascii',8,12),'WEBP','Imagem nao e WebP: '+id);
+        assert.ok(!html.includes('/capas-editoriais/'+id+'.svg'),
+          'O HTML ainda referencia a arte SVG antiga: '+id);
+      }
     }
 
   }
