@@ -61,11 +61,19 @@ function informacaoEquipe(team,roster,titulo,raiz){
   const logoOriginal=typeof team.logo==='string' && /^https:\/\/a\.espncdn\.com\//.test(team.logo) ? team.logo:'';
   const citados=mencoesDoTime(completo,titulo);
   const protagonistaDeOutro = citados.length>0 && !citados.some(p=>String(p.id)===String(jogador?.id));
-  const jogadorLocal=(!protagonistaDeOutro&&m&&jogador)
-    ? url(raiz,m.jogador,m.jogadorUrl) : '';
+  // Prioriza a colagem editorial feita para o atleta; os SVGs simples
+  // permanecem como reserva, sem requisicoes pagas e sem trocar jogadores.
+  const arteEditorial = jogador && m && !protagonistaDeOutro
+    ? path.join(PASTA_ACERVO,'atletas-editoriais',team.sigla+'-'+jogador.id+'.webp') : '';
+  const editorialLocal = arteEditorial && fs.existsSync(arteEditorial)
+    ? url(raiz,arteEditorial,'/assets/identidade/atletas-editoriais/'+team.sigla+'-'+jogador.id+'.webp')
+    : '';
+  const jogadorLocal=editorialLocal || ((!protagonistaDeOutro&&m&&jogador)
+    ? url(raiz,m.jogador,m.jogadorUrl) : '');
   return {sigla:team.sigla,cor:corValida(team.cor,'#ea7530'),
     logo:logoLocal||logoOriginal,
     jogador:jogadorLocal,
+    editorial:Boolean(editorialLocal),
     nome:completo.nome||team.nome||team.sigla,
     nomeJogador:jogadorLocal?jogador.nome:''
   };
@@ -88,11 +96,11 @@ export function montarAcervo({noticia,raiz='.',timesPorId}) {
   const variacao=seed%4;
   const css='--collage-a:'+times[0].cor+';--collage-b:'+(times[1]?.cor||'#e47d32')+';';
   const distintivo=(t,side)=>{
-    const classe='acervo-equipe acervo-equipe-'+side;
+    const classe='acervo-equipe acervo-equipe-'+side+(t.editorial?' acervo-equipe-ilustrada':'');
     return '<div class="'+classe+'">'+
       '<span class="acervo-papel"></span>'+
       imagem(t.logo,'acervo-escudo','Escudo do '+t.nome)+
-      (t.jogador&&!resumo ? imagem(t.jogador,'acervo-atleta','Ilustracao editorial de '+t.nomeJogador) : '')+
+      (t.jogador&&!resumo ? imagem(t.jogador,'acervo-atleta'+(t.editorial?' acervo-atleta-completa':''),'Ilustracao editorial de '+t.nomeJogador) : '')+
     '</div>';
   };
   return '<div class="acervo-composicao acervo-var-'+variacao+(resumo?' acervo-resumo':' acervo-duelo')+
