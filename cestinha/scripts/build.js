@@ -27,7 +27,9 @@ function painelMais(raiz, ativo) {
     ['brasileiros', 'brasileiros.html', 'bandeira', 'Brasileiros', 'na NBA'],
     ['meu-time', 'times/index.html', 'estrela', 'Meu time', 'escolher ou trocar'],
   ];
-  return itens.map(([id, href, ic, rot, leg]) => `<a href="${raiz}/${href}"${id === 'meu-time' ? ' data-meu-time-link' : ''}${ativo === id ? ' class="ativo" aria-current="page"' : ''}><span class="pm-ic">${icone(ic)}</span><b>${rot}</b><small>${leg}</small></a>`).join('');
+  return itens.map(([id, href, ic, rot, leg]) => `<a href="${raiz}/${href}"${id === 'meu-time' ? ' data-meu-time-link' : ''}${ativo === id ? ' class="ativo" aria-current="page"' : ''}><span class="pm-ic">${icone(ic)}</span><b>${rot}</b><small>${leg}</small></a>`).join('')+
+    '<a href="https://vgrijo-ferr.github.io/endzone/index.html" rel="noopener noreferrer" aria-label="Visitar Endzone, futebol americano" class="pm-endzone">'+
+      '<span class="pm-ic" aria-hidden="true">🏈</span><b>Endzone</b><small>futebol americano</small></a>';
 }
 
 // muda a cada publicação: força o navegador a baixar o visual novo
