@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -120,6 +121,7 @@ jobs:
         run: node scripts/build.js
         env:
           SITE_URL: ${{ vars.SITE_URL }}
+          CESTINHA_ART_MANIFEST: .cache/artes-home.json
 
       - name: Testar os 30 times e o algoritmo de composicao
         run: node scripts/testar-acervo.js
@@ -129,6 +131,72 @@ jobs:
 
       - name: Validar carrossel e artes exclusivas
         run: node scripts/test-home-carousel.js
+
+      - name: Encontrar falta de arte de time ou jogador
+        run: node scripts/avisar-artes-pendentes.js
+
+      # Um issue por rodada. Evita alertas repetidos a cada hora.
+      # A atribuição ao dono do repositorio gera uma notificacao no GitHub.
+      # NAO solicita imagens pagas nem publica artes sem aprovacao.
+      - name: Avisar sobre artes pendentes e pedir criacao
+        uses: actions/github-script@v7
+        continue-on-error: true
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const fs = require('fs');
+            const path = 'cestinha/.cache/pedidos-artes.json';
+            if (!fs.existsSync(path)) return;
+            const relatorio = JSON.parse(fs.readFileSync(path,'utf8'));
+            const owner = context.repo.owner, repo = context.repo.repo;
+            const titulo = '🎨 Artes pendentes — rodada ' + relatorio.rodada;
+            const lista = relatorio.pedidos || [];
+            const issues = await github.paginate(github.rest.issues.listForRepo,{
+              owner,repo,state:'open',per_page:100
+            });
+            const anterior = issues.find(i => !i.pull_request && i.title === titulo);
+            if (!lista.length) {
+              if (anterior) await github.rest.issues.update({
+                owner,repo,issue_number:anterior.number,state:'closed',
+                state_reason:'completed'
+              });
+              core.info('Nenhuma arte em falta. Todos os pedidos resolvidos.');
+              return;
+            }
+            const linhas = lista.map((p,i) =>
+              (i+1)+'. **'+p.tipo.toUpperCase()+' — '+p.sigla+'**: '+
+              p.descricao+'\n   - Usar em: '+p.noticias.join('; ')
+            ).join('\n\n');
+            const corpo = [
+              '<!-- cestinha-aviso-artes -->',
+              '@jcastilho-droid: foram encontradas artes pendentes no Cestinha.',
+              '',
+              '**Para criar:** abra este issue e solicite no ChatGPT as artes abaixo,',
+              'na identidade de colagem editorial (papel rasgado, cidade,',
+              'escudos corretos, elencos e camisas revisados, SEM placares).',
+              'A geração **depende de sua aprovação** e não dispara API paga.',
+              '',
+              linhas,
+              '',
+              '**Regra visual:** alternar artes de times e de jogadores.',
+              'Se não houver uma arte de jogador aprovado e citado na matéria,',
+              'o site usa arte dos times sem associar atletas incorretos.',
+              '',
+              '[Abrir Cestinha](https://jcastilho-droid.github.io/cestinha/index.html)',
+              '',
+              '_Pedido gerado pelo GitHub Actions; sem custos de geração de IA._'
+            ].join('\n');
+            if (anterior) {
+              if (anterior.body !== corpo) await github.rest.issues.update({
+                owner,repo,issue_number:anterior.number,body:corpo
+              });
+              core.info('Pedidos atualizados no issue #'+anterior.number);
+            } else {
+              const created = await github.rest.issues.create({
+                owner,repo,title:titulo,body:corpo,assignees:[owner]
+              });
+              core.notice('Artes pendentes: '+created.data.html_url);
+            }
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
