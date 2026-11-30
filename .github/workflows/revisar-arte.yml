@@ -1,0 +1,67 @@
+name: Revisar arte do Cestinha
+
+on:
+  workflow_dispatch:
+    inputs:
+      arte:
+        description: "Jogador e time (ID ESPN; nao e numero de camisa)"
+        required: true
+        type: choice
+        options:
+          - ATL-4701230
+          - BKN-3064514
+          - CHA-4433287
+          - CHI-4711294
+          - CLE-3908809
+          - DAL-5041939
+          - DET-4432166
+          - GS-3975
+          - HOU-3202
+          - IND-4396993
+      decisao:
+        description: "Sua decisao sobre a arte"
+        required: true
+        type: choice
+        options:
+          - aprovar
+          - rejeitar
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cestinha
+  cancel-in-progress: false
+
+jobs:
+  revisao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: cestinha
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validar time, jogador, imagem e registrar decisao
+        env:
+          ARTE: ${{ inputs.arte }}
+          DECISAO: ${{ inputs.decisao }}
+        run: node scripts/revisar-arte.js "$ARTE" "$DECISAO"
+      - name: Salvar revisao no acervo
+        env:
+          ARTE: ${{ inputs.arte }}
+          DECISAO: ${{ inputs.decisao }}
+        run: |
+          git config user.name "cestinha-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- site/assets/acervo-times/manifesto.json
+          if git diff --cached --quiet; then
+            echo "Sem mudancas"
+          else
+            git commit -m "revisao: $DECISAO $ARTE"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
