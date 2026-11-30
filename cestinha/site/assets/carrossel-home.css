@@ -409,3 +409,15 @@
 @media(max-width:400px){
  .noticia-slide-galeria .noticia-galeria-editorial.acervo-galeria{height:225px}
 }
+
+
+/* Artes editoriais finais: PNG/WebP ja compostos, sem serigrafia SVG sobreposta. */
+.acervo-equipe-ilustrada .acervo-papel{background:#0b111b}
+.acervo-equipe .acervo-atleta-completa{
+  inset:0;display:block;width:100%;height:100%;
+  object-fit:cover;object-position:center center;
+  transform:none;filter:none;mix-blend-mode:normal;
+}
+.acervo-equipe-a .acervo-atleta-completa,
+.acervo-equipe-b .acervo-atleta-completa{transform:none}
+.acervo-equipe-ilustrada .acervo-escudo{display:none}
