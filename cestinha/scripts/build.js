@@ -150,7 +150,7 @@ ${trilhoEscudos(raiz)}
       <nav class="menu" aria-label="Seções">${MENU.map(([id, href, ic, rot]) => `<a href="${raiz}/${href}"${ativo === id ? ' class="ativo"' : ''}>${icone(ic)}<span>${rot}</span></a>`).join('')}</nav>
       <a class="meu-time-atalho" href="#" hidden aria-label="Meu time"></a>
       <button class="botao-spoiler" type="button" aria-pressed="false" title="Modo sem spoiler: esconde placares e resultados">${icone('olho')}<span>Sem spoiler</span></button>
-      <a class="endzone-atalho" href="https://vgrijo-ferr.github.io/endzone/index.html" target="_blank" rel="noopener noreferrer" title="Endzone — futebol americano" aria-label="Visitar Endzone, portal de futebol americano (abre em nova aba)"><svg viewBox="0 0 32 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M16 1C9 1 4 6 3 11c1 5 6 10 13 10s12-5 13-10C28 6 23 1 16 1Z" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M6.5 6.8 12 16M20 6l5.5 9.5M16 5v12M12.2 8.3h7.6M12.2 11h7.6M12.2 13.7h7.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Endzone</span></a>
+      <a class="endzone-atalho" href="https://vgrijo-ferr.github.io/endzone/index.html" rel="noopener noreferrer" title="Endzone — futebol americano" aria-label="Visitar Endzone, portal de futebol americano"><svg viewBox="0 0 32 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M16 1C9 1 4 6 3 11c1 5 6 10 13 10s12-5 13-10C28 6 23 1 16 1Z" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M6.5 6.8 12 16M20 6l5.5 9.5M16 5v12M12.2 8.3h7.6M12.2 11h7.6M12.2 13.7h7.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Endzone</span></a>
     </div>
   </div>
   ${faixa}
