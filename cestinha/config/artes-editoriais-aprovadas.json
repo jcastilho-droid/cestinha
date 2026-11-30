@@ -1,0 +1,39 @@
+{
+  "verificado_em": "2026-11-30",
+  "criterio": "Numero e elenco conferidos com NBA.com e com data/times/*.json. Os numeros na chave do arquivo sao IDs ESPN, nao numeros de camisa. Aprovar apenas arte visualmente inspecionada, com jogador e uniforme corretos.",
+  "alerta": "Giannis Antetokounmpo usa #7 pelo Miami Heat desde julho de 2026. Ilustracoes antigas com #34 nao estao aprovadas e nao devem ser publicadas.",
+  "artes": {
+    "BOS-4065648": {
+      "nome": "Jayson Tatum",
+      "sigla": "BOS",
+      "id": "4065648",
+      "numero": "0",
+      "numero_visivel_na_arte": false,
+      "fonte": "https://www.nba.com/player/1628369/jayson-tatum"
+    },
+    "DEN-3112335": {
+      "nome": "Nikola Jokic",
+      "sigla": "DEN",
+      "id": "3112335",
+      "numero": "15",
+      "numero_visivel_na_arte": false,
+      "fonte": "https://www.nba.com/player/203999"
+    },
+    "OKC-4278073": {
+      "nome": "Shai Gilgeous-Alexander",
+      "sigla": "OKC",
+      "id": "4278073",
+      "numero": "2",
+      "numero_visivel_na_arte": false,
+      "fonte": "https://www.nba.com/player/1628983"
+    },
+    "ORL-4432573": {
+      "nome": "Paolo Banchero",
+      "sigla": "ORL",
+      "id": "4432573",
+      "numero": "5",
+      "numero_visivel_na_arte": false,
+      "fonte": "https://www.nba.com/player/1631094/paolo-banchero"
+    }
+  }
+}
