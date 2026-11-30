@@ -20,14 +20,14 @@ function arteNovaAprovada(elenco,jogador){
       normalizarNome(e.nome)===normalizarNome(jogador.nome));
   if(!entry || entry.revisao!=='aprovada')return null;
   const slug=normalizarNome(jogador.nome).replace(/\s+/g,'-');
-  const expected='jogadores/'+slug+'-'+jogador.id+'/colagem-editorial.svg';
-  if(entry.colagem_editorial!==expected)return null;
+  const expected='jogadores/'+slug+'-'+jogador.id+'/colagem-premium.webp';
+  if(entry.colagem_premium!==expected)return null;
   if(!elenco.elenco?.some(p=>String(p.id)===String(jogador.id) &&
       normalizarNome(p.nome)===normalizarNome(jogador.nome)))return null;
   const arquivo=path.join(PASTA,'acervo-times',elenco.sigla,expected);
-  if(!fs.existsSync(arquivo)||fs.statSync(arquivo).size<100000)return null;
+  if(!fs.existsSync(arquivo)||fs.statSync(arquivo).size<65000)return null;
   return {chave:elenco.sigla+'-'+jogador.id,arquivo,
-    url:'/assets/acervo-times/'+elenco.sigla+'/'+expected,tipo:'svg'};
+    url:'/assets/acervo-times/'+elenco.sigla+'/'+expected,tipo:'webp'};
 }
 const ARTE_ID=/^(?:jogo-\d+|rodada-\d{4}-\d{2}-\d{2})$/;
 // Arquivos de franquias que foram produzidos individualmente no estilo
