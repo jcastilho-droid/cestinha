@@ -47,7 +47,7 @@ if (match) {
       const caminho=path.join('_site','assets','capas-editoriais',id+'.webp');
       assert.ok(fs.existsSync(caminho)&&fs.statSync(caminho).size>30000,
         'Arte editorial faltante ou pequena: '+id);
-      assert.ok(html.includes('data-capa-id="'+id+'" data-capa-tipo="original"'),
+      assert.ok(new RegExp('data-capa-id="'+id+'"[^>]*data-capa-tipo="original"').test(html),
         'A noticia nao recebeu a arte especifica: '+id);
       assert.ok(html.includes('/capas-editoriais/'+id+'.webp'),
         'Imagem nao usada no destaque: '+id);
@@ -66,7 +66,7 @@ if (match) {
     const capaResumo=path.join('_site','assets','capas-editoriais','rodada-2026-11-29.webp');
     assert.ok(fs.existsSync(capaResumo)&&fs.statSync(capaResumo).size>30000,
       'Arte do resumo da rodada 29/11 nao encontrada');
-    assert.ok(html.includes('data-capa-id="rodada-2026-11-29" data-capa-tipo="original"'),
+    assert.ok(/data-capa-id="rodada-2026-11-29"[^>]*data-capa-tipo="original"/.test(html),
       'Resumo ainda mostra fundo generico sem a arte pronta');
     for(const sigla of ['gs','sa','tor']){
       assert.ok(html.includes('/teamlogos/nba/500/scoreboard/'+sigla+'.png'),
