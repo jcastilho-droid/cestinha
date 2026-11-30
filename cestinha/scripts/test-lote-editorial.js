@@ -1,3 +1,5 @@
+// Verifica exclusivamente as artes premium geradas e salvas para revisao.
+// SVG simplificado do lote antigo nao e uma arte aprovada.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,19 +15,20 @@ for(const sigla of siglas){
  const team=lerJson(path.join(RAIZ,'data','times',sigla+'.json'));
  assert.ok(atleta&&team);
  assert.ok(team.elenco.some(p=>String(p.id)===String(atleta.id)&&p.nome===atleta.nome),
-  'Associacao desatualizada: '+sigla);
- const rel='jogadores/'+slug(atleta.nome)+'-'+atleta.id+'/colagem-editorial.svg';
- const arquivo=path.join(RAIZ,'site','assets','acervo-times',sigla,rel);
- assert.equal(m.times[sigla].jogadores.find(p=>p.id===atleta.id)?.colagem_editorial,rel);
- assert.ok(fs.statSync(arquivo).size>100000,'Arte editorial vazia/pequena: '+sigla);
- const svg=fs.readFileSync(arquivo,'utf8');
- assert.ok(svg.includes('viewBox="0 0 900 1125"'),'Proporcao incorreta: '+sigla);
- assert.ok((svg.match(/data:image\/(?:png|jpeg|webp);base64,/g)||[]).length>=2,
-  'Retrato/escudo nao estao incorporados: '+sigla);
- assert.ok(!/<script|<text(?:\s|>)/i.test(svg),'SVG nao deve incluir scripts ou numeros em texto: '+sigla);
- const publicacao=path.join(RAIZ,'_site','assets','acervo-times',sigla,rel);
- assert.ok(fs.statSync(publicacao).size>100000,'Arte nao foi copiada para site: '+sigla);
+  'Jogador de outra equipe: '+sigla);
+ const rel='jogadores/'+slug(atleta.nome)+'-'+atleta.id+'/colagem-premium.webp';
+ const person=m.times[sigla].jogadores.find(p=>String(p.id)===String(atleta.id));
+ assert.equal(person?.colagem_premium,rel,'Arquivo premium incorreto no manifesto: '+sigla);
+ assert.ok(['pendente','aprovada','rejeitada'].includes(person.revisao),
+   'A arte premium deve ter estado definido: '+sigla);
+ const f=path.join(RAIZ,'site','assets','acervo-times',sigla,rel);
+ const data=fs.readFileSync(f);
+ assert.ok(data.length>65000,'Arte premium pequena ou vazia: '+sigla);
+ assert.equal(data.toString('ascii',0,4),'RIFF','Formato RIFF esperado: '+sigla);
+ assert.equal(data.toString('ascii',8,12),'WEBP','Formato WebP esperado: '+sigla);
+ const publ=path.join(RAIZ,'_site','assets','acervo-times',sigla,rel);
+ assert.ok(fs.statSync(publ).size===data.length,'Arte premium nao publicada corretamente: '+sigla);
  total++;
 }
 assert.equal(total,10);
-console.log('[lote01] 10 artes ilustradas conferidas com os elencos e publicadas.');
+console.log('[premium] Dez WebPs originais verificados por elenco, manifesto e publicacao.');
