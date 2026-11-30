@@ -197,8 +197,8 @@ assert.ok(estiloGlobal.includes('.painel-mais-veu[hidden]{display:none !importan
 assert.ok(estiloGlobal.includes('min-width:44px;min-height:44px'),
   'Endzone deve ter ao menos 44px de area de toque');
 
-// Revisao editorial: nenhuma das dez SVG deve entrar no carrossel
-// automaticamente antes de um workflow autorizar o estado aprovada.
+// Revisao editorial: nenhuma arte basica pode ser aprovada automaticamente.
+// Somente um arquivo premium WebP na pasta do jogador pode seguir para aprovacao.
 const revisar=fs.readFileSync('_site/revisar-artes.html','utf8');
 const codigos=['ATL-4701230','BKN-3064514','CHA-4433287','CHI-4711294',
   'CLE-3908809','DAL-5041939','DET-4432166','GS-3975','HOU-3202','IND-4396993'];
@@ -214,7 +214,7 @@ const manifestoNovas=JSON.parse(fs.readFileSync('_site/assets/acervo-times/manif
 for(const [sigla,time] of Object.entries(manifestoNovas.times)){
   for(const j of time.jogadores){
     if(!j.colagem_editorial)continue;
-    assert.ok(['aprovada','rejeitada',undefined].includes(j.revisao),
+    assert.ok(['aprovada','rejeitada','aguardando_premium',undefined].includes(j.revisao),
       'Revisao desconhecida: '+sigla+' '+j.id);
     if(j.revisao==='rejeitada')assert.ok(!revisar.includes('data-arte-codigo="'+sigla+'-'+j.id+'" class="aprovada"'),
       'Arte rejeitada nao pode parecer aprovada');
@@ -224,8 +224,14 @@ for(const [sigla,time] of Object.entries(manifestoNovas.times)){
 // o manifesto durante um teste automatico.
 const {execFileSync}=await import('node:child_process');
 const antes=fs.readFileSync('site/assets/acervo-times/manifesto.json','utf8');
-execFileSync(process.execPath,['scripts/revisar-arte.js','ATL-4701230','aprovar','--dry-run'],{stdio:'pipe'});
-execFileSync(process.execPath,['scripts/revisar-arte.js','ATL-4701230','rejeitar','--dry-run'],{stdio:'pipe'});
+const premium='site/assets/acervo-times/ATL/jogadores/jalen-johnson-4701230/colagem-premium.webp';
+for(const decisao of ['aprovar','rejeitar']){
+  const command=()=>execFileSync(process.execPath,['scripts/revisar-arte.js','ATL-4701230',decisao,'--dry-run'],{stdio:'pipe'});
+  if(fs.existsSync(premium))assert.doesNotThrow(command,'Premium existente deve passar em simulacao');
+  else assert.throws(command,'Sem WebP, a aprovacao do SVG basico deve ser recusada');
+}
+assert.ok(!revisar.includes('/jogadores/jalen-johnson-4701230/colagem-editorial.svg'),
+  'Painel nao pode mostrar os SVGs basicos do lote');
 assert.equal(fs.readFileSync('site/assets/acervo-times/manifesto.json','utf8'),antes,
   'Simulacao da revisao nao pode modificar estados');
 
