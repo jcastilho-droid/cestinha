@@ -13,3 +13,17 @@ Artes de colagem editorial produzidas para o carrossel, sem jogadores e sem plac
 As capas são associadas ao ID do jogo ou da rodada. O site preserva a imagem inteira com `object-fit:contain` e sobrepõe os logos oficiais da fonte de resultados quando aplicável, para evitar confundir emblemas estilizados da ilustração com a identidade oficial.
 
 **Não usar uma capa com ID de outro jogo.** As ilustrações são artes editoriais, não registros fotográficos do evento.
+
+## Rodada de 29/11/2026
+
+As imagens abaixo têm escudos oficiais embutidos nos arquivos SVG, com elementos editoriais de cada cidade, sem placar, datas ou jogadores incorretos. O resumo está em WebP e os escudos GS/SA/TOR são sobrepostos pelo HTML em posição de destaque.
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `rodada-2026-11-29.webp` | Cidades da rodada + escudos Warriors / Spurs / Raptors |
+| `jogo-401910052.svg` | Spurs × Celtics |
+| `jogo-401910059.svg` | Warriors × Clippers |
+| `jogo-401910054.svg` | Heat × Cavaliers |
+| `jogo-401910051.svg` | Lakers × Grizzlies |
+
+**Não reutilizar** um arquivo de jogo em confronto de outros times. Os quatro SVGs referenciam emblemas incorporados e correspondentes às equipes da notícia.

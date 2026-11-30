@@ -38,9 +38,12 @@ const versao=f=>{try{return '?v='+fs.statSync(f).size;}catch{return '';}};
 
 export function capaEspecifica(arteId,raiz='.') {
   if(!ARTE_ID.test(arteId||''))return '';
-  const arquivo=path.join(PASTA,'capas-editoriais',arteId+'.webp');
-  return fs.existsSync(arquivo)&&fs.statSync(arquivo).size>30000
-    ? raiz+'/assets/capas-editoriais/'+arteId+'.webp'+versao(arquivo) : '';
+  for(const [ext,minimo] of [['webp',30000],['svg',100000]]){
+    const arquivo=path.join(PASTA,'capas-editoriais',arteId+'.'+ext);
+    if(fs.existsSync(arquivo)&&fs.statSync(arquivo).size>minimo)
+      return raiz+'/assets/capas-editoriais/'+arteId+'.'+ext+versao(arquivo);
+  }
+  return '';
 }
 export function arteDoTime(sigla,raiz='.') {
   const nome=ARTES_TIMES[String(sigla)||''];
@@ -91,7 +94,7 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
       '" data-capa-tipo="original">'+
       '<img class="capa-editorial-img" src="'+esc(unica)+'" alt=""'+
       ' loading="'+(indice===0?'eager':'lazy')+'" decoding="async">'+
-      escudos(logosDaCapa(id,teams),resumo)+
+      (unica.includes('.svg')?'':escudos(logosDaCapa(id,teams),resumo))+
       '</div>';
   }
   // Fallback livre de imagens com atletas e dados datados. Mesmo quando a

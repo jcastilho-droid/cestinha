@@ -74,8 +74,21 @@ if (match) {
     }
     assert.ok(html.includes('capa-logos-resumo'),
       'Escudos oficiais devem estar dentro da composicao do resumo');
-    assert.ok(html.includes('capa-editorial-logo-central'),
-      'Confrontos sem capa dedicada devem mostrar ambos escudos oficiais');
+    for(const id of ['jogo-401910052','jogo-401910059','jogo-401910054','jogo-401910051']){
+      const arquivo=path.join('_site','assets','capas-editoriais',id+'.svg');
+      assert.ok(fs.existsSync(arquivo)&&fs.statSync(arquivo).size>100000,
+        'Capa SVG com escudos oficiais ausente: '+id);
+      assert.ok(html.includes('data-capa-id="'+id+'" data-capa-tipo="original"'),
+        'Destaque sem capa exclusiva: '+id);
+      assert.ok(html.includes('/capas-editoriais/'+id+'.svg'),
+        'Imagem do confronto nao vinculada: '+id);
+      const svg=fs.readFileSync(arquivo,'utf8');
+      assert.ok(svg.includes('data:image/png;base64,'),
+        'Escudos oficiais nao estao incorporados na arte: '+id);
+      assert.ok(!svg.includes('<script'),
+        'A arte SVG nao pode incluir script: '+id);
+    }
+
   }
   assert.ok(html.includes('noticia-creditos'),'Creditos editoriais ausentes');
   if(slides>1)assert.ok(html.includes('data-noticia-indice'),'Carrossel sem dots');
