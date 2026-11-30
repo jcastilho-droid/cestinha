@@ -1,0 +1,895 @@
+{
+  "versao": 1,
+  "criado_em": "2026-11-30",
+  "diretorio": "site/assets/acervo-conversa/artes/",
+  "observacao": "Arquivo historico de artes geradas nesta conversa. Nenhuma imagem deste diretorio esta automaticamente aprovada ou ativa. Ha rascunhos com uniformes, jogadores, logos ou texto gerado incorretos. As artes oficiais aprovadas estao em site/assets/identidade/atletas-editoriais/.",
+  "qualidade": "WebP em ate 1360px; arquivo original de cada PNG mantido apenas como fonte na conversa, nao versionado para evitar inflar GitHub.",
+  "imagens": [
+    {
+      "arquivo": "001-a-cinematic-detailed-sports-illustration-cg-style.webp",
+      "origem": "a_cinematic_detailed_sports_illustration_cg_style.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "666067d2e9efe9367a5c349cb8599f3f8e5cc0046dbfa4e2a30e43d1a088a87f",
+      "webp_bytes": 114236,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "002-a-cinematic-high-detail-sports-action-scene-in-a.webp",
+      "origem": "a_cinematic_high_detail_sports_action_scene_in_a.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "e266f12a04cf3223f30fa62a53d55b1bb5aeb019bd593799454fa0d894d90e1f",
+      "webp_bytes": 70646,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "003-a-detailed-editorial-collage-poster-style-image-of.webp",
+      "origem": "a_detailed_editorial_collage_poster_style_image_of.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "bc9af76714064b9d879c0e453926d1c16c150354785a459f3653b7b607a27dbd",
+      "webp_bytes": 422920,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "004-a-detailed-gritty-collage-style-sports-poster-for.webp",
+      "origem": "a_detailed_gritty_collage_style_sports_poster_for.png",
+      "original_px": [
+        1217,
+        1293
+      ],
+      "webp_px": [
+        1217,
+        1293
+      ],
+      "original_sha256": "5a8db321412404c62c8204bb84abb33f713a5aabf7debf9df87dae2c74d5ebcf",
+      "webp_bytes": 433928,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "005-a-detailed-high-contrast-illustrated-collage-illu.webp",
+      "origem": "a_detailed_high_contrast_illustrated_collage_illu.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "6858858bd9e324545796b1071c97209c6a19eef09168e56f791a21cdf183666e",
+      "webp_bytes": 316590,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "006-a-detailed-stylized-collage-poster-artwork-a-hig.webp",
+      "origem": "a_detailed_stylized_collage_poster_artwork_a_hig.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "4098f335452ded260d843e424a188b446f77c338d871b2d176206a5a47e5c2e7",
+      "webp_bytes": 310962,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "007-a-detailed-stylized-sports-collage-poster-a-dram.webp",
+      "origem": "a_detailed_stylized_sports_collage_poster_a_dram.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "075d23dbe28bd27399ac8018b41603a4ce4d702b74e6feb3e8393d12e3e79c00",
+      "webp_bytes": 382956,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "008-a-detailed-stylized-sports-collage-poster-for-the.webp",
+      "origem": "a_detailed_stylized_sports_collage_poster_for_the.png",
+      "original_px": [
+        1024,
+        1536
+      ],
+      "webp_px": [
+        907,
+        1360
+      ],
+      "original_sha256": "3c5ec06de44869096ff6127200499b0b9c2ed10d1bcfd6308d5990b132549657",
+      "webp_bytes": 394570,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "009-a-dramatic-cinematic-hyper-realistic-illustrated.webp",
+      "origem": "a_dramatic_cinematic_hyper_realistic_illustrated.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "baeb485750c4b8975f48ebe67c76669ac7baddad393523e8676551835569a5b9",
+      "webp_bytes": 92280,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "010-a-dramatic-high-detail-realistic-sports-action-p.webp",
+      "origem": "a_dramatic_high_detail_realistic_sports_action_p.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "b25d90e7c3e322ac685df9afb5ee0c0050768ac6faf943ce304319580d9ee8c1",
+      "webp_bytes": 72258,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "011-a-dramatic-highly-detailed-digital-sports-poster.webp",
+      "origem": "a_dramatic_highly_detailed_digital_sports_poster.png",
+      "original_px": [
+        1024,
+        1536
+      ],
+      "webp_px": [
+        907,
+        1360
+      ],
+      "original_sha256": "c6e09056d0b7610e681b43471b12c1c285c09ebfcdc51d4d7ebbe698082ddf7c",
+      "webp_bytes": 378738,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "012-a-dynamic-cinematic-collage-style-sports-team-gra.webp",
+      "origem": "a_dynamic_cinematic_collage_style_sports_team_gra.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "757a00b3d06e91ad18b3572e48432c9f6f287bb9484e82e5c878484d8a63326f",
+      "webp_bytes": 477514,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "013-a-dynamic-editorial-collage-poster-for-the-houston.webp",
+      "origem": "a_dynamic_editorial_collage_poster_for_the_houston.png",
+      "original_px": [
+        1199,
+        1312
+      ],
+      "webp_px": [
+        1199,
+        1312
+      ],
+      "original_sha256": "dbf76b2dfe7e4405cf135cae61f07fa76d2226e162956ae12176b3a4c6b2d376",
+      "webp_bytes": 433444,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "014-a-dynamic-high-contrast-editorial-collage-poster.webp",
+      "origem": "a_dynamic_high_contrast_editorial_collage_poster.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "da45fecb0e44db4ad07f0f7a62e35d7ee0aa6bb72e85b0ed47be29d677cfbb65",
+      "webp_bytes": 326572,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "015-a-dynamic-highly-detailed-editorial-collage-poste.webp",
+      "origem": "a_dynamic_highly_detailed_editorial_collage_poste.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "62f63ad3767038d9787457c0aebeec1b6d0f0a9db909d2ade751b2a79fa4ba5d",
+      "webp_bytes": 467862,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "016-a-high-detail-stylized-sports-graphic-collage-lai.webp",
+      "origem": "a_high_detail_stylized_sports_graphic_collage_lai.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "d0fe172ab7debf9ee617052e3a2eb49d914251db23791f737f802ba373655405",
+      "webp_bytes": 376932,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "017-a-highly-detailed-collage-poster-for-the-cleveland.webp",
+      "origem": "a_highly_detailed_collage_poster_for_the_cleveland.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "99d2e728628b1f7e4f6e559929c7c94e165a02a86d3db90c7417cc95dfc7d00f",
+      "webp_bytes": 489030,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "018-a-highly-detailed-stylized-gritty-collage-artwor.webp",
+      "origem": "a_highly_detailed_stylized_gritty_collage_artwor.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "78d1308c71c4912921dacfed351ffeed04df91d25b3d1b8cb53be0355fd5eadb",
+      "webp_bytes": 363232,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "019-a-highly-detailed-vibrant-comic-collage-mosaic-po.webp",
+      "origem": "a_highly_detailed_vibrant_comic_collage_mosaic_po.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "2267bb0a8e2b407c1fad83f9005770fe800d0aff426b0e864537e002c4b436e0",
+      "webp_bytes": 436620,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "020-a-highly-stylized-cinematic-sports-collage-poster.webp",
+      "origem": "a_highly_stylized_cinematic_sports_collage_poster.png",
+      "original_px": [
+        1199,
+        1312
+      ],
+      "webp_px": [
+        1199,
+        1312
+      ],
+      "original_sha256": "7e3c1224962b109340bd296707eacda515b668cbecbab390bfe45e3cab94357f",
+      "webp_bytes": 483856,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "021-a-highly-stylized-detailed-collage-poster-style-s.webp",
+      "origem": "a_highly_stylized_detailed_collage_poster_style_s.png",
+      "original_px": [
+        1086,
+        1448
+      ],
+      "webp_px": [
+        1020,
+        1360
+      ],
+      "original_sha256": "9a495d598225aa794a355173766c08f1ba913e6435b7c757c7dd84ddece3791f",
+      "webp_bytes": 378660,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "022-a-highly-stylized-editorial-sports-collage-poster.webp",
+      "origem": "a_highly_stylized_editorial_sports_collage_poster.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "ab59aa900ee26eb8412e5deec08164a7ef96ae2a40bad25dc7b3c5a942a51b04",
+      "webp_bytes": 346452,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "023-a-highly-stylized-gritty-collage-poster-style-art.webp",
+      "origem": "a_highly_stylized_gritty_collage_poster_style_art.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "4a00cd4e4131b62194d124d24a3de7f6bc8d15760e032d175187fb4cc3336198",
+      "webp_bytes": 460882,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "024-a-highly-stylized-sports-editorial-collage-nba-te.webp",
+      "origem": "a_highly_stylized_sports_editorial_collage_nba_te.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "104d014686d543280e2f0b6b22f40090c456971eb234c1aa645ba4095f6b5fc5",
+      "webp_bytes": 352922,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "025-a-hyper-detailed-high-contrast-poster-style-coll.webp",
+      "origem": "a_hyper_detailed_high_contrast_poster_style_coll.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "7efced9df184db2e3a510f0bf57ebc786d185c964ed241963527578be0d7cf52",
+      "webp_bytes": 475136,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "026-a-richly-detailed-high-contrast-collage-grid-of-n.webp",
+      "origem": "a_richly_detailed_high_contrast_collage_grid_of_n.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "943443dce342ac045b3b1695084126ba806b75c6ab16b865ef0bbdd38df04cb7",
+      "webp_bytes": 397884,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "027-a-stylized-high-contrast-collage-poster-for-the.webp",
+      "origem": "a_stylized_high_contrast_collage_poster_for_the.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "c7489c80ce7e7cf5554d95a8ade0689f617ae14ec6c89bbc1d141edb4aac2f9d",
+      "webp_bytes": 338840,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "028-a-stylized-high-contrast-gritty-collage-poster-f.webp",
+      "origem": "a_stylized_high_contrast_gritty_collage_poster_f.png",
+      "original_px": [
+        1199,
+        1312
+      ],
+      "webp_px": [
+        1199,
+        1312
+      ],
+      "original_sha256": "ad0434a7f1b3b93068780aca5172c5e69c91f6c259b7faf5c218018a27ff63c9",
+      "webp_bytes": 438962,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "029-a-vibrant-high-contrast-collage-style-sports-gra.webp",
+      "origem": "a_vibrant_high_contrast_collage_style_sports_gra.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "52c73dd9abf69276199dc24bba798359df8bfb2241730583abf16a90d2f46a69",
+      "webp_bytes": 421780,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "030-a-vibrant-high-contrast-gritty-comic-graphic-col.webp",
+      "origem": "a_vibrant_high_contrast_gritty_comic_graphic_col.png",
+      "original_px": [
+        2172,
+        724
+      ],
+      "webp_px": [
+        1360,
+        453
+      ],
+      "original_sha256": "2e3b83ed54f82501f3f624167a5c57b334c0f2312ccb2de9761f18387e88f194",
+      "webp_bytes": 220526,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "031-a-vibrant-high-detail-collage-graphic-poster-arra.webp",
+      "origem": "a_vibrant_high_detail_collage_graphic_poster_arra.png",
+      "original_px": [
+        1536,
+        1024
+      ],
+      "webp_px": [
+        1360,
+        907
+      ],
+      "original_sha256": "2c386c5cc648f06add7c4ad67fbfa1f2f149d3450dc1a33fe35a36ca37b5742f",
+      "webp_bytes": 353512,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "032-a-wide-cinematic-sports-news-carousel-style-webpa.webp",
+      "origem": "a_wide_cinematic_sports_news_carousel_style_webpa.png",
+      "original_px": [
+        1752,
+        897
+      ],
+      "webp_px": [
+        1360,
+        696
+      ],
+      "original_sha256": "3a26a938593a2cdab4f07680e9b6ccbe2b71d7f719f90e0d66126e37943b810f",
+      "webp_bytes": 95036,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "033-a-wide-cinematic-sports-news-style-webpage-screen.webp",
+      "origem": "a_wide_cinematic_sports_news_style_webpage_screen.png",
+      "original_px": [
+        1752,
+        897
+      ],
+      "webp_px": [
+        1360,
+        696
+      ],
+      "original_sha256": "aaac32ca9fbfc1a7c99efcf1dd60cd3422773c7dc9d9ac9d1a9127621244651d",
+      "webp_bytes": 88366,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "034-a-wide-cinematic-sports-news-website-homepage-scr.webp",
+      "origem": "a_wide_cinematic_sports_news_website_homepage_scr.png",
+      "original_px": [
+        1752,
+        897
+      ],
+      "webp_px": [
+        1360,
+        696
+      ],
+      "original_sha256": "5049d6b6d99ae784913c07168e2700a78e21baa59c7c7ad98235392a292f5e4a",
+      "webp_bytes": 99442,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "035-a-wide-cinematic-triptych-style-sports-poster-col.webp",
+      "origem": "a_wide_cinematic_triptych_style_sports_poster_col.png",
+      "original_px": [
+        2172,
+        724
+      ],
+      "webp_px": [
+        1360,
+        453
+      ],
+      "original_sha256": "ac36b939cf3aa2b043cda5e5fd160c1470ed9e7de9a2e7cc7c09d6bbc4d9b161",
+      "webp_bytes": 195698,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "036-a-wide-triptych-style-collage-of-three-dynamic-gr.webp",
+      "origem": "a_wide_triptych_style_collage_of_three_dynamic_gr.png",
+      "original_px": [
+        2172,
+        724
+      ],
+      "webp_px": [
+        1360,
+        453
+      ],
+      "original_sha256": "ca2fc19814bd0b69a2a2b65a5f62d73fefcf4e44637d1698b8092804414e9946",
+      "webp_bytes": 213414,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "037-colagem-celtics-boston-em-verde-e-ouro.webp",
+      "origem": "colagem_celtics_boston_em_verde_e_ouro.png",
+      "original_px": [
+        1402,
+        1122
+      ],
+      "webp_px": [
+        1360,
+        1088
+      ],
+      "original_sha256": "2bed7443c317916aa6eaec66b145347c815def92259a44a3e3370128756bb9f1",
+      "webp_bytes": 512790,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "038-colagem-cinematica-dos-lakers-em-los-angeles.webp",
+      "origem": "colagem_cinemática_dos_lakers_em_los_angeles.png",
+      "original_px": [
+        1402,
+        1122
+      ],
+      "webp_px": [
+        1360,
+        1088
+      ],
+      "original_sha256": "ff6c31199ddb0f13d4fec1efcad0ef7921718aa2bc9db66a194bd3ef2bf8debf",
+      "webp_bytes": 458464,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "039-colagem-esportiva-voo-de-wembanyama.webp",
+      "origem": "colagem_esportiva_voo_de_wembanyama.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "126841236a19302940ccde3314bfbe918fc4277505aacc09ebbc7ac7532df0e1",
+      "webp_bytes": 275134,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "040-colagem-gritty-dos-76ers-na-filadelfia.webp",
+      "origem": "colagem_gritty_dos_76ers_na_filadélfia.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "80e1e68dfcbc1c4fa4acb563c0a5343e657a0d0a9ad269f4034d2f10f4648bd4",
+      "webp_bytes": 337548,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "041-colagem-gritty-dos-dallas-mavericks.webp",
+      "origem": "colagem_gritty_dos_dallas_mavericks.png",
+      "original_px": [
+        1448,
+        1086
+      ],
+      "webp_px": [
+        1360,
+        1020
+      ],
+      "original_sha256": "f6c3ce1d70906b7d238fcaf55459528d011d0ed3f285497fc54a58be44164233",
+      "webp_bytes": 480062,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "042-colagem-miami-heat-ao-por-do-sol.webp",
+      "origem": "colagem_miami_heat_ao_pôr_do_sol.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "39f2f1ead546c24b8422de4d52ddf32a30a60d1b88acf52e25b9f594df2fc5f3",
+      "webp_bytes": 261216,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "043-colagem-spurs-san-antonio-em-movimento.webp",
+      "origem": "colagem_spurs_san_antonio_em_movimento.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "5d3c6fce93786f8335084c406e8bce321c01adbcc49be1dfddc67fb9ad9f3407",
+      "webp_bytes": 306446,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "044-colagem-urbana-dos-bulls-em-chicago.webp",
+      "origem": "colagem_urbana_dos_bulls_em_chicago.png",
+      "original_px": [
+        1402,
+        1122
+      ],
+      "webp_px": [
+        1360,
+        1088
+      ],
+      "original_sha256": "84be088c7cb83506fb8083c00b5194ea0aea1f2fac460e9463a2eecefd77c23f",
+      "webp_bytes": 481118,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "045-colagem-urbana-dos-knicks-em-nova-york.webp",
+      "origem": "colagem_urbana_dos_knicks_em_nova_york.png",
+      "original_px": [
+        1672,
+        941
+      ],
+      "webp_px": [
+        1360,
+        765
+      ],
+      "original_sha256": "8bbe469075bc65111dfa2baf6ddc00383939e56ea360a486e38b36d2797a6c53",
+      "webp_bytes": 354282,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "046-colagem-urbana-dos-raptors-em-toronto.webp",
+      "origem": "colagem_urbana_dos_raptors_em_toronto.png",
+      "original_px": [
+        1448,
+        1086
+      ],
+      "webp_px": [
+        1360,
+        1020
+      ],
+      "original_sha256": "ac545a03aba2b80e76c39655ab7c54311ced94595b4807e81a0d5b358ad9f26b",
+      "webp_bytes": 470574,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "047-colagem-vibrante-phoenix-suns-no-deserto.webp",
+      "origem": "colagem_vibrante_phoenix_suns_no_deserto.png",
+      "original_px": [
+        1448,
+        1086
+      ],
+      "webp_px": [
+        1360,
+        1020
+      ],
+      "original_sha256": "7c623c3a33b2b4f3d7b168401b030befc8c81a48de906f29b5def70eb8e86f13",
+      "webp_bytes": 441344,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "048-colagem-warriors-energia-da-baia-de-sao-francisco.webp",
+      "origem": "colagem_warriors_energia_da_baía_de_são_francisco.png",
+      "original_px": [
+        1402,
+        1122
+      ],
+      "webp_px": [
+        1360,
+        1088
+      ],
+      "original_sha256": "d56a0762797086bc906481a1f7d7371665849fab38cd28c6e106bf5b0909ce8d",
+      "webp_bytes": 512490,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "049-colagem-epica-de-nikola-jokic-em-denver.webp",
+      "origem": "colagem_épica_de_nikola_jokić_em_denver.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "57ee8ad6702aeccef4c4de9d1e4395f89c4e1d562cdb208ceeded05a02941eea",
+      "webp_bytes": 481062,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "050-colagem-epica-do-thunder-em-oklahoma-city.webp",
+      "origem": "colagem_épica_do_thunder_em_oklahoma_city.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "01791f4ff9175ef5f25153f3fe2485c6e6bb192dc18362d8b7df7ef9e86ca629",
+      "webp_bytes": 430342,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "051-colagem-epica-dos-denver-nuggets.webp",
+      "origem": "colagem_épica_dos_denver_nuggets.png",
+      "original_px": [
+        1448,
+        1086
+      ],
+      "webp_px": [
+        1360,
+        1020
+      ],
+      "original_sha256": "d867880b4c1f12307ae35f6382501b38cca3938628061e777572d2b20ec221c2",
+      "webp_bytes": 531788,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "052-drible-geometrico-em-alta-velocidade.webp",
+      "origem": "drible_geométrico_em_alta_velocidade.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "f2d3d2f2fad2870e002bbd1a533bf3c23e9ce2163ce1dece27959586557ca4d3",
+      "webp_bytes": 59918,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "053-duelo-aereo-na-quadra-cavalos.webp",
+      "origem": "duelo_aéreo_na_quadra_cavalos.png",
+      "original_px": [
+        1402,
+        1122
+      ],
+      "webp_px": [
+        1360,
+        1088
+      ],
+      "original_sha256": "c0e56e835dcbd9e703702be8bfa2853de4bfe42dbd32e26f43a3bbbaa4a1103f",
+      "webp_bytes": 138802,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "054-dunk-ascendente-sob-luzes-da-arena.webp",
+      "origem": "dunk_ascendente_sob_luzes_da_arena.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "166304f42258d022747f7280ca224f07a6e25c7b19cdd84e7313645af4575265",
+      "webp_bytes": 142662,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "055-enterrada-celestial-de-wemby.webp",
+      "origem": "enterrada_celestial_de_wemby.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "9bcb5e8b4f9577017304d06f27cd03e3443eace165284cd52f98be878375498e",
+      "webp_bytes": 177616,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "056-enterrada-espetacular-em-estilo-de-quadrinhos.webp",
+      "origem": "enterrada_espetacular_em_estilo_de_quadrinhos.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "2a0242a571b45e971c696f90034c644b1597abb82ab730518ea2e89fb5803ece",
+      "webp_bytes": 376230,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "057-enterrada-espetacular-em-estilo-hq.webp",
+      "origem": "enterrada_espetacular_em_estilo_hq.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "4cf2f3b445eb286feaf4c0f0c1068cab18091b95fe4169be0a237f0cfe20d9bd",
+      "webp_bytes": 277700,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "058-enterrada-espetacular-em-preto-e-prata.webp",
+      "origem": "enterrada_espetacular_em_preto_e_prata.png",
+      "original_px": [
+        1122,
+        1402
+      ],
+      "webp_px": [
+        1088,
+        1360
+      ],
+      "original_sha256": "2721c8adf2a9129b583ecc2cd608589c490f341a4fee7ac0a992aea10e211bff",
+      "webp_bytes": 93406,
+      "situacao": "arquivo_historico_nao_aprovado"
+    },
+    {
+      "arquivo": "059-jayson-tatum-icone-de-boston-em-movimento.webp",
+      "origem": "jayson_tatum_ícone_de_boston_em_movimento.png",
+      "original_px": [
+        1254,
+        1254
+      ],
+      "webp_px": [
+        1254,
+        1254
+      ],
+      "original_sha256": "d7e7e3efc1613b166d8873b0ceaaa7cad6b41943ef0b2338a24d89ba6ca1e615",
+      "webp_bytes": 479762,
+      "situacao": "arquivo_historico_nao_aprovado"
+    }
+  ],
+  "duplicadas": []
+}

@@ -57,6 +57,22 @@ for(const equipe of ['BOS-4065648','DEN-3112335','OKC-4278073','ORL-4432573']){
 }
 assert.ok(home.includes('arte-vitrine-grade'),'Home nao mostra a colecao de artes');
 assert.ok(galeria.includes('galeria-artes.css'),'CSS da galeria nao foi carregado');
+assert.ok(home.includes('noticias-colecao'),'Link da galeria nao aparece no topo do carrossel');
+assert.ok(home.indexOf('arte-vitrine-grade')<home.indexOf('Em 30 segundos'),
+  'Galeria aprovada deve aparecer logo apos carrossel, nao no fim da home');
+const historico=fs.readFileSync('_site/acervo.html','utf8');
+assert.ok(historico.includes('Arquivo de colagens do Cestinha'),'Pagina do acervo nao publicada');
+assert.equal((historico.match(/class="arte-arquivo-card"/g)||[]).length,59,
+  'Acervo historico deve apresentar 59 imagens unicas');
+assert.ok(galeria.includes('./acervo.html'),'Galeria deve abrir acervo historico');
+const manifesto=JSON.parse(fs.readFileSync('_site/assets/acervo-conversa/manifesto.json','utf8'));
+assert.equal(manifesto.imagens.length,59,'Manifesto do acervo incompleto');
+for (const item of manifesto.imagens) {
+  assert.ok(fs.statSync(path.join('_site','assets','acervo-conversa','artes',item.arquivo)).size>20000,
+    'Arte historica ausente ou danificada: '+item.arquivo);
+}
+console.log('Arquivo historico de 59 artes e vitrine acima da rodada validados.');
+
 assert.ok(!galeria.includes('MIA-3032977.webp'),'Giannis com numeracao errada nao pode aparecer');
 console.log('Galeria editorial validada: 4 artes vinculadas a atletas e camisas atualizados.');
 

@@ -12,7 +12,7 @@ import { gerarMercado } from './mercado.js';
 import { VERBETES, CATEGORIAS, exemplosReais } from './lib/verbetes.js';
 import { montarAcervo, arteEditorialVerificada, ARTES_APROVADAS } from './lib/acervo.js';
 
-const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda']];
+const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda'], ['artes', 'artes.html', 'estrela', 'Artes']];
 // Barra de baixo no celular: 4 itens fixos + "Mais" (o resto abre num painel)
 const BARRA_FIXA = ['rodada', 'agenda', 'classificacao', 'times'];
 const ICONE_MAIS = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7" fill="currentColor"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/><circle cx="19" cy="12" r="1.7" fill="currentColor"/></svg>';
@@ -489,8 +489,9 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
   }).join('');
   return '<section class="noticias-home" aria-label="Principais notícias da NBA">' +
     '<div class="noticias-intro"><div><span class="noticias-selo">🏀 NA CESTINHA</span>' +
-    '<h2>O que movimentou a NBA</h2></div><span class="noticias-contagem">'+
-    noticias.length+' destaques</span></div>' +
+    '<h2>O que movimentou a NBA</h2></div><div class="noticias-acesso">'+
+    '<a class="noticias-colecao" href="'+esc(raiz)+'/artes.html">Ver artes editoriais ↗</a>'+
+    '<span class="noticias-contagem">'+noticias.length+' destaques</span></div></div>' +
     '<div class="noticias-carrossel" data-cestinha-carrossel aria-roledescription="carrossel">' +
     '<div class="noticia-lista">'+noticias.map(slide).join('')+'</div>'+controles+'</div>' +
     '<p class="noticia-creditos">Colagens editoriais montadas a partir do acervo fixo de escudos e jogadores. Ilustrações baseadas em imagens de referência da ESPN; não são fotografias das partidas.</p>' +
@@ -533,6 +534,29 @@ function blocoGaleriaEditorial(raiz,compacta=false) {
     '<p class="arte-vitrine-credito">Artes ilustrativas; não são fotografias das partidas. Nenhuma arte com numeração incorreta é exibida.</p>'+
     '</section>';
 }
+// Lista para revisao das 59 artes historicas: nenhuma e ativada automaticamente.
+// Materiais antigos podem ter numeros, equipes e escudos gerados incorretamente.
+function blocoArquivoDeArtes(raiz) {
+  const dados=lerJson(path.join(RAIZ,'site','assets','acervo-conversa','manifesto.json'));
+  const imagens=Array.isArray(dados?.imagens)?dados.imagens:[];
+  if(!imagens.length)return '<section class="arte-arquivo"><h1>Acervo em preparacao</h1></section>';
+  return '<section class="arte-arquivo" aria-label="Artes historicas para revisao">'+
+    '<div class="arte-arquivo-intro"><span class="sobretitulo">BIBLIOTECA DE ARTE</span>'+
+    '<h1>Arquivo de colagens do Cestinha</h1>'+
+    '<p>'+imagens.length+' imagens preservadas para reutilizacao e avaliacao futura.</p>'+
+    '<p class="arte-arquivo-alerta"><b>Arquivo de rascunhos:</b> algumas artes podem conter'+
+    ' camisas, rostos, logotipos, equipes ou textos incorretos. Nenhuma delas e publicada como'+
+    ' arte oficial de uma noticia sem revisao.</p>'+
+    '<a class="arte-arquivo-voltar" href="'+esc(raiz)+'/artes.html">Ver quatro artes aprovadas ↗</a></div>'+
+    '<div class="arte-arquivo-grade">'+imagens.map((im,i)=>'<figure class="arte-arquivo-card">'+
+      '<img src="'+esc(raiz)+'/assets/acervo-conversa/artes/'+esc(im.arquivo)+
+      '" alt="Rascunho de colagem editorial numero '+(i+1)+'" loading="lazy" decoding="async">'+
+      '<figcaption><b>Arte '+String(i+1).padStart(2,'0')+'</b><small>'+
+      esc(String(im.origem||'').replace(/_/g,' ').replace(/\.(png|jpe?g|webp)$/i,''))+
+      '</small></figcaption></figure>').join('')+'</div>'+
+    '</section>';
+}
+
 function blocoArteDoTime(t,raiz) {
   const carta=cartasEditorial(raiz).find(c=>c.sigla===t.sigla);
   if(!carta)return '';
@@ -578,6 +602,7 @@ function blocoRodada(dia, rodada, raiz, home = false) {
 <section class="rodada">
   ${home ? `<section class="meu-cestinha" hidden data-v="${VERSAO}"></section>` : ''}
   ${home ? (blocoCarrosselHome(dia, jogos, resumo, raiz) || hero) : hero}
+  ${home ? blocoGaleriaEditorial(raiz,true) : ''}
   ${trintaSeg}
   ${home ? blocoJogoDaNoite(raiz) : ''}
   ${blocoHojeANoite(raiz)}
@@ -1445,7 +1470,7 @@ for (const { dia, rodada } of dias) {
 const comFinal = dias.filter((d) => d.rodada.jogos.some((j) => j.status === 'final'));
 const atual = (comFinal.length ? comFinal : dias).at(-1);
 const corpoHome = atual
-  ? blocoRodada(atual.dia, atual.rodada, '.', true) + blocoGaleriaEditorial('.',true) + listaAnteriores(atual.dia, '.')
+  ? blocoRodada(atual.dia, atual.rodada, '.', true) + listaAnteriores(atual.dia, '.')
   : `<section class="rodada"><article class="hero"><p class="sobretitulo">${esc(SITE.slogan)}</p><h1>${esc(SITE.bordao)}</h1><p class="subtitulo">Assim que rolar jogo, os resumos aparecem aqui.</p></article></section>`;
 fs.writeFileSync(path.join(P.site, 'index.html'), pagina({
   titulo: 'Cestinha | A NBA pra quem dormiu',
@@ -1467,8 +1492,16 @@ if (indiceTimes && times.size) {
 fs.writeFileSync(path.join(P.site,'artes.html'),pagina({
   titulo:'Artes editoriais | Cestinha',
   descricao:'Coleção de colagens editoriais ilustradas de jogadores da NBA, revisadas por elenco e numeração.',
-  corpo:blocoGaleriaEditorial('.') || '<section class="hero"><h1>Artes em preparação</h1></section>',
+  corpo:(blocoGaleriaEditorial('.') || '<section class="hero"><h1>Artes em preparação</h1></section>')+
+    '<div class="arte-arquivo-cta"><p><b>Acervo histórico:</b> dezenas de colagens e estudos preservados separadamente para revisão.</p>'+
+    '<a href="./acervo.html">Explorar 59 rascunhos ↗</a></div>',
   canonical:'/artes.html',ativo:'artes',
+}));
+fs.writeFileSync(path.join(P.site,'acervo.html'),pagina({
+  titulo:'Arquivo de 59 artes | Cestinha',
+  descricao:'Arquivo historico de artes ilustradas do Cestinha para revisao, sem uso automatico nas noticias.',
+  corpo:blocoArquivoDeArtes('.'),
+  canonical:'/acervo.html',ativo:'artes',
 }));
 fs.writeFileSync(path.join(P.site, 'agenda.html'), paginaAgenda());
 fs.writeFileSync(path.join(P.site, 'aprenda.html'), paginaAprenda());

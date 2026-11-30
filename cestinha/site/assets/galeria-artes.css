@@ -52,3 +52,35 @@
   .arte-time-imagem{height:330px}
 }
 @media(prefers-reduced-motion:reduce){.arte-vitrine-card{transition:none}}
+
+/* Arquivo de imagens historicas; nao aprovadas para o carrossel. */
+.noticias-acesso{display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap}
+.noticias-colecao{display:inline-block;padding:9px 13px;border:1px solid #ed8c4e75;border-radius:10px;
+ color:#ffaf78;font-weight:800;font-size:13px;text-decoration:none;background:#331b122a}
+.noticias-colecao:hover{color:#fff;background:#cc67342e}
+.arte-arquivo-cta{width:min(100% - 32px,1150px);margin:24px auto 54px;padding:20px 24px;
+ display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;
+ border:1px solid #e9e1d044;border-radius:14px;background:#141a26;color:#d7dde5}
+.arte-arquivo-cta p{margin:0;font-size:14px}
+.arte-arquivo-cta a,.arte-arquivo-voltar{display:inline-block;color:#ffac72;font-weight:800;
+ text-decoration:none;padding:12px 14px;border:1px solid #ffac7270;border-radius:9px}
+.arte-arquivo{width:min(100% - 32px,1470px);margin:36px auto 70px}
+.arte-arquivo-intro{border:1px solid #eadbca35;border-radius:18px;background:#121a27;
+ padding:clamp(22px,4vw,42px);color:#f4ecdf;margin-bottom:26px}
+.arte-arquivo-intro .sobretitulo{color:#f29b5c;font-size:12px;letter-spacing:2px;font-weight:900}
+.arte-arquivo-intro h1{font:900 clamp(32px,5vw,62px)/1.06 'Anton','Barlow Condensed',sans-serif;margin:9px 0 17px}
+.arte-arquivo-intro p{line-height:1.55;color:#d4dbe5;max-width:950px}
+.arte-arquivo-alerta{padding:13px 17px;border-left:3px solid #e99053;background:#e990530c;margin:16px 0 22px}
+.arte-arquivo-grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.arte-arquivo-card{margin:0;background:#101723;overflow:hidden;border:1px solid #dbcfba3c;border-radius:12px}
+.arte-arquivo-card img{display:block;width:100%;aspect-ratio:5/4;object-fit:contain;background:#090f17}
+.arte-arquivo-card figcaption{padding:11px 13px 14px;display:flex;flex-direction:column;gap:4px}
+.arte-arquivo-card b{font:800 16px/1.1 'Barlow Condensed',sans-serif;color:#ffe1bb}
+.arte-arquivo-card small{font-size:11px;line-height:1.35;color:#adb7c5;overflow-wrap:anywhere}
+@media(max-width:980px){.arte-arquivo-grade{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.arte-arquivo-grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.arte-arquivo{width:calc(100% - 22px)}
+.arte-arquivo-intro{padding:20px}
+.noticias-acesso{gap:7px}
+.noticias-colecao{font-size:11px;padding:7px}
+.arte-arquivo-card figcaption{padding:9px 9px 12px}}
