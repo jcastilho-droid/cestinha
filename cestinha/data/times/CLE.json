@@ -32,15 +32,15 @@
   },
   "tecnico": "Kenny Atkinson",
   "estatisticas": {
-    "pts": "117.4",
-    "reb": "45.2",
-    "ast": "26.6",
-    "rb": "7.4",
-    "toco": "5.4",
+    "pts": "117.5",
+    "reb": "44.6",
+    "ast": "26.8",
+    "rb": "7.7",
+    "toco": "5.2",
     "err": "13.5",
-    "fg_pct": "47.1",
-    "tres_pct": "36.1",
-    "ll_pct": "77.7"
+    "fg_pct": "47.2",
+    "tres_pct": "36.2",
+    "ll_pct": "77.5"
   },
   "elenco": [
     {
@@ -172,16 +172,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 16,
-        "min": "23.0",
-        "pts": "12.4",
-        "reb": "2.8",
+        "jogos": 17,
+        "min": "23.1",
+        "pts": "12.8",
+        "reb": "2.6",
         "ast": "1.8",
-        "rb": "1.3",
+        "rb": "1.2",
         "toco": "0.2",
-        "fg_pct": "47.3",
-        "tres_pct": "41.6",
-        "ll_pct": "66.7",
+        "fg_pct": "48.6",
+        "tres_pct": "43.0",
+        "ll_pct": "70.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -200,16 +200,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 15,
+        "jogos": 16,
         "min": "27.8",
         "pts": "10.6",
-        "reb": "4.9",
-        "ast": "2.5",
+        "reb": "4.7",
+        "ast": "2.4",
         "rb": "0.8",
         "toco": "1.8",
-        "fg_pct": "39.9",
-        "tres_pct": "29.0",
-        "ll_pct": "63.9",
+        "fg_pct": "39.6",
+        "tres_pct": "29.9",
+        "ll_pct": "63.2",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -228,46 +228,18 @@
       "pais": "Australia",
       "lesao": null,
       "medias": {
-        "jogos": 18,
-        "min": "20.2",
-        "pts": "8.7",
-        "reb": "3.1",
-        "ast": "2.5",
-        "rb": "0.4",
-        "toco": "0.1",
-        "fg_pct": "48.3",
-        "tres_pct": "42.4",
-        "ll_pct": "72.2",
-        "duplos_duplos": 1,
-        "triplos_duplos": 1
-      }
-    },
-    {
-      "id": "4683747",
-      "nome": "Jaylon Tyson",
-      "numero": "20",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 23,
-      "altura_m": "1.98",
-      "peso_kg": 98,
-      "experiencia": 3,
-      "universidade": "California",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 10,
-        "min": "23.2",
-        "pts": "8.2",
-        "reb": "3.3",
+        "jogos": 19,
+        "min": "20.1",
+        "pts": "8.8",
+        "reb": "2.9",
         "ast": "2.4",
         "rb": "0.4",
-        "toco": "0.3",
-        "fg_pct": "38.0",
-        "tres_pct": "30.0",
-        "ll_pct": "77.8",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
+        "toco": "0.1",
+        "fg_pct": "49.6",
+        "tres_pct": "43.3",
+        "ll_pct": "66.7",
+        "duplos_duplos": 1,
+        "triplos_duplos": 1
       }
     },
     {
@@ -323,6 +295,34 @@
         "tres_pct": "37.8",
         "ll_pct": "78.8",
         "duplos_duplos": 1,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "4683747",
+      "nome": "Jaylon Tyson",
+      "numero": "20",
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 23,
+      "altura_m": "1.98",
+      "peso_kg": 98,
+      "experiencia": 3,
+      "universidade": "California",
+      "pais": "USA",
+      "lesao": null,
+      "medias": {
+        "jogos": 11,
+        "min": "23.4",
+        "pts": "7.8",
+        "reb": "3.4",
+        "ast": "2.5",
+        "rb": "0.6",
+        "toco": "0.3",
+        "fg_pct": "38.1",
+        "tres_pct": "28.8",
+        "ll_pct": "77.8",
+        "duplos_duplos": 0,
         "triplos_duplos": 0
       }
     },
@@ -1714,5 +1714,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-11-30T11:39:16.316Z"
+  "atualizado_em": "2026-11-30T17:46:38.903Z"
 }

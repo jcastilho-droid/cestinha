@@ -29,15 +29,15 @@
   "divisao": null,
   "tecnico": "Quin Snyder",
   "estatisticas": {
-    "pts": "115.1",
-    "reb": "45.2",
-    "ast": "29.8",
-    "rb": "10.6",
+    "pts": "115.9",
+    "reb": "45.8",
+    "ast": "30.1",
+    "rb": "10.4",
     "toco": "3.7",
     "err": "14.7",
-    "fg_pct": "44.5",
-    "tres_pct": "33.7",
-    "ll_pct": "77.0"
+    "fg_pct": "44.8",
+    "tres_pct": "34.3",
+    "ll_pct": "77.3"
   },
   "elenco": [
     {
@@ -82,17 +82,17 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 15,
-        "min": "34.3",
-        "pts": "19.5",
-        "reb": "9.3",
+        "jogos": 16,
+        "min": "33.9",
+        "pts": "19.9",
+        "reb": "9.5",
         "ast": "6.7",
-        "rb": "1.1",
+        "rb": "1.0",
         "toco": "0.6",
-        "fg_pct": "44.5",
-        "tres_pct": "22.2",
-        "ll_pct": "81.9",
-        "duplos_duplos": 8,
+        "fg_pct": "45.7",
+        "tres_pct": "22.7",
+        "ll_pct": "80.7",
+        "duplos_duplos": 9,
         "triplos_duplos": 2
       }
     },
@@ -225,16 +225,16 @@
       "pais": "Australia",
       "lesao": null,
       "medias": {
-        "jogos": 18,
-        "min": "31.9",
-        "pts": "9.1",
+        "jogos": 19,
+        "min": "31.7",
+        "pts": "9.5",
         "reb": "7.9",
         "ast": "5.8",
-        "rb": "3.1",
-        "toco": "0.3",
-        "fg_pct": "47.1",
-        "tres_pct": "14.8",
-        "ll_pct": "51.9",
+        "rb": "3.0",
+        "toco": "0.4",
+        "fg_pct": "48.2",
+        "tres_pct": "25.8",
+        "ll_pct": "51.7",
         "duplos_duplos": 3,
         "triplos_duplos": 0
       }
@@ -281,16 +281,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 14,
-        "min": "22.1",
-        "pts": "7.5",
+        "jogos": 15,
+        "min": "22.7",
+        "pts": "7.3",
         "reb": "2.7",
-        "ast": "4.1",
+        "ast": "4.3",
         "rb": "0.7",
         "toco": "0.3",
-        "fg_pct": "48.3",
-        "tres_pct": "40.0",
-        "ll_pct": "73.3",
+        "fg_pct": "45.7",
+        "tres_pct": "37.0",
+        "ll_pct": "76.5",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -340,16 +340,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 12,
-        "min": "12.4",
-        "pts": "4.4",
-        "reb": "2.8",
+        "jogos": 13,
+        "min": "13.1",
+        "pts": "4.8",
+        "reb": "3.0",
         "ast": "1.2",
-        "rb": "0.3",
+        "rb": "0.4",
         "toco": "0.3",
-        "fg_pct": "47.7",
-        "tres_pct": "36.8",
-        "ll_pct": "50.0",
+        "fg_pct": "49.0",
+        "tres_pct": "38.1",
+        "ll_pct": "63.6",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -1703,5 +1703,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-11-30T11:39:11.516Z"
+  "atualizado_em": "2026-11-30T17:46:36.223Z"
 }

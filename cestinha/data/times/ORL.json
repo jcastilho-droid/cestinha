@@ -30,14 +30,14 @@
   "tecnico": "Sean Sweeney",
   "estatisticas": {
     "pts": "107.9",
-    "reb": "42.8",
-    "ast": "26.7",
-    "rb": "7.4",
+    "reb": "43.3",
+    "ast": "26.8",
+    "rb": "7.5",
     "toco": "4.2",
-    "err": "15.1",
-    "fg_pct": "45.6",
-    "tres_pct": "36.0",
-    "ll_pct": "76.9"
+    "err": "15.3",
+    "fg_pct": "45.7",
+    "tres_pct": "36.2",
+    "ll_pct": "76.5"
   },
   "elenco": [
     {
@@ -85,16 +85,16 @@
       "pais": "Germany",
       "lesao": null,
       "medias": {
-        "jogos": 18,
+        "jogos": 19,
         "min": "36.2",
-        "pts": "24.2",
+        "pts": "24.5",
         "reb": "6.8",
-        "ast": "8.0",
-        "rb": "1.1",
+        "ast": "7.9",
+        "rb": "1.2",
         "toco": "0.3",
-        "fg_pct": "47.2",
-        "tres_pct": "23.9",
-        "ll_pct": "83.7",
+        "fg_pct": "47.0",
+        "tres_pct": "24.4",
+        "ll_pct": "83.9",
         "duplos_duplos": 7,
         "triplos_duplos": 0
       }
@@ -141,16 +141,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 14,
-        "min": "32.7",
-        "pts": "15.3",
-        "reb": "5.0",
+        "jogos": 15,
+        "min": "31.8",
+        "pts": "14.7",
+        "reb": "4.8",
         "ast": "5.1",
-        "rb": "1.8",
-        "toco": "0.9",
-        "fg_pct": "43.1",
+        "rb": "1.7",
+        "toco": "0.8",
+        "fg_pct": "43.9",
         "tres_pct": "39.1",
-        "ll_pct": "70.5",
+        "ll_pct": "69.8",
         "duplos_duplos": 1,
         "triplos_duplos": 0
       }
@@ -169,14 +169,14 @@
       "pais": "Germany",
       "lesao": null,
       "medias": {
-        "jogos": 16,
-        "min": "29.8",
-        "pts": "14.7",
+        "jogos": 17,
+        "min": "29.6",
+        "pts": "14.4",
         "reb": "3.6",
         "ast": "1.6",
         "rb": "0.4",
-        "toco": "0.3",
-        "fg_pct": "48.0",
+        "toco": "0.2",
+        "fg_pct": "47.3",
         "tres_pct": "41.7",
         "ll_pct": "71.4",
         "duplos_duplos": 1,
@@ -502,7 +502,7 @@
       "universidade": "USC",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": null
@@ -1717,5 +1717,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-11-30T11:39:33.956Z"
+  "atualizado_em": "2026-11-30T17:46:47.960Z"
 }

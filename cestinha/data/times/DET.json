@@ -32,15 +32,15 @@
   },
   "tecnico": "J.B. Bickerstaff",
   "estatisticas": {
-    "pts": "112.8",
-    "reb": "43.4",
-    "ast": "27.6",
+    "pts": "112.2",
+    "reb": "42.7",
+    "ast": "27.5",
     "rb": "9.6",
-    "toco": "5.7",
-    "err": "13.5",
+    "toco": "5.6",
+    "err": "13.4",
     "fg_pct": "46.5",
-    "tres_pct": "36.9",
-    "ll_pct": "79.0"
+    "tres_pct": "36.8",
+    "ll_pct": "78.6"
   },
   "elenco": [
     {
@@ -106,34 +106,6 @@
       }
     },
     {
-      "id": "5107199",
-      "nome": "Daniss Jenkins",
-      "numero": "24",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 25,
-      "altura_m": "1.93",
-      "peso_kg": 75,
-      "experiencia": 3,
-      "universidade": "St. John's",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 18,
-        "min": "30.7",
-        "pts": "14.1",
-        "reb": "3.7",
-        "ast": "4.6",
-        "rb": "1.1",
-        "toco": "0.1",
-        "fg_pct": "43.1",
-        "tres_pct": "39.6",
-        "ll_pct": "92.1",
-        "duplos_duplos": 1,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "4395702",
       "nome": "Isaiah Joe",
       "numero": "17",
@@ -158,6 +130,34 @@
         "tres_pct": "38.1",
         "ll_pct": "80.8",
         "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "5107199",
+      "nome": "Daniss Jenkins",
+      "numero": "24",
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 25,
+      "altura_m": "1.93",
+      "peso_kg": 75,
+      "experiencia": 3,
+      "universidade": "St. John's",
+      "pais": "USA",
+      "lesao": null,
+      "medias": {
+        "jogos": 19,
+        "min": "30.8",
+        "pts": "13.8",
+        "reb": "3.7",
+        "ast": "4.6",
+        "rb": "1.1",
+        "toco": "0.1",
+        "fg_pct": "43.1",
+        "tres_pct": "39.4",
+        "ll_pct": "92.1",
+        "duplos_duplos": 1,
         "triplos_duplos": 0
       }
     },
@@ -262,16 +262,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 17,
-        "min": "29.2",
+        "jogos": 18,
+        "min": "29.6",
         "pts": "10.8",
-        "reb": "8.5",
+        "reb": "8.4",
         "ast": "5.4",
-        "rb": "1.5",
-        "toco": "1.0",
-        "fg_pct": "54.8",
+        "rb": "1.6",
+        "toco": "1.1",
+        "fg_pct": "54.5",
         "tres_pct": "0.0",
-        "ll_pct": "70.6",
+        "ll_pct": "69.4",
         "duplos_duplos": 5,
         "triplos_duplos": 1
       }
@@ -346,16 +346,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 15,
-        "min": "15.8",
-        "pts": "5.4",
-        "reb": "4.0",
-        "ast": "1.6",
-        "rb": "0.5",
-        "toco": "0.7",
-        "fg_pct": "33.3",
-        "tres_pct": "30.6",
-        "ll_pct": "66.7",
+        "jogos": 16,
+        "min": "16.1",
+        "pts": "6.1",
+        "reb": "3.9",
+        "ast": "1.5",
+        "rb": "0.6",
+        "toco": "0.6",
+        "fg_pct": "35.8",
+        "tres_pct": "32.5",
+        "ll_pct": "64.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -1745,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-11-30T11:39:18.721Z"
+  "atualizado_em": "2026-11-30T17:46:40.296Z"
 }

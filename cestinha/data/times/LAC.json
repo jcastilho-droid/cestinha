@@ -32,15 +32,15 @@
   },
   "tecnico": "Tyronn Lue",
   "estatisticas": {
-    "pts": "109.6",
-    "reb": "40.3",
-    "ast": "26.0",
-    "rb": "8.6",
-    "toco": "4.6",
-    "err": "16.3",
-    "fg_pct": "45.2",
+    "pts": "109.2",
+    "reb": "40.4",
+    "ast": "26.3",
+    "rb": "8.7",
+    "toco": "4.5",
+    "err": "16.1",
+    "fg_pct": "45.4",
     "tres_pct": "36.7",
-    "ll_pct": "79.9"
+    "ll_pct": "79.5"
   },
   "elenco": [
     {
@@ -169,16 +169,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 18,
-        "min": "21.3",
-        "pts": "10.9",
+        "jogos": 19,
+        "min": "21.2",
+        "pts": "10.5",
         "reb": "3.4",
-        "ast": "2.6",
+        "ast": "2.7",
         "rb": "0.7",
         "toco": "0.1",
-        "fg_pct": "32.7",
-        "tres_pct": "30.8",
-        "ll_pct": "87.4",
+        "fg_pct": "32.5",
+        "tres_pct": "29.6",
+        "ll_pct": "87.6",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -296,34 +296,6 @@
       }
     },
     {
-      "id": "4702352",
-      "nome": "Kobe Sanders",
-      "numero": "4",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 24,
-      "altura_m": "2.03",
-      "peso_kg": 94,
-      "experiencia": 2,
-      "universidade": "Nevada",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 18,
-        "min": "19.3",
-        "pts": "6.9",
-        "reb": "2.2",
-        "ast": "2.1",
-        "rb": "0.7",
-        "toco": "0.1",
-        "fg_pct": "38.9",
-        "tres_pct": "34.8",
-        "ll_pct": "100.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "5106258",
       "nome": "Gradey Dick",
       "numero": "9",
@@ -347,6 +319,34 @@
         "fg_pct": "51.2",
         "tres_pct": "48.0",
         "ll_pct": "75.0",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "4702352",
+      "nome": "Kobe Sanders",
+      "numero": "4",
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 24,
+      "altura_m": "2.03",
+      "peso_kg": 94,
+      "experiencia": 2,
+      "universidade": "Nevada",
+      "pais": "USA",
+      "lesao": null,
+      "medias": {
+        "jogos": 19,
+        "min": "18.6",
+        "pts": "6.6",
+        "reb": "2.2",
+        "ast": "1.9",
+        "rb": "0.7",
+        "toco": "0.1",
+        "fg_pct": "38.5",
+        "tres_pct": "34.8",
+        "ll_pct": "100.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -392,7 +392,7 @@
       "universidade": "Penn State",
       "pais": "Switzerland",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1768,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-11-30T11:39:21.387Z"
+  "atualizado_em": "2026-11-30T17:46:42.605Z"
 }
