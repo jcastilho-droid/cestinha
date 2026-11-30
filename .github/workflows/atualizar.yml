@@ -94,9 +94,8 @@ jobs:
       - name: Criar novas artes locais de escudos e jogadores
         run: node scripts/gerar-acervo.js
 
-      - name: Criar primeiro lote de 10 colagens de jogadores
-        run: node scripts/gerar-lote-editorial.js
-
+      # O lote premium ja esta versionado nas pastas dos atletas.
+      # Nao gerar novos SVGs basicos no robo: revisao exige WebP premium.
       - name: Salvar as artes reutilizaveis no GitHub
         run: |
           git config user.name "cestinha-bot"
@@ -126,7 +125,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           CESTINHA_ART_MANIFEST: .cache/artes-home.json
 
-      - name: Validar as dez artes novas no acervo
+      - name: Validar as dez artes premium no acervo
         run: node scripts/test-lote-editorial.js
 
       - name: Testar os 30 times e o algoritmo de composicao
