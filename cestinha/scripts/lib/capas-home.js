@@ -161,7 +161,7 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
   // Um confronto com duas colagens de equipe prontas deve MOSTRAR as duas,
   // mesmo se houver uma capa antiga apenas com um dos logos. Mini-cards
   // usam sempre a mesma biblioteca do carrossel, sem desaparecer o segundo time.
-  const ilustracoesPrimeiro=d.composicaoCompleta || mini;
+  const ilustracoesPrimeiro=mini || (!d.resumo && d.composicaoCompleta && teams.length===2);
   if(d.especifica&&!ilustracoesPrimeiro){
     const identidadeGrande=['jogo-401910052','jogo-401910051'].includes(id);
     return '<div class="capa-editorial capa-editorial-pronta'+
