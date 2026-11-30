@@ -547,6 +547,42 @@ function blocoGaleriaEditorial(raiz,compacta=false) {
     '<p class="arte-vitrine-credito">Artes ilustrativas; não são fotografias das partidas. Nenhuma arte com numeração incorreta é exibida.</p>'+
     '</section>';
 }
+// Pagina publica de previsualizacao do lote. A decisao so pode ser tomada
+// por quem tem acesso ao GitHub Actions; nenhum token fica no navegador.
+function blocoRevisaoArtes(raiz) {
+  const data=lerJson(path.join(RAIZ,'site','assets','acervo-times','manifesto.json'));
+  const candidatos=[];
+  for(const [sigla,time] of Object.entries(data?.times||{})) {
+    for(const j of time.jogadores||[]) {
+      if(!j.colagem_editorial)continue;
+      const arquivo=path.join(RAIZ,'site','assets','acervo-times',sigla,j.colagem_editorial);
+      if(!fs.existsSync(arquivo))continue;
+      candidatos.push({sigla,nome:j.nome,id:j.id,time:time.nome,
+        url:raiz+'/assets/acervo-times/'+sigla+'/'+j.colagem_editorial,
+        status:j.revisao||'pendente'});
+    }
+  }
+  const action='https://github.com/jcastilho-droid/cestinha/actions/workflows/revisar-arte.yml';
+  return '<section class="arte-revisao" aria-label="Revisao de artes editoriais">'+
+    '<div class="arte-revisao-intro"><span class="sobretitulo">CURADORIA CESTINHA</span>'+
+    '<h1>Revisar as novas artes</h1>'+
+    '<p>Confira o rosto, o uniforme, o escudo e a identidade da equipe. '+
+    'Somente artes <strong>aprovadas</strong> podem entrar automaticamente nas noticias.</p>'+
+    '<p>Para aprovar ou rejeitar, abra o GitHub, clique em <b>Run workflow</b>, '+
+    'escolha o codigo mostrado no card e selecione <b>aprovar</b> ou <b>rejeitar</b>.</p>'+
+    '<a class="arte-revisao-go" href="'+action+'" target="_blank" rel="noopener noreferrer">'+
+    'Abrir painel de aprovacoes no GitHub ↗</a></div>'+
+    '<div class="arte-revisao-grade">'+candidatos.map(c=>{
+      const status=c.status==='aprovada'?'Aprovada':c.status==='rejeitada'?'Rejeitada':'Aguardando revisao';
+      const statusClass=c.status==='aprovada'?'aprovada':c.status==='rejeitada'?'rejeitada':'pendente';
+      return '<article class="arte-revisao-card" data-arte-codigo="'+esc(c.sigla+'-'+c.id)+'">'+
+        '<img src="'+esc(c.url)+'" alt="Arte para revisao de '+esc(c.nome)+' do '+esc(c.time)+'" loading="lazy">'+
+        '<div class="arte-revisao-meta"><span class="arte-revisao-status '+statusClass+'">'+status+'</span>'+
+        '<h2>'+esc(c.nome)+'</h2><p>'+esc(c.time)+'</p>'+
+        '<code>'+esc(c.sigla+'-'+c.id)+'</code></div></article>';
+    }).join('')+'</div></section>';
+}
+
 // Artes individuais das franquias, sem jogadores, selecionadas para o
 // carrossel quando nao houver capa especifica do confronto.
 function blocoGaleriaTimes(raiz) {
@@ -1529,8 +1565,15 @@ fs.writeFileSync(path.join(P.site,'artes.html'),pagina({
   corpo:(blocoGaleriaEditorial('.') || '<section class="hero"><h1>Artes em preparação</h1></section>')+
     blocoGaleriaTimes('.')+
     '<div class="arte-arquivo-cta"><p><b>Acervo histórico:</b> dezenas de colagens e estudos preservados separadamente para revisão.</p>'+
-    '<a href="./acervo.html">Explorar 59 rascunhos ↗</a></div>',
+    '<a href="./acervo.html">Explorar 59 rascunhos ↗</a>'+
+    '<a href="./revisar-artes.html">Revisar o novo lote de colagens ↗</a></div>',
   canonical:'/artes.html',ativo:'artes',
+}));
+fs.writeFileSync(path.join(P.site,'revisar-artes.html'),pagina({
+  titulo:'Revisar artes | Cestinha',
+  descricao:'Previsualize as colagens do acervo e acesse as aprovacoes no GitHub.',
+  corpo:blocoRevisaoArtes('.'),
+  canonical:'/revisar-artes.html',ativo:'artes',
 }));
 fs.writeFileSync(path.join(P.site,'acervo.html'),pagina({
   titulo:'Arquivo de 59 artes | Cestinha',
