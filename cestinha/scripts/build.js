@@ -11,7 +11,7 @@ import { gerarCestinhaStats } from './stats.js';
 import { gerarMercado } from './mercado.js';
 import { VERBETES, CATEGORIAS, exemplosReais } from './lib/verbetes.js';
 import { montarAcervo, arteEditorialVerificada, ARTES_APROVADAS } from './lib/acervo.js';
-import { renderizarCapaEditorial } from './lib/capas-home.js';
+import { renderizarCapaEditorial, ARTES_TIMES, arteDoTime } from './lib/capas-home.js';
 
 const MENU = [['rodada', 'index.html', 'bola', 'Rodada'], ['agenda', 'agenda.html', 'calendario', 'Agenda'], ['classificacao', 'classificacao.html', 'trofeu', 'Tabela'], ['times', 'times/index.html', 'escudo', 'Times'], ['stats', 'stats.html', 'grafico', 'Stats'], ['mercado', 'mercado.html', 'raio', 'Mercado'], ['aprenda', 'aprenda.html', 'cesta', 'Aprenda'], ['artes', 'artes.html', 'estrela', 'Artes']];
 // Barra de baixo no celular: 4 itens fixos + "Mais" (o resto abre num painel)
@@ -534,6 +534,27 @@ function blocoGaleriaEditorial(raiz,compacta=false) {
     '<p class="arte-vitrine-credito">Artes ilustrativas; não são fotografias das partidas. Nenhuma arte com numeração incorreta é exibida.</p>'+
     '</section>';
 }
+// Artes individuais das franquias, sem jogadores, selecionadas para o
+// carrossel quando nao houver capa especifica do confronto.
+function blocoGaleriaTimes(raiz) {
+  const cards=Object.keys(ARTES_TIMES).flatMap(sigla=>{
+    const t=[...times.values()].find(time=>time.sigla===sigla);
+    const img=arteDoTime(sigla,raiz);
+    return t&&img ? [{t,img}]:[];
+  });
+  if(!cards.length)return '';
+  return '<section class="arte-vitrine arte-vitrine-times" id="times" aria-label="Colagens editoriais das franquias">'+
+    '<div class="arte-vitrine-cabecalho"><div><p class="sobretitulo">SEM JOGADORES</p>'+
+    '<h2>Artes das franquias</h2>'+
+    '<p>Colagens de escudos, cidades e cultura dos times. Sem datas ou placares.</p></div>'+
+    '</div><div class="arte-vitrine-grade arte-vitrine-grade-times">'+
+    cards.map(({t,img})=>'<a class="arte-time-card" href="'+esc(raiz)+'/times/'+slugTime(t)+'.html">'+
+    '<span class="arte-time-card-imagem"><img src="'+esc(img)+'" alt="Colagem editorial do '+esc(t.nome)+
+    '" loading="lazy" decoding="async"></span>'+
+    '<span class="arte-time-card-legenda">'+logo(t,27)+'<b>'+esc(t.nome)+'</b></span></a>').join('')+
+    '</div><p class="arte-vitrine-credito">As demais equipes ainda utilizam o escudo oficial como reserva, até receberem uma arte individual revisada.</p></section>';
+}
+
 // Lista para revisao das 59 artes historicas: nenhuma e ativada automaticamente.
 // Materiais antigos podem ter numeros, equipes e escudos gerados incorretamente.
 function blocoArquivoDeArtes(raiz) {
@@ -1493,6 +1514,7 @@ fs.writeFileSync(path.join(P.site,'artes.html'),pagina({
   titulo:'Artes editoriais | Cestinha',
   descricao:'Coleção de colagens editoriais ilustradas de jogadores da NBA, revisadas por elenco e numeração.',
   corpo:(blocoGaleriaEditorial('.') || '<section class="hero"><h1>Artes em preparação</h1></section>')+
+    blocoGaleriaTimes('.')+
     '<div class="arte-arquivo-cta"><p><b>Acervo histórico:</b> dezenas de colagens e estudos preservados separadamente para revisão.</p>'+
     '<a href="./acervo.html">Explorar 59 rascunhos ↗</a></div>',
   canonical:'/artes.html',ativo:'artes',
