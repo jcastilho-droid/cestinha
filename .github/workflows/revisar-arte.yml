@@ -28,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: cestinha
@@ -65,3 +66,10 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      # Push com GITHUB_TOKEN nao dispara automaticamente outro workflow.
+      # workflow_dispatch e permitido e garante a pagina atualizada logo
+      # depois da decisao, sem aguardar o proximo cron horario.
+      - name: Publicar resultado da revisao no site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run atualizar.yml --repo "$GITHUB_REPOSITORY" --ref main
