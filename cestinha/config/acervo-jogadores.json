@@ -1,0 +1,428 @@
+{
+  "versao": 1,
+  "data_referencia": "2026-11-30",
+  "fonte": "Cestinha data/times/*.json coletados da ESPN",
+  "descricao": "Curadoria inicial de ate tres jogadores importantes por equipe. IDs sao da ESPN, NAO numeros de camisa. Nunca associar a outro time sem reconfirmar elenco.",
+  "times": {
+    "ATL": [
+      {
+        "nome": "Jalen Johnson",
+        "id": "4701230"
+      },
+      {
+        "nome": "Nickeil Alexander-Walker",
+        "id": "4278039"
+      },
+      {
+        "nome": "CJ McCollum",
+        "id": "2490149"
+      }
+    ],
+    "BKN": [
+      {
+        "nome": "Julius Randle",
+        "id": "3064514"
+      },
+      {
+        "nome": "Michael Porter Jr.",
+        "id": "4278104"
+      },
+      {
+        "nome": "Nolan Traore",
+        "id": "5279130"
+      }
+    ],
+    "BOS": [
+      {
+        "nome": "Jayson Tatum",
+        "id": "4065648"
+      },
+      {
+        "nome": "Paul George",
+        "id": "4251"
+      },
+      {
+        "nome": "Payton Pritchard",
+        "id": "4066354"
+      }
+    ],
+    "CHA": [
+      {
+        "nome": "Brandon Miller",
+        "id": "4433287"
+      },
+      {
+        "nome": "Naz Reid",
+        "id": "4396971"
+      },
+      {
+        "nome": "Coby White",
+        "id": "4395651"
+      }
+    ],
+    "CHI": [
+      {
+        "nome": "Matas Buzelis",
+        "id": "4711294"
+      },
+      {
+        "nome": "Norman Powell",
+        "id": "2595516"
+      },
+      {
+        "nome": "Caleb Wilson",
+        "id": "5095151"
+      }
+    ],
+    "CLE": [
+      {
+        "nome": "Donovan Mitchell",
+        "id": "3908809"
+      },
+      {
+        "nome": "James Harden",
+        "id": "3992"
+      },
+      {
+        "nome": "Evan Mobley",
+        "id": "4432158"
+      }
+    ],
+    "DAL": [
+      {
+        "nome": "Cooper Flagg",
+        "id": "5041939"
+      },
+      {
+        "nome": "Kyrie Irving",
+        "id": "6442"
+      },
+      {
+        "nome": "P.J. Washington",
+        "id": "4278078"
+      }
+    ],
+    "DEN": [
+      {
+        "nome": "Nikola Jokic",
+        "id": "3112335"
+      },
+      {
+        "nome": "Jamal Murray",
+        "id": "3936299"
+      },
+      {
+        "nome": "Aaron Gordon",
+        "id": "3064290"
+      }
+    ],
+    "DET": [
+      {
+        "nome": "Cade Cunningham",
+        "id": "4432166"
+      },
+      {
+        "nome": "Jalen Duren",
+        "id": "4433621"
+      },
+      {
+        "nome": "Duncan Robinson",
+        "id": "3157465"
+      }
+    ],
+    "GS": [
+      {
+        "nome": "Stephen Curry",
+        "id": "3975"
+      },
+      {
+        "nome": "Jimmy Butler III",
+        "id": "6430"
+      },
+      {
+        "nome": "Gui Santos",
+        "id": "4997536"
+      }
+    ],
+    "HOU": [
+      {
+        "nome": "Kevin Durant",
+        "id": "3202"
+      },
+      {
+        "nome": "Alperen Sengun",
+        "id": "4871144"
+      },
+      {
+        "nome": "Amen Thompson",
+        "id": "4684740"
+      }
+    ],
+    "IND": [
+      {
+        "nome": "Tyrese Haliburton",
+        "id": "4396993"
+      },
+      {
+        "nome": "Pascal Siakam",
+        "id": "3149673"
+      },
+      {
+        "nome": "Andrew Nembhard",
+        "id": "4395712"
+      }
+    ],
+    "LAC": [
+      {
+        "nome": "Darius Garland",
+        "id": "4396907"
+      },
+      {
+        "nome": "Brandon Ingram",
+        "id": "3913176"
+      },
+      {
+        "nome": "Rui Hachimura",
+        "id": "4066648"
+      }
+    ],
+    "LAL": [
+      {
+        "nome": "Luka Doncic",
+        "id": "3945274"
+      },
+      {
+        "nome": "Austin Reaves",
+        "id": "4066457"
+      },
+      {
+        "nome": "Walker Kessler",
+        "id": "4433136"
+      }
+    ],
+    "MEM": [
+      {
+        "nome": "Ty Jerome",
+        "id": "4065733"
+      },
+      {
+        "nome": "Cameron Boozer",
+        "id": "5041935"
+      },
+      {
+        "nome": "Cedric Coward",
+        "id": "4903027"
+      }
+    ],
+    "MIA": [
+      {
+        "nome": "Giannis Antetokounmpo",
+        "id": "3032977"
+      },
+      {
+        "nome": "Bam Adebayo",
+        "id": "4066261"
+      },
+      {
+        "nome": "Davion Mitchell",
+        "id": "4278053"
+      }
+    ],
+    "MIL": [
+      {
+        "nome": "Tyler Herro",
+        "id": "4395725"
+      },
+      {
+        "nome": "Jaime Jaquez Jr.",
+        "id": "4432848"
+      },
+      {
+        "nome": "Kyle Kuzma",
+        "id": "3134907"
+      }
+    ],
+    "MIN": [
+      {
+        "nome": "Anthony Edwards",
+        "id": "4594268"
+      },
+      {
+        "nome": "LaMelo Ball",
+        "id": "4432816"
+      },
+      {
+        "nome": "Ayo Dosunmu",
+        "id": "4397002"
+      }
+    ],
+    "NO": [
+      {
+        "nome": "Zion Williamson",
+        "id": "4395628"
+      },
+      {
+        "nome": "Trey Murphy III",
+        "id": "4397688"
+      },
+      {
+        "nome": "Dejounte Murray",
+        "id": "3907497"
+      }
+    ],
+    "NY": [
+      {
+        "nome": "Jalen Brunson",
+        "id": "3934672"
+      },
+      {
+        "nome": "Karl-Anthony Towns",
+        "id": "3136195"
+      },
+      {
+        "nome": "Mikal Bridges",
+        "id": "3147657"
+      }
+    ],
+    "OKC": [
+      {
+        "nome": "Shai Gilgeous-Alexander",
+        "id": "4278073"
+      },
+      {
+        "nome": "Chet Holmgren",
+        "id": "4433255"
+      },
+      {
+        "nome": "Jalen Williams",
+        "id": "4593803"
+      }
+    ],
+    "ORL": [
+      {
+        "nome": "Paolo Banchero",
+        "id": "4432573"
+      },
+      {
+        "nome": "Franz Wagner",
+        "id": "4566434"
+      },
+      {
+        "nome": "Desmond Bane",
+        "id": "4066320"
+      }
+    ],
+    "PHI": [
+      {
+        "nome": "LeBron James",
+        "id": "1966"
+      },
+      {
+        "nome": "Tyrese Maxey",
+        "id": "4431678"
+      },
+      {
+        "nome": "Joel Embiid",
+        "id": "3059318"
+      }
+    ],
+    "PHX": [
+      {
+        "nome": "Devin Booker",
+        "id": "3136193"
+      },
+      {
+        "nome": "Jalen Green",
+        "id": "4437244"
+      },
+      {
+        "nome": "Dillon Brooks",
+        "id": "3155526"
+      }
+    ],
+    "POR": [
+      {
+        "nome": "Damian Lillard",
+        "id": "6606"
+      },
+      {
+        "nome": "Deni Avdija",
+        "id": "4683021"
+      },
+      {
+        "nome": "Ja Morant",
+        "id": "4279888"
+      }
+    ],
+    "SA": [
+      {
+        "nome": "Victor Wembanyama",
+        "id": "5104157"
+      },
+      {
+        "nome": "Dylan Harper",
+        "id": "5037871"
+      },
+      {
+        "nome": "Stephon Castle",
+        "id": "4845367"
+      }
+    ],
+    "SAC": [
+      {
+        "nome": "Zach LaVine",
+        "id": "3064440"
+      },
+      {
+        "nome": "Domantas Sabonis",
+        "id": "3155942"
+      },
+      {
+        "nome": "Darius Acuff Jr.",
+        "id": "5142620"
+      }
+    ],
+    "TOR": [
+      {
+        "nome": "Scottie Barnes",
+        "id": "4433134"
+      },
+      {
+        "nome": "RJ Barrett",
+        "id": "4395625"
+      },
+      {
+        "nome": "Kawhi Leonard",
+        "id": "6450"
+      }
+    ],
+    "UTAH": [
+      {
+        "nome": "Lauri Markkanen",
+        "id": "4066336"
+      },
+      {
+        "nome": "Keyonte George",
+        "id": "4433627"
+      },
+      {
+        "nome": "Jaren Jackson Jr.",
+        "id": "4277961"
+      }
+    ],
+    "WSH": [
+      {
+        "nome": "Anthony Davis",
+        "id": "6583"
+      },
+      {
+        "nome": "Trae Young",
+        "id": "4277905"
+      },
+      {
+        "nome": "Kyshawn George",
+        "id": "5174563"
+      }
+    ]
+  }
+}
