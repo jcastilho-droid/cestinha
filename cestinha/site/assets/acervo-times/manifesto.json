@@ -1,0 +1,1035 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-11-30",
+  "origem_elenco": "ESPN via data/times/*.json",
+  "aviso": "Curadoria de 30 times e 3 jogadores por equipe. As colagens aprovadas podem ir ao site; rascunhos precisam de revisao visual e de uniforme.",
+  "times": {
+    "ATL": {
+      "nome": "Atlanta Hawks",
+      "sigla": "ATL",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Jalen Johnson",
+          "id": "4701230",
+          "pasta": "jogadores/jalen-johnson-4701230/",
+          "retrato": "jogadores/jalen-johnson-4701230/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Nickeil Alexander-Walker",
+          "id": "4278039",
+          "pasta": "jogadores/nickeil-alexander-walker-4278039/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "CJ McCollum",
+          "id": "2490149",
+          "pasta": "jogadores/cj-mccollum-2490149/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "BKN": {
+      "nome": "Brooklyn Nets",
+      "sigla": "BKN",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Julius Randle",
+          "id": "3064514",
+          "pasta": "jogadores/julius-randle-3064514/",
+          "retrato": "jogadores/julius-randle-3064514/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Michael Porter Jr.",
+          "id": "4278104",
+          "pasta": "jogadores/michael-porter-jr-4278104/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Nolan Traore",
+          "id": "5279130",
+          "pasta": "jogadores/nolan-traore-5279130/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "BOS": {
+      "nome": "Boston Celtics",
+      "sigla": "BOS",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/037-colagem-celtics-boston-em-verde-e-ouro.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Jayson Tatum",
+          "id": "4065648",
+          "pasta": "jogadores/jayson-tatum-4065648/",
+          "retrato": "jogadores/jayson-tatum-4065648/retrato.svg",
+          "colagem_aprovada": "jogadores/jayson-tatum-4065648/colagem-aprovada.webp",
+          "rascunhos": [
+            "jogadores/jayson-tatum-4065648/rascunhos/059-jayson-tatum-icone-de-boston-em-movimento.webp"
+          ]
+        },
+        {
+          "nome": "Paul George",
+          "id": "4251",
+          "pasta": "jogadores/paul-george-4251/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Payton Pritchard",
+          "id": "4066354",
+          "pasta": "jogadores/payton-pritchard-4066354/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "CHA": {
+      "nome": "Charlotte Hornets",
+      "sigla": "CHA",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Brandon Miller",
+          "id": "4433287",
+          "pasta": "jogadores/brandon-miller-4433287/",
+          "retrato": "jogadores/brandon-miller-4433287/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Naz Reid",
+          "id": "4396971",
+          "pasta": "jogadores/naz-reid-4396971/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Coby White",
+          "id": "4395651",
+          "pasta": "jogadores/coby-white-4395651/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "CHI": {
+      "nome": "Chicago Bulls",
+      "sigla": "CHI",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [
+        "time/rascunhos/044-colagem-urbana-dos-bulls-em-chicago.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Matas Buzelis",
+          "id": "4711294",
+          "pasta": "jogadores/matas-buzelis-4711294/",
+          "retrato": "jogadores/matas-buzelis-4711294/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Norman Powell",
+          "id": "2595516",
+          "pasta": "jogadores/norman-powell-2595516/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Caleb Wilson",
+          "id": "5095151",
+          "pasta": "jogadores/caleb-wilson-5095151/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "CLE": {
+      "nome": "Cleveland Cavaliers",
+      "sigla": "CLE",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [
+        "time/rascunhos/017-a-highly-detailed-collage-poster-for-the-cleveland.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Donovan Mitchell",
+          "id": "3908809",
+          "pasta": "jogadores/donovan-mitchell-3908809/",
+          "retrato": "jogadores/donovan-mitchell-3908809/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "James Harden",
+          "id": "3992",
+          "pasta": "jogadores/james-harden-3992/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Evan Mobley",
+          "id": "4432158",
+          "pasta": "jogadores/evan-mobley-4432158/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "DAL": {
+      "nome": "Dallas Mavericks",
+      "sigla": "DAL",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/041-colagem-gritty-dos-dallas-mavericks.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Cooper Flagg",
+          "id": "5041939",
+          "pasta": "jogadores/cooper-flagg-5041939/",
+          "retrato": "jogadores/cooper-flagg-5041939/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Kyrie Irving",
+          "id": "6442",
+          "pasta": "jogadores/kyrie-irving-6442/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "P.J. Washington",
+          "id": "4278078",
+          "pasta": "jogadores/p-j-washington-4278078/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "DEN": {
+      "nome": "Denver Nuggets",
+      "sigla": "DEN",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/051-colagem-epica-dos-denver-nuggets.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Nikola Jokic",
+          "id": "3112335",
+          "pasta": "jogadores/nikola-jokic-3112335/",
+          "retrato": "jogadores/nikola-jokic-3112335/retrato.svg",
+          "colagem_aprovada": "jogadores/nikola-jokic-3112335/colagem-aprovada.webp",
+          "rascunhos": [
+            "jogadores/nikola-jokic-3112335/rascunhos/049-colagem-epica-de-nikola-jokic-em-denver.webp"
+          ]
+        },
+        {
+          "nome": "Jamal Murray",
+          "id": "3936299",
+          "pasta": "jogadores/jamal-murray-3936299/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Aaron Gordon",
+          "id": "3064290",
+          "pasta": "jogadores/aaron-gordon-3064290/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "DET": {
+      "nome": "Detroit Pistons",
+      "sigla": "DET",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Cade Cunningham",
+          "id": "4432166",
+          "pasta": "jogadores/cade-cunningham-4432166/",
+          "retrato": "jogadores/cade-cunningham-4432166/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Jalen Duren",
+          "id": "4433621",
+          "pasta": "jogadores/jalen-duren-4433621/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Duncan Robinson",
+          "id": "3157465",
+          "pasta": "jogadores/duncan-robinson-3157465/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "GS": {
+      "nome": "Golden State Warriors",
+      "sigla": "GS",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/048-colagem-warriors-energia-da-baia-de-sao-francisco.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Stephen Curry",
+          "id": "3975",
+          "pasta": "jogadores/stephen-curry-3975/",
+          "retrato": "jogadores/stephen-curry-3975/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Jimmy Butler III",
+          "id": "6430",
+          "pasta": "jogadores/jimmy-butler-iii-6430/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Gui Santos",
+          "id": "4997536",
+          "pasta": "jogadores/gui-santos-4997536/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "HOU": {
+      "nome": "Houston Rockets",
+      "sigla": "HOU",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [
+        "time/rascunhos/013-a-dynamic-editorial-collage-poster-for-the-houston.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Kevin Durant",
+          "id": "3202",
+          "pasta": "jogadores/kevin-durant-3202/",
+          "retrato": "jogadores/kevin-durant-3202/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Alperen Sengun",
+          "id": "4871144",
+          "pasta": "jogadores/alperen-sengun-4871144/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Amen Thompson",
+          "id": "4684740",
+          "pasta": "jogadores/amen-thompson-4684740/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "IND": {
+      "nome": "Indiana Pacers",
+      "sigla": "IND",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Tyrese Haliburton",
+          "id": "4396993",
+          "pasta": "jogadores/tyrese-haliburton-4396993/",
+          "retrato": "jogadores/tyrese-haliburton-4396993/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Pascal Siakam",
+          "id": "3149673",
+          "pasta": "jogadores/pascal-siakam-3149673/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Andrew Nembhard",
+          "id": "4395712",
+          "pasta": "jogadores/andrew-nembhard-4395712/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "LAC": {
+      "nome": "LA Clippers",
+      "sigla": "LAC",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Darius Garland",
+          "id": "4396907",
+          "pasta": "jogadores/darius-garland-4396907/",
+          "retrato": "jogadores/darius-garland-4396907/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Brandon Ingram",
+          "id": "3913176",
+          "pasta": "jogadores/brandon-ingram-3913176/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Rui Hachimura",
+          "id": "4066648",
+          "pasta": "jogadores/rui-hachimura-4066648/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "LAL": {
+      "nome": "Los Angeles Lakers",
+      "sigla": "LAL",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/038-colagem-cinematica-dos-lakers-em-los-angeles.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Luka Doncic",
+          "id": "3945274",
+          "pasta": "jogadores/luka-doncic-3945274/",
+          "retrato": "jogadores/luka-doncic-3945274/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Austin Reaves",
+          "id": "4066457",
+          "pasta": "jogadores/austin-reaves-4066457/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Walker Kessler",
+          "id": "4433136",
+          "pasta": "jogadores/walker-kessler-4433136/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "MEM": {
+      "nome": "Memphis Grizzlies",
+      "sigla": "MEM",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Ty Jerome",
+          "id": "4065733",
+          "pasta": "jogadores/ty-jerome-4065733/",
+          "retrato": "jogadores/ty-jerome-4065733/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Cameron Boozer",
+          "id": "5041935",
+          "pasta": "jogadores/cameron-boozer-5041935/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Cedric Coward",
+          "id": "4903027",
+          "pasta": "jogadores/cedric-coward-4903027/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "MIA": {
+      "nome": "Miami Heat",
+      "sigla": "MIA",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/042-colagem-miami-heat-ao-por-do-sol.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Giannis Antetokounmpo",
+          "id": "3032977",
+          "pasta": "jogadores/giannis-antetokounmpo-3032977/",
+          "retrato": "jogadores/giannis-antetokounmpo-3032977/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Bam Adebayo",
+          "id": "4066261",
+          "pasta": "jogadores/bam-adebayo-4066261/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Davion Mitchell",
+          "id": "4278053",
+          "pasta": "jogadores/davion-mitchell-4278053/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "MIL": {
+      "nome": "Milwaukee Bucks",
+      "sigla": "MIL",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Tyler Herro",
+          "id": "4395725",
+          "pasta": "jogadores/tyler-herro-4395725/",
+          "retrato": "jogadores/tyler-herro-4395725/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Jaime Jaquez Jr.",
+          "id": "4432848",
+          "pasta": "jogadores/jaime-jaquez-jr-4432848/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Kyle Kuzma",
+          "id": "3134907",
+          "pasta": "jogadores/kyle-kuzma-3134907/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "MIN": {
+      "nome": "Minnesota Timberwolves",
+      "sigla": "MIN",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Anthony Edwards",
+          "id": "4594268",
+          "pasta": "jogadores/anthony-edwards-4594268/",
+          "retrato": "jogadores/anthony-edwards-4594268/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "LaMelo Ball",
+          "id": "4432816",
+          "pasta": "jogadores/lamelo-ball-4432816/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Ayo Dosunmu",
+          "id": "4397002",
+          "pasta": "jogadores/ayo-dosunmu-4397002/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "NO": {
+      "nome": "New Orleans Pelicans",
+      "sigla": "NO",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Zion Williamson",
+          "id": "4395628",
+          "pasta": "jogadores/zion-williamson-4395628/",
+          "retrato": "jogadores/zion-williamson-4395628/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Trey Murphy III",
+          "id": "4397688",
+          "pasta": "jogadores/trey-murphy-iii-4397688/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Dejounte Murray",
+          "id": "3907497",
+          "pasta": "jogadores/dejounte-murray-3907497/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "NY": {
+      "nome": "New York Knicks",
+      "sigla": "NY",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/045-colagem-urbana-dos-knicks-em-nova-york.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Jalen Brunson",
+          "id": "3934672",
+          "pasta": "jogadores/jalen-brunson-3934672/",
+          "retrato": "jogadores/jalen-brunson-3934672/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Karl-Anthony Towns",
+          "id": "3136195",
+          "pasta": "jogadores/karl-anthony-towns-3136195/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Mikal Bridges",
+          "id": "3147657",
+          "pasta": "jogadores/mikal-bridges-3147657/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "OKC": {
+      "nome": "Oklahoma City Thunder",
+      "sigla": "OKC",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [
+        "time/rascunhos/050-colagem-epica-do-thunder-em-oklahoma-city.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Shai Gilgeous-Alexander",
+          "id": "4278073",
+          "pasta": "jogadores/shai-gilgeous-alexander-4278073/",
+          "retrato": "jogadores/shai-gilgeous-alexander-4278073/retrato.svg",
+          "colagem_aprovada": "jogadores/shai-gilgeous-alexander-4278073/colagem-aprovada.webp",
+          "rascunhos": []
+        },
+        {
+          "nome": "Chet Holmgren",
+          "id": "4433255",
+          "pasta": "jogadores/chet-holmgren-4433255/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Jalen Williams",
+          "id": "4593803",
+          "pasta": "jogadores/jalen-williams-4593803/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "ORL": {
+      "nome": "Orlando Magic",
+      "sigla": "ORL",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Paolo Banchero",
+          "id": "4432573",
+          "pasta": "jogadores/paolo-banchero-4432573/",
+          "retrato": "jogadores/paolo-banchero-4432573/retrato.svg",
+          "colagem_aprovada": "jogadores/paolo-banchero-4432573/colagem-aprovada.webp",
+          "rascunhos": []
+        },
+        {
+          "nome": "Franz Wagner",
+          "id": "4566434",
+          "pasta": "jogadores/franz-wagner-4566434/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Desmond Bane",
+          "id": "4066320",
+          "pasta": "jogadores/desmond-bane-4066320/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "PHI": {
+      "nome": "Philadelphia 76ers",
+      "sigla": "PHI",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [
+        "time/rascunhos/040-colagem-gritty-dos-76ers-na-filadelfia.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "LeBron James",
+          "id": "1966",
+          "pasta": "jogadores/lebron-james-1966/",
+          "retrato": "jogadores/lebron-james-1966/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Tyrese Maxey",
+          "id": "4431678",
+          "pasta": "jogadores/tyrese-maxey-4431678/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Joel Embiid",
+          "id": "3059318",
+          "pasta": "jogadores/joel-embiid-3059318/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "PHX": {
+      "nome": "Phoenix Suns",
+      "sigla": "PHX",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/047-colagem-vibrante-phoenix-suns-no-deserto.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Devin Booker",
+          "id": "3136193",
+          "pasta": "jogadores/devin-booker-3136193/",
+          "retrato": "jogadores/devin-booker-3136193/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Jalen Green",
+          "id": "4437244",
+          "pasta": "jogadores/jalen-green-4437244/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Dillon Brooks",
+          "id": "3155526",
+          "pasta": "jogadores/dillon-brooks-3155526/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "POR": {
+      "nome": "Portland Trail Blazers",
+      "sigla": "POR",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Damian Lillard",
+          "id": "6606",
+          "pasta": "jogadores/damian-lillard-6606/",
+          "retrato": "jogadores/damian-lillard-6606/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Deni Avdija",
+          "id": "4683021",
+          "pasta": "jogadores/deni-avdija-4683021/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Ja Morant",
+          "id": "4279888",
+          "pasta": "jogadores/ja-morant-4279888/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "SA": {
+      "nome": "San Antonio Spurs",
+      "sigla": "SA",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [
+        "time/rascunhos/043-colagem-spurs-san-antonio-em-movimento.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Victor Wembanyama",
+          "id": "5104157",
+          "pasta": "jogadores/victor-wembanyama-5104157/",
+          "retrato": "jogadores/victor-wembanyama-5104157/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": [
+            "jogadores/victor-wembanyama-5104157/rascunhos/039-colagem-esportiva-voo-de-wembanyama.webp",
+            "jogadores/victor-wembanyama-5104157/rascunhos/055-enterrada-celestial-de-wemby.webp"
+          ]
+        },
+        {
+          "nome": "Dylan Harper",
+          "id": "5037871",
+          "pasta": "jogadores/dylan-harper-5037871/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Stephon Castle",
+          "id": "4845367",
+          "pasta": "jogadores/stephon-castle-4845367/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "SAC": {
+      "nome": "Sacramento Kings",
+      "sigla": "SAC",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Zach LaVine",
+          "id": "3064440",
+          "pasta": "jogadores/zach-lavine-3064440/",
+          "retrato": "jogadores/zach-lavine-3064440/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Domantas Sabonis",
+          "id": "3155942",
+          "pasta": "jogadores/domantas-sabonis-3155942/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Darius Acuff Jr.",
+          "id": "5142620",
+          "pasta": "jogadores/darius-acuff-jr-5142620/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "TOR": {
+      "nome": "Toronto Raptors",
+      "sigla": "TOR",
+      "escudo": "time/escudo.svg",
+      "colagem": "time/colagem.webp",
+      "rascunhos": [
+        "time/rascunhos/046-colagem-urbana-dos-raptors-em-toronto.webp"
+      ],
+      "jogadores": [
+        {
+          "nome": "Scottie Barnes",
+          "id": "4433134",
+          "pasta": "jogadores/scottie-barnes-4433134/",
+          "retrato": "jogadores/scottie-barnes-4433134/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "RJ Barrett",
+          "id": "4395625",
+          "pasta": "jogadores/rj-barrett-4395625/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Kawhi Leonard",
+          "id": "6450",
+          "pasta": "jogadores/kawhi-leonard-6450/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "UTAH": {
+      "nome": "Utah Jazz",
+      "sigla": "UTAH",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Lauri Markkanen",
+          "id": "4066336",
+          "pasta": "jogadores/lauri-markkanen-4066336/",
+          "retrato": "jogadores/lauri-markkanen-4066336/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Keyonte George",
+          "id": "4433627",
+          "pasta": "jogadores/keyonte-george-4433627/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Jaren Jackson Jr.",
+          "id": "4277961",
+          "pasta": "jogadores/jaren-jackson-jr-4277961/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    },
+    "WSH": {
+      "nome": "Washington Wizards",
+      "sigla": "WSH",
+      "escudo": "time/escudo.svg",
+      "colagem": null,
+      "rascunhos": [],
+      "jogadores": [
+        {
+          "nome": "Anthony Davis",
+          "id": "6583",
+          "pasta": "jogadores/anthony-davis-6583/",
+          "retrato": "jogadores/anthony-davis-6583/retrato.svg",
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Trae Young",
+          "id": "4277905",
+          "pasta": "jogadores/trae-young-4277905/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        },
+        {
+          "nome": "Kyshawn George",
+          "id": "5174563",
+          "pasta": "jogadores/kyshawn-george-5174563/",
+          "retrato": null,
+          "colagem_aprovada": null,
+          "rascunhos": []
+        }
+      ]
+    }
+  }
+}
