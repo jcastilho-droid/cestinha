@@ -74,6 +74,17 @@ for(const equipe of ['BOS-4065648','DEN-3112335','OKC-4278073','ORL-4432573']){
 }
 assert.ok(home.includes('arte-vitrine-grade'),'Home nao mostra a colecao de artes');
 assert.ok(galeria.includes('galeria-artes.css'),'CSS da galeria nao foi carregado');
+
+assert.ok(galeria.includes('id="times"'),'Secao de escudos premium ausente');
+assert.equal((galeria.match(/class="arte-time-card"/g)||[]).length,8,
+  'Devem existir oito artes independentes de franquias sem jogadores');
+for(const sigla of ['NY','MIA','GS','PHX','DEN','DAL','LAL','TOR']){
+  assert.ok(galeria.includes('/identidade/times-editoriais/'+sigla+'.webp'),
+    'Imagem premium de time nao apareceu na galeria: '+sigla);
+  assert.ok(fs.statSync(path.join('_site','assets','identidade','times-editoriais',sigla+'.webp')).size>40000,
+    'WebP da franquia nao publicado: '+sigla);
+}
+
 assert.ok(home.includes('noticias-colecao'),'Link da galeria nao aparece no topo do carrossel');
 assert.ok(home.indexOf('arte-vitrine-grade')<home.indexOf('Em 30 segundos'),
   'Galeria aprovada deve aparecer logo apos carrossel, nao no fim da home');
