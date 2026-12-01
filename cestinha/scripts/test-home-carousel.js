@@ -116,10 +116,8 @@ if (match) {
   }
   if(html.includes('data-arte-id="rodada-2026-11-30"')){
     const resumo=html.split('data-arte-id="rodada-2026-11-30"')[1].split('</article>')[0];
-    const placas=[...resumo.matchAll(/class="capa-editorial-placa-arte" src="[^"]*\/times-editoriais\/([A-Z]+)\.webp/g)]
-      .map(([,sigla])=>sigla);
-    assert.deepEqual(placas,['DEN','DET','OKC','BOS'],
-      'Cada retângulo sobreposto deve carregar a arte de sua própria franquia');
+    assert.doesNotMatch(resumo,/capa-editorial-(placa|logo-central)/,
+      'As artes dos quatro times devem aparecer sem plaquinhas sobrepostas');
     for(const sigla of ['DEN','DET','OKC','BOS']){
       assert.ok(resumo.includes('/times-editoriais/'+sigla+'.webp'),
         'Arte da franquia ausente dentro da capa do resumo: '+sigla);
