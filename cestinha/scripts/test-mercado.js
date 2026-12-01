@@ -30,6 +30,9 @@ for(const item of data.items){
  assert.match(item.data,/^\d{4}-\d{2}-\d{2}$/);
  assert.ok(page.includes(item.titulo.replace(/&/g,'&amp;')),'Materia nao gerada: '+item.titulo);
 }
-const nav=page.match(/<nav class="barra-inferior"[\s\S]*?<\/nav>/)?.[0]||'';
-assert.equal((nav.match(/<a /g)||[]).length,7,'Barra inferior deve ter 7 itens em 1 linha');
+// Barra do celular: 4 atalhos fixos + botão "Mais"; o restante (inclusive Mercado) fica no painel.
+const nav=page.match(/<nav class="barra-inferior[^"]*"[\s\S]*?<\/nav>/)?.[0]||'';
+assert.equal((nav.match(/<a /g)||[]).length,4,'Barra inferior deve ter 4 atalhos fixos');
+assert.ok(nav.includes('bi-mais'),'Botão Mais ausente na barra inferior');
+assert.ok(/id="painel-mais"[\s\S]*mercado\.html/.test(page),'Mercado deve estar no painel Mais');
 console.log('Mercado validado: '+data.items.length+' itens, fontes, filtros, home e logotipo preservados.');
