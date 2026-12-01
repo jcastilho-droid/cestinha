@@ -188,13 +188,19 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
   const items=teams.map((t,i)=>{
     const arte=arteDoTime(t.sigla,raiz);
     const logo=logoConfiavel(t);
+    const placa=arte && !d.mini
+      ? '<span class="capa-editorial-placa"><img class="capa-editorial-placa-arte" src="'+esc(arte)+
+        '" alt="" loading="lazy" decoding="async">'+
+        (logo?'<img class="capa-editorial-placa-escudo" src="'+esc(logo)+
+          '" alt="" loading="lazy" decoding="async">':'')+'</span>'
+      : (logo?'<img class="capa-editorial-logo-central" src="'+esc(logo)+
+        '" alt="" loading="lazy" decoding="async">':'');
     return '<span class="capa-editorial-time capa-editorial-time-'+(i+1)+
       '" style="--capa-cor:'+cor(t.cor)+'">'+
       '<span class="capa-editorial-papel"></span>'+
       (arte?'<img class="capa-editorial-time-arte" src="'+esc(arte)+
         '" alt="" loading="lazy" decoding="async">':'')+
-      (logo?'<img class="capa-editorial-logo-central" src="'+esc(logo)+
-        '" alt="" loading="lazy" decoding="async">':'')+
+      placa+
       '</span>';
   }).join('');
   return '<div class="capa-editorial capa-editorial-montagem capa-editorial-var-'+variation+
