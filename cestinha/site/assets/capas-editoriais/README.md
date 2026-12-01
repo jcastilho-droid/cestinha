@@ -10,13 +10,13 @@ Artes de colagem editorial produzidas para o carrossel, sem jogadores e sem plac
 | `jogo-401909319.webp` | Cleveland Cavaliers × New York Knicks |
 | `jogo-401909320.webp` | Minnesota Timberwolves × Oklahoma City Thunder |
 
-As capas são associadas ao ID do jogo ou da rodada. O site preserva a imagem inteira com `object-fit:contain` e sobrepõe os logos oficiais da fonte de resultados quando aplicável, para evitar confundir emblemas estilizados da ilustração com a identidade oficial.
+As capas são associadas ao ID do jogo ou da rodada. O site preserva a imagem inteira com `object-fit:contain`, incluindo os escudos que já fazem parte da arte.
 
 **Não usar uma capa com ID de outro jogo.** As ilustrações são artes editoriais, não registros fotográficos do evento.
 
 ## Rodada de 29/11/2026
 
-As imagens abaixo têm escudos oficiais embutidos nos arquivos SVG, com elementos editoriais de cada cidade, sem placar, datas ou jogadores incorretos. O resumo está em WebP e os escudos GS/SA/TOR são sobrepostos pelo HTML em posição de destaque.
+As imagens abaixo têm escudos oficiais embutidos nos arquivos SVG, com elementos editoriais de cada cidade, sem placar, datas ou jogadores incorretos. A capa do resumo está em WebP.
 
 | Arquivo | Conteúdo |
 | --- | --- |
@@ -30,4 +30,4 @@ As imagens abaixo têm escudos oficiais embutidos nos arquivos SVG, com elemento
 
 **Não reutilizar** um arquivo de jogo em confronto de outros times. Os quatro SVGs referenciam emblemas incorporados e correspondentes às equipes da notícia.
 
-As artes finais de Spurs × Celtics e Lakers × Grizzlies foram reaproveitadas da conversa em 30/11/2026, convertidas para WebP e adicionadas ao repositório. O gerador da página `scripts/lib/capas-home.js` escolhe WebP antes de SVG e usa o ID original de cada partida para impedir troca de confrontos. A folha `assets/capas-noticias.css` preserva a composição inteira e mantém os escudos originais visíveis. Os logos oficiais continuam como referência adicional discreta.
+As artes finais de Spurs × Celtics e Lakers × Grizzlies foram reaproveitadas da conversa em 30/11/2026, convertidas para WebP e adicionadas ao repositório. O gerador da página `scripts/lib/capas-home.js` escolhe WebP antes de SVG e usa o ID original de cada partida para impedir troca de confrontos. A folha `assets/capas-noticias.css` preserva a composição inteira e mantém os escudos originais visíveis.

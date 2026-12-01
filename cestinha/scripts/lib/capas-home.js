@@ -72,21 +72,6 @@ export function arteDoTime(sigla,raiz='.') {
   const arquivo=path.join(PASTA,'acervo-conversa','artes',outro);
   return fs.existsSync(arquivo) ? raiz+'/assets/acervo-conversa/artes/'+outro+versao(arquivo):'';
 }
-function escudos(teams,extra=false) {
-  if(!teams?.length)return '';
-  const logos=teams.filter(t=>logoConfiavel(t)).slice(0,3);
-  if(!logos.length)return '';
-  return '<span class="capa-logos-oficiais'+(extra?' capa-logos-resumo':'')+'">'+
-    logos.map(t=>'<span class="capa-logo-medalhao"><img src="'+esc(logoConfiavel(t))+
-      '" loading="lazy" decoding="async" alt="" title="'+
-      esc(t.nome||t.nome_curto||t.sigla||'')+'"></span>').join('')+'</span>';
-}
-function logosDaCapa(id,teams) {
-  const siglas=TIMES_CAPA_RESUMO[id];
-  if(!siglas)return teams;
-  return siglas.map(s=>({sigla:s,nome:s,
-    logo:'https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/'+s.toLowerCase()+'.png'}));
-}
 function selecionarTimes(noticia) {
   const resumo=String(noticia.arteId||'').startsWith('rodada-')||
     noticia.tipo==='RESUMO DA RODADA';
@@ -132,7 +117,6 @@ function jogadorAprovado(noticia,teams,timesPorId){
 export function diagnosticarArteEditorial(noticia,opcoes={}){
   const id=noticia.arteId||'';
   const {resumo,teams}=selecionarTimes(noticia);
-  const mini=Boolean(opcoes.mini);
   const indice=Number(opcoes.indice)||0;
   const preferido=resumo?'times':estiloPreferido(indice);
   const atleta=preferido==='jogadores' ?
@@ -143,8 +127,7 @@ export function diagnosticarArteEditorial(noticia,opcoes={}){
   return {
     id,preferido,aplicado:atleta?'jogadores':'times',atleta,teams,
     resumo,especifica,composicaoCompleta:artesTimes.length===teams.length&&teams.length>0,
-    faltamTimes,precisaJogador:preferido==='jogadores'&&!atleta,
-    mini
+    faltamTimes,precisaJogador:preferido==='jogadores'&&!atleta
   };
 }
 export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
@@ -167,7 +150,8 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
       '" alt="" loading="lazy" decoding="async"></span>'+
       '<span class="capa-jogador-oponente" style="--capa-cor:'+cor(outro?.cor)+'">'+
       (ilustracao?'<img class="capa-oponente-fundo" src="'+esc(ilustracao)+'" alt="" loading="lazy">':'')+
-      (logoOutro?'<img class="capa-oponente-escudo" src="'+esc(logoOutro)+'" alt="" loading="lazy">':'')+
+      (!ilustracao && logoOutro?'<img class="capa-editorial-logo-central" src="'+esc(logoOutro)+
+        '" alt="" loading="lazy" decoding="async">':'')+
       '</span><span class="capa-jogador-rasgo"></span>'+
       '</div>';
   }
@@ -175,14 +159,11 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
   // Caso contrário, a capa específica é usada também nos cards menores.
   const ilustracoesPrimeiro=!d.resumo && d.composicaoCompleta && teams.length===2;
   if(d.especifica&&!ilustracoesPrimeiro){
-    const identidadeGrande=['jogo-401910052','jogo-401910051'].includes(id);
-    return '<div class="capa-editorial capa-editorial-pronta'+
-      (identidadeGrande?' capa-editorial-escudos-ilustrados':'')+
-      '"'+baseAttrs+' data-capa-tipo="original"'+
+    return '<div class="capa-editorial capa-editorial-pronta"'+baseAttrs+
+      ' data-capa-tipo="original"'+
       ' style="--capa-fundo:url(&quot;'+esc(d.especifica)+'&quot;)">'+
       '<img class="capa-editorial-img" src="'+esc(d.especifica)+'" alt=""'+
       ' loading="'+(Number(opcoes.indice)===0?'eager':'lazy')+'" decoding="async">'+
-      (d.especifica.includes('.svg')?'':escudos(logosDaCapa(id,teams),d.resumo))+
       '</div>';
   }
   const items=teams.map((t,i)=>{
@@ -193,7 +174,7 @@ export function renderizarCapaEditorial(noticia,raiz='.',opcoes={}) {
       '<span class="capa-editorial-papel"></span>'+
       (arte?'<img class="capa-editorial-time-arte" src="'+esc(arte)+
         '" alt="" loading="lazy" decoding="async">':'')+
-      (logo && (!arte || d.mini)?'<img class="capa-editorial-logo-central" src="'+esc(logo)+
+      (!arte && logo?'<img class="capa-editorial-logo-central" src="'+esc(logo)+
         '" alt="" loading="lazy" decoding="async">':'')+
       '</span>';
   }).join('');

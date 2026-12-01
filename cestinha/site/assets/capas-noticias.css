@@ -9,12 +9,6 @@
   display:block;width:100%;height:100%;max-width:100%;max-height:100%;
   object-fit:contain;object-position:center;filter:none;transform:none;
 }
-.capa-logos-oficiais{
-  position:absolute;right:12px;bottom:11px;z-index:4;display:flex;align-items:center;gap:8px;
-  background:#090e19de;border:1px solid #e7ddc57a;border-radius:12px;
-  padding:8px 10px;box-shadow:0 5px 18px #0009;
-}
-.capa-logos-oficiais img{display:block;width:34px;height:34px;object-fit:contain}
 .capa-editorial-montagem{
   display:flex;align-items:center;justify-content:center;gap:0;
   padding:4% 3%;background:
@@ -53,10 +47,6 @@
 .capa-editorial-logo-central{
   display:block;position:relative;z-index:5;width:39%;height:39%;object-fit:contain;
   filter:drop-shadow(0 5px 10px #0009);
-  background:#0c111c79;padding:6px;border:2px solid #faf0de66;border-radius:20px;
-}
-.capa-editorial-time:has(.capa-editorial-time-arte) .capa-editorial-logo-central{
-  position:absolute;right:8%;bottom:7%;width:30%;height:30%;padding:7px;
 }
 .capa-editorial-risco{
   position:absolute;z-index:7;width:117%;height:5%;left:-9%;bottom:14%;
@@ -76,65 +66,15 @@
 }
 .noticia-mini-visual .capa-editorial-time-arte{object-fit:cover}
 .noticia-mini-visual .capa-editorial-logo-central{
-  width:42%;height:42%;border-radius:8px;padding:3px;border-width:1px;
-}
-.noticia-mini-visual .capa-editorial-time:has(.capa-editorial-time-arte) .capa-editorial-logo-central{
-  right:3%;bottom:3%;width:34%;height:34%;padding:2px;
+  width:42%;height:42%;
 }
 @media(max-width:720px){
-  .capa-logos-oficiais{right:7px;bottom:7px;padding:5px 6px;gap:5px;border-radius:9px}
-  .capa-logos-oficiais img{width:24px;height:24px}
   .capa-editorial-time{height:96%}
 }
 @media(prefers-reduced-motion:reduce){
  .capa-editorial .capa-editorial-img{transition:none}
 }
 
-/* Escudos oficiais inseridos COMO PARTE da capa, nao como detalhe discreto.
-   A IA desenha apenas a paisagem/textura: o logotipo vem da fonte oficial. */
-.noticia-galeria .capa-editorial-pronta .capa-logos-oficiais{
-  position:absolute;inset:11% 6% auto 6%;z-index:10;
-  display:flex;justify-content:space-between;align-items:center;
-  gap:15%;padding:0;border:0;border-radius:0;
-  background:none;box-shadow:none;pointer-events:none;
-}
-.noticia-galeria .capa-logo-medalhao{
-  display:flex;align-items:center;justify-content:center;
-  flex:0 0 auto;width:clamp(75px,11vw,152px);
-  aspect-ratio:1/1;
-  background:#0b121be8;
-  border:5px solid #f4e9d5;
-  border-radius:19% 23% 16% 25%;
-  box-shadow:0 9px 1px #17151aba,0 18px 28px #05080cbf;
-  transform:rotate(-7deg);
-  outline:2px solid #10151dc9;
-}
-.noticia-galeria .capa-logo-medalhao:nth-child(2){transform:rotate(7deg)}
-.noticia-galeria .capa-logo-medalhao:nth-child(3){transform:rotate(-4deg)}
-.noticia-galeria .capa-logo-medalhao img{
-  display:block;width:85%;height:85%;max-width:85%;max-height:85%;
-  object-fit:contain;filter:drop-shadow(0 3px 4px #03040880);
-  border-radius:4px;
-}
-.noticia-galeria .capa-logos-oficiais.capa-logos-resumo{
-  inset:11% 7% auto 7%;
-  gap:6%;
-}
-.noticia-galeria .capa-logos-resumo .capa-logo-medalhao{
-  width:clamp(58px,9vw,112px);border-width:4px;
-}
-.noticia-mini-visual .capa-logos-oficiais{inset:5% 7% auto 7%!important;gap:8%!important}
-.noticia-mini-visual .capa-logo-medalhao{width:30px!important;border-width:2px!important;border-radius:7px!important}
-.noticia-mini-visual .capa-logo-medalhao img{width:85%!important;height:85%!important}
-@media(max-width:720px){
-  .noticia-galeria .capa-editorial-pronta .capa-logos-oficiais{inset:7% 5% auto 5%;gap:5%}
-  .noticia-galeria .capa-logo-medalhao{width:clamp(56px,20vw,88px);border-width:3px}
-  .noticia-galeria .capa-logos-resumo .capa-logo-medalhao{width:clamp(49px,17vw,72px)}
-}
-
-
-/* Capas finais da conversa: manter logos grandes DESENHADOS na colagem.
-   O escudo oficial adicional fica pequeno no rodape, sem cobrir a pintura. */
 .noticia-galeria .capa-editorial-pronta[style*="--capa-fundo"]::before{
   content:"";position:absolute;z-index:0;inset:-12%;
   background-image:var(--capa-fundo);
@@ -146,28 +86,6 @@
   position:relative;z-index:1;width:100%;height:100%;
   object-fit:contain;object-position:center;
 }
-.noticia-galeria .capa-editorial-escudos-ilustrados .capa-logos-oficiais{
-  inset:auto 11px 9px auto;z-index:5;gap:7px;
-  padding:5px 7px;border-radius:9px;
-  border:1px solid #f5e8d578;background:#0a111be6;
-}
-.noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao,
-.noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao:nth-child(2){
-  flex:0 0 auto;width:38px;height:38px;aspect-ratio:1;transform:none;
-  border:1px solid #e9dfd1a8;border-radius:7px;outline:0;
-  box-shadow:0 2px 8px #0007;
-}
-@media(max-width:720px){
-  .noticia-galeria .capa-editorial-escudos-ilustrados .capa-logos-oficiais{
-    inset:auto 7px 6px auto;gap:4px;padding:3px 4px;
-  }
-  .noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao,
-  .noticia-galeria .capa-editorial-escudos-ilustrados .capa-logo-medalhao:nth-child(2){
-    width:25px;height:25px;border-width:1px;
-  }
-}
-
-
 /* Novos cards editoriais: arte premium de BOS e LAC aparece inteira.
    A composicao nunca oculta o segundo escudo nem mistura atletas. */
 .capa-editorial-montagem .capa-editorial-time:has(.capa-editorial-time-arte){
@@ -175,11 +93,6 @@
 }
 .capa-editorial-montagem .capa-editorial-time-arte{
   object-fit:cover;object-position:center;
-}
-.capa-editorial-montagem .capa-editorial-time:has(.capa-editorial-time-arte) .capa-editorial-logo-central{
-  z-index:7;width:42%;height:42%;right:4%;bottom:5%;
-  border-radius:15px;padding:4px;background:#08111bd9;
-  box-shadow:0 4px 14px #000c;
 }
 .capa-editorial-jogadores{
   display:flex;gap:0;padding:3%;align-items:stretch;justify-content:center;
@@ -195,18 +108,13 @@
   width:100%;height:100%;display:block;object-fit:cover;object-position:center;
 }
 .capa-jogador-oponente{
-  position:relative;z-index:2;width:48%;height:100%;
+  position:relative;z-index:2;width:48%;height:100%;display:grid;place-items:center;
   margin-left:-8%;transform:rotate(5deg);
   overflow:hidden;background:linear-gradient(120deg,#f0e6d4,var(--capa-cor,#263c65));
   box-shadow:0 8px 22px #05091499;
   clip-path:polygon(4% 1%,100% 0,99% 30%,96% 54%,100% 84%,98% 100%,0 97%,4% 69%,0 48%);
 }
 .capa-oponente-fundo{width:100%;height:100%;object-fit:cover;filter:saturate(.95)}
-.capa-oponente-escudo{
-  position:absolute;z-index:4;bottom:8%;right:9%;width:44%;height:44%;
-  object-fit:contain;background:#0c1525dd;border:3px solid #f3e8d6;
-  border-radius:20%;padding:6px;filter:drop-shadow(0 4px 8px #0009);
-}
 .capa-jogador-rasgo{
   position:absolute;z-index:5;pointer-events:none;left:54%;top:-5%;
   width:17px;height:112%;background:#f5e7c8;
@@ -216,12 +124,7 @@
 .noticia-mini-visual .capa-editorial-jogadores{padding:0}
 .noticia-mini-visual .capa-jogador-pintura{width:60%;transform:rotate(-5deg) scale(1.08)}
 .noticia-mini-visual .capa-jogador-oponente{width:47%;margin-left:-5%}
-.noticia-mini-visual .capa-oponente-escudo{width:58%;height:58%;padding:1px;border-width:1px}
-.noticia-mini-visual .capa-editorial-montagem .capa-editorial-time:has(.capa-editorial-time-arte) .capa-editorial-logo-central{
-  width:42%;height:42%;right:4%;bottom:3%;padding:1px;border-width:1px;
-}
 @media(max-width:720px){
   .capa-jogador-pintura{width:62%}
   .capa-jogador-oponente{width:50%}
-  .capa-oponente-escudo{width:49%;height:49%;padding:3px;border-width:2px}
 }

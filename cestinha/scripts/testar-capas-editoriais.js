@@ -30,7 +30,9 @@ const jogo={arteId:'jogo-401909325',tipo:'JOGO IMPERDIVEL',
   titulo:'Spurs e Portland',visitante:SA,casa:POR};
 const art=renderizarCapaEditorial(jogo,'.',{indice:0});
 assert.ok(art.includes('data-capa-tipo="original"'),'Jogo nao usa capa pronta');
-assert.ok(art.includes('capa-logos-oficiais'),'Faltou referencia oficial dos escudos');
+assert.ok(art.includes('jogo-401909325.webp'),'Capa pronta deve preservar a imagem original');
+assert.doesNotMatch(art,/capa-logos-oficiais|capa-logo-medalhao/,
+  'Capa pronta deve aparecer sem plaquinhas sobrepostas');
 assert.ok(!art.includes('acervo-atleta'),'Capa nao pode conter arte de atleta como fallback');
 const desconhecido=renderizarCapaEditorial({...jogo,arteId:'jogo-999999'},'.');
 assert.ok(desconhecido.includes('data-capa-tipo="acervo"'),

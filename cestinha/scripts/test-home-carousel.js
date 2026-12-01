@@ -25,6 +25,10 @@ if (match) {
     assert.ok(fs.existsSync(path.join('_site',relative)),'Link interno quebrado: '+link);
   }
   assert.ok(html.includes('noticia-galeria-editorial'),'Galeria editorial nao encontrada');
+  assert.doesNotMatch(html,/capa-(?:editorial-placa|oponente-escudo|logos-oficiais|logo-medalhao)/,
+    'Capas e cards de notícias não devem renderizar plaquinhas');
+  assert.doesNotMatch(html,/class="capa-(?:editorial-time-arte|oponente-fundo)"[^>]*><img class="capa-editorial-logo-central"/,
+    'Escudo de reserva não deve aparecer sobre uma arte de franquia');
   const artes=[...html.matchAll(/data-arte-id="([^"]+)"/g)].map(m=>m[1]);
   assert.equal(artes.length,slides,'Cada slide deve ter uma arte/ID');
   assert.equal(new Set(artes).size,artes.length,'Artigos repetidos no carrossel');
@@ -52,8 +56,6 @@ if (match) {
       assert.ok(html.includes('/capas-editoriais/'+id+'.webp'),
         'Imagem nao usada no destaque: '+id);
     }
-    assert.ok(html.includes('capa-logos-oficiais'),
-      'Logotipos oficiais dos confrontos ausentes');
   }
   if(html.includes('data-arte-id="rodada-2026-11-29"')){
     const esperado=['rodada-2026-11-29','jogo-401910052','jogo-401910059',
@@ -68,12 +70,6 @@ if (match) {
       'Arte do resumo da rodada 29/11 nao encontrada');
     assert.ok(/data-capa-id="rodada-2026-11-29"[^>]*data-capa-tipo="original"/.test(html),
       'Resumo ainda mostra fundo generico sem a arte pronta');
-    for(const sigla of ['gs','sa','tor']){
-      assert.ok(html.includes('/teamlogos/nba/500/scoreboard/'+sigla+'.png'),
-        'Faltou logo oficial na arte da rodada: '+sigla);
-    }
-    assert.ok(html.includes('capa-logos-resumo'),
-      'Escudos oficiais devem estar dentro da composicao do resumo');
     // O destaque dos Celtics pode alternar para a arte aprovada de Tatum,
     // enquanto Warriors x Clippers exibe DUAS artes premium de franquias.
     for(const id of ['jogo-401910052','jogo-401910059','jogo-401910054','jogo-401910051']){
@@ -115,6 +111,8 @@ if (match) {
 
   }
   if(html.includes('data-arte-id="rodada-2026-11-30"')){
+    const detroit=html.split('data-arte-id="jogo-401910062"')[1].split('</article>')[0];
+    assert.ok(detroit.includes('times-editoriais/DET.webp'),'A arte do Detroit deve permanecer no slide');
     const resumo=html.split('data-arte-id="rodada-2026-11-30"')[1].split('</article>')[0];
     assert.doesNotMatch(resumo,/capa-editorial-(placa|logo-central)/,
       'As artes dos quatro times devem aparecer sem plaquinhas sobrepostas');
@@ -193,7 +191,6 @@ assert.ok(!visual.includes("$('.sec-jogos',zone)?.before(section)"),'Modulo Expl
 console.log('Rodape e modulo Explore validados.');
 
 assert.ok(fs.existsSync('_site/assets/capas-noticias.css'),'CSS das capas nao copiado');
-assert.ok(fs.readFileSync('_site/assets/capas-noticias.css','utf8').includes('.capa-logo-medalhao'),'Escudo oficial em destaque ausente do layout');
 const cssCapas=fs.readFileSync('_site/assets/capas-noticias.css','utf8');
 assert.ok(cssCapas.includes('.capa-editorial-pronta') && cssCapas.includes('object-fit:contain'),
   'Capa ilustrativa deve ser exibida por inteiro');
