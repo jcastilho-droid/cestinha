@@ -429,6 +429,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     });
   }
   if (!noticias.length) return '';
+  const jogosDosCards = comResenha.slice(0,4);
   // Manifesto temporario dos destaques reais da home, usado pelo GitHub Actions
   // para criar so as artes que faltam. Nao e publicado nem salvo no git.
   if (process.env.CESTINHA_ART_MANIFEST) {
@@ -449,7 +450,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
         cores:[cor(item.visitante),cor(item.casa)],
         contexto:item.contexto || '',
       })),
-      minis:comResenha.slice(0,3).map((j,i)=>{
+      minis:jogosDosCards.map((j,i)=>{
         const texto=textosJogo.get(String(j.id))||{};
         return {
           arteId:'jogo-'+j.id,ordem:i,tipo:'MINI CARD',
@@ -488,9 +489,8 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
       '" aria-label="Mostrar destaque '+(i+1)+' de '+noticias.length+
       '" aria-current="'+(i===0?'true':'false')+'"></button>').join('') +
     '</div></div>' : '';
-  const destaques = comResenha.slice(0,3).map((j,i)=>{
+  const destaques = jogosDosCards.map((j,i)=>{
     const texto=textosJogo.get(String(j.id));
-    const p=protagonistaJogo(j);
     return '<a href="'+raiz+'/jogo/'+j.id+'.html" class="noticia-mini" style="--noticia-cor1:'+
       cor(j.visitante)+';--noticia-cor2:'+cor(j.casa)+'">' +
       '<span class="noticia-mini-visual">'+

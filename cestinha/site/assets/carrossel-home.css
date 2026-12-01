@@ -41,7 +41,8 @@
 .noticia-pontos{display:flex;align-items:center;gap:7px}
 .noticia-pontos button{width:28px;height:9px;border:0;padding:0;border-radius:20px;background:#ffffff5c;cursor:pointer;transition:background .2s,width .2s}
 .noticia-pontos button[aria-current=true]{width:45px;background:#ff892c}
-.noticia-minis{margin-top:13px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.noticia-minis{margin-top:13px;display:grid;grid-template-columns:repeat(var(--colunas-cards,3),minmax(0,1fr));gap:12px}
+.noticia-minis:has(> .noticia-mini:nth-child(4)){--colunas-cards:2}
 .noticia-mini{position:relative;display:grid;grid-template-columns:120px minmax(0,1fr);gap:13px;align-items:stretch;min-height:126px;background:linear-gradient(120deg,#152335,#131b28);border:1px solid #314156;border-radius:14px;overflow:hidden;text-decoration:none;color:#e9f2fb;transition:border-color .2s,transform .2s}
 .noticia-mini:hover{border-color:#ff8d46;transform:translateY(-2px);color:#fff}
 .noticia-mini:focus-visible{outline:3px solid #ffbb83;outline-offset:2px}

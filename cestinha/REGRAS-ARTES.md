@@ -4,7 +4,7 @@
 **Nenhuma notícia sem arte relacionada ao assunto.** As capas não podem trazer outro jogo, jogadores de times desatualizados ou placares nas imagens.
 
 ## Como selecionar
-O carrossel alterna a preferência pela posição da notícia: **arte dos times → arte dos jogadores → arte dos times → arte dos jogadores**. O mesmo vale para os cards menores.
+O carrossel alterna a preferência pela posição da notícia: **arte dos times → arte dos jogadores → arte dos times → arte dos jogadores**. A faixa de cards menores mostra até quatro jogos, com preferência pela arte de jogador no segundo card e pelas artes das franquias nos demais.
 
 **Arte dos times:** carrega as colagens premium salvas na pasta `site/assets/identidade/times-editoriais/`, pelo nome `<SIGLA>.webp`. Se as duas artes individuais estiverem prontas, monta um duelo com ambas. Se faltar alguma, usa a capa específica do confronto quando disponível, no carrossel e nos cards menores. Na falta dela, monta um visual com os escudos oficiais.
 

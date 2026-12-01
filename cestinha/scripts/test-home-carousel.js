@@ -114,6 +114,17 @@ if (match) {
       'Estilo das capas com jogadores nao existe');
 
   }
+  if(html.includes('data-arte-id="rodada-2026-11-30"')){
+    const cards=[...html.matchAll(/<a [^>]*class="noticia-mini"[^>]*>[\s\S]*?<\/a>/g)]
+      .map(([card])=>card);
+    assert.equal(cards.length,4,'A rodada deve exibir os quatro cards menores');
+    assert.ok(cards[3].includes('data-capa-id="jogo-401910065"'),
+      'Celtics × Mavericks deve aparecer no quarto card menor');
+    for(const sigla of ['BOS','DAL']){
+      assert.ok(cards[3].includes('/times-editoriais/'+sigla+'.webp'),
+        'Arte da franquia ausente no card de Celtics × Mavericks: '+sigla);
+    }
+  }
   assert.ok(html.includes('noticia-creditos'),'Creditos editoriais ausentes');
   if(slides>1)assert.ok(html.includes('data-noticia-indice'),'Carrossel sem dots');
   console.log('Carrossel validado: '+slides+' noticias, '+links.length+' links internos existentes.');

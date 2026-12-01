@@ -96,11 +96,10 @@ function selecionarTimes(noticia) {
   }
   return {resumo,teams:saida};
 }
-// Alternancia deterministica: ao longo da home (e nos mini-cards), as
-// preferencias sao TIMES / JOGADORES / TIMES / JOGADORES. Se nao existir
-// jogador validado, cai para TIMES sem mostrar um atleta de outra noticia.
+// O quarto card menor destaca o duelo das duas franquias.
 export function estiloPreferido(indice=0,mini=false) {
-  return (Math.abs(Number(indice)||0)+(mini?0:0))%2===0 ? 'times' : 'jogadores';
+  const posicao=Math.abs(Number(indice)||0);
+  return posicao%2===0 || (mini && posicao===3) ? 'times' : 'jogadores';
 }
 function jogadorAprovado(noticia,teams,timesPorId){
   const citados=Array.isArray(noticia.jogadores)?noticia.jogadores:[];
