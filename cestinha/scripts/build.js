@@ -398,10 +398,12 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     semRepetir.add(item.href); noticias.push(item);
   };
   if (resumo?.titulo) {
-    const timesResumo = [...new Map(
+    const timesDaRodada = new Map(
       [...comResenha, ...jogos].flatMap(j=>[j.visitante,j.casa])
         .filter(Boolean).map(t=>[t.sigla,t])
-    ).values()].slice(0,3);
+    );
+    const siglasDaCapa = TIMES_CAPA_RESUMO['rodada-' + dia] || [...timesDaRodada.keys()].slice(0,3);
+    const timesResumo = siglasDaCapa.map(sigla=>timesDaRodada.get(sigla)).filter(Boolean);
     const palco = comResenha.find(j=>j.arena?.foto) || jogos.find(j=>j.arena?.foto);
     const p = palco && protagonistaJogo(palco);
     add({
@@ -429,7 +431,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
     });
   }
   if (!noticias.length) return '';
-  const jogosDosCards = comResenha.slice(0,4);
+  const jogosDosCards = comResenha.slice(0,3);
   // Manifesto temporario dos destaques reais da home, usado pelo GitHub Actions
   // para criar so as artes que faltam. Nao e publicado nem salvo no git.
   if (process.env.CESTINHA_ART_MANIFEST) {
@@ -445,7 +447,7 @@ function blocoCarrosselHome(dia, jogos, resumo, raiz) {
         times:[item.visitante?.nome || item.visitante?.nome_curto || '',
                item.casa?.nome || item.casa?.nome_curto || ''].filter(Boolean),
         siglas:item.tipo==='RESUMO DA RODADA'
-          ? (TIMES_CAPA_RESUMO[item.arteId] || (item.timesResumo||[]).map(t=>t.sigla)).slice(0,3)
+          ? item.timesResumo.map(t=>t.sigla)
           : [item.visitante?.sigla || '', item.casa?.sigla || ''].filter(Boolean),
         cores:[cor(item.visitante),cor(item.casa)],
         contexto:item.contexto || '',

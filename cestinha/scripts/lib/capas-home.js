@@ -41,9 +41,11 @@ const ACERVO_COMPLEMENTAR=Object.freeze({
  SA:'043-colagem-spurs-san-antonio-em-movimento.webp',
  CLE:'017-a-highly-detailed-collage-poster-for-the-cleveland.webp'
 });
-// O resumo de 29/11 destaca Gui Santos, Wembanyama e Scottie Barnes.
-// Nao confundir esses clubes com os primeiros da ordem da lista de jogos.
-export const TIMES_CAPA_RESUMO=Object.freeze({'rodada-2026-11-29':['GS','SA','TOR']});
+// Seleção editorial dos painéis quando a rodada tem uma composição própria.
+export const TIMES_CAPA_RESUMO=Object.freeze({
+  'rodada-2026-11-29':['GS','SA','TOR'],
+  'rodada-2026-11-30':['DEN','DET','OKC','BOS'],
+});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const cor=s=>/^#[a-f0-9]{6}$/i.test(s||'')?s:'#df712f';
 const logoConfiavel=t=>typeof t?.logo==='string'&&/^https:\/\/a\.espncdn\.com\//.test(t.logo) ? t.logo:'';
@@ -89,17 +91,16 @@ function selecionarTimes(noticia) {
   const resumo=String(noticia.arteId||'').startsWith('rodada-')||
     noticia.tipo==='RESUMO DA RODADA';
   const fonte=resumo ? (noticia.timesResumo||[]) : [noticia.visitante,noticia.casa];
+  const limite=TIMES_CAPA_RESUMO[noticia.arteId]?.length ?? 3;
   const saida=[];const vistos=new Set();
   for(const t of fonte){
     if(t?.sigla && !vistos.has(t.sigla)){saida.push(t);vistos.add(t.sigla);}
-    if(saida.length>=3)break;
+    if(saida.length>=limite)break;
   }
   return {resumo,teams:saida};
 }
-// O quarto card menor destaca o duelo das duas franquias.
-export function estiloPreferido(indice=0,mini=false) {
-  const posicao=Math.abs(Number(indice)||0);
-  return posicao%2===0 || (mini && posicao===3) ? 'times' : 'jogadores';
+export function estiloPreferido(indice=0) {
+  return Math.abs(Number(indice)||0)%2===0 ? 'times' : 'jogadores';
 }
 function jogadorAprovado(noticia,teams,timesPorId){
   const citados=Array.isArray(noticia.jogadores)?noticia.jogadores:[];
@@ -133,7 +134,7 @@ export function diagnosticarArteEditorial(noticia,opcoes={}){
   const {resumo,teams}=selecionarTimes(noticia);
   const mini=Boolean(opcoes.mini);
   const indice=Number(opcoes.indice)||0;
-  const preferido=resumo?'times':estiloPreferido(indice,mini);
+  const preferido=resumo?'times':estiloPreferido(indice);
   const atleta=preferido==='jogadores' ?
     jogadorAprovado(noticia,teams,opcoes.timesPorId) : null;
   const especifica=capaEspecifica(id,opcoes.raiz||'.');

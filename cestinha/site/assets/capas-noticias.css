@@ -40,6 +40,7 @@
 .capa-editorial-time-1{transform:rotate(-7deg) scale(1.03);z-index:2}
 .capa-editorial-time-2{transform:rotate(5deg) scale(1.04);z-index:3}
 .capa-editorial-time-3{transform:rotate(-3deg) scale(1.01);z-index:1}
+.capa-editorial-time-4{transform:rotate(4deg) scale(1.01);z-index:2}
 .capa-editorial-papel{
   position:absolute;inset:0;background:
   radial-gradient(circle at 68% 24%,var(--capa-cor,#ee7925),transparent 65%),
