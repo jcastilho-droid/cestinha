@@ -52,7 +52,10 @@
       "experiencia": 10,
       "universidade": "Kentucky",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "36.7",
@@ -108,7 +111,10 @@
       "experiencia": 5,
       "universidade": "Kansas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "33.4",
@@ -164,7 +170,10 @@
       "experiencia": 13,
       "universidade": "Arizona",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "29.2",
@@ -192,7 +201,10 @@
       "experiencia": 18,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "22.1",
@@ -361,7 +373,7 @@
       "universidade": "Stanford",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1726,5 +1738,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-11-30T17:46:39.827Z"
+  "atualizado_em": "2026-12-01T02:11:03.496Z"
 }

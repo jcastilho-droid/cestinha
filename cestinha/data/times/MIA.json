@@ -52,7 +52,10 @@
       "experiencia": 14,
       "universidade": null,
       "pais": "Greece",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "32.3",
@@ -164,7 +167,10 @@
       "experiencia": 3,
       "universidade": "Arizona",
       "pais": "Sweden",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "28.6",
@@ -1713,5 +1719,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-11-30T17:46:44.601Z"
+  "atualizado_em": "2026-12-01T02:11:07.512Z"
 }

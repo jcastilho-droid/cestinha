@@ -86,10 +86,7 @@
       "experiencia": 9,
       "universidade": "Michigan",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 12,
         "min": "30.5",
@@ -204,7 +201,10 @@
       "experiencia": 7,
       "universidade": "DePaul",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "25.9",
@@ -288,7 +288,10 @@
       "experiencia": 9,
       "universidade": "Maryland",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "27.1",
@@ -1745,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-11-30T17:46:40.296Z"
+  "atualizado_em": "2026-12-01T02:11:03.965Z"
 }

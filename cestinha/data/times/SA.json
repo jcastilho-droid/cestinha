@@ -52,7 +52,10 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "30.8",
@@ -80,7 +83,10 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "31.0",
@@ -1698,5 +1704,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-11-30T17:46:50.511Z"
+  "atualizado_em": "2026-12-01T02:11:12.442Z"
 }

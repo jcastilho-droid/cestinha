@@ -254,10 +254,7 @@
       "experiencia": 5,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "21.6",
@@ -313,7 +310,10 @@
       "experiencia": 12,
       "universidade": "Arizona",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 8,
         "min": "13.6",
@@ -1731,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-11-30T17:46:42.122Z"
+  "atualizado_em": "2026-12-01T02:11:05.415Z"
 }

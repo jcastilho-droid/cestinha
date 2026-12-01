@@ -192,10 +192,7 @@
       "experiencia": 8,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "22.3",
@@ -252,7 +249,7 @@
       "universidade": "Nevada",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1732,5 +1729,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-11-30T17:46:39.381Z"
+  "atualizado_em": "2026-12-01T02:11:03.046Z"
 }

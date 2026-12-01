@@ -311,7 +311,7 @@
       "universidade": "Kansas",
       "pais": "Ukraine",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1769,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-11-30T17:46:51.489Z"
+  "atualizado_em": "2026-12-01T02:11:13.377Z"
 }
