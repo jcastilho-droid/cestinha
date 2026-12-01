@@ -1,0 +1,52 @@
+{
+  "titulo": "Coby White acerta 7 bolas de três e o Hornets estraga a estreia do técnico interino do Wizards",
+  "subtitulo": "Hornets 115 a 103 Wizards em Charlotte",
+  "corpo": "O Hornets mandou bem desde o começo e venceu o Wizards por 115 a 103 em Charlotte. O primeiro quarto de 35 a 26 deu o tom, e a vantagem chegou a 23 pontos. Segundo a ESPN, foi a estreia de Adam Caporn como técnico interino do Wizards, e não deu certo.\n\nCoby White foi o nome da noite: 32 pts, 2 reb, 2 ast, com 7 de 12 de três, melhor marca dele na temporada nas bolas de longe. Brandon Miller somou 24 pts, 3 reb, 6 ast e Naz Reid fez duplo-duplo com 16 pts, 10 reb, 4 ast.\n\nNo Wizards, Trae Young fez 26 pts, 2 reb, 7 ast e Anthony Davis anotou 20 pts, 10 reb, 7 ast.\n\n**E agora?** O Hornets vai a 5-14 e lidera a série da temporada por 2 a 1. O Wizards cai para 7-14, com três derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Hornets",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Coby White",
+    "Brandon Miller",
+    "Naz Reid",
+    "Trae Young",
+    "Anthony Davis"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hornets chega a 5-14 e o Wizards emenda a terceira derrota seguida, agora com técnico interino.",
+  "notas": [
+    {
+      "jogador": "Coby White",
+      "nota": 9,
+      "comentario": "32 pontos e sete bolas de três"
+    },
+    {
+      "jogador": "Brandon Miller",
+      "nota": 7,
+      "comentario": "24 pontos e 6 assistências, mas 2 de 10 de três"
+    },
+    {
+      "jogador": "Naz Reid",
+      "nota": 7,
+      "comentario": "Duplo-duplo com 16 pontos e 10 rebotes"
+    },
+    {
+      "jogador": "Trae Young",
+      "nota": 7,
+      "comentario": "26 pontos eficientes, sem conseguir segurar o placar"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910061",
+    "data_rodada": "2026-11-30"
+  },
+  "escrito_em": "2026-12-01T13:13:51.941Z"
+}

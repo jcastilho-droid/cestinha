@@ -1,0 +1,52 @@
+{
+  "titulo": "John Collins faz 33, recorde na temporada, e o Pistons derruba o Nuggets",
+  "subtitulo": "Pistons 112 a 99 Nuggets em Detroit",
+  "corpo": "Mesmo desfalcado, o Pistons controlou o Nuggets em Detroit e venceu por 112 a 99. Foram 18 bolas de três do time da casa, contra só 9 do Nuggets, que também cometeu 19 erros.\n\nJohn Collins foi o cestinha com sua melhor marca na temporada, segundo a ESPN: 33 pts, 4 reb, 1 ast, com 12 de 17 nos arremessos e 6 de 9 de três. Isaiah Joe quase fez um triplo-duplo: 18 pts, 8 reb, 10 ast. Javonte Green ajudou com 14 pontos.\n\nPelo Nuggets, Nikola Jokic fez 28 pts, 18 reb, 5 ast, mas jogou praticamente sozinho. Cameron Johnson somou 18 pontos, com 6 de 16 nos arremessos.\n\n**E agora?** O Pistons vai a 13-7 e segue líder da divisão Central. O Nuggets cai para 11-8, com duas derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Pistons",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "John Collins",
+    "Isaiah Joe",
+    "Javonte Green",
+    "Nikola Jokic",
+    "Cameron Johnson"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pistons chega a 13-7 e mantém a liderança da Central; o Nuggets perde a segunda seguida.",
+  "notas": [
+    {
+      "jogador": "John Collins",
+      "nota": 9,
+      "comentario": "33 pontos com 12 de 17"
+    },
+    {
+      "jogador": "Isaiah Joe",
+      "nota": 8,
+      "comentario": "Duplo-duplo com 10 assistências e 3 roubos"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8,
+      "comentario": "28 pontos e 18 rebotes na derrota"
+    },
+    {
+      "jogador": "Cameron Johnson",
+      "nota": 5.5,
+      "comentario": "18 pontos, mas 1 de 7 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910062",
+    "data_rodada": "2026-11-30"
+  },
+  "escrito_em": "2026-12-01T13:13:51.944Z"
+}

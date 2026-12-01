@@ -1,0 +1,53 @@
+{
+  "titulo": "SGA faz 15 no terceiro quarto e o Thunder vira em Brooklyn para quebrar jejum",
+  "subtitulo": "Thunder 109 a 101 Nets no Brooklyn",
+  "corpo": "O Thunder começou mal, chegou a perder por 20 e foi para o intervalo atrás por 63 a 49. Mas o terceiro quarto de 37 a 18 virou o jogo, e a vitória por 109 a 101 encerrou uma sequência de quatro derrotas.\n\nShai Gilgeous-Alexander comandou a reação: 31 pts, 6 reb, 6 ast, sendo 15 pontos no terceiro período, segundo a ESPN. No fim, ele acertou dois arremessos seguidos e Alex Caruso matou a bola de três que fechou o placar. Jared McCain fez 20 pontos e Ajay Mitchell somou 16 pts, 6 reb, 7 ast.\n\nNo Nets, Michael Porter Jr. fez 24 pts, 8 reb, 5 ast e Julius Randle anotou 20 pontos.\n\n**E agora?** O Thunder volta a ter campanha positiva, 11-10. O Nets cai para 5-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Thunder",
+    "Nets"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Alex Caruso",
+    "Jared McCain",
+    "Ajay Mitchell",
+    "Michael Porter Jr.",
+    "Julius Randle"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Thunder quebra uma sequência de quatro derrotas e volta a ficar acima de 50% de aproveitamento.",
+  "notas": [
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 8.5,
+      "comentario": "31 pontos e a virada no terceiro quarto"
+    },
+    {
+      "jogador": "Alex Caruso",
+      "nota": 8,
+      "comentario": "16 pontos, 3 roubos e a bola de três final"
+    },
+    {
+      "jogador": "Ajay Mitchell",
+      "nota": 7.5,
+      "comentario": "16 pontos e 7 assistências"
+    },
+    {
+      "jogador": "Michael Porter Jr.",
+      "nota": 7,
+      "comentario": "24 pontos, seis bolas de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910063",
+    "data_rodada": "2026-11-30"
+  },
+  "escrito_em": "2026-12-01T13:13:51.946Z"
+}

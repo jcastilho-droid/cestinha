@@ -1,0 +1,52 @@
+{
+  "titulo": "Bucks surpreende o Spurs, que jogou sem Wembanyama, e segura a reação no fim",
+  "subtitulo": "Bucks 132 a 125 Spurs em Milwaukee",
+  "corpo": "Que isso, Bucks! Um dos piores times da liga venceu o Spurs por 132 a 125 em Milwaukee. O primeiro quarto de 43 a 29 abriu caminho, e a vantagem chegou a 26. O Spurs, sem Victor Wembanyama e Dylan Harper, segundo a ESPN, fez 43 pontos no último quarto e assustou, mas não deu.\n\nRyan Rollins foi o cestinha com 21 pts, 7 reb, 8 ast. Kel'el Ware fez duplo-duplo (20 pts, 11 reb, 5 ast) e Tyler Herro somou 19 pontos. O Bucks acertou 50% de três.\n\nNo Spurs, Stephon Castle fez 27 pts, 11 reb, 8 ast e Julian Champagnie também anotou 27, com 7 bolas de três.\n\n**E agora?** O Bucks vai a 4-18, com duas vitórias seguidas. O Spurs cai para 17-5, mas segue líder do Sudoeste.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Bucks",
+    "Spurs"
+  ],
+  "jogadores": [
+    "Ryan Rollins",
+    "Kel'el Ware",
+    "Tyler Herro",
+    "Stephon Castle",
+    "Julian Champagnie"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O lanterna da Central derruba o líder do Sudoeste, que segue em 17-5.",
+  "notas": [
+    {
+      "jogador": "Ryan Rollins",
+      "nota": 8,
+      "comentario": "21 pontos, 7 rebotes e 8 assistências"
+    },
+    {
+      "jogador": "Kel'el Ware",
+      "nota": 8,
+      "comentario": "Duplo-duplo e lances livres que fecharam o jogo"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 8,
+      "comentario": "Duplo-duplo de 27 pontos e 11 rebotes"
+    },
+    {
+      "jogador": "Julian Champagnie",
+      "nota": 7.5,
+      "comentario": "27 pontos e sete bolas de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910066",
+    "data_rodada": "2026-11-30"
+  },
+  "escrito_em": "2026-12-01T13:13:51.948Z"
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Hawks embalado visita o Heat de Giannis em duelo de cima da tabela do Leste",
+  "subtitulo": "Hawks x Heat, 21h30",
+  "corpo": "Se der para ver um jogo só hoje, vá de Hawks x Heat. É briga direta na parte de cima do Leste: o Hawks é o 2º colocado, com 13-6 e seis vitórias seguidas, e o Heat é o 4º, com 12-7 e 9-1 nos últimos 10 jogos. Do lado de Miami, Giannis Antetokounmpo chega com médias de 28.5 pontos e 13.1 rebotes por jogo. No Hawks, Nickeil Alexander-Walker lidera com 21.1 pontos por jogo, mas o time não terá CJ McCollum, lesionado. Dois times em boa fase, um olho na tabela e Giannis em quadra: papo reto, é o jogo da noite.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Heat"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Nickeil Alexander-Walker",
+    "CJ McCollum"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910070",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Giannis Antetokounmpo contra o garrafão do Hawks, que vem de seis vitórias seguidas.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-01"
+  },
+  "escrito_em": "2026-12-01T13:13:51.979Z"
+}

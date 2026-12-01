@@ -1,0 +1,52 @@
+{
+  "titulo": "Zion faz 34 e o Pelicans vence o Kings em Sacramento",
+  "subtitulo": "Pelicans 113 a 105 Kings em Sacramento",
+  "corpo": "O Pelicans liderou praticamente o jogo todo e venceu o Kings por 113 a 105 em Sacramento. Houve só uma troca de liderança, e a vantagem chegou a 18 pontos. O Kings encostou no último quarto, mas uma enterrada de Zion Williamson no rebote ofensivo, a 24 segundos do fim, deixou o placar em 111 a 103.\n\nZion foi brabo: 34 pts, 12 reb, 5 ast, com 14 de 19 nos arremessos. Jeremiah Fears fez 21 pontos e Bryce McGowens somou 18, com 4 bolas de três.\n\nNo Kings, Darius Acuff Jr. foi o cestinha com 32 pts, 2 reb, 7 ast. Dylan Cardwell fez duplo-duplo com 10 pts, 10 reb, 0 ast.\n\n**E agora?** O Pelicans vai a 7-15 e lidera a série da temporada por 2 a 0. O Kings cai para 2-18, com quatro derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Pelicans",
+    "Kings"
+  ],
+  "jogadores": [
+    "Zion Williamson",
+    "Jeremiah Fears",
+    "Bryce McGowens",
+    "Darius Acuff Jr.",
+    "Dylan Cardwell"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Kings chega a quatro derrotas seguidas e segue com a pior campanha do Oeste, 2-18.",
+  "notas": [
+    {
+      "jogador": "Zion Williamson",
+      "nota": 9,
+      "comentario": "34 pontos e 12 rebotes com 14 de 19"
+    },
+    {
+      "jogador": "Jeremiah Fears",
+      "nota": 6.5,
+      "comentario": "21 pontos, mas 6 de 17"
+    },
+    {
+      "jogador": "Bryce McGowens",
+      "nota": 7.5,
+      "comentario": "18 pontos com 4 bolas de três"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 7.5,
+      "comentario": "32 pontos na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910067",
+    "data_rodada": "2026-11-30"
+  },
+  "escrito_em": "2026-12-01T13:13:51.948Z"
+}

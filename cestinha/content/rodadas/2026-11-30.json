@@ -1,0 +1,44 @@
+{
+  "titulo": "Rockets vence o Lakers, Bucks derruba o Spurs e SGA tira o Thunder do buraco",
+  "subtitulo": "O resumo dos 7 jogos de segunda-feira, 30 de novembro",
+  "corpo": "E aí, aqui é o Cestinha. Segunda-feira com duelo de gigantes do Oeste e uma zebra das grandes em Milwaukee.\n\n**Rockets 110 a 105 Lakers**: duelo de campanhas iguais e o Rockets levou, com Alperen Sengun (27 pts, 3 reb, 8 ast). Quarta vitória seguida, e agora os dois estão em 16-5.\n\n**Bucks 132 a 125 Spurs**: que isso! O Bucks, com 4-18, venceu o líder do Sudoeste, que jogou sem Wembanyama. Ryan Rollins fez 21 pts, 7 reb, 8 ast.\n\n**Thunder 109 a 101 Nets**: o Thunder perdeu por 20, virou com um terceiro quarto de 37 a 18 e encerrou sequência de quatro derrotas. Shai Gilgeous-Alexander fez 31 pts, 6 reb, 6 ast.\n\n**Pistons 112 a 99 Nuggets**: John Collins fez 33 pontos, melhor marca na temporada, e o Pistons segue líder da Central. Nikola Jokic fez 28 pts, 18 reb, 5 ast na derrota.\n\n**Celtics 125 a 101 Mavericks**: passeio em Dallas, com Jayson Tatum em 22 pts, 7 reb, 10 ast e Jordan Walsh perfeito em 7 de 7.\n\n**Hornets 115 a 103 Wizards**: Coby White acertou 7 bolas de três e fez 32 pontos.\n\n**Pelicans 113 a 105 Kings**: Zion Williamson dominou e o Kings perdeu a quarta seguida.\n\n**Destaque da noite**: Zion Williamson, com 34 pts, 12 reb, 5 ast e 14 de 19 nos arremessos.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "Lakers",
+    "Bucks",
+    "Spurs",
+    "Thunder",
+    "Nets",
+    "Pistons",
+    "Nuggets",
+    "Celtics",
+    "Mavericks",
+    "Hornets",
+    "Wizards",
+    "Pelicans",
+    "Kings"
+  ],
+  "jogadores": [
+    "Alperen Sengun",
+    "Ryan Rollins",
+    "Shai Gilgeous-Alexander",
+    "John Collins",
+    "Nikola Jokic",
+    "Jayson Tatum",
+    "Jordan Walsh",
+    "Coby White",
+    "Zion Williamson"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-11-30"
+  },
+  "escrito_em": "2026-12-01T13:13:51.980Z"
+}

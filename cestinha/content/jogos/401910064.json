@@ -1,0 +1,54 @@
+{
+  "titulo": "Sengun comanda, Rockets vence o Lakers e encosta na briga do Oeste",
+  "subtitulo": "Rockets 110 a 105 Lakers em Houston",
+  "corpo": "Duelo de times com a mesma campanha e o Rockets levou a melhor em Houston: 110 a 105. Foram sete trocas de liderança, e o último quarto de 32 a 28 decidiu a parada.\n\nAlperen Sengun foi o cestinha com 27 pts, 3 reb, 8 ast e 10 de 14 nos arremessos. Amen Thompson fez 22 pontos com 9 de 13, e Jabari Smith Jr. fechou com duplo-duplo: 18 pts, 11 reb, 2 ast. Kevin Durant somou 15 pontos errando só um arremesso.\n\nNo Lakers, Luka Doncic fez 26 pts, 1 reb, 9 ast, mas acertou só 9 de 26. Austin Reaves ficou em 6 de 19. Sandro Mamukelashvili fez 17 pontos e acertou cinco bolas de três.\n\n**E agora?** O Rockets chega à quarta vitória seguida e vai a 16-5, mesma campanha do Lakers, que segue líder do Pacífico.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "Lakers"
+  ],
+  "jogadores": [
+    "Alperen Sengun",
+    "Amen Thompson",
+    "Jabari Smith Jr.",
+    "Kevin Durant",
+    "Luka Doncic",
+    "Austin Reaves",
+    "Sandro Mamukelashvili"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Rockets emenda a quarta vitória seguida e iguala o Lakers em 16-5.",
+  "notas": [
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 8.5,
+      "comentario": "27 pontos e 8 assistências com 10 de 14"
+    },
+    {
+      "jogador": "Amen Thompson",
+      "nota": 8,
+      "comentario": "22 pontos com 9 de 13"
+    },
+    {
+      "jogador": "Jabari Smith Jr.",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo com 18 pontos e 11 rebotes"
+    },
+    {
+      "jogador": "Luka Doncic",
+      "nota": 6,
+      "comentario": "26 pontos, mas 9 de 26 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910064",
+    "data_rodada": "2026-11-30"
+  },
+  "escrito_em": "2026-12-01T13:13:51.947Z"
+}
