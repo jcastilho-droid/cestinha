@@ -706,10 +706,10 @@ function blocoRodada(dia, rodada, raiz, home = false) {
 function listaAnteriores(atual, raiz) {
   const outros = dias.filter((d) => d.dia !== atual).reverse().slice(0, 30);
   if (!outros.length) return '';
-  return `<section class="anteriores">
-  <h2 class="titulo-secao"><span>Rodadas anteriores</span></h2>
-  <ul>${outros.map((d) => `<li><a href="${raiz}/rodada/${d.dia}.html"><span>${esc(dataPorExtenso(d.dia))}</span><span class="qtd">${d.rodada.jogos.length} jogos →</span></a></li>`).join('')}</ul>
-</section>`;
+  return `<details class="anteriores">
+  <summary>Rodadas anteriores</summary>
+  <ul>${outros.map((d) => `<li><a href="${raiz}/rodada/${d.dia}.html"><span>${esc(dataPorExtenso(d.dia))}</span><span class="qtd">${d.rodada.jogos.length} jogos</span></a></li>`).join('')}</ul>
+</details>`;
 }
 
 function tabelaBox(t) {

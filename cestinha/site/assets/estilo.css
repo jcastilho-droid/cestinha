@@ -181,11 +181,17 @@ a.card-jogo:hover { text-decoration: none; border-color: var(--laranja); transfo
 .lider-nome { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 14px; line-height: 1.2; }
 
 /* ---------- rodadas anteriores ---------- */
-.anteriores ul { list-style: none; padding: 0; margin: 0; border: 1px solid var(--borda); border-radius: var(--raio); overflow: hidden; }
-.anteriores li a { display: flex; justify-content: space-between; padding: 14px 16px; color: var(--texto); background: var(--painel); border-bottom: 1px solid var(--borda); text-transform: capitalize; }
+.anteriores { margin-top: 20px; border: 1px solid var(--borda); border-radius: var(--raio); background: var(--painel); }
+.anteriores summary { padding: 11px 16px; cursor: pointer; font-weight: 700; border-radius: inherit; }
+.anteriores summary::marker { color: var(--acento, var(--laranja)); }
+.anteriores summary:hover { background: var(--painel-2); }
+.anteriores summary:focus-visible { outline: 2px solid var(--acento, var(--laranja)); outline-offset: 2px; }
+.anteriores ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--borda); }
+.anteriores li a { display: flex; justify-content: space-between; gap: 12px; padding: 10px 16px; color: var(--texto); border-bottom: 1px solid var(--borda); text-transform: capitalize; }
+.anteriores li:last-child a { border-radius: 0 0 var(--raio) var(--raio); }
 .anteriores li:last-child a { border-bottom: 0; }
 .anteriores li a:hover { background: var(--painel-2); text-decoration: none; }
-.anteriores .qtd { color: var(--suave); font-size: 14px; text-transform: none; }
+.anteriores .qtd { color: var(--suave); font-size: 14px; white-space: nowrap; text-transform: none; }
 
 /* ---------- página do jogo ---------- */
 .voltar { margin: 18px 0 8px; font-size: 14px; font-weight: 600; }
