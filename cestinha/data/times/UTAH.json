@@ -17,7 +17,7 @@
     "v": 4,
     "d": 17,
     "pct": ".190",
-    "atras": "13",
+    "atras": "12.5",
     "sequencia": "W1",
     "casa": "2-10",
     "fora": "2-7",
@@ -442,34 +442,6 @@
       }
     },
     {
-      "id": "4065673",
-      "nome": "Tony Bradley",
-      "numero": "13",
-      "posicao": "Pivô",
-      "posicao_sigla": "C",
-      "idade": 28,
-      "altura_m": "2.08",
-      "peso_kg": 112,
-      "experiencia": 9,
-      "universidade": "North Carolina",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 9,
-        "min": "9.3",
-        "pts": "2.0",
-        "reb": "3.3",
-        "ast": "0.2",
-        "rb": "0.1",
-        "toco": "0.1",
-        "fg_pct": "50.0",
-        "tres_pct": "0.0",
-        "ll_pct": "50.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "4684682",
       "nome": "Jonas Aidoo",
       "numero": "13",
@@ -552,6 +524,21 @@
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
+    },
+    {
+      "id": "4432174",
+      "nome": "Cam Thomas",
+      "numero": "24",
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 25,
+      "altura_m": "1.91",
+      "peso_kg": 95,
+      "experiencia": 6,
+      "universidade": "LSU",
+      "pais": "USA",
+      "lesao": null,
+      "medias": null
     }
   ],
   "jogos": [
@@ -1769,5 +1756,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-01T02:11:13.377Z"
+  "atualizado_em": "2026-12-01T13:10:20.749Z"
 }
