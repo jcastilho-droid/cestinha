@@ -1,5 +1,5 @@
 {
-  "revisado_em": "2026-11-26",
+  "revisado_em": "2026-12-01",
   "observacao": "Seleção editorial de movimentações verificadas em fontes oficiais. Não é um feed automático de notícias. Rumores sem fonte identificável não são publicados.",
   "items": [
     {
@@ -168,6 +168,116 @@
       "fonte": "NBA.com · Offseason 2026",
       "url": "https://www.nba.com/news/nba-offseason-deals-2026",
       "nota_data": "Data da atualização da fonte"
+    },
+    {
+      "id": "uta-cam-thomas-2026",
+      "categoria": "contratos",
+      "selo": "OFICIAL",
+      "data": "2026-11-30",
+      "titulo": "Jazz contratam Cam Thomas até o fim da temporada",
+      "resumo": "O ala-armador assina contrato até o fim da temporada com Utah. Para abrir a vaga, o Jazz dispensou o pivô Tony Bradley.",
+      "detalhe": "Movimentação listada no Sofascore e confirmada no registro oficial de transações da NBA.",
+      "times": [
+        "UTAH"
+      ],
+      "jogadores": [
+        "Cam Thomas",
+        "Tony Bradley"
+      ],
+      "fonte": "NBA.com · Transações",
+      "url": "https://www.nba.com/players/transactions",
+      "nota_data": "Data da movimentação"
+    },
+    {
+      "id": "mem-lovering-2026",
+      "categoria": "contratos",
+      "selo": "OFICIAL",
+      "data": "2026-11-27",
+      "titulo": "Grizzlies assinam com Lawson Lovering por 10 dias",
+      "resumo": "O pivô chega a Memphis com um contrato de 10 dias.",
+      "detalhe": "Movimentação listada no Sofascore e confirmada no registro oficial de transações da NBA.",
+      "times": [
+        "MEM"
+      ],
+      "jogadores": [
+        "Lawson Lovering"
+      ],
+      "fonte": "NBA.com · Transações",
+      "url": "https://www.nba.com/players/transactions",
+      "nota_data": "Data da movimentação"
+    },
+    {
+      "id": "orl-porter-2026",
+      "categoria": "contratos",
+      "selo": "OFICIAL",
+      "data": "2026-11-25",
+      "titulo": "Magic contratam Kevin Porter Jr. até o fim da temporada",
+      "resumo": "O armador assina com Orlando até o fim da temporada.",
+      "detalhe": "Movimentação listada no Sofascore e confirmada no registro oficial de transações da NBA.",
+      "times": [
+        "ORL"
+      ],
+      "jogadores": [
+        "Kevin Porter Jr."
+      ],
+      "fonte": "NBA.com · Transações",
+      "url": "https://www.nba.com/players/transactions",
+      "nota_data": "Data da movimentação"
+    },
+    {
+      "id": "sac-vincent-2026",
+      "categoria": "contratos",
+      "selo": "OFICIAL",
+      "data": "2026-11-23",
+      "titulo": "Kings contratam Gabe Vincent até o fim da temporada",
+      "resumo": "O armador reforça Sacramento com contrato até o fim da temporada.",
+      "detalhe": "Movimentação listada no Sofascore e confirmada no registro oficial de transações da NBA.",
+      "times": [
+        "SAC"
+      ],
+      "jogadores": [
+        "Gabe Vincent"
+      ],
+      "fonte": "NBA.com · Transações",
+      "url": "https://www.nba.com/players/transactions",
+      "nota_data": "Data da movimentação"
+    },
+    {
+      "id": "chi-orlando-robinson-2026",
+      "categoria": "contratos",
+      "selo": "OFICIAL",
+      "data": "2026-11-23",
+      "titulo": "Bulls dispensam o pivô Orlando Robinson",
+      "resumo": "Chicago abriu mão do pivô Orlando Robinson.",
+      "detalhe": "Movimentação listada no Sofascore e confirmada no registro oficial de transações da NBA.",
+      "times": [
+        "CHI"
+      ],
+      "jogadores": [
+        "Orlando Robinson"
+      ],
+      "fonte": "NBA.com · Transações",
+      "url": "https://www.nba.com/players/transactions",
+      "nota_data": "Data da movimentação"
+    },
+    {
+      "id": "cle-austin-minix-2026",
+      "categoria": "contratos",
+      "selo": "OFICIAL",
+      "data": "2026-11-18",
+      "titulo": "Cavaliers trocam vaga two-way: entra Zack Austin, sai Riley Minix",
+      "resumo": "Cleveland assinou com o armador Zack Austin em contrato two-way e dispensou o ala Riley Minix.",
+      "detalhe": "Movimentação listada no Sofascore e confirmada no registro oficial de transações da NBA. Contrato two-way divide o jogador entre a NBA e a G League.",
+      "times": [
+        "CLE"
+      ],
+      "jogadores": [
+        "Zack Austin",
+        "Riley Minix"
+      ],
+      "fonte": "NBA.com · Transações",
+      "url": "https://www.nba.com/players/transactions",
+      "nota_data": "Data da movimentação"
     }
   ]
 }
