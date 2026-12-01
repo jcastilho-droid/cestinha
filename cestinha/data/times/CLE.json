@@ -366,7 +366,10 @@
       "experiencia": 0,
       "universidade": "Baylor",
       "pais": "Nicaragua",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 7,
         "min": "12.3",
@@ -1714,5 +1717,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-01T13:10:12.421Z"
+  "atualizado_em": "2026-12-01T19:22:15.167Z"
 }

@@ -164,7 +164,10 @@
       "experiencia": 11,
       "universidade": "Wichita State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "29.9",
@@ -389,7 +392,7 @@
       "universidade": "Louisiana Tech",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1709,5 +1712,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-01T13:10:14.139Z"
+  "atualizado_em": "2026-12-01T19:22:17.217Z"
 }

@@ -196,7 +196,7 @@
       "universidade": "Villanova",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -283,7 +283,7 @@
       "universidade": "Missouri",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1741,5 +1741,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-01T13:10:17.470Z"
+  "atualizado_em": "2026-12-01T19:22:20.953Z"
 }

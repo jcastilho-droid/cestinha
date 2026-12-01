@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T13:10:10.361Z",
+  "atualizado_em": "2026-12-01T19:22:12.097Z",
   "fonte": "ESPN",
   "jogos": [
     {
@@ -943,7 +943,8 @@
       },
       "data_rodada": "2026-12-06",
       "tv_eua": [
-        "DAZN MIN"
+        "DAZN MIN",
+        "ClipperVision"
       ]
     },
     {
@@ -1123,7 +1124,10 @@
         "campanha": "11-9"
       },
       "data_rodada": "2026-12-07",
-      "tv_eua": []
+      "tv_eua": [
+        "GCSEN",
+        "Pelicans.com"
+      ]
     }
   ]
 }
