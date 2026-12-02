@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { RAIZ } from './lib/util.js';
+import { SIGLAS } from './lib/acervo.js';
 import { ARTES_TIMES, arteDoTime, capaEspecifica, renderizarCapaEditorial, estiloPreferido, diagnosticarArteEditorial } from './lib/capas-home.js';
 
 const ids=['rodada-2026-11-25','jogo-401909325','jogo-401909317',
@@ -16,10 +17,13 @@ for(const id of ids){
   assert.ok(capaEspecifica(id).includes(id+'.webp'),'Capa especifica nao selecionada');
 }
 assert.equal(capaEspecifica('../../segredo'),'', 'ID de capa inseguro');
-assert.ok(ARTES_TIMES.MEM,'A nova arte dos Grizzlies deve ser detectada na pasta');
-for(const sigla of Object.keys(ARTES_TIMES)){
+assert.deepEqual(Object.keys(ARTES_TIMES).sort(),[...SIGLAS].sort(),
+  'O acervo deve ter uma arte editorial para cada franquia');
+for(const sigla of SIGLAS){
   const f=path.join(origem,'identidade','times-editoriais',sigla+'.webp');
-  assert.ok(fs.existsSync(f)&&fs.statSync(f).size>50000,'Arte do time ausente: '+sigla);
+  const b=fs.readFileSync(f);
+  assert.ok(b.length>50000 && b.toString('ascii',0,4)==='RIFF' &&
+    b.toString('ascii',8,12)==='WEBP','Arte de time inválida: '+sigla);
   assert.ok(arteDoTime(sigla).includes(sigla+'.webp'),'Arte de time nao encontrada: '+sigla);
 }
 const SA={sigla:'SA',cor:'#111111',nome:'San Antonio Spurs',
@@ -28,19 +32,25 @@ const POR={sigla:'POR',cor:'#c52234',nome:'Portland Trail Blazers',
   logo:'https://a.espncdn.com/i/teamlogos/nba/500/por.png'};
 const jogo={arteId:'jogo-401909325',tipo:'JOGO IMPERDIVEL',
   titulo:'Spurs e Portland',visitante:SA,casa:POR};
-const art=renderizarCapaEditorial(jogo,'.',{indice:0});
+const jogoComArteEmFalta={...jogo,casa:{...POR,sigla:'TESTE'}};
+const dueloCompleto=renderizarCapaEditorial(jogo,'.',{indice:0});
+for(const sigla of ['SA','POR']){
+  assert.ok(dueloCompleto.includes('times-editoriais/'+sigla+'.webp'),
+    'O duelo deve usar as artes de ambas as franquias');
+}
+const art=renderizarCapaEditorial(jogoComArteEmFalta,'.',{indice:0});
 assert.ok(art.includes('data-capa-tipo="original"'),'Jogo nao usa capa pronta');
 assert.ok(art.includes('jogo-401909325.webp'),'Capa pronta deve preservar a imagem original');
 assert.doesNotMatch(art,/capa-logos-oficiais|capa-logo-medalhao/,
   'Capa pronta deve aparecer sem plaquinhas sobrepostas');
 assert.ok(!art.includes('acervo-atleta'),'Capa nao pode conter arte de atleta como fallback');
-const desconhecido=renderizarCapaEditorial({...jogo,arteId:'jogo-999999'},'.');
+const desconhecido=renderizarCapaEditorial({...jogoComArteEmFalta,arteId:'jogo-999999'},'.');
 assert.ok(desconhecido.includes('data-capa-tipo="acervo"'),
   'Jogo novo deveria usar composicao de times em vez de imagem generica');
 assert.ok(desconhecido.includes('capa-editorial-logo-central'),
   'Composicao de time precisa dos escudos oficiais');
 assert.ok(!desconhecido.includes('jogadores/'),'Imagem incorreta de atleta no fallback');
-const mini=renderizarCapaEditorial(jogo,'.',{mini:true});
+const mini=renderizarCapaEditorial(jogoComArteEmFalta,'.',{mini:true});
 assert.ok(mini.includes('data-capa-tipo="original"') && mini.includes('jogo-401909325.webp'),
   'Cartao pequeno deve usar a capa especifica quando falta uma arte de franquia');
 

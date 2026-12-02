@@ -51,11 +51,11 @@ if (match) {
       const caminho=path.join('_site','assets','capas-editoriais',id+'.webp');
       assert.ok(fs.existsSync(caminho)&&fs.statSync(caminho).size>30000,
         'Arte editorial faltante ou pequena: '+id);
-      assert.ok(new RegExp('data-capa-id="'+id+'"[^>]*data-capa-tipo="original"').test(html),
-        'A noticia nao recebeu a arte especifica: '+id);
-      assert.ok(html.includes('/capas-editoriais/'+id+'.webp'),
-        'Imagem nao usada no destaque: '+id);
+      assert.ok(html.includes('data-capa-id="'+id+'"'),
+        'A noticia perdeu o ID de arte: '+id);
     }
+    assert.ok(/data-capa-id="rodada-2026-11-25"[^>]*data-capa-tipo="original"/.test(html),
+      'Resumo não usa a capa específica');
   }
   if(html.includes('data-arte-id="rodada-2026-11-29"')){
     const esperado=['rodada-2026-11-29','jogo-401910052','jogo-401910059',
