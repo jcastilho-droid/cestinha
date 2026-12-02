@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Siakam faz 38, Haliburton volta e Pacers atropela o Cavaliers fora de casa",
+  "subtitulo": "Pacers 124 a 107 Cavaliers, em Cleveland",
+  "corpo": "Noite de festa para o Pacers em Cleveland. Com o retorno de Tyrese Haliburton, o time venceu o Cavaliers por 124 a 107, virando o jogo no segundo tempo com parciais de 38 e 31 pontos.\n\nPascal Siakam foi o cara: 38 pts, 2 reb, 4 ast, com 17 de 23 nos arremessos, sua melhor marca na temporada. Ele ainda fechou o placar com as três últimas cestas do jogo. Kelly Oubre Jr. somou 17 pts, 4 reb, 2 ast, e Haliburton voltou com 12 pts, 2 reb, 6 ast em 16 minutos.\n\nPelo Cavaliers, Donovan Mitchell fez 27 pts, 1 reb, 3 ast, e Sam Merrill acertou 6 bolas de três.\n\n**E agora?** O Pacers vai a 7-14. O Cavaliers cai para 9-12 e soma quatro derrotas seguidas.",
+  "importancia": 3,
+  "times": [
+    "Pacers",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Tyrese Haliburton",
+    "Pascal Siakam",
+    "Kelly Oubre Jr.",
+    "Donovan Mitchell",
+    "Sam Merrill"
+  ],
+  "por_que_importa": "O Cavaliers chega a quatro derrotas seguidas e fica com 9-12 na Divisão Central.",
+  "notas": [
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 9.5,
+      "comentario": "38 pts com 17 de 23, melhor da temporada"
+    },
+    {
+      "jogador": "Kelly Oubre Jr.",
+      "nota": 7.5,
+      "comentario": "17 pts e +29 em quadra"
+    },
+    {
+      "jogador": "Tyrese Haliburton",
+      "nota": 7,
+      "comentario": "Retorno com 12 pts e 6 ast em 16 minutos"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 6,
+      "comentario": "27 pts, mas 11 de 25 e -23"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910068",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.448Z"
+}

@@ -1,0 +1,53 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Bulls tira 17 de desvantagem, bate o Knicks e chega a quatro vitórias seguidas",
+  "subtitulo": "Bulls 123 a 117 Knicks, em Chicago",
+  "corpo": "Que isso, Bulls! O time chegou a perder por 17 para o Knicks em Chicago, virou e venceu por 123 a 117, com 37 pontos no último quarto.\n\nMatas Buzelis e Jalen Smith fizeram 26 pts cada. Buzelis somou 5 reb, 3 ast, e Smith acertou 6 bolas de três. Jordan Hawkins contribuiu com 18 pts, e Tre Jones deu 7 ast e fechou o jogo na linha do lance livre. O time acertou 20 bolas de três.\n\nPelo Knicks, Jalen Brunson fez 27 pts, 4 reb, 6 ast, mas precisou de 30 arremessos. Karl-Anthony Towns teve 23 pts, 13 reb, 7 ast.\n\n**E agora?** O Bulls vai a 8-12 com quatro vitórias seguidas. O Knicks cai para 12-9 e perdeu as últimas três.",
+  "importancia": 3,
+  "times": [
+    "Bulls",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Matas Buzelis",
+    "Jalen Smith",
+    "Jordan Hawkins",
+    "Tre Jones",
+    "Jalen Brunson",
+    "Karl-Anthony Towns"
+  ],
+  "por_que_importa": "O Bulls chega a quatro vitórias seguidas, e o Knicks emenda três derrotas.",
+  "notas": [
+    {
+      "jogador": "Matas Buzelis",
+      "nota": 8.5,
+      "comentario": "26 pts com 9 de 15"
+    },
+    {
+      "jogador": "Jalen Smith",
+      "nota": 8.5,
+      "comentario": "26 pts e seis bolas de três"
+    },
+    {
+      "jogador": "Karl-Anthony Towns",
+      "nota": 7.5,
+      "comentario": "23 pts, 13 reb, 7 ast na derrota"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 6.5,
+      "comentario": "27 pts, mas 13 de 30"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910071",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.451Z"
+}

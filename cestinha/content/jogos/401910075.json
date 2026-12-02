@@ -1,0 +1,54 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Ace Bailey faz 26 e Jazz tira 21 de desvantagem para bater o Warriors",
+  "subtitulo": "Jazz 114 a 110 Warriors, em San Francisco",
+  "corpo": "Virada das grandes em San Francisco. O Jazz chegou a perder por 21 no começo, mas venceu o Warriors por 114 a 110, com um último quarto de 40 pontos.\n\nAce Bailey fez 26 pts, 6 reb, 0 ast, sua melhor marca na temporada. Darryn Peterson somou 19 pts, com 5 de 8 nos arremessos, e fez uma jogada de quatro pontos que abriu 10 a 8min43 do fim. Brice Sensabaugh e Keyonte George anotaram 18 pts cada.\n\nPelo Warriors, Yaxel Lendeborg fez 22 pts, 8 reb, 3 ast, e Brandin Podziemski, 21 pts. O brasileiro Gui Santos jogou 25 minutos e teve 9 pts, 5 reb, 3 ast. O time errou 38 bolas de três.\n\n**E agora?** O Jazz vai a 5-17, com duas vitórias seguidas. O Warriors cai para 11-10.",
+  "importancia": 3,
+  "times": [
+    "Jazz",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Ace Bailey",
+    "Darryn Peterson",
+    "Brice Sensabaugh",
+    "Keyonte George",
+    "Yaxel Lendeborg",
+    "Brandin Podziemski",
+    "Gui Santos"
+  ],
+  "por_que_importa": "Segunda vitória seguida do Jazz, que virou um jogo em que perdia por 21.",
+  "notas": [
+    {
+      "jogador": "Ace Bailey",
+      "nota": 8.5,
+      "comentario": "26 pts, melhor marca dele na temporada"
+    },
+    {
+      "jogador": "Darryn Peterson",
+      "nota": 8,
+      "comentario": "19 pts com 5 de 8 e jogada de quatro"
+    },
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 7,
+      "comentario": "22 pts e 8 reb na derrota"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 6,
+      "comentario": "9 pts, 5 reb e 3 roubos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910075",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.453Z"
+}

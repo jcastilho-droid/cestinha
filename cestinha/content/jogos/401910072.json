@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Barnes faz 39, mas Durant e Rockets seguram o Raptors e chegam a cinco seguidas",
+  "subtitulo": "Rockets 119 a 114 Raptors, em Houston",
+  "corpo": "Jogo com 13 trocas de liderança em Houston e vitória do Rockets por 119 a 114 sobre o Raptors, mesmo sem Fred VanVleet.\n\nKevin Durant liderou com 23 pts, 6 reb, 9 ast e 7 de 10 nos arremessos. Alperen Sengun ficou perto do triplo-duplo, com 19 pts, 10 reb, 8 ast, e Tari Eason fez a cesta com lance livre que deu 118 a 112 a 36 segundos do fim.\n\nDo outro lado, Scottie Barnes foi brabo: 39 pts, 4 reb, 9 ast, com 17 de 32 nos arremessos. Não deu.\n\n**E agora?** O Rockets vai a 17-5, com cinco vitórias seguidas, e divide a ponta da Divisão Sudoeste com o Spurs. O Raptors cai para 8-12.",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Kevin Durant",
+    "Alperen Sengun",
+    "Tari Eason",
+    "Scottie Barnes",
+    "Fred VanVleet"
+  ],
+  "por_que_importa": "Quinta vitória seguida do Rockets, que divide a liderança da Divisão Sudoeste com o Spurs.",
+  "notas": [
+    {
+      "jogador": "Kevin Durant",
+      "nota": 8.5,
+      "comentario": "23 pts e 9 ast com 7 de 10"
+    },
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 8,
+      "comentario": "19 pts, 10 reb e 8 ast"
+    },
+    {
+      "jogador": "Tari Eason",
+      "nota": 7.5,
+      "comentario": "13 pts, 11 reb e jogada decisiva"
+    },
+    {
+      "jogador": "Scottie Barnes",
+      "nota": 8.5,
+      "comentario": "39 pts e 9 ast, mas saiu derrotado"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910072",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.451Z"
+}

@@ -1,0 +1,51 @@
+{
+  "titulo": "Heat assume a ponta do Sudeste, Rockets emenda cinco e Bulls vira sobre o Knicks",
+  "subtitulo": "O resumo dos 8 jogos de terça-feira, 1 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Terça com briga direta no Leste, viradas enormes e o retorno de Tyrese Haliburton.\n\n**Heat 105 a 100 Hawks**: duelo de líderes do Sudeste e o Heat levou. Giannis Antetokounmpo fez a cesta do desempate a 54 segundos do fim e somou 27 pts, 9 reb, 5 ast. Klay Thompson também fez 27, com 7 bolas de três.\n\n**76ers 103 a 97 Grizzlies**: virada no último quarto, com Tyrese Maxey (29 pts) e LeBron James (20 pts, 7 reb, 7 ast). O 76ers vai a 17-5.\n\n**Rockets 119 a 114 Raptors**: quinta vitória seguida do Rockets, com Kevin Durant em 23 pts, 6 reb, 9 ast. Scottie Barnes fez 39 na derrota.\n\n**Bulls 123 a 117 Knicks**: o Bulls perdia por 17, virou e chegou a quatro vitórias seguidas. Matas Buzelis e Jalen Smith fizeram 26 cada.\n\n**Pacers 124 a 107 Cavaliers**: Haliburton voltou e Pascal Siakam brilhou. Quarta derrota seguida do Cavaliers.\n\n**Jazz 114 a 110 Warriors**: o Jazz tirou 21 de desvantagem, com Ace Bailey em 26 pts. O brasileiro Gui Santos fez 9 pts pelo Warriors.\n\n**Timberwolves 113 a 104 Trail Blazers**: Jonathan Kuminga liderou com 20 pts e o Wolves segue no topo do Noroeste.\n\n**Clippers 104 a 94 Suns**: primeira vitória do Clippers fora de casa na temporada, com Darius Garland em 28 pts, 2 reb, 7 ast.\n\n**Destaque da noite**: Pascal Siakam, com 38 pts, 2 reb, 4 ast e 17 de 23 nos arremessos.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Hawks",
+    "76ers",
+    "Grizzlies",
+    "Rockets",
+    "Raptors",
+    "Bulls",
+    "Knicks",
+    "Pacers",
+    "Cavaliers",
+    "Jazz",
+    "Warriors",
+    "Timberwolves",
+    "Trail Blazers",
+    "Clippers",
+    "Suns"
+  ],
+  "jogadores": [
+    "Tyrese Haliburton",
+    "Giannis Antetokounmpo",
+    "Klay Thompson",
+    "Tyrese Maxey",
+    "LeBron James",
+    "Kevin Durant",
+    "Scottie Barnes",
+    "Matas Buzelis",
+    "Jalen Smith",
+    "Pascal Siakam",
+    "Ace Bailey",
+    "Gui Santos",
+    "Jonathan Kuminga",
+    "Darius Garland"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.483Z"
+}

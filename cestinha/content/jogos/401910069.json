@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Maxey e LeBron decidem no fim e 76ers vira sobre o Grizzlies",
+  "subtitulo": "76ers 103 a 97 Grizzlies, em Philadelphia",
+  "corpo": "Jogo amarrado em Philadelphia e o 76ers levou a melhor: 103 a 97 sobre o Grizzlies, com virada no último quarto, vencido por 23 a 12.\n\nTyrese Maxey foi o cestinha, com 29 pts, 2 reb, 4 ast, e fez os últimos quatro pontos do time, dois deles na linha do lance livre a 22 segundos do fim. LeBron James somou 20 pts, 7 reb, 7 ast, com 9 de 12 nos arremessos, e acertou o arremesso de média distância que deu 101 a 97 a menos de um minuto do fim. Joel Embiid ficou perto do triplo-duplo: 14 pts, 11 reb, 9 ast.\n\nPelo Grizzlies, Cedric Coward fez 24 pts, 3 reb, 4 ast.\n\n**E agora?** O 76ers vai a 17-5 e segue na ponta da Divisão Atlântico. O Grizzlies cai para 15-7.",
+  "importancia": 3,
+  "times": [
+    "76ers",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Tyrese Maxey",
+    "LeBron James",
+    "Joel Embiid",
+    "Cedric Coward"
+  ],
+  "por_que_importa": "Com 17-5, o 76ers segue líder da Divisão Atlântico.",
+  "notas": [
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 8.5,
+      "comentario": "29 pts e os pontos finais do jogo"
+    },
+    {
+      "jogador": "LeBron James",
+      "nota": 8.5,
+      "comentario": "20 pts, 7 reb, 7 ast com 9 de 12"
+    },
+    {
+      "jogador": "Joel Embiid",
+      "nota": 7.5,
+      "comentario": "Quase triplo-duplo e 3 tocos"
+    },
+    {
+      "jogador": "Cedric Coward",
+      "nota": 7,
+      "comentario": "24 pts pelo Grizzlies"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910069",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.449Z"
+}

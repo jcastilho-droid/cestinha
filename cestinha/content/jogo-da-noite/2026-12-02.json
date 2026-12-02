@@ -1,0 +1,34 @@
+{
+  "titulo": "Wembanyama recebe Scottie Barnes num duelo de estrelas em San Antonio",
+  "subtitulo": "Raptors x Spurs, 22h00",
+  "corpo": "Se der para ver um jogo só hoje, vá de Raptors x Spurs pelo duelo de estrelas. Victor Wembanyama chega com médias de 30.9 pts e 12.6 reb por jogo, e o Spurs é o 2º do Oeste, com 17-5 e 7-3 nos últimos 10. Do outro lado, Scottie Barnes vem com 27.5 pts por jogo e carrega o Raptors, que não terá RJ Barrett nem Kawhi Leonard. O Spurs também tem desfalque: Stephon Castle está fora. Papo reto: é a chance de ver Wemby e Barnes, dois dos grandes nomes da temporada, frente a frente.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Raptors",
+    "Spurs"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Scottie Barnes",
+    "RJ Barrett",
+    "Kawhi Leonard",
+    "Stephon Castle"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910088",
+  "motivos": [
+    "Duelo de estrelas",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Scottie Barnes tentando carregar o Raptors desfalcado contra Victor Wembanyama.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-02"
+  },
+  "escrito_em": "2026-12-02T16:54:10.482Z"
+}

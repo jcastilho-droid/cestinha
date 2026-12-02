@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Garland faz 28 e Clippers vence fora de casa pela primeira vez na temporada",
+  "subtitulo": "Clippers 104 a 94 Suns, em Phoenix",
+  "corpo": "Finalmente! O Clippers ganhou o primeiro jogo fora de casa na temporada, 104 a 94 sobre o Suns em Phoenix, num jogo com só uma troca de liderança.\n\nDarius Garland comandou: 28 pts, 2 reb, 7 ast, com 5 bolas de três, incluindo duas no fim. Ele ainda deu as assistências para duas enterradas no último minuto e meio. Brandon Ingram encheu a ficha com 18 pts, 6 reb, 9 ast e 4 roubos, e Rui Hachimura somou 17 pts.\n\nPelo Suns, Dillon Brooks fez 25 pts, 4 reb, 0 ast. Devin Booker teve noite ruim: 13 pts, com 5 de 16 nos arremessos.\n\n**E agora?** O Clippers vai a 5-15. O Suns cai para 9-11, com quatro derrotas seguidas.",
+  "importancia": 2,
+  "times": [
+    "Clippers",
+    "Suns"
+  ],
+  "jogadores": [
+    "Darius Garland",
+    "Brandon Ingram",
+    "Rui Hachimura",
+    "Dillon Brooks",
+    "Devin Booker"
+  ],
+  "por_que_importa": "Primeira vitória do Clippers fora de casa na temporada; o Suns chega a quatro derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Darius Garland",
+      "nota": 9,
+      "comentario": "28 pts, 7 ast e decisivo no fim"
+    },
+    {
+      "jogador": "Brandon Ingram",
+      "nota": 8,
+      "comentario": "18 pts, 9 ast e 4 roubos"
+    },
+    {
+      "jogador": "Dillon Brooks",
+      "nota": 7,
+      "comentario": "25 pts com 10 de 14"
+    },
+    {
+      "jogador": "Devin Booker",
+      "nota": 4.5,
+      "comentario": "5 de 16 e -25"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910073",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.452Z"
+}

@@ -1,0 +1,53 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Kuminga lidera e Timberwolves vence o Blazers fora de casa",
+  "subtitulo": "Timberwolves 113 a 104 Trail Blazers, em Portland",
+  "corpo": "Jogo com 12 trocas de liderança em Portland e vitória do Timberwolves por 113 a 104 sobre o Trail Blazers, que jogou sem Damian Lillard.\n\nJonathan Kuminga foi o cestinha do time, com 20 pts, 7 reb, 4 ast. Rudy Gobert fez 13 pts, 12 reb, 3 ast e a cesta que abriu 112 a 102 a 2min24 do fim. Do banco, Bones Hyland somou 16 pts, 5 reb, 8 ast.\n\nPelo Blazers, Toumani Camara fez 26 pts, com 6 bolas de três, e Deni Avdija teve 20 pts, 15 reb, 7 ast. O time acertou só 8 de 38 de três.\n\n**E agora?** O Timberwolves vai a 16-6, com duas vitórias seguidas, e segue líder da Divisão Noroeste. O Blazers cai para 14-7.",
+  "importancia": 3,
+  "times": [
+    "Timberwolves",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Jonathan Kuminga",
+    "Rudy Gobert",
+    "Bones Hyland",
+    "Toumani Camara",
+    "Deni Avdija",
+    "Damian Lillard"
+  ],
+  "por_que_importa": "O Timberwolves vence o vice-líder da Divisão Noroeste e abre vantagem na ponta.",
+  "notas": [
+    {
+      "jogador": "Jonathan Kuminga",
+      "nota": 8,
+      "comentario": "20 pts, 7 reb e 3 roubos"
+    },
+    {
+      "jogador": "Bones Hyland",
+      "nota": 8,
+      "comentario": "16 pts e 8 ast saindo do banco"
+    },
+    {
+      "jogador": "Rudy Gobert",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo com 13 pts e 12 reb"
+    },
+    {
+      "jogador": "Deni Avdija",
+      "nota": 7.5,
+      "comentario": "20 pts, 15 reb e 7 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910074",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.452Z"
+}

@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Giannis desempata no fim, Klay acerta 7 de três e Heat vence o Hawks",
+  "subtitulo": "Heat 105 a 100 Hawks, em Miami",
+  "corpo": "Duelo de campanhas iguais em Miami e o Heat ficou com a vitória: 105 a 100 sobre o Hawks.\n\nGiannis Antetokounmpo fez 27 pts, 9 reb, 5 ast, com 11 de 15 nos arremessos, e marcou a cesta que desempatou o jogo a 54 segundos do fim. Klay Thompson também anotou 27 pts, 3 reb, 1 ast, com 7 bolas de três, e fechou o placar na linha do lance livre. Davion Mitchell distribuiu 9 ast.\n\nPelo Hawks, Jalen Johnson foi o melhor, com 29 pts, 9 reb, 7 ast, mas o time acertou só 10 de 40 de três.\n\n**E agora?** Os dois ficam com 13-7, mas o Heat assume a ponta da Divisão Sudeste, com três vitórias seguidas, e lidera a série da temporada por 2 a 0.",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Klay Thompson",
+    "Davion Mitchell",
+    "Jalen Johnson"
+  ],
+  "por_que_importa": "O Heat empata com o Hawks em 13-7 e assume a ponta da Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 9,
+      "comentario": "27 pts com 11 de 15 e cesta decisiva"
+    },
+    {
+      "jogador": "Klay Thompson",
+      "nota": 8.5,
+      "comentario": "Sete bolas de três e 27 pts"
+    },
+    {
+      "jogador": "Davion Mitchell",
+      "nota": 7.5,
+      "comentario": "16 pts, 9 ast e +23"
+    },
+    {
+      "jogador": "Jalen Johnson",
+      "nota": 7.5,
+      "comentario": "29 pts, 9 reb e 7 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910070",
+    "data_rodada": "2026-12-01"
+  },
+  "escrito_em": "2026-12-02T16:54:10.450Z"
+}
