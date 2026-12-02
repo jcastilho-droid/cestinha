@@ -65,11 +65,11 @@ jobs:
           fi
 
       - name: Coletar jogos (ESPN)
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[coletar]')
         run: node scripts/coletar.js
 
       - name: Salvar dados coletados no repositório
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[coletar]')
         continue-on-error: true   # se falhar, o site é publicado mesmo assim
         run: |
           git config user.name "cestinha-bot"
