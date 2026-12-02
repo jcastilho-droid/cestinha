@@ -36,7 +36,7 @@ export const ARTES_TIMES=Object.freeze(Object.fromEntries(SIGLAS
   .map(sigla=>[sigla,sigla+'.webp'])
   .filter(([,nome])=>fs.statSync(path.join(PASTA_TIMES,nome),{throwIfNoEntry:false})?.isFile())));
 // Artes antigas de franquias, usadas somente para compor o fundo de confrontos
-// ainda sem imagem dedicada. O escudo oficial e sobreposto independentemente.
+// ainda sem imagem dedicada.
 const ACERVO_COMPLEMENTAR=Object.freeze({
  SA:'043-colagem-spurs-san-antonio-em-movimento.webp',
  CLE:'017-a-highly-detailed-collage-poster-for-the-cleveland.webp'
@@ -45,6 +45,7 @@ const ACERVO_COMPLEMENTAR=Object.freeze({
 export const TIMES_CAPA_RESUMO=Object.freeze({
   'rodada-2026-11-29':['GS','SA','TOR'],
   'rodada-2026-11-30':['DEN','DET','OKC','BOS'],
+  'rodada-2026-12-01':['MIA','HOU','CHI'],
 });
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const cor=s=>/^#[a-f0-9]{6}$/i.test(s||'')?s:'#df712f';

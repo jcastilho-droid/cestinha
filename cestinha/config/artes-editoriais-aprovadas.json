@@ -1,5 +1,5 @@
 {
-  "verificado_em": "2026-11-30",
+  "verificado_em": "2026-12-02",
   "criterio": "Numero e elenco conferidos com o elenco coletado em data/times/*.json. Os numeros na chave do arquivo sao IDs ESPN, nao numeros de camisa. Aprovar apenas arte visualmente inspecionada, com jogador e uniforme corretos.",
   "alerta": "Giannis Antetokounmpo usa #7 pelo Miami Heat desde julho de 2026. Ilustracoes antigas com #34 nao estao aprovadas e nao devem ser publicadas.",
   "artes": {
@@ -50,6 +50,22 @@
       "numero": "15",
       "numero_visivel_na_arte": false,
       "fonte": "data/times/GS.json"
+    },
+    "PHI-4431678": {
+      "nome": "Tyrese Maxey",
+      "sigla": "PHI",
+      "id": "4431678",
+      "numero": "0",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/PHI.json"
+    },
+    "HOU-4871144": {
+      "nome": "Alperen Sengun",
+      "sigla": "HOU",
+      "id": "4871144",
+      "numero": "28",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/HOU.json"
     }
   }
 }
