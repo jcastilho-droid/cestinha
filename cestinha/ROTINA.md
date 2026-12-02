@@ -5,7 +5,8 @@ siga os passos na ordem e, se algo der errado, pare no passo indicado e registre
 no relatório final.
 
 A coleta de dados é feita pelo GitHub Actions, que busca os jogos na ESPN de hora em hora
-e salva em `data/raw/`. Escreva os textos e confira o encaixe das artes locais na home.
+e salva em `data/raw/`. Como o GitHub às vezes pula esses horários, no passo 1b a rotina
+pede uma coleta na hora e espera ela terminar. Escreva os textos e confira o encaixe das artes locais na home.
 
 ## 1. Preparar
 O repositório `jcastilho-droid/cestinha` já vem clonado pela tarefa (não precisa de token).
@@ -17,6 +18,29 @@ cd cestinha
 ```
 Trabalhe e envie SEMPRE na branch `main` (nunca crie branch `claude/...`):
 o site só é publicado a partir da `main`. Se o pull falhar, pare e relate "falha ao atualizar o repositório".
+
+## 1b. Pedir uma coleta agora e esperar
+Este ambiente não acessa a ESPN, então a rotina pede ao GitHub Actions que colete na hora:
+um commit com `[coletar]` na mensagem faz o robô buscar os jogos e salvar um commit
+`coleta: dados de ...`. Rode o bloco abaixo **num único comando, com tempo limite de 11 minutos**
+(ele espera até 10 minutos pela coleta):
+```bash
+date -u +%Y-%m-%dT%H:%MZ > data/pedido-coleta.txt
+git add data/pedido-coleta.txt
+git commit -m "coleta: pedido da rotina [coletar]"
+for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+PEDIDO=$(git rev-parse HEAD)
+for i in $(seq 1 20); do
+  sleep 30
+  git fetch -q origin main
+  if git log --format=%s "$PEDIDO..origin/main" | grep -q '^coleta: dados de'; then echo "coleta concluída"; break; fi
+done
+git pull --rebase origin main
+```
+- Se aparecer "coleta concluída", siga.
+- Se não aparecer em 10 minutos, siga mesmo assim com os dados que já existem e anote
+  "coleta pedida não chegou a tempo" no relatório final.
+- Se o push do pedido falhar, siga com os dados existentes e anote "falha ao pedir coleta".
 
 ## 2. Ver o que é novo
 ```bash
