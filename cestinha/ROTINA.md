@@ -38,8 +38,8 @@ done
 git pull --rebase origin main
 ```
 - Se aparecer "coleta concluída", siga.
-- Se não aparecer em 10 minutos, siga mesmo assim: normalmente a coleta rodou e não havia
-  nada novo para salvar. Não é erro; só anote "coleta sem novidades" no relatório final.
+- Se não aparecer em 10 minutos, siga mesmo assim com os dados que já existem e anote
+  "coleta pedida não chegou a tempo" no relatório final.
 - Se o push do pedido falhar, siga com os dados existentes e anote "falha ao pedir coleta".
 
 ## 2. Ver o que é novo
