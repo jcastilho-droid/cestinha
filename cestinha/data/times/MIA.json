@@ -13,31 +13,31 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 4,
-    "v": 12,
+    "posicao": 2,
+    "v": 13,
     "d": 7,
-    "pct": ".632",
+    "pct": ".650",
     "atras": "3",
-    "sequencia": "W2",
-    "casa": "6-3",
+    "sequencia": "W3",
+    "casa": "7-3",
     "fora": "6-4",
     "ultimos10": "9-1",
-    "pontos_pro": "119.3",
-    "pontos_contra": "118.2",
-    "saldo": "+1.1"
+    "pontos_pro": "118.6",
+    "pontos_contra": "117.3",
+    "saldo": "+1.3"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
   "estatisticas": {
-    "pts": "119.3",
-    "reb": "42.5",
-    "ast": "29.0",
+    "pts": "118.6",
+    "reb": "42.6",
+    "ast": "28.9",
     "rb": "8.0",
-    "toco": "5.4",
+    "toco": "5.2",
     "err": "14.0",
-    "fg_pct": "47.5",
+    "fg_pct": "47.2",
     "tres_pct": "34.8",
-    "ll_pct": "75.1"
+    "ll_pct": "74.6"
   },
   "elenco": [
     {
@@ -52,21 +52,18 @@
       "experiencia": 14,
       "universidade": null,
       "pais": "Greece",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
-        "jogos": 18,
+        "jogos": 19,
         "min": "32.3",
-        "pts": "28.5",
-        "reb": "13.1",
+        "pts": "28.4",
+        "reb": "12.8",
         "ast": "5.2",
         "rb": "0.9",
-        "toco": "1.2",
-        "fg_pct": "59.6",
-        "tres_pct": "21.1",
-        "ll_pct": "66.1",
+        "toco": "1.1",
+        "fg_pct": "60.2",
+        "tres_pct": "25.0",
+        "ll_pct": "64.4",
         "duplos_duplos": 14,
         "triplos_duplos": 2
       }
@@ -85,16 +82,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 19,
-        "min": "33.3",
-        "pts": "19.4",
-        "reb": "8.3",
-        "ast": "3.4",
+        "jogos": 20,
+        "min": "33.5",
+        "pts": "18.8",
+        "reb": "8.4",
+        "ast": "3.5",
         "rb": "1.9",
         "toco": "0.7",
-        "fg_pct": "52.7",
-        "tres_pct": "26.7",
-        "ll_pct": "74.8",
+        "fg_pct": "52.0",
+        "tres_pct": "25.8",
+        "ll_pct": "74.5",
         "duplos_duplos": 5,
         "triplos_duplos": 1
       }
@@ -113,16 +110,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 19,
-        "min": "35.8",
+        "jogos": 20,
+        "min": "35.9",
         "pts": "16.7",
         "reb": "2.4",
-        "ast": "8.7",
+        "ast": "8.8",
         "rb": "1.3",
-        "toco": "0.5",
+        "toco": "0.6",
         "fg_pct": "51.3",
-        "tres_pct": "43.6",
-        "ll_pct": "72.4",
+        "tres_pct": "44.3",
+        "ll_pct": "72.9",
         "duplos_duplos": 9,
         "triplos_duplos": 0
       }
@@ -141,16 +138,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 18,
-        "min": "24.6",
-        "pts": "14.1",
+        "jogos": 19,
+        "min": "24.8",
+        "pts": "14.7",
         "reb": "1.7",
-        "ast": "2.3",
+        "ast": "2.2",
         "rb": "0.4",
-        "toco": "0.8",
-        "fg_pct": "42.1",
-        "tres_pct": "41.2",
-        "ll_pct": "94.4",
+        "toco": "0.7",
+        "fg_pct": "42.2",
+        "tres_pct": "41.5",
+        "ll_pct": "95.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -167,21 +164,18 @@
       "experiencia": 3,
       "universidade": "Arizona",
       "pais": "Sweden",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
-        "jogos": 16,
+        "jogos": 17,
         "min": "28.6",
-        "pts": "11.3",
-        "reb": "3.3",
+        "pts": "11.4",
+        "reb": "3.1",
         "ast": "3.4",
-        "rb": "1.2",
+        "rb": "1.1",
         "toco": "0.1",
         "fg_pct": "49.2",
-        "tres_pct": "43.4",
-        "ll_pct": "87.5",
+        "tres_pct": "42.9",
+        "ll_pct": "88.5",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -200,16 +194,16 @@
       "pais": "Canada",
       "lesao": null,
       "medias": {
-        "jogos": 19,
-        "min": "25.7",
-        "pts": "9.0",
-        "reb": "2.8",
+        "jogos": 20,
+        "min": "25.6",
+        "pts": "8.8",
+        "reb": "2.9",
         "ast": "1.6",
         "rb": "0.6",
         "toco": "0.8",
-        "fg_pct": "44.0",
-        "tres_pct": "31.9",
-        "ll_pct": "85.7",
+        "fg_pct": "43.2",
+        "tres_pct": "32.0",
+        "ll_pct": "86.7",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -228,15 +222,15 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 19,
-        "min": "19.3",
-        "pts": "7.6",
+        "jogos": 20,
+        "min": "19.2",
+        "pts": "7.3",
         "reb": "5.5",
         "ast": "1.3",
-        "rb": "0.6",
+        "rb": "0.8",
         "toco": "0.4",
-        "fg_pct": "38.8",
-        "tres_pct": "31.2",
+        "fg_pct": "37.9",
+        "tres_pct": "30.4",
         "ll_pct": "80.0",
         "duplos_duplos": 1,
         "triplos_duplos": 0
@@ -256,16 +250,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 17,
-        "min": "18.6",
-        "pts": "7.4",
-        "reb": "1.8",
+        "jogos": 18,
+        "min": "18.9",
+        "pts": "7.2",
+        "reb": "2.0",
         "ast": "1.4",
         "rb": "0.8",
         "toco": "0.1",
-        "fg_pct": "38.2",
-        "tres_pct": "35.1",
-        "ll_pct": "87.5",
+        "fg_pct": "36.4",
+        "tres_pct": "32.5",
+        "ll_pct": "88.5",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -299,34 +293,6 @@
       }
     },
     {
-      "id": "4997528",
-      "nome": "Nikola Jovic",
-      "numero": "5",
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 23,
-      "altura_m": "2.08",
-      "peso_kg": 109,
-      "experiencia": 5,
-      "universidade": null,
-      "pais": null,
-      "lesao": null,
-      "medias": {
-        "jogos": 10,
-        "min": "12.9",
-        "pts": "3.8",
-        "reb": "2.8",
-        "ast": "1.6",
-        "rb": "0.4",
-        "toco": "0.6",
-        "fg_pct": "32.4",
-        "tres_pct": "25.0",
-        "ll_pct": "78.6",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "3899664",
       "nome": "Simone Fontecchio",
       "numero": "0",
@@ -355,6 +321,34 @@
       }
     },
     {
+      "id": "4997528",
+      "nome": "Nikola Jovic",
+      "numero": "5",
+      "posicao": "Ala",
+      "posicao_sigla": "F",
+      "idade": 23,
+      "altura_m": "2.08",
+      "peso_kg": 109,
+      "experiencia": 5,
+      "universidade": null,
+      "pais": null,
+      "lesao": null,
+      "medias": {
+        "jogos": 11,
+        "min": "12.2",
+        "pts": "3.5",
+        "reb": "2.7",
+        "ast": "1.5",
+        "rb": "0.4",
+        "toco": "0.5",
+        "fg_pct": "31.4",
+        "tres_pct": "25.0",
+        "ll_pct": "75.0",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
       "id": "4431772",
       "nome": "Myron Gardner",
       "numero": "15",
@@ -368,16 +362,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 13,
-        "min": "9.8",
-        "pts": "3.0",
+        "jogos": 14,
+        "min": "9.9",
+        "pts": "2.9",
         "reb": "2.0",
-        "ast": "0.8",
+        "ast": "0.7",
         "rb": "0.0",
         "toco": "0.3",
-        "fg_pct": "48.0",
-        "tres_pct": "36.8",
-        "ll_pct": "88.9",
+        "fg_pct": "46.4",
+        "tres_pct": "33.3",
+        "ll_pct": "80.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -844,9 +838,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 100
+      },
+      "resultado": "V"
     },
     {
       "id": "401910086",
@@ -1719,5 +1716,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-01T19:22:19.278Z"
+  "atualizado_em": "2026-12-02T16:10:17.263Z"
 }

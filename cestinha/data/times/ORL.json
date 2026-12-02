@@ -17,7 +17,7 @@
     "v": 9,
     "d": 10,
     "pct": ".474",
-    "atras": "6",
+    "atras": "6.5",
     "sequencia": "W2",
     "casa": "1-6",
     "fora": "8-4",
@@ -501,10 +501,7 @@
       "experiencia": 7,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": null
     }
   ],
@@ -1717,5 +1714,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-01T19:22:21.913Z"
+  "atualizado_em": "2026-12-02T16:10:19.761Z"
 }

@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "25",
     "sigla": "OKC",
-    "posicao": 10,
+    "posicao": 9,
     "v": 11,
     "d": 10,
     "pct": ".524",
@@ -198,10 +198,7 @@
       "experiencia": 0,
       "universidade": "Michigan",
       "pais": "Spain",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "22.4",
@@ -251,7 +248,7 @@
       "numero": "34",
       "posicao": "Armador",
       "posicao_sigla": "G",
-      "idade": 31,
+      "idade": 32,
       "altura_m": "2.01",
       "peso_kg": 95,
       "experiencia": 9,
@@ -487,10 +484,7 @@
       "experiencia": 2,
       "universidade": null,
       "pais": null,
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 3,
         "min": "11.3",
@@ -1768,5 +1762,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-01T19:22:21.466Z"
+  "atualizado_em": "2026-12-02T16:10:19.333Z"
 }

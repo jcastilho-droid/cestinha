@@ -394,7 +394,10 @@
       "experiencia": 4,
       "universidade": "Houston",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 13,
         "min": "13.8",
@@ -1732,5 +1735,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-01T19:22:15.597Z"
+  "atualizado_em": "2026-12-02T16:10:13.538Z"
 }

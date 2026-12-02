@@ -17,7 +17,7 @@
     "v": 13,
     "d": 8,
     "pct": ".619",
-    "atras": "3",
+    "atras": "3.5",
     "sequencia": "W1",
     "casa": "6-2",
     "fora": "7-6",
@@ -83,10 +83,7 @@
       "experiencia": 17,
       "universidade": "Fresno State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 17,
         "min": "30.0",
@@ -1711,5 +1708,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-01T19:22:13.499Z"
+  "atualizado_em": "2026-12-02T16:10:11.465Z"
 }

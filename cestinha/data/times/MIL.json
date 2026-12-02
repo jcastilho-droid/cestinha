@@ -17,7 +17,7 @@
     "v": 4,
     "d": 18,
     "pct": ".182",
-    "atras": "12.5",
+    "atras": "13",
     "sequencia": "W2",
     "casa": "3-9",
     "fora": "1-9",
@@ -226,10 +226,7 @@
       "experiencia": 2,
       "universidade": "Illinois",
       "pais": "Lithuania",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "17.6",
@@ -527,7 +524,10 @@
       "experiencia": 2,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": null
     }
   ],
@@ -1749,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-01T19:22:19.717Z"
+  "atualizado_em": "2026-12-02T16:10:17.693Z"
 }

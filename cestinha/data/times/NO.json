@@ -400,7 +400,10 @@
       "experiencia": 5,
       "universidade": "Arizona",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 13,
         "min": "14.5",
@@ -484,7 +487,10 @@
       "experiencia": 0,
       "universidade": "Ole Miss",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 2,
         "min": "4.5",
@@ -506,7 +512,7 @@
       "numero": "14",
       "posicao": "Armador",
       "posicao_sigla": "G",
-      "idade": 21,
+      "idade": 22,
       "altura_m": "1.96",
       "peso_kg": 73,
       "experiencia": 3,
@@ -1778,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-01T19:22:20.560Z"
+  "atualizado_em": "2026-12-02T16:10:18.490Z"
 }

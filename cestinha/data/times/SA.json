@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "24",
     "sigla": "SA",
-    "posicao": 1,
+    "posicao": 2,
     "v": 17,
     "d": 5,
     "pct": ".773",
@@ -52,10 +52,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "30.8",
@@ -83,10 +80,7 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 17,
         "min": "31.0",
@@ -114,7 +108,10 @@
       "experiencia": 3,
       "universidade": "UConn",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "30.8",
@@ -170,7 +167,10 @@
       "experiencia": 5,
       "universidade": "St. John's",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "27.8",
@@ -1707,5 +1707,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-01T19:22:24.059Z"
+  "atualizado_em": "2026-12-02T16:10:21.844Z"
 }
