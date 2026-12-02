@@ -64,6 +64,8 @@ jobs:
             echo "Tudo no lugar."
           fi
 
+      # Também coleta quando a tarefa agendada pede (commit com [coletar] na mensagem),
+      # porque o GitHub às vezes pula o horário agendado.
       - name: Coletar jogos (ESPN)
         if: github.event_name != 'push' || contains(github.event.head_commit.message, '[coletar]')
         run: node scripts/coletar.js
