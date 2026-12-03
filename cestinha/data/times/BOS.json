@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "2",
     "sigla": "BOS",
-    "posicao": 5,
-    "v": 13,
+    "posicao": 4,
+    "v": 14,
     "d": 8,
-    "pct": ".619",
+    "pct": ".636",
     "atras": "3.5",
-    "sequencia": "W1",
-    "casa": "6-2",
+    "sequencia": "W2",
+    "casa": "7-2",
     "fora": "7-6",
     "ultimos10": "4-6",
-    "pontos_pro": "111.3",
-    "pontos_contra": "103.1",
-    "saldo": "+8.2"
+    "pontos_pro": "111.0",
+    "pontos_contra": "103.0",
+    "saldo": "+8.0"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -875,9 +875,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 99
+      },
+      "resultado": "V"
     },
     {
       "id": "401909452",
@@ -1708,5 +1711,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-02T16:10:11.465Z"
+  "atualizado_em": "2026-12-03T10:09:33.765Z"
 }

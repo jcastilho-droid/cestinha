@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "30",
     "sigla": "CHA",
-    "posicao": 13,
+    "posicao": 14,
     "v": 5,
-    "d": 14,
-    "pct": ".263",
-    "atras": "10.5",
-    "sequencia": "W1",
+    "d": 15,
+    "pct": ".250",
+    "atras": "11.5",
+    "sequencia": "L1",
     "casa": "4-7",
-    "fora": "1-7",
+    "fora": "1-8",
     "ultimos10": "2-8",
-    "pontos_pro": "102.4",
-    "pontos_contra": "110.6",
-    "saldo": "-8.2"
+    "pontos_pro": "102.3",
+    "pontos_contra": "110.4",
+    "saldo": "-8.0"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -859,9 +859,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 99,
+        "adversario": 105
+      },
+      "resultado": "D"
     },
     {
       "id": "401937104",
@@ -1734,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-02T16:10:12.215Z"
+  "atualizado_em": "2026-12-03T10:09:34.701Z"
 }

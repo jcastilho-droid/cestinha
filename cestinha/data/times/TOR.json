@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "28",
     "sigla": "TOR",
-    "posicao": 9,
+    "posicao": 10,
     "v": 8,
-    "d": 12,
-    "pct": ".400",
-    "atras": "8",
-    "sequencia": "L1",
+    "d": 13,
+    "pct": ".381",
+    "atras": "9",
+    "sequencia": "L2",
     "casa": "4-7",
-    "fora": "4-5",
+    "fora": "4-6",
     "ultimos10": "3-7",
-    "pontos_pro": "112.6",
-    "pontos_contra": "111.1",
-    "saldo": "+1.5"
+    "pontos_pro": "112.4",
+    "pontos_contra": "111.5",
+    "saldo": "+0.9"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -55,7 +55,10 @@
       "experiencia": 6,
       "universidade": "Florida State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 15,
         "min": "34.9",
@@ -145,7 +148,10 @@
       "experiencia": 7,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "32.4",
@@ -201,7 +207,10 @@
       "experiencia": 2,
       "universidade": "South Carolina",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "23.9",
@@ -369,7 +378,10 @@
       "experiencia": 4,
       "universidade": "Indiana",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 14,
         "min": "9.0",
@@ -851,9 +863,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 120
+      },
+      "resultado": "D"
     },
     {
       "id": "401937104",
@@ -1712,5 +1727,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-02T16:10:22.451Z"
+  "atualizado_em": "2026-12-03T10:09:45.593Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "17",
     "sigla": "BKN",
-    "posicao": 14,
-    "v": 5,
+    "posicao": 13,
+    "v": 6,
     "d": 15,
-    "pct": ".250",
+    "pct": ".286",
     "atras": "11",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "1-7",
-    "fora": "4-8",
+    "fora": "5-8",
     "ultimos10": "3-7",
-    "pontos_pro": "110.1",
-    "pontos_contra": "118.5",
-    "saldo": "-8.4"
+    "pontos_pro": "110.5",
+    "pontos_contra": "118.1",
+    "saldo": "-7.6"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -892,9 +892,12 @@
         "sigla": "OKC",
         "nome_curto": "Thunder"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 111
+      },
+      "resultado": "V"
     },
     {
       "id": "401937105",
@@ -1753,5 +1756,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-02T16:10:11.844Z"
+  "atualizado_em": "2026-12-03T10:09:34.232Z"
 }

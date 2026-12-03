@@ -15,16 +15,16 @@
     "sigla": "DAL",
     "posicao": 7,
     "v": 12,
-    "d": 8,
-    "pct": ".600",
-    "atras": "4",
-    "sequencia": "L1",
-    "casa": "7-3",
+    "d": 9,
+    "pct": ".571",
+    "atras": "5",
+    "sequencia": "L2",
+    "casa": "7-4",
     "fora": "5-5",
-    "ultimos10": "6-4",
-    "pontos_pro": "112.3",
-    "pontos_contra": "112.4",
-    "saldo": "0.0"
+    "ultimos10": "5-5",
+    "pontos_pro": "111.5",
+    "pontos_contra": "112.0",
+    "saldo": "-0.5"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -395,7 +395,7 @@
       "universidade": "Houston",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -888,9 +888,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 96,
+        "adversario": 104
+      },
+      "resultado": "D"
     },
     {
       "id": "401909451",
@@ -1735,5 +1738,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-02T16:10:13.538Z"
+  "atualizado_em": "2026-12-03T10:09:36.144Z"
 }

@@ -14,17 +14,17 @@
     "id": "21",
     "sigla": "PHX",
     "posicao": 11,
-    "v": 9,
+    "v": 10,
     "d": 11,
-    "pct": ".450",
+    "pct": ".476",
     "atras": "7",
-    "sequencia": "L4",
-    "casa": "5-6",
+    "sequencia": "W1",
+    "casa": "6-6",
     "fora": "4-5",
     "ultimos10": "5-5",
-    "pontos_pro": "112.2",
-    "pontos_contra": "114.3",
-    "saldo": "-2.1"
+    "pontos_pro": "112.3",
+    "pontos_contra": "113.6",
+    "saldo": "-1.3"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -128,29 +128,32 @@
       }
     },
     {
-      "id": "4437244",
-      "nome": "Jalen Green",
-      "numero": "4",
+      "id": "3907497",
+      "nome": "Dejounte Murray",
+      "numero": null,
       "posicao": "Armador",
       "posicao_sigla": "G",
-      "idade": 24,
+      "idade": 30,
       "altura_m": "1.93",
-      "peso_kg": 84,
-      "experiencia": 6,
-      "universidade": null,
+      "peso_kg": 82,
+      "experiencia": 10,
+      "universidade": "Washington",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
-        "jogos": 20,
-        "min": "27.3",
-        "pts": "13.1",
-        "reb": "3.6",
-        "ast": "3.0",
-        "rb": "0.9",
-        "toco": "0.4",
-        "fg_pct": "41.8",
-        "tres_pct": "30.0",
-        "ll_pct": "68.3",
+        "jogos": 9,
+        "min": "31.3",
+        "pts": "13.4",
+        "reb": "4.6",
+        "ast": "4.4",
+        "rb": "1.6",
+        "toco": "0.6",
+        "fg_pct": "43.1",
+        "tres_pct": "29.6",
+        "ll_pct": "92.6",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -848,9 +851,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 101
+      },
+      "resultado": "V"
     },
     {
       "id": "401937096",
@@ -1709,5 +1715,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-02T16:10:20.598Z"
+  "atualizado_em": "2026-12-03T10:09:43.778Z"
 }

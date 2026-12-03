@@ -14,17 +14,17 @@
     "id": "19",
     "sigla": "ORL",
     "posicao": 7,
-    "v": 9,
+    "v": 10,
     "d": 10,
-    "pct": ".474",
+    "pct": ".500",
     "atras": "6.5",
-    "sequencia": "W2",
+    "sequencia": "W3",
     "casa": "1-6",
-    "fora": "8-4",
+    "fora": "9-4",
     "ultimos10": "7-3",
-    "pontos_pro": "107.9",
-    "pontos_contra": "110.6",
-    "saldo": "-2.7"
+    "pontos_pro": "107.7",
+    "pontos_contra": "109.9",
+    "saldo": "-2.2"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -839,9 +839,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 96
+      },
+      "resultado": "V"
     },
     {
       "id": "401937098",
@@ -1714,5 +1717,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-02T16:10:19.761Z"
+  "atualizado_em": "2026-12-03T10:09:42.877Z"
 }

@@ -15,15 +15,15 @@
     "sigla": "NO",
     "posicao": 12,
     "v": 7,
-    "d": 15,
-    "pct": ".318",
-    "atras": "10",
-    "sequencia": "W1",
-    "casa": "4-8",
+    "d": 16,
+    "pct": ".304",
+    "atras": "11",
+    "sequencia": "L1",
+    "casa": "4-9",
     "fora": "3-7",
     "ultimos10": "3-7",
-    "pontos_pro": "113.8",
-    "pontos_contra": "120.4",
+    "pontos_pro": "114.2",
+    "pontos_contra": "120.8",
     "saldo": "-6.6"
   },
   "divisao": null,
@@ -80,10 +80,7 @@
       "experiencia": 6,
       "universidade": "Virginia",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "32.8",
@@ -156,37 +153,6 @@
       }
     },
     {
-      "id": "3907497",
-      "nome": "Dejounte Murray",
-      "numero": "5",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 30,
-      "altura_m": "1.93",
-      "peso_kg": 82,
-      "experiencia": 10,
-      "universidade": "Washington",
-      "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
-      "medias": {
-        "jogos": 9,
-        "min": "31.3",
-        "pts": "13.4",
-        "reb": "4.6",
-        "ast": "4.4",
-        "rb": "1.6",
-        "toco": "0.6",
-        "fg_pct": "43.1",
-        "tres_pct": "29.6",
-        "ll_pct": "92.6",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "4277956",
       "nome": "Jordan Poole",
       "numero": "3",
@@ -210,6 +176,37 @@
         "fg_pct": "41.9",
         "tres_pct": "40.8",
         "ll_pct": "92.5",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "4437244",
+      "nome": "Jalen Green",
+      "numero": null,
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 24,
+      "altura_m": "1.93",
+      "peso_kg": 84,
+      "experiencia": 6,
+      "universidade": null,
+      "pais": "USA",
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
+      "medias": {
+        "jogos": 20,
+        "min": "27.3",
+        "pts": "13.1",
+        "reb": "3.6",
+        "ast": "3.0",
+        "rb": "0.9",
+        "toco": "0.4",
+        "fg_pct": "41.8",
+        "tres_pct": "30.0",
+        "ll_pct": "68.3",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -369,10 +366,7 @@
       "experiencia": 3,
       "universidade": "Baylor",
       "pais": "Cameroon",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 10,
         "min": "22.4",
@@ -951,9 +945,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401937106",
@@ -1784,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-02T16:10:18.490Z"
+  "atualizado_em": "2026-12-03T10:09:41.580Z"
 }

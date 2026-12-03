@@ -15,16 +15,16 @@
     "sigla": "DEN",
     "posicao": 8,
     "v": 11,
-    "d": 8,
-    "pct": ".579",
-    "atras": "4.5",
-    "sequencia": "L2",
+    "d": 9,
+    "pct": ".550",
+    "atras": "5.5",
+    "sequencia": "L3",
     "casa": "4-4",
-    "fora": "6-4",
-    "ultimos10": "6-4",
-    "pontos_pro": "114.7",
-    "pontos_contra": "115.0",
-    "saldo": "-0.3"
+    "fora": "6-5",
+    "ultimos10": "5-5",
+    "pontos_pro": "114.2",
+    "pontos_contra": "115.2",
+    "saldo": "-1.0"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -108,10 +108,7 @@
       "experiencia": 5,
       "universidade": "Kansas",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "33.4",
@@ -857,9 +854,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 103,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401937102",
@@ -1732,5 +1732,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-02T16:10:13.895Z"
+  "atualizado_em": "2026-12-03T10:09:36.591Z"
 }

@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 2,
+    "posicao": 3,
     "v": 13,
     "d": 7,
     "pct": ".650",
-    "atras": "3",
+    "atras": "3.5",
     "sequencia": "W3",
     "casa": "7-3",
     "fora": "6-4",
@@ -1716,5 +1716,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-02T16:10:17.263Z"
+  "atualizado_em": "2026-12-03T10:09:40.203Z"
 }

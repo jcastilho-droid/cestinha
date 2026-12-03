@@ -14,17 +14,17 @@
     "id": "20",
     "sigla": "PHI",
     "posicao": 1,
-    "v": 17,
+    "v": 18,
     "d": 5,
-    "pct": ".773",
+    "pct": ".783",
     "atras": "-",
-    "sequencia": "W1",
-    "casa": "9-3",
+    "sequencia": "W2",
+    "casa": "10-3",
     "fora": "8-2",
     "ultimos10": "8-2",
-    "pontos_pro": "113.3",
-    "pontos_contra": "111.9",
-    "saldo": "+1.4"
+    "pontos_pro": "113.6",
+    "pontos_contra": "111.5",
+    "saldo": "+2.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -114,7 +114,10 @@
       "experiencia": 11,
       "universidade": "Kansas",
       "pais": "Cameroon",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "32.0",
@@ -142,7 +145,10 @@
       "experiencia": 24,
       "universidade": null,
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "32.6",
@@ -198,7 +204,10 @@
       "experiencia": 5,
       "universidade": null,
       "pais": null,
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 5,
         "min": "18.2",
@@ -901,9 +910,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 103
+      },
+      "resultado": "V"
     },
     {
       "id": "401909450",
@@ -1720,5 +1732,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-02T16:10:20.178Z"
+  "atualizado_em": "2026-12-03T10:09:43.320Z"
 }

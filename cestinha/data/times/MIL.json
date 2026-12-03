@@ -14,17 +14,17 @@
     "id": "15",
     "sigla": "MIL",
     "posicao": 15,
-    "v": 4,
+    "v": 5,
     "d": 18,
-    "pct": ".182",
+    "pct": ".217",
     "atras": "13",
-    "sequencia": "W2",
-    "casa": "3-9",
+    "sequencia": "W3",
+    "casa": "4-9",
     "fora": "1-9",
-    "ultimos10": "3-7",
-    "pontos_pro": "110.0",
-    "pontos_contra": "119.7",
-    "saldo": "-9.7"
+    "ultimos10": "4-6",
+    "pontos_pro": "110.2",
+    "pontos_contra": "119.0",
+    "saldo": "-8.8"
   },
   "divisao": {
     "nome": "Central",
@@ -83,10 +83,7 @@
       "experiencia": 4,
       "universidade": "UCLA",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "27.8",
@@ -226,7 +223,10 @@
       "experiencia": 2,
       "universidade": "Illinois",
       "pais": "Lithuania",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "17.6",
@@ -916,9 +916,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 103
+      },
+      "resultado": "V"
     },
     {
       "id": "401937097",
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-02T16:10:17.693Z"
+  "atualizado_em": "2026-12-03T10:09:40.632Z"
 }

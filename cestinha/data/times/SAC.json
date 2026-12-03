@@ -15,16 +15,16 @@
     "sigla": "SAC",
     "posicao": 15,
     "v": 2,
-    "d": 18,
-    "pct": ".100",
-    "atras": "14",
-    "sequencia": "L4",
+    "d": 19,
+    "pct": ".095",
+    "atras": "15",
+    "sequencia": "L5",
     "casa": "1-12",
-    "fora": "1-6",
+    "fora": "1-7",
     "ultimos10": "1-9",
-    "pontos_pro": "106.5",
-    "pontos_contra": "119.4",
-    "saldo": "-12.9"
+    "pontos_pro": "106.2",
+    "pontos_contra": "119.2",
+    "saldo": "-13.0"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -866,9 +866,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 101,
+        "adversario": 116
+      },
+      "resultado": "D"
     },
     {
       "id": "401937102",
@@ -1727,5 +1730,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-02T16:10:21.445Z"
+  "atualizado_em": "2026-12-03T10:09:44.750Z"
 }

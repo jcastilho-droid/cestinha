@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "9",
     "sigla": "GS",
-    "posicao": 10,
+    "posicao": 9,
     "v": 11,
     "d": 10,
     "pct": ".524",
-    "atras": "5.5",
+    "atras": "6",
     "sequencia": "L1",
     "casa": "9-2",
     "fora": "2-8",
@@ -1736,5 +1736,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-02T16:10:14.699Z"
+  "atualizado_em": "2026-12-03T10:09:37.488Z"
 }

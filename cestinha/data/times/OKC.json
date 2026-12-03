@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "25",
     "sigla": "OKC",
-    "posicao": 9,
+    "posicao": 10,
     "v": 11,
-    "d": 10,
-    "pct": ".524",
-    "atras": "5.5",
-    "sequencia": "W1",
-    "casa": "6-2",
+    "d": 11,
+    "pct": ".500",
+    "atras": "6.5",
+    "sequencia": "L1",
+    "casa": "6-3",
     "fora": "5-8",
     "ultimos10": "3-7",
-    "pontos_pro": "112.7",
-    "pontos_contra": "110.3",
-    "saldo": "+2.4"
+    "pontos_pro": "112.6",
+    "pontos_contra": "110.7",
+    "saldo": "+1.9"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -80,7 +80,10 @@
       "experiencia": 3,
       "universidade": "UC Santa Barbara",
       "pais": "Belgium",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "28.8",
@@ -915,9 +918,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401937101",
@@ -1762,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-02T16:10:19.333Z"
+  "atualizado_em": "2026-12-03T10:09:42.440Z"
 }

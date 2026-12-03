@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 13,
     "v": 5,
-    "d": 15,
-    "pct": ".250",
-    "atras": "11",
-    "sequencia": "W1",
-    "casa": "4-5",
+    "d": 16,
+    "pct": ".238",
+    "atras": "12",
+    "sequencia": "L1",
+    "casa": "4-6",
     "fora": "1-10",
-    "ultimos10": "3-7",
-    "pontos_pro": "109.0",
-    "pontos_contra": "115.0",
-    "saldo": "-6.0"
+    "ultimos10": "2-8",
+    "pontos_pro": "109.6",
+    "pontos_contra": "115.4",
+    "saldo": "-5.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -55,7 +55,10 @@
       "experiencia": 8,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "32.9",
@@ -83,7 +86,10 @@
       "experiencia": 11,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 5,
         "min": "30.0",
@@ -111,7 +117,10 @@
       "experiencia": 8,
       "universidade": "Gonzaga",
       "pais": "Japan",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "30.4",
@@ -392,7 +401,7 @@
       "universidade": "Penn State",
       "pais": "Switzerland",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -910,9 +919,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 122,
+        "adversario": 124
+      },
+      "resultado": "D"
     },
     {
       "id": "401937100",
@@ -1771,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-02T16:10:16.019Z"
+  "atualizado_em": "2026-12-03T10:09:38.892Z"
 }

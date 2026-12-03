@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "8",
     "sigla": "DET",
-    "posicao": 3,
-    "v": 13,
+    "posicao": 2,
+    "v": 14,
     "d": 7,
-    "pct": ".650",
+    "pct": ".667",
     "atras": "3",
-    "sequencia": "W1",
-    "casa": "5-4",
+    "sequencia": "W2",
+    "casa": "6-4",
     "fora": "8-3",
     "ultimos10": "6-4",
-    "pontos_pro": "112.2",
-    "pontos_contra": "106.4",
-    "saldo": "+5.8"
+    "pontos_pro": "111.5",
+    "pontos_contra": "105.6",
+    "saldo": "+5.9"
   },
   "divisao": {
     "nome": "Central",
@@ -229,10 +229,7 @@
       "experiencia": 7,
       "universidade": "DePaul",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "25.9",
@@ -288,10 +285,7 @@
       "experiencia": 9,
       "universidade": "Maryland",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "27.1",
@@ -904,9 +898,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 97,
+        "adversario": 89
+      },
+      "resultado": "V"
     },
     {
       "id": "401909452",
@@ -1751,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-02T16:10:14.245Z"
+  "atualizado_em": "2026-12-03T10:09:37.044Z"
 }

@@ -14,17 +14,17 @@
     "id": "11",
     "sigla": "IND",
     "posicao": 11,
-    "v": 7,
+    "v": 8,
     "d": 14,
-    "pct": ".333",
+    "pct": ".364",
     "atras": "9.5",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "3-6",
-    "fora": "4-7",
+    "fora": "5-7",
     "ultimos10": "4-6",
-    "pontos_pro": "111.5",
-    "pontos_contra": "114.7",
-    "saldo": "-3.2"
+    "pontos_pro": "112.2",
+    "pontos_contra": "114.9",
+    "saldo": "-2.7"
   },
   "divisao": {
     "nome": "Central",
@@ -254,7 +254,10 @@
       "experiencia": 5,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "21.4",
@@ -282,7 +285,10 @@
       "experiencia": 12,
       "universidade": "Arizona",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 9,
         "min": "14.1",
@@ -884,9 +890,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 127,
+        "adversario": 119
+      },
+      "resultado": "V"
     },
     {
       "id": "401937103",
@@ -1731,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-02T16:10:15.456Z"
+  "atualizado_em": "2026-12-03T10:09:38.464Z"
 }

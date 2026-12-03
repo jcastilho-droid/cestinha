@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "1",
     "sigla": "ATL",
-    "posicao": 4,
+    "posicao": 5,
     "v": 13,
-    "d": 7,
-    "pct": ".650",
-    "atras": "3",
-    "sequencia": "L1",
-    "casa": "5-3",
+    "d": 8,
+    "pct": ".619",
+    "atras": "4",
+    "sequencia": "L2",
+    "casa": "5-4",
     "fora": "8-4",
-    "ultimos10": "7-3",
-    "pontos_pro": "115.2",
-    "pontos_contra": "111.5",
-    "saldo": "+3.7"
+    "ultimos10": "6-4",
+    "pontos_pro": "115.3",
+    "pontos_contra": "112.2",
+    "saldo": "+3.1"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -307,10 +307,7 @@
       "experiencia": 6,
       "universidade": "Saint Mary's",
       "pais": "Australia",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 9,
         "min": "15.4",
@@ -859,9 +856,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 127
+      },
+      "resultado": "D"
     },
     {
       "id": "401909450",
@@ -1706,5 +1706,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-02T16:10:11.078Z"
+  "atualizado_em": "2026-12-03T10:09:33.297Z"
 }

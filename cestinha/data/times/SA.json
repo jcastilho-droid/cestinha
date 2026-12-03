@@ -13,17 +13,17 @@
   "classificacao": {
     "id": "24",
     "sigla": "SA",
-    "posicao": 2,
-    "v": 17,
+    "posicao": 1,
+    "v": 18,
     "d": 5,
-    "pct": ".773",
+    "pct": ".783",
     "atras": "-",
-    "sequencia": "L1",
-    "casa": "9-3",
+    "sequencia": "W1",
+    "casa": "10-3",
     "fora": "8-2",
     "ultimos10": "7-3",
-    "pontos_pro": "117.2",
-    "pontos_contra": "106.7",
+    "pontos_pro": "117.3",
+    "pontos_contra": "106.8",
     "saldo": "+10.5"
   },
   "divisao": null,
@@ -109,7 +109,7 @@
       "universidade": "UConn",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -167,10 +167,7 @@
       "experiencia": 5,
       "universidade": "St. John's",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 22,
         "min": "27.8",
@@ -888,9 +885,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401909451",
@@ -1707,5 +1707,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-02T16:10:21.844Z"
+  "atualizado_em": "2026-12-03T10:09:45.171Z"
 }

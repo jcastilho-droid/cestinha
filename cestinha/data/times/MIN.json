@@ -14,17 +14,17 @@
     "id": "16",
     "sigla": "MIN",
     "posicao": 4,
-    "v": 16,
+    "v": 17,
     "d": 6,
-    "pct": ".727",
+    "pct": ".739",
     "atras": "1",
-    "sequencia": "W2",
+    "sequencia": "W3",
     "casa": "9-4",
-    "fora": "7-2",
-    "ultimos10": "7-3",
-    "pontos_pro": "115.7",
-    "pontos_contra": "105.7",
-    "saldo": "+10.0"
+    "fora": "8-2",
+    "ultimos10": "8-2",
+    "pontos_pro": "116.1",
+    "pontos_contra": "106.4",
+    "saldo": "+9.7"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -254,7 +254,10 @@
       "experiencia": 14,
       "universidade": null,
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "29.5",
@@ -901,9 +904,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 124,
+        "adversario": 122
+      },
+      "resultado": "V"
     },
     {
       "id": "401937100",
@@ -1734,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-02T16:10:18.080Z"
+  "atualizado_em": "2026-12-03T10:09:41.145Z"
 }

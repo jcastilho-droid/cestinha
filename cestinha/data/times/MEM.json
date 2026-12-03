@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "29",
     "sigla": "MEM",
-    "posicao": 5,
+    "posicao": 6,
     "v": 15,
-    "d": 7,
-    "pct": ".682",
-    "atras": "2",
-    "sequencia": "L2",
+    "d": 8,
+    "pct": ".652",
+    "atras": "3",
+    "sequencia": "L3",
     "casa": "5-5",
-    "fora": "10-2",
-    "ultimos10": "7-3",
-    "pontos_pro": "117.6",
-    "pontos_contra": "109.9",
-    "saldo": "+7.7"
+    "fora": "10-3",
+    "ultimos10": "6-4",
+    "pontos_pro": "116.3",
+    "pontos_contra": "109.3",
+    "saldo": "+7.0"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -282,10 +282,7 @@
       "experiencia": 3,
       "universidade": "Purdue",
       "pais": "Canada",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "19.8",
@@ -963,9 +960,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 89,
+        "adversario": 97
+      },
+      "resultado": "D"
     },
     {
       "id": "401909453",
@@ -1782,5 +1782,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-02T16:10:16.868Z"
+  "atualizado_em": "2026-12-03T10:09:39.764Z"
 }

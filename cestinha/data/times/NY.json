@@ -15,16 +15,16 @@
     "sigla": "NY",
     "posicao": 6,
     "v": 12,
-    "d": 9,
-    "pct": ".571",
-    "atras": "4.5",
-    "sequencia": "L3",
+    "d": 10,
+    "pct": ".545",
+    "atras": "5.5",
+    "sequencia": "L4",
     "casa": "7-5",
-    "fora": "5-4",
+    "fora": "5-5",
     "ultimos10": "6-4",
-    "pontos_pro": "109.7",
-    "pontos_contra": "105.7",
-    "saldo": "+4.0"
+    "pontos_pro": "109.4",
+    "pontos_contra": "106.1",
+    "saldo": "+3.3"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -83,7 +83,10 @@
       "experiencia": 12,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "32.7",
@@ -195,10 +198,7 @@
       "experiencia": 10,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "31.2",
@@ -897,9 +897,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 103,
+        "adversario": 114
+      },
+      "resultado": "D"
     },
     {
       "id": "401937099",
@@ -1744,5 +1747,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-02T16:10:18.893Z"
+  "atualizado_em": "2026-12-03T10:09:41.997Z"
 }

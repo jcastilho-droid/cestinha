@@ -14,17 +14,17 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 3,
-    "v": 16,
+    "v": 17,
     "d": 5,
-    "pct": ".762",
+    "pct": ".773",
     "atras": "0.5",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "8-2",
-    "fora": "8-3",
+    "fora": "9-3",
     "ultimos10": "7-3",
-    "pontos_pro": "116.8",
-    "pontos_contra": "111.1",
-    "saldo": "+5.7"
+    "pontos_pro": "117.4",
+    "pontos_contra": "111.6",
+    "saldo": "+5.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -921,9 +921,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 123
+      },
+      "resultado": "V"
     },
     {
       "id": "401937101",
@@ -1768,5 +1771,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-02T16:10:16.500Z"
+  "atualizado_em": "2026-12-03T10:09:39.330Z"
 }

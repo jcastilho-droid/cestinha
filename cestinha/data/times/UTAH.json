@@ -17,7 +17,7 @@
     "v": 5,
     "d": 17,
     "pct": ".227",
-    "atras": "12",
+    "atras": "12.5",
     "sequencia": "W2",
     "casa": "2-10",
     "fora": "3-7",
@@ -311,7 +311,7 @@
       "universidade": "Kansas",
       "pais": "Ukraine",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -426,7 +426,7 @@
       "universidade": "Arizona",
       "pais": "Australia",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1775,5 +1775,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-02T16:10:22.907Z"
+  "atualizado_em": "2026-12-03T10:09:45.995Z"
 }
