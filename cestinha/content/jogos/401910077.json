@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Maxey e Edgecombe fazem 26 cada e 76ers atropelam o Nuggets",
+  "subtitulo": "76ers 119 a 103 Nuggets, na Filadélfia",
+  "corpo": "Desfalcado, o 76ers nem precisou suar no fim. Abriu 70 a 48 no intervalo, chegou a liderar por 29 e bateu o Nuggets por 119 a 103.\n\nTyrese Maxey fez duplo-duplo com 26 pts, 11 reb, 7 ast e 4 roubos. VJ Edgecombe também anotou 26 pts, com 5 de 8 de três. Adem Bona dominou o garrafão: 14 pts, 15 reb.\n\nDo lado de Denver, Jamal Murray foi brabo, com 39 pts e 7 de 9 nas bolas de três. Nikola Jokic fez triplo-duplo (18 pts, 13 reb, 11 ast), mas o time perdeu a briga de rebotes por 55 a 38.\n\n**E agora?** O 76ers vai a 18-5, líder da Atlântico. O Nuggets cai para 11-9, com três derrotas seguidas.",
+  "importancia": 3,
+  "times": [
+    "76ers",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Tyrese Maxey",
+    "VJ Edgecombe",
+    "Adem Bona",
+    "Jamal Murray",
+    "Nikola Jokic"
+  ],
+  "por_que_importa": "O 76ers chega a 18-5 e segue na ponta da Atlântico; o Nuggets soma três derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo com 26 pts e 11 reb"
+    },
+    {
+      "jogador": "VJ Edgecombe",
+      "nota": 8.5,
+      "comentario": "26 pts e 5 de 8 de três"
+    },
+    {
+      "jogador": "Adem Bona",
+      "nota": 8,
+      "comentario": "14 pts e 15 reb no garrafão"
+    },
+    {
+      "jogador": "Jamal Murray",
+      "nota": 8,
+      "comentario": "39 pts, mas sozinho não deu"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910077",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.280Z"
+}

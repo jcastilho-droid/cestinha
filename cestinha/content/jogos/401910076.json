@@ -1,0 +1,47 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Daniss Jenkins decide no último quarto e Pistons batem o Grizzlies",
+  "subtitulo": "Pistons 97 a 89 Grizzlies, em Detroit",
+  "corpo": "Jogo truncado em Detroit, com 13 trocas de liderança, e quem resolveu foi Daniss Jenkins. O Pistons venceu o Grizzlies por 97 a 89 graças a um último quarto de 30 pontos.\n\nJenkins terminou com 24 pts, 3 reb, 4 ast e acertou 10 de 11 lances livres. Isaiah Joe fez 15 pts, com 4 bolas de três e 4 roubos, e Ausar Thompson somou 11 pts, 4 reb, 6 ast.\n\nO Grizzlies pegou 52 rebotes, mas cometeu 25 erros e pagou caro. Ty Jerome foi o cestinha do time, com 17 pts, e Cedric Coward fez duplo-duplo: 12 pts, 10 reb.\n\n**E agora?** O Pistons chega a 14-7 e segue na ponta da Central, com duas vitórias seguidas. O Grizzlies cai para 15-8 e perdeu as três últimas.",
+  "importancia": 3,
+  "times": [
+    "Pistons",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Daniss Jenkins",
+    "Isaiah Joe",
+    "Ausar Thompson",
+    "Ty Jerome",
+    "Cedric Coward"
+  ],
+  "por_que_importa": "O Pistons segura a liderança da Central e empurra o Grizzlies para a terceira derrota seguida.",
+  "notas": [
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 8.5,
+      "comentario": "24 pts e 10 de 11 nos lances livres"
+    },
+    {
+      "jogador": "Isaiah Joe",
+      "nota": 7,
+      "comentario": "15 pts, quatro bolas de três e 4 roubos"
+    },
+    {
+      "jogador": "Ty Jerome",
+      "nota": 6.5,
+      "comentario": "17 pts, mas o time errou demais"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910076",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.279Z"
+}

@@ -1,0 +1,48 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Wemby e Dylan Harper viram o jogo e Spurs batem o Raptors",
+  "subtitulo": "Spurs 120 a 109 Raptors, em San Antonio",
+  "corpo": "Depois de um primeiro tempo parelho, o Spurs acelerou na segunda metade, com 67 pontos, e venceu o Raptors por 120 a 109, num jogo com 14 trocas de liderança.\n\nVictor Wembanyama fez duplo-duplo com 34 pts, 11 reb, 5 ast. Dylan Harper foi brabo: 31 pts, com 13 de 19 nos arremessos. De'Aaron Fox somou 19 pts.\n\nSem Scottie Barnes, o Raptors teve Allen Graves como cestinha, com 25 pts, 8 reb. Jamal Shead fez 23 pts, 9 ast, e Jakob Poeltl teve duplo-duplo: 16 pts, 10 reb.\n\n**E agora?** O Spurs vai a 18-5 e segue líder da Sudoeste, meio jogo à frente do Rockets. O Raptors cai para 8-13.",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "De'Aaron Fox",
+    "Allen Graves",
+    "Jamal Shead",
+    "Jakob Poeltl"
+  ],
+  "por_que_importa": "O Spurs chega a 18-5 e mantém meio jogo de vantagem sobre o Rockets na Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9,
+      "comentario": "34 pts e 11 reb, dono do jogo"
+    },
+    {
+      "jogador": "Dylan Harper",
+      "nota": 9,
+      "comentario": "31 pts com 13 de 19"
+    },
+    {
+      "jogador": "Allen Graves",
+      "nota": 7.5,
+      "comentario": "25 pts e 8 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910088",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.288Z"
+}

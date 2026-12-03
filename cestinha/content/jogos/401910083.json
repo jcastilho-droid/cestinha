@@ -1,0 +1,48 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Booker faz 31 e Suns quebram sequência de quatro derrotas",
+  "subtitulo": "Suns 116 a 101 Kings, em Phoenix",
+  "corpo": "O Suns precisava respirar e respirou. Venceu o Kings por 116 a 101 em Phoenix e acabou com uma sequência de quatro derrotas.\n\nO jogo foi decidido no segundo quarto, quando o Suns fez 39 pontos e foi para o intervalo com 64 a 47. Devin Booker comandou com 31 pts, 4 ast. Dillon Brooks fez 20 pts, com 9 de 14, e Collin Gillespie, titular pela primeira vez na temporada, somou 17 pts, 8 reb. Khaman Maluach teve duplo-duplo: 11 pts, 11 reb.\n\nPelo Kings, Darius Acuff Jr. fez 23 pts e Domantas Sabonis, 21 pts, 11 reb.\n\n**E agora?** O Suns vai a 10-11. O Kings cai para 2-19, com cinco derrotas seguidas.",
+  "importancia": 2,
+  "times": [
+    "Suns",
+    "Kings"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "Dillon Brooks",
+    "Collin Gillespie",
+    "Khaman Maluach",
+    "Darius Acuff Jr.",
+    "Domantas Sabonis"
+  ],
+  "por_que_importa": "O Suns quebra uma sequência de quatro derrotas; o Kings chega a cinco seguidas e tem 2-19.",
+  "notas": [
+    {
+      "jogador": "Devin Booker",
+      "nota": 8,
+      "comentario": "31 pts para encerrar a má fase"
+    },
+    {
+      "jogador": "Dillon Brooks",
+      "nota": 7.5,
+      "comentario": "20 pts com 9 de 14"
+    },
+    {
+      "jogador": "Domantas Sabonis",
+      "nota": 7,
+      "comentario": "Duplo-duplo com 21 pts e 11 reb"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910083",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.284Z"
+}

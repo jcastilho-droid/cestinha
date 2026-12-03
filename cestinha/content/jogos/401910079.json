@@ -1,0 +1,46 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Magic tira 17 de desvantagem e vence o Mavericks em Dallas",
+  "subtitulo": "Magic 104 a 96 Mavericks, em Dallas",
+  "corpo": "Que virada. O Mavericks chegou a abrir 17 e fechou o primeiro tempo em 56 a 49, mas o Magic dominou a segunda metade e venceu por 104 a 96.\n\nFranz Wagner liderou com duplo-duplo: 26 pts, 12 reb, 6 ast. Tristan da Silva saiu do banco e não errou de três: 7 de 7, com 23 pts no total, incluindo a bola que abriu 103 a 96 no último minuto. Desmond Bane também fez 7 bolas de três e 22 pts.\n\nCooper Flagg brigou sozinho por Dallas: 28 pts, 8 reb, 10 ast e 5 roubos. O time acertou só 6 de 27 de três.\n\n**E agora?** O Magic chega a 10-10, com três vitórias seguidas. O Mavericks cai para 12-9.",
+  "importancia": 3,
+  "times": [
+    "Magic",
+    "Mavericks"
+  ],
+  "jogadores": [
+    "Franz Wagner",
+    "Tristan da Silva",
+    "Desmond Bane",
+    "Cooper Flagg"
+  ],
+  "por_que_importa": "Terceira vitória seguida do Magic, que volta a ter campanha equilibrada (10-10).",
+  "notas": [
+    {
+      "jogador": "Tristan da Silva",
+      "nota": 9,
+      "comentario": "23 pts e 7 de 7 de três"
+    },
+    {
+      "jogador": "Franz Wagner",
+      "nota": 8,
+      "comentario": "Duplo-duplo com 26 pts e 12 reb"
+    },
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 7.5,
+      "comentario": "28 pts, 10 ast e 5 roubos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910079",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.281Z"
+}

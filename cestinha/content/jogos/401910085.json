@@ -1,0 +1,49 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Siakam faz 24 e Pacers vencem o Hawks em Atlanta",
+  "subtitulo": "Pacers 127 a 119 Hawks, em Atlanta",
+  "corpo": "O Pacers começou voando, com 36 pontos no primeiro quarto, e segurou o Hawks até o fim para vencer por 127 a 119 em Atlanta.\n\nPascal Siakam liderou com 24 pts, 8 reb e 10 de 18 nos arremessos. Aaron Nesmith fez 16 pts, e o banco ajudou: Kelly Oubre Jr. anotou 14 pts e Quenton Jackson, 13 pts, os dois com 4 de 5. Ivica Zubac não errou nenhum arremesso e fez 12 pts.\n\nPelo Hawks, Jalen Johnson foi o cestinha, com 26 pts e 12 de 19. Corey Kispert acertou 4 de 4 de três e fez 16 pts.\n\n**E agora?** O Pacers vai a 8-14, com duas vitórias seguidas. O Hawks cai para 13-8 e perdeu as duas últimas.",
+  "importancia": 2,
+  "times": [
+    "Pacers",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Pascal Siakam",
+    "Aaron Nesmith",
+    "Kelly Oubre Jr.",
+    "Quenton Jackson",
+    "Ivica Zubac",
+    "Jalen Johnson",
+    "Corey Kispert"
+  ],
+  "por_que_importa": "Segunda vitória seguida do Pacers; o Hawks soma duas derrotas e perde terreno na Sudeste.",
+  "notas": [
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 8,
+      "comentario": "24 pts e 8 reb para liderar"
+    },
+    {
+      "jogador": "Kelly Oubre Jr.",
+      "nota": 7,
+      "comentario": "14 pts com 4 de 5 vindo do banco"
+    },
+    {
+      "jogador": "Jalen Johnson",
+      "nota": 7.5,
+      "comentario": "26 pts com 12 de 19"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910085",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.287Z"
+}

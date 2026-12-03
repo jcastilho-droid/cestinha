@@ -1,0 +1,48 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Michael Porter Jr. faz 35 e Nets surpreendem o Thunder em OKC",
+  "subtitulo": "Nets 119 a 111 Thunder, em Oklahoma City",
+  "corpo": "Zebra em Oklahoma City. O Nets, com uma das piores campanhas da liga, foi lá e venceu o Thunder por 119 a 111, com 35 pontos no último quarto.\n\nMichael Porter Jr. foi o nome do jogo: 35 pts, 7 reb e 6 bolas de três. Mikel Brown Jr. fez 24 pts, com 5 de 7 de três, e Julius Randle somou 18 pts, 7 ast. Danny Wolf teve duplo-duplo, com 11 pts e 11 reb.\n\nShai Gilgeous-Alexander fez 33 pts, 8 ast, mas acertou só 9 de 25. Alex Caruso ajudou com 19 pts.\n\n**E agora?** O Nets vai a 6-15. O Thunder cai para 11-11, em quarto na Noroeste.",
+  "importancia": 3,
+  "times": [
+    "Nets",
+    "Thunder"
+  ],
+  "jogadores": [
+    "Michael Porter Jr.",
+    "Mikel Brown Jr.",
+    "Julius Randle",
+    "Danny Wolf",
+    "Shai Gilgeous-Alexander",
+    "Alex Caruso"
+  ],
+  "por_que_importa": "O Thunder cai para 11-11 e fica com campanha equilibrada, em quarto na Noroeste.",
+  "notas": [
+    {
+      "jogador": "Michael Porter Jr.",
+      "nota": 9,
+      "comentario": "35 pts e 6 bolas de três"
+    },
+    {
+      "jogador": "Mikel Brown Jr.",
+      "nota": 8,
+      "comentario": "24 pts com 5 de 7 de três"
+    },
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 6.5,
+      "comentario": "33 pts, mas 9 de 25"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910082",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.283Z"
+}

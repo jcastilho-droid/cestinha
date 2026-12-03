@@ -1,0 +1,48 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Luka faz 45 e primeiro triplo-duplo da temporada na vitória do Lakers",
+  "subtitulo": "Lakers 129 a 123 Pelicans, em Nova Orleans",
+  "corpo": "Noite de Luka Doncic em Nova Orleans. Ele fez 45 pts, 12 reb, 11 ast e 5 roubos, seu primeiro triplo-duplo da temporada, e o Lakers venceu o Pelicans por 129 a 123.\n\nO Lakers perdia no intervalo, mas fez 37 pontos no último quarto para virar. Ziaire Williams ajudou com 20 pts e 5 bolas de três, e Austin Reaves somou 19 pts.\n\nO Pelicans teve cinco jogadores com 18 pontos ou mais. Bryce McGowens foi o cestinha, com 22 pts, e Jeremiah Fears fez duplo-duplo: 20 pts, 7 reb, 10 ast. Zion Williamson terminou com 18 pts e 5 tocos.\n\n**E agora?** O Lakers vai a 17-5, líder da Pacífico. O Pelicans cai para 7-16.",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Ziaire Williams",
+    "Austin Reaves",
+    "Bryce McGowens",
+    "Jeremiah Fears",
+    "Zion Williamson"
+  ],
+  "por_que_importa": "Primeiro triplo-duplo de Luka na temporada mantém o Lakers na liderança da Pacífico, com 17-5.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 10,
+      "comentario": "45 pts e triplo-duplo, jogo de gala"
+    },
+    {
+      "jogador": "Ziaire Williams",
+      "nota": 7.5,
+      "comentario": "20 pts com 5 de 8 de três"
+    },
+    {
+      "jogador": "Jeremiah Fears",
+      "nota": 7,
+      "comentario": "Duplo-duplo com 20 pts e 10 ast"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910081",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.283Z"
+}

@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Paul George faz 21 e Celtics seguram o Hornets em Boston",
+  "subtitulo": "Celtics 105 a 99 Hornets, em Boston",
+  "corpo": "Jogo mais apertado do que a tabela sugeria. O Celtics bateu o Hornets por 105 a 99 em Boston, numa partida com 9 trocas de liderança, e só fechou a conta nos lances livres finais.\n\nPaul George foi o cestinha do time, com 21 pts e 5 ast. Derrick White fez 18 pts, com 4 bolas de três, e Payton Pritchard anotou todos os seus 16 pts no segundo tempo. Jayson Tatum errou muito (5 de 18), mas fez duplo-duplo: 17 pts, 11 reb, 7 ast.\n\nPelo Hornets, Coby White fez 25 pts. O time chutou 51 bolas de três e acertou só 13.\n\n**E agora?** O Celtics vai a 14-8, com duas vitórias seguidas. O Hornets cai para 5-15.",
+  "importancia": 2,
+  "times": [
+    "Celtics",
+    "Hornets"
+  ],
+  "jogadores": [
+    "Paul George",
+    "Derrick White",
+    "Payton Pritchard",
+    "Jayson Tatum",
+    "Coby White"
+  ],
+  "por_que_importa": "Segunda vitória seguida do Celtics, que chega a 14-8 e segue em segundo na Atlântico.",
+  "notas": [
+    {
+      "jogador": "Paul George",
+      "nota": 7.5,
+      "comentario": "21 pts e 5 ast para liderar"
+    },
+    {
+      "jogador": "Payton Pritchard",
+      "nota": 7.5,
+      "comentario": "Todos os 16 pts no segundo tempo"
+    },
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 6.5,
+      "comentario": "Duplo-duplo, mas 5 de 18 nos arremessos"
+    },
+    {
+      "jogador": "Coby White",
+      "nota": 7,
+      "comentario": "25 pts na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910078",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.281Z"
+}

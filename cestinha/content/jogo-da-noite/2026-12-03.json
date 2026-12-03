@@ -1,0 +1,31 @@
+{
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "titulo": "Giannis contra Anthony Davis em Miami, com o Heat voando",
+  "subtitulo": "Wizards x Heat, 21h30",
+  "corpo": "Se for ver um jogo só hoje, vá de Miami. O Heat vive grande fase: 13-7, terceiro do Leste, 3 vitórias seguidas e 9-1 nos últimos 10 jogos. E tem Giannis Antetokounmpo jogando muito, com 28.4 pts, 12.8 reb e 5.2 ast por jogo.\n\nDo outro lado, o Wizards (7-14) vem de 3 derrotas seguidas, mas tem Anthony Davis, com 25.3 pts e 10.1 reb por jogo. Ninguém está fora nos dois times, então o duelo de garrafão promete. O Wizards precisa reagir; o Heat quer manter o embalo.",
+  "times": [
+    "Wizards",
+    "Heat"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Anthony Davis"
+  ],
+  "id_jogo": "401910086",
+  "motivos": [
+    "Boa fase",
+    "Duelo de estrelas"
+  ],
+  "ficar_de_olho": "Giannis Antetokounmpo x Anthony Davis no garrafão.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-03"
+  },
+  "escrito_em": "2026-12-03T10:12:25.307Z"
+}

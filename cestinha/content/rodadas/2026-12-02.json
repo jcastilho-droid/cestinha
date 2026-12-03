@@ -1,0 +1,57 @@
+{
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "titulo": "Luka faz 45, Wolves viram 23 no intervalo e Nets surpreendem OKC",
+  "subtitulo": "O que rolou nos 11 jogos de quarta-feira, 2 de dezembro",
+  "corpo": "Quarta cheia, com 11 jogos, virada histórica em Los Angeles e triplo-duplo do Luka. Bora pro resumo.\n\n- **Timberwolves 124 a 122 Clippers**: perdia por 73 a 50 no intervalo e Bones Hyland (32 pts) acertou o arremesso da vitória a 0,6 segundo do fim.\n- **Lakers 129 a 123 Pelicans**: Luka Doncic fez 45 pts, 12 reb, 11 ast, primeiro triplo-duplo dele na temporada.\n- **Nets 119 a 111 Thunder**: zebra em OKC, com 35 pts de Michael Porter Jr.; o Thunder cai para 11-11.\n- **76ers 119 a 103 Nuggets**: Tyrese Maxey e VJ Edgecombe fizeram 26 pts cada; os 39 pts de Jamal Murray não bastaram.\n- **Spurs 120 a 109 Raptors**: Victor Wembanyama (34 pts, 11 reb) e Dylan Harper (31 pts) seguram a ponta da Sudoeste.\n- **Magic 104 a 96 Mavericks**: virada de 17 pontos, com Tristan da Silva perfeito de três (7 de 7).\n- **Pistons 97 a 89 Grizzlies**: Daniss Jenkins fez 24 pts e o Pistons segue líder da Central.\n- **Bucks 114 a 103 Knicks**: Kyle Kuzma fez 23 pts e o Knicks chega a quatro derrotas seguidas.\n- **Celtics 105 a 99 Hornets**: Paul George fez 21 pts num jogo mais duro do que o esperado.\n- **Pacers 127 a 119 Hawks**: Pascal Siakam fez 24 pts e o Pacers emenda duas vitórias.\n- **Suns 116 a 101 Kings**: Devin Booker fez 31 pts e o Suns encerra a sequência de quatro derrotas.\n\n**Destaque da noite:** Luka Doncic, com 45 pts, 12 reb, 11 ast e 5 roubos fora de casa. Jogo de gala.",
+  "importancia": 4,
+  "times": [
+    "Timberwolves",
+    "Clippers",
+    "Lakers",
+    "Pelicans",
+    "Nets",
+    "Thunder",
+    "76ers",
+    "Nuggets",
+    "Spurs",
+    "Raptors",
+    "Magic",
+    "Mavericks",
+    "Pistons",
+    "Grizzlies",
+    "Bucks",
+    "Knicks",
+    "Celtics",
+    "Hornets",
+    "Pacers",
+    "Hawks",
+    "Suns",
+    "Kings"
+  ],
+  "jogadores": [
+    "Bones Hyland",
+    "Luka Doncic",
+    "Michael Porter Jr.",
+    "Tyrese Maxey",
+    "VJ Edgecombe",
+    "Jamal Murray",
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "Tristan da Silva",
+    "Daniss Jenkins",
+    "Kyle Kuzma",
+    "Paul George",
+    "Pascal Siakam",
+    "Devin Booker"
+  ],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.310Z"
+}

@@ -1,0 +1,49 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Hyland acerta no último segundo e Wolves viram 23 pontos contra o Clippers",
+  "subtitulo": "Timberwolves 124 a 122 Clippers, em Los Angeles",
+  "corpo": "Que isso! O Timberwolves perdia por 73 a 50 no intervalo e venceu o Clippers por 124 a 122, com um terceiro quarto de 42 pontos.\n\nO herói foi Bones Hyland: 32 pts, 8 de 11 de três e o arremesso da vitória a 0,6 segundo do fim, depois que Brook Lopez empatou em 122 a 122. Joan Beringer fez duplo-duplo (21 pts, 12 reb), e Terrence Shannon Jr. somou 21 pts. O time jogou sem Rudy Gobert.\n\nPelo Clippers, Keaton Wagler fez 29 pts, Derrick Jones Jr. 27 pts e Brook Lopez 26 pts, 11 reb.\n\n**E agora?** O Timberwolves chega a 17-6, com três vitórias seguidas, e segue líder da Noroeste. O Clippers cai para 5-16.",
+  "importancia": 4,
+  "times": [
+    "Timberwolves",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Bones Hyland",
+    "Joan Beringer",
+    "Terrence Shannon Jr.",
+    "Rudy Gobert",
+    "Keaton Wagler",
+    "Derrick Jones Jr.",
+    "Brook Lopez"
+  ],
+  "por_que_importa": "Virada de 23 pontos mantém o Timberwolves na liderança da Noroeste, com 17-6.",
+  "notas": [
+    {
+      "jogador": "Bones Hyland",
+      "nota": 9.5,
+      "comentario": "32 pts, 8 de 11 de três e cesta da vitória"
+    },
+    {
+      "jogador": "Joan Beringer",
+      "nota": 8,
+      "comentario": "Duplo-duplo com 21 pts e 12 reb"
+    },
+    {
+      "jogador": "Keaton Wagler",
+      "nota": 7.5,
+      "comentario": "29 pts na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910084",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.287Z"
+}

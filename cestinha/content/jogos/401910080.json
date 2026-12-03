@@ -1,0 +1,54 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Kuzma e Ware comandam e Bucks vencem o Knicks pela terceira seguida",
+  "subtitulo": "Bucks 114 a 103 Knicks, em Milwaukee",
+  "corpo": "O Bucks começou mal, levou 36 pontos no primeiro quarto, mas virou o jogo e bateu o Knicks por 114 a 103 em Milwaukee.\n\nKyle Kuzma foi o cestinha, com 23 pts e 9 de 15 nos arremessos. Kel'el Ware fez duplo-duplo (18 pts, 13 reb) e fechou a conta com uma enterrada a 16 segundos do fim. Tyler Herro somou 19 pts, 7 ast.\n\nPelo Knicks, OG Anunoby fez 20 pts, 12 reb, 7 ast e 3 tocos. Josh Hart anotou 17 pts, mas Mikal Bridges acertou só 6 de 22 e Jalen Brunson, 6 de 18.\n\n**E agora?** O Bucks vence a terceira seguida, mas segue lanterna da Central, com 5-18. O Knicks cai para 12-10 e perdeu as quatro últimas.",
+  "importancia": 3,
+  "times": [
+    "Bucks",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Kyle Kuzma",
+    "Kel'el Ware",
+    "Tyler Herro",
+    "OG Anunoby",
+    "Josh Hart",
+    "Mikal Bridges",
+    "Jalen Brunson"
+  ],
+  "por_que_importa": "O Knicks chega a quatro derrotas seguidas, e o Bucks emenda a terceira vitória.",
+  "notas": [
+    {
+      "jogador": "Kyle Kuzma",
+      "nota": 8,
+      "comentario": "23 pts com 9 de 15"
+    },
+    {
+      "jogador": "Kel'el Ware",
+      "nota": 8,
+      "comentario": "Duplo-duplo e enterrada para fechar"
+    },
+    {
+      "jogador": "OG Anunoby",
+      "nota": 7.5,
+      "comentario": "20 pts, 12 reb e 3 tocos"
+    },
+    {
+      "jogador": "Mikal Bridges",
+      "nota": 4.5,
+      "comentario": "6 de 22 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910080",
+    "data_rodada": "2026-12-02"
+  },
+  "escrito_em": "2026-12-03T10:12:25.282Z"
+}
