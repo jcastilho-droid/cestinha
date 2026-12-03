@@ -1032,7 +1032,6 @@ function paginaTime(t) {
     ${t.arena ? `<span class="chip">${icone('arena')}Arena <b>${esc(t.arena)}</b></span>` : ''}
   </div>
 </section>
-${blocoArteDoTime(t,raiz)}
 
 <h2 class="titulo-secao"><span>Números do time</span><small>médias por jogo na temporada</small></h2>
 <div class="numeros-time">
@@ -1058,7 +1057,9 @@ ${temStats ? `<h2 class="titulo-secao"><span>Líderes do time</span></h2>
 <div class="elenco">${elenco}</div>
 
 <section class="fontes"><h2 class="titulo-secao"><span>Fonte</span></h2><ul><li><a href="${esc(t.link_fonte)}" rel="noopener" target="_blank">ESPN: página do ${esc(t.nome)}</a></li></ul>
-<p class="legenda">Atualizado em ${esc(dataHoraBrasilia(t.atualizado_em))}. Médias da temporada regular.</p></section>`;
+<p class="legenda">Atualizado em ${esc(dataHoraBrasilia(t.atualizado_em))}. Médias da temporada regular.</p></section>
+
+${blocoArteDoTime(t,raiz)}`;
   return pagina({ titulo: `${t.nome} | Cestinha`, descricao: `${t.nome}: elenco, estatísticas, últimos jogos e próximos jogos.`, corpo, raiz, canonical: `/times/${slugTime(t)}.html`, tema: temaDoTime(t), ativo: 'times' });
 }
 
