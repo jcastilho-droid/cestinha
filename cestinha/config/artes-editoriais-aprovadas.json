@@ -234,6 +234,38 @@
       "numero": "4",
       "numero_visivel_na_arte": false,
       "fonte": "data/times/TOR.json"
+    },
+    "CHA-4395651": {
+      "nome": "Coby White",
+      "sigla": "CHA",
+      "id": "4395651",
+      "numero": "3",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/CHA.json"
+    },
+    "MIN-4397002": {
+      "nome": "Ayo Dosunmu",
+      "sigla": "MIN",
+      "id": "4397002",
+      "numero": "13",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/MIN.json"
+    },
+    "NO-4395628": {
+      "nome": "Zion Williamson",
+      "sigla": "NO",
+      "id": "4395628",
+      "numero": "1",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/NO.json"
+    },
+    "DET-3908845": {
+      "nome": "John Collins",
+      "sigla": "DET",
+      "id": "3908845",
+      "numero": "20",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/DET.json"
     }
   }
 }
