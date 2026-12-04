@@ -1,5 +1,5 @@
 {
-  "verificado_em": "2026-12-02",
+  "verificado_em": "2026-12-04",
   "criterio": "Numero e elenco conferidos com o elenco coletado em data/times/*.json. Os numeros na chave do arquivo sao IDs ESPN, nao numeros de camisa. Aprovar apenas arte visualmente inspecionada, com jogador e uniforme corretos.",
   "alerta": "Giannis Antetokounmpo usa #7 pelo Miami Heat desde julho de 2026. Ilustracoes antigas com #34 nao estao aprovadas e nao devem ser publicadas.",
   "artes": {
@@ -66,6 +66,38 @@
       "numero": "28",
       "numero_visivel_na_arte": false,
       "fonte": "data/times/HOU.json"
+    },
+    "POR-4683021": {
+      "nome": "Deni Avdija",
+      "sigla": "POR",
+      "id": "4683021",
+      "numero": "8",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/POR.json"
+    },
+    "LAL-3945274": {
+      "nome": "Luka Doncic",
+      "sigla": "LAL",
+      "id": "3945274",
+      "numero": "77",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/LAL.json"
+    },
+    "DET-5107199": {
+      "nome": "Daniss Jenkins",
+      "sigla": "DET",
+      "id": "5107199",
+      "numero": "24",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/DET.json"
+    },
+    "MIN-4592492": {
+      "nome": "Bones Hyland",
+      "sigla": "MIN",
+      "id": "4592492",
+      "numero": "8",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/MIN.json"
     }
   }
 }
