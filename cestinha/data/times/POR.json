@@ -14,17 +14,17 @@
     "id": "22",
     "sigla": "POR",
     "posicao": 5,
-    "v": 14,
+    "v": 15,
     "d": 7,
-    "pct": ".667",
-    "atras": "3",
-    "sequencia": "L1",
-    "casa": "6-3",
+    "pct": ".682",
+    "atras": "2.5",
+    "sequencia": "W1",
+    "casa": "7-3",
     "fora": "8-4",
     "ultimos10": "6-4",
-    "pontos_pro": "115.9",
-    "pontos_contra": "109.7",
-    "saldo": "+6.2"
+    "pontos_pro": "116.0",
+    "pontos_contra": "109.6",
+    "saldo": "+6.4"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -280,7 +280,7 @@
       "universidade": "Texas A&M",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -310,10 +310,7 @@
       "experiencia": 2,
       "universidade": "Alabama",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 6,
         "min": "13.3",
@@ -890,9 +887,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401909453",
@@ -1723,5 +1723,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-03T18:13:40.658Z"
+  "atualizado_em": "2026-12-04T09:43:09.968Z"
 }

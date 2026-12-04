@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "8",
     "sigla": "DET",
-    "posicao": 2,
+    "posicao": 3,
     "v": 14,
     "d": 7,
     "pct": ".667",
@@ -1748,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-03T18:13:33.941Z"
+  "atualizado_em": "2026-12-04T09:43:00.677Z"
 }

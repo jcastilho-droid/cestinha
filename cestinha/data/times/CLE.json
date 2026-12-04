@@ -14,17 +14,17 @@
     "id": "5",
     "sigla": "CLE",
     "posicao": 8,
-    "v": 9,
+    "v": 10,
     "d": 12,
-    "pct": ".429",
-    "atras": "8",
-    "sequencia": "L4",
+    "pct": ".455",
+    "atras": "7.5",
+    "sequencia": "W1",
     "casa": "7-5",
-    "fora": "2-7",
+    "fora": "3-7",
     "ultimos10": "4-6",
-    "pontos_pro": "117.0",
-    "pontos_contra": "117.7",
-    "saldo": "-0.7"
+    "pontos_pro": "116.9",
+    "pontos_contra": "117.0",
+    "saldo": "-0.1"
   },
   "divisao": {
     "nome": "Central",
@@ -83,10 +83,7 @@
       "experiencia": 18,
       "universidade": "Arizona State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "33.9",
@@ -876,9 +873,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401937098",
@@ -1723,5 +1723,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-03T18:13:32.711Z"
+  "atualizado_em": "2026-12-04T09:42:59.093Z"
 }

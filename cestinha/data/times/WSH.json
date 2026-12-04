@@ -15,16 +15,16 @@
     "sigla": "WSH",
     "posicao": 12,
     "v": 7,
-    "d": 14,
-    "pct": ".333",
-    "atras": "10",
-    "sequencia": "L3",
+    "d": 15,
+    "pct": ".318",
+    "atras": "10.5",
+    "sequencia": "L4",
     "casa": "3-7",
-    "fora": "4-7",
+    "fora": "4-8",
     "ultimos10": "3-7",
-    "pontos_pro": "109.3",
-    "pontos_contra": "116.1",
-    "saldo": "-6.8"
+    "pontos_pro": "109.9",
+    "pontos_contra": "116.5",
+    "saldo": "-6.6"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -899,9 +899,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 121,
+        "adversario": 125
+      },
+      "resultado": "D"
     },
     {
       "id": "401937099",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-03T18:13:42.752Z"
+  "atualizado_em": "2026-12-04T09:43:12.674Z"
 }

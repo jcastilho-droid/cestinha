@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 9,
+    "posicao": 10,
     "v": 8,
-    "d": 12,
-    "pct": ".400",
-    "atras": "8.5",
-    "sequencia": "W4",
-    "casa": "4-6",
+    "d": 13,
+    "pct": ".381",
+    "atras": "9",
+    "sequencia": "L1",
+    "casa": "4-7",
     "fora": "4-6",
-    "ultimos10": "7-3",
-    "pontos_pro": "116.3",
-    "pontos_contra": "121.5",
-    "saldo": "-5.2"
+    "ultimos10": "6-4",
+    "pontos_pro": "115.7",
+    "pontos_contra": "121.2",
+    "saldo": "-5.5"
   },
   "divisao": {
     "nome": "Central",
@@ -397,10 +397,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "Canada",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 12,
         "min": "14.0",
@@ -895,9 +892,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 116
+      },
+      "resultado": "D"
     },
     {
       "id": "401937105",
@@ -1756,5 +1756,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-03T18:13:32.271Z"
+  "atualizado_em": "2026-12-04T09:42:58.470Z"
 }
