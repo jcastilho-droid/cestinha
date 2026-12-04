@@ -98,6 +98,142 @@
       "numero": "8",
       "numero_visivel_na_arte": false,
       "fonte": "data/times/MIN.json"
+    },
+    "BKN-4278104": {
+      "nome": "Michael Porter Jr.",
+      "sigla": "BKN",
+      "id": "4278104",
+      "numero": "17",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/BKN.json"
+    },
+    "PHX-3136193": {
+      "nome": "Devin Booker",
+      "sigla": "PHX",
+      "id": "3136193",
+      "numero": "15",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/PHX.json"
+    },
+    "IND-3149673": {
+      "nome": "Pascal Siakam",
+      "sigla": "IND",
+      "id": "3149673",
+      "numero": "43",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/IND.json"
+    },
+    "SA-5104157": {
+      "nome": "Victor Wembanyama",
+      "sigla": "SA",
+      "id": "5104157",
+      "numero": "1",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/SA.json"
+    },
+    "ORL-4397140": {
+      "nome": "Kevin Porter Jr.",
+      "sigla": "ORL",
+      "id": "4397140",
+      "numero": "7",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/ORL.json"
+    },
+    "CLE-4066328": {
+      "nome": "Jarrett Allen",
+      "sigla": "CLE",
+      "id": "4066328",
+      "numero": "31",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/CLE.json"
+    },
+    "MIA-4066261": {
+      "nome": "Bam Adebayo",
+      "sigla": "MIA",
+      "id": "4066261",
+      "numero": "13",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/MIA.json"
+    },
+    "SA-5037871": {
+      "nome": "Dylan Harper",
+      "sigla": "SA",
+      "id": "5037871",
+      "numero": "2",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/SA.json"
+    },
+    "POR-4683678": {
+      "nome": "Scoot Henderson",
+      "sigla": "POR",
+      "id": "4683678",
+      "numero": "00",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/POR.json"
+    },
+    "MIL-3134907": {
+      "nome": "Kyle Kuzma",
+      "sigla": "MIL",
+      "id": "3134907",
+      "numero": "18",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/MIL.json"
+    },
+    "BOS-4251": {
+      "nome": "Paul George",
+      "sigla": "BOS",
+      "id": "4251",
+      "numero": "13",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/BOS.json"
+    },
+    "ORL-4566434": {
+      "nome": "Franz Wagner",
+      "sigla": "ORL",
+      "id": "4566434",
+      "numero": "22",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/ORL.json"
+    },
+    "UTAH-4873138": {
+      "nome": "Ace Bailey",
+      "sigla": "UTAH",
+      "id": "4873138",
+      "numero": "19",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/UTAH.json"
+    },
+    "LAC-4396907": {
+      "nome": "Darius Garland",
+      "sigla": "LAC",
+      "id": "4396907",
+      "numero": "10",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/LAC.json"
+    },
+    "MIN-4433247": {
+      "nome": "Jonathan Kuminga",
+      "sigla": "MIN",
+      "id": "4433247",
+      "numero": "24",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/MIN.json"
+    },
+    "PHI-5124612": {
+      "nome": "VJ Edgecombe",
+      "sigla": "PHI",
+      "id": "5124612",
+      "numero": "77",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/PHI.json"
+    },
+    "TOR-4433134": {
+      "nome": "Scottie Barnes",
+      "sigla": "TOR",
+      "id": "4433134",
+      "numero": "4",
+      "numero_visivel_na_arte": false,
+      "fonte": "data/times/TOR.json"
     }
   }
 }
