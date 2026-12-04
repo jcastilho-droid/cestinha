@@ -1,0 +1,32 @@
+{
+  "titulo": "Heat vira jogo de 16 pontos e emenda a quarta seguida",
+  "subtitulo": "O resumo da quinta-feira, 3 de dezembro: 3 jogos",
+  "corpo": "E aí, aqui é o Cestinha. Noite curta, só 3 jogos, mas teve virada grande em Miami e fim de jejum em Chicago.\n\n- **Heat 125 a 121 Wizards**: o Heat perdia por 16 e virou com 42 pontos no último quarto. Giannis Antetokounmpo fez 29 pts, 13 reb e o time chega à quarta vitória seguida.\n- **Trail Blazers 118 a 109 Jazz**: sem Damian Lillard, Deni Avdija (27 pts, 8 reb, 10 ast) e Scoot Henderson (26 pts) resolveram. Blazers a 15-7.\n- **Cavaliers 116 a 104 Bulls**: Jarrett Allen (22 pts, 12 reb) e Donovan Mitchell (22 pts) acabaram com a sequência de 4 derrotas do Cavaliers.\n\n**Destaque da noite:** Deni Avdija, com duplo-duplo de 27 pts, 8 reb, 10 ast e 12 de 14 nos lances livres na vitória do Blazers.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Wizards",
+    "Trail Blazers",
+    "Jazz",
+    "Cavaliers",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Deni Avdija",
+    "Scoot Henderson",
+    "Jarrett Allen",
+    "Donovan Mitchell"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-03"
+  },
+  "escrito_em": "2026-12-04T10:15:31.080Z"
+}

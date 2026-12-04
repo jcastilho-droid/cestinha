@@ -1,0 +1,54 @@
+{
+  "titulo": "Avdija e Scoot comandam e Blazers vencem o Jazz",
+  "subtitulo": "Trail Blazers 118 a 109 Jazz, em Portland",
+  "corpo": "O Trail Blazers fez só 13 pontos no primeiro quarto e chegou a perder por 18, mas respondeu com 40 no segundo e venceu o Jazz por 118 a 109, em Portland, mesmo sem Damian Lillard.\n\nDeni Avdija foi o cestinha, com duplo-duplo: 27 pts, 8 reb, 10 ast, incluindo 12 de 14 nos lances livres. Scoot Henderson fez 26 pts, com 4 bolas de três, e Toumani Camara somou 18 pts, 8 reb. Donovan Clingan pegou 14 rebotes.\n\nNo Jazz, Darryn Peterson fez 22 pts e deu 6 tocos. Keyonte George somou 19 pts.\n\n**E agora?** O Blazers vai a 15-7, a 1,5 jogo do Timberwolves na Noroeste. O Jazz cai para 5-18.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Trail Blazers",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Deni Avdija",
+    "Scoot Henderson",
+    "Toumani Camara",
+    "Donovan Clingan",
+    "Damian Lillard",
+    "Darryn Peterson",
+    "Keyonte George"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Blazers chega a 15-7 e fica a 1,5 jogo da liderança da Noroeste.",
+  "notas": [
+    {
+      "jogador": "Deni Avdija",
+      "nota": 9,
+      "comentario": "Duplo-duplo de 27 pts e 10 ast, +28"
+    },
+    {
+      "jogador": "Scoot Henderson",
+      "nota": 8.5,
+      "comentario": "26 pts com 9 de 15"
+    },
+    {
+      "jogador": "Toumani Camara",
+      "nota": 7.5,
+      "comentario": "18 pts, 4 de 7 de três"
+    },
+    {
+      "jogador": "Darryn Peterson",
+      "nota": 7.5,
+      "comentario": "22 pts e 6 tocos na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910089",
+    "data_rodada": "2026-12-03"
+  },
+  "escrito_em": "2026-12-04T10:15:31.052Z"
+}

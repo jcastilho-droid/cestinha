@@ -1,0 +1,53 @@
+{
+  "titulo": "Cavaliers encerram jejum de quatro derrotas em cima do Bulls",
+  "subtitulo": "Cavaliers 116 a 104 Bulls, em Chicago",
+  "corpo": "Fim da seca. O Cavaliers venceu o Bulls por 116 a 104 em Chicago e quebrou a sequência de 4 derrotas. O time dominou o garrafão (54 pontos ali, contra 30) e chegou a abrir 22 de vantagem, enquanto o Bulls cometeu 21 erros.\n\nJarrett Allen foi brabo: 22 pts, 12 reb, com 7 de 9 nos arremessos. Donovan Mitchell também fez 22 pts, 6 reb, 4 ast, e James Harden organizou com 19 pts, 5 reb, 9 ast. Peyton Watson somou 18 pts.\n\nNo Bulls, Buddy Hield acertou 5 de 6 de três e terminou com 17 pts, 8 reb. Matas Buzelis fez 16 pts.\n\n**E agora?** O Cavaliers vai a 10-12, segundo na Central. O Bulls cai para 8-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Cavaliers",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Jarrett Allen",
+    "Donovan Mitchell",
+    "James Harden",
+    "Peyton Watson",
+    "Buddy Hield",
+    "Matas Buzelis"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Cavaliers interrompe a sequência de 4 derrotas e chega a 10-12 na Central.",
+  "notas": [
+    {
+      "jogador": "Jarrett Allen",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo eficiente e dono do garrafão"
+    },
+    {
+      "jogador": "James Harden",
+      "nota": 8,
+      "comentario": "19 pts e 9 ast, +32 em quadra"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 7.5,
+      "comentario": "22 pts, mas com 9 de 21"
+    },
+    {
+      "jogador": "Buddy Hield",
+      "nota": 7,
+      "comentario": "5 de 6 de três na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910087",
+    "data_rodada": "2026-12-03"
+  },
+  "escrito_em": "2026-12-04T10:15:31.051Z"
+}

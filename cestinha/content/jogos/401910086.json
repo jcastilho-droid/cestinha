@@ -1,0 +1,53 @@
+{
+  "titulo": "Heat apaga 16 de desvantagem e segura o Wizards no fim",
+  "subtitulo": "Heat 125 a 121 Wizards, em Miami",
+  "corpo": "Que isso, Heat. O time chegou a perder por 16, virou com um último quarto de 42 pontos e venceu o Wizards por 125 a 121, num jogo com 9 trocas de liderança. Kyshawn George ainda empatou em 121 a 121 a 4,6 segundos do fim, mas Klay Thompson converteu os dois lances livres seguintes e o Heat fechou a conta.\n\nGiannis Antetokounmpo foi o cestinha do Heat, com 29 pts, 13 reb. Bam Adebayo ficou a uma assistência do triplo-duplo: 23 pts, 13 reb, 9 ast. Davion Mitchell distribuiu o jogo com 16 pts, 2 reb, 12 ast.\n\nNo Wizards, Kyshawn George fez 28 pts, 6 reb, 7 ast e AJ Dybantsa somou 25 pts, 14 reb.\n\n**E agora?** O Heat vai a 14-7, emenda 4 vitórias e lidera a Sudeste. O Wizards cai para 7-15, com 4 derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Davion Mitchell",
+    "Klay Thompson",
+    "Kyshawn George",
+    "AJ Dybantsa"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Heat chega a 4 vitórias seguidas e segue na ponta da Sudeste, um jogo à frente do Hawks.",
+  "notas": [
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 8.5,
+      "comentario": "29 pts e 13 reb, com 13 de 20"
+    },
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 8.5,
+      "comentario": "Quase triplo-duplo e frieza nos lances livres finais"
+    },
+    {
+      "jogador": "Davion Mitchell",
+      "nota": 8,
+      "comentario": "12 ast e 7 de 9 nos arremessos"
+    },
+    {
+      "jogador": "Kyshawn George",
+      "nota": 8,
+      "comentario": "28 pts e o empate no fim, mas perdeu"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910086",
+    "data_rodada": "2026-12-03"
+  },
+  "escrito_em": "2026-12-04T10:15:31.050Z"
+}

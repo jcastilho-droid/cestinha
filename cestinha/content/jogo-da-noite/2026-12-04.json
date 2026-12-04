@@ -1,0 +1,32 @@
+{
+  "titulo": "Wembanyama contra Cooper Flagg no clássico do Texas",
+  "subtitulo": "Spurs x Mavericks, 23h30",
+  "corpo": "Se você só puder assistir a um jogo hoje, fica com Dallas. O Spurs chega com 18-5, líder do Oeste, saldo de +10.5 por jogo e 7 vitórias nos últimos 10. Victor Wembanyama está voando, com médias de 31.0 pts, 12.5 reb, 3.2 ast por jogo. Do outro lado, o Mavericks (12-9, sétimo no Oeste) vem de 2 derrotas seguidas e precisa reagir em casa. A esperança é Cooper Flagg, com 24.6 pts, 6.5 reb, 6.9 ast por jogo. Clássico texano, sem desfalques importantes dos dois lados.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Mavericks"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Cooper Flagg"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401909451",
+  "motivos": [
+    "Rivalidade",
+    "Duelo de estrelas",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "O duelo entre Victor Wembanyama e Cooper Flagg, as duas estrelas da noite.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-04"
+  },
+  "escrito_em": "2026-12-04T10:15:31.075Z"
+}
