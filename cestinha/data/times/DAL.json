@@ -305,7 +305,7 @@
       "universidade": "Nevada",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -395,7 +395,7 @@
       "universidade": "Houston",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -453,10 +453,7 @@
       "experiencia": 0,
       "universidade": "Virginia Tech",
       "pais": "England",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 8,
         "min": "4.5",
@@ -1738,5 +1735,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-04T19:07:05.255Z"
+  "atualizado_em": "2026-12-05T01:50:10.444Z"
 }

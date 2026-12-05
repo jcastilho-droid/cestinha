@@ -195,7 +195,10 @@
       "experiencia": 8,
       "universidade": "Arizona State",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "25.4",
@@ -1706,5 +1709,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-04T19:07:02.129Z"
+  "atualizado_em": "2026-12-05T01:50:07.269Z"
 }
