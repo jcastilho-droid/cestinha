@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 18,
+    "v": 19,
     "d": 5,
-    "pct": ".783",
+    "pct": ".792",
     "atras": "-",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "10-3",
-    "fora": "8-2",
+    "fora": "9-2",
     "ultimos10": "7-3",
-    "pontos_pro": "117.3",
-    "pontos_contra": "106.8",
-    "saldo": "+10.5"
+    "pontos_pro": "117.8",
+    "pontos_contra": "107.4",
+    "saldo": "+10.4"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -899,9 +899,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 122
+      },
+      "resultado": "V"
     },
     {
       "id": "401910102",
@@ -1704,5 +1707,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-05T01:50:21.964Z"
+  "atualizado_em": "2026-12-05T10:05:01.955Z"
 }

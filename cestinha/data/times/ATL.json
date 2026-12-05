@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "1",
     "sigla": "ATL",
-    "posicao": 5,
-    "v": 13,
+    "posicao": 4,
+    "v": 14,
     "d": 8,
-    "pct": ".619",
-    "atras": "4",
-    "sequencia": "L2",
-    "casa": "5-4",
+    "pct": ".636",
+    "atras": "3",
+    "sequencia": "W1",
+    "casa": "6-4",
     "fora": "8-4",
-    "ultimos10": "6-4",
-    "pontos_pro": "115.3",
-    "pontos_contra": "112.2",
-    "saldo": "+3.1"
+    "ultimos10": "7-3",
+    "pontos_pro": "115.0",
+    "pontos_contra": "111.6",
+    "saldo": "+3.4"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -196,7 +196,7 @@
       "universidade": "Arizona State",
       "pais": "Canada",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -876,9 +876,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 98
+      },
+      "resultado": "V"
     },
     {
       "id": "401910097",
@@ -1709,5 +1712,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-05T01:50:07.269Z"
+  "atualizado_em": "2026-12-05T10:04:51.277Z"
 }

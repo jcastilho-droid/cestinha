@@ -15,16 +15,16 @@
     "sigla": "PHI",
     "posicao": 1,
     "v": 18,
-    "d": 5,
-    "pct": ".783",
+    "d": 6,
+    "pct": ".750",
     "atras": "-",
-    "sequencia": "W2",
+    "sequencia": "L1",
     "casa": "10-3",
-    "fora": "8-2",
-    "ultimos10": "8-2",
-    "pontos_pro": "113.6",
-    "pontos_contra": "111.5",
-    "saldo": "+2.1"
+    "fora": "8-3",
+    "ultimos10": "7-3",
+    "pontos_pro": "112.9",
+    "pontos_contra": "111.3",
+    "saldo": "+1.6"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -918,9 +918,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 98,
+        "adversario": 107
+      },
+      "resultado": "D"
     },
     {
       "id": "401910092",
@@ -1723,5 +1726,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-05T01:50:19.563Z"
+  "atualizado_em": "2026-12-05T10:05:00.237Z"
 }

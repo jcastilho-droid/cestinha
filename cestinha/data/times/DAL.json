@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "6",
     "sigla": "DAL",
-    "posicao": 7,
+    "posicao": 8,
     "v": 12,
-    "d": 9,
-    "pct": ".571",
-    "atras": "5",
-    "sequencia": "L2",
-    "casa": "7-4",
+    "d": 10,
+    "pct": ".545",
+    "atras": "6",
+    "sequencia": "L3",
+    "casa": "7-5",
     "fora": "5-5",
     "ultimos10": "5-5",
-    "pontos_pro": "111.5",
-    "pontos_contra": "112.0",
-    "saldo": "-0.5"
+    "pontos_pro": "112.0",
+    "pontos_contra": "112.7",
+    "saldo": "-0.7"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -902,9 +902,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 122,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401910109",
@@ -1735,5 +1738,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-05T01:50:10.444Z"
+  "atualizado_em": "2026-12-05T10:04:53.800Z"
 }

@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "7",
     "sigla": "DEN",
-    "posicao": 8,
+    "posicao": 7,
     "v": 11,
     "d": 9,
     "pct": ".550",
-    "atras": "5.5",
+    "atras": "6",
     "sequencia": "L3",
     "casa": "4-4",
     "fora": "6-5",
@@ -1732,5 +1732,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-05T01:50:11.034Z"
+  "atualizado_em": "2026-12-05T10:04:54.212Z"
 }
