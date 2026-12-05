@@ -512,7 +512,10 @@
       "experiencia": 0,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 2,
         "min": "1.0",
@@ -1747,5 +1750,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-05T10:04:58.842Z"
+  "atualizado_em": "2026-12-05T19:16:24.954Z"
 }
