@@ -1,0 +1,30 @@
+{
+  "titulo": "Noite de NBA Cup: Wembanyama faz 40 e Hawks derruba o 76ers",
+  "subtitulo": "O resumo da sexta-feira, 4 de dezembro: 2 jogos",
+  "corpo": "E aí, aqui é o Cestinha. Só 2 jogos, os dois pelas quartas de final da NBA Cup, e os dois com vitória de quem precisava reagir no fim.\n\n- **Spurs 129 a 122 Mavericks**: Victor Wembanyama fez 40 pts, 6 reb, 2 ast e De'Aaron Fox colocou triplo-duplo. Cooper Flagg (38 pts) não foi suficiente. Spurs a 19-5.\n- **Hawks 107 a 98 76ers**: Aaron Wiggins fez todos os seus 18 pts no último quarto e o Hawks virou em casa. LeBron James (28 pts) foi o cestinha da partida, mas saiu derrotado.\n\n**Destaque da noite:** Victor Wembanyama, com 40 pts, 6 reb, 2 ast, 13 de 21 nos arremessos e a bola de três que fechou o jogo em Dallas.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Spurs",
+    "Mavericks",
+    "Hawks",
+    "76ers"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "De'Aaron Fox",
+    "Cooper Flagg",
+    "Aaron Wiggins",
+    "LeBron James"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-04"
+  },
+  "escrito_em": "2026-12-05T10:06:00.855Z"
+}

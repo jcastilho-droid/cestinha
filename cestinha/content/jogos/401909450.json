@@ -1,0 +1,54 @@
+{
+  "titulo": "Aaron Wiggins decide no último quarto e Hawks elimina o 76ers na NBA Cup",
+  "subtitulo": "Hawks 107 a 98 76ers, nas quartas de final da NBA Cup, em Atlanta",
+  "corpo": "Que isso, Aaron Wiggins. O Hawks perdia no intervalo, mas fechou o último quarto com 30 a 16 e venceu o 76ers por 107 a 98, em Atlanta, pelas quartas de final da NBA Cup. Wiggins fez todos os seus 18 pts, 7 reb, 3 ast no quarto período e virou o jogo.\n\nJalen Johnson liderou o Hawks com 23 pts, 9 reb, 6 ast e ainda acertou a bandeja e os lances livres que mataram o jogo no fim. Dyson Daniels fez duplo-duplo: 17 pts, 10 reb, 3 ast, com 8 de 10 nos arremessos. Nickeil Alexander-Walker somou 21 pts.\n\nNo 76ers, LeBron James foi o cestinha da partida com 28 pts, 4 reb, 4 ast e Joel Embiid fez 24 pts, 7 reb, 9 ast. Tyrese Maxey sofreu: 5 de 21.\n\n**E agora?** O Hawks vai a 14-8 e segue vivo na NBA Cup. O 76ers, 18-6, continua líder do Atlântico.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Hawks",
+    "76ers"
+  ],
+  "jogadores": [
+    "Aaron Wiggins",
+    "Jalen Johnson",
+    "Dyson Daniels",
+    "Nickeil Alexander-Walker",
+    "LeBron James",
+    "Joel Embiid",
+    "Tyrese Maxey"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hawks derruba o líder do Atlântico e avança na NBA Cup.",
+  "notas": [
+    {
+      "jogador": "Aaron Wiggins",
+      "nota": 9,
+      "comentario": "Os 18 pontos saíram todos no último quarto"
+    },
+    {
+      "jogador": "Jalen Johnson",
+      "nota": 8.5,
+      "comentario": "23 pts e frieza nos lances livres finais"
+    },
+    {
+      "jogador": "Dyson Daniels",
+      "nota": 8,
+      "comentario": "Duplo-duplo com 8 de 10 nos arremessos"
+    },
+    {
+      "jogador": "LeBron James",
+      "nota": 7.5,
+      "comentario": "28 pts e 5 de 7 de três, sem vitória"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909450",
+    "data_rodada": "2026-12-04"
+  },
+  "escrito_em": "2026-12-05T10:06:00.839Z"
+}

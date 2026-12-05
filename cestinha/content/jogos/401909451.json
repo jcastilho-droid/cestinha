@@ -1,0 +1,52 @@
+{
+  "titulo": "Wembanyama faz 40 e Spurs despacha o Mavericks na NBA Cup",
+  "subtitulo": "Spurs 129 a 122 Mavericks, nas quartas de final da NBA Cup, em Dallas",
+  "corpo": "Foi brabo. O Spurs venceu o Mavericks por 129 a 122, em Dallas, pelas quartas de final da NBA Cup, e Victor Wembanyama comandou com 40 pts, 6 reb, 2 ast, 2 tocos e 11 de 13 nos lances livres. A bola de três dele a 2min10 do fim abriu 125 a 114 e praticamente fechou a conta.\n\nDylan Harper ajudou com 31 pts, 3 reb, 4 ast e De'Aaron Fox fez triplo-duplo: 19 pts, 10 reb, 13 ast.\n\nO Mavericks não se entregou. Cooper Flagg fez 38 pts, 7 reb, 8 ast, com 10 de 10 nos lances livres, e Daniel Gafford somou 32 pts, 11 reb, 5 ast. O segundo quarto de só 15 pontos pesou.\n\n**E agora?** O Spurs vai a 19-5, lidera o Sudoeste e já tem 3 a 0 no confronto da temporada. O Mavericks cai para 12-10, com 3 derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Spurs",
+    "Mavericks"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "De'Aaron Fox",
+    "Cooper Flagg",
+    "Daniel Gafford"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Spurs avança na NBA Cup e segue na ponta do Sudoeste, um jogo à frente do Rockets.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9.5,
+      "comentario": "40 pontos e a bola de três que decidiu"
+    },
+    {
+      "jogador": "De'Aaron Fox",
+      "nota": 9,
+      "comentario": "Triplo-duplo com 13 assistências"
+    },
+    {
+      "jogador": "Dylan Harper",
+      "nota": 8.5,
+      "comentario": "31 pts com 13 de 22 nos arremessos"
+    },
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 8.5,
+      "comentario": "38 pts e 10 de 10 na linha, sem vitória"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909451",
+    "data_rodada": "2026-12-04"
+  },
+  "escrito_em": "2026-12-05T10:06:00.839Z"
+}

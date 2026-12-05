@@ -1,0 +1,32 @@
+{
+  "titulo": "Celtics e Pistons brigam por posição no topo do Leste",
+  "subtitulo": "Celtics x Pistons, 21h30",
+  "corpo": "Noite de jogo único, e ele vale a tabela. O Pistons, terceiro do Leste com 14-7, recebe o Celtics, quinto com 14-8. Os dois chegam com 2 vitórias seguidas. O problema do Pistons é o departamento médico: Cade Cunningham (24.2 pts por jogo) e Jalen Duren (13.0) estão fora. Sobra para Duncan Robinson, com 16.2 pts, 1.8 reb, 2.0 ast por jogo, segurar as pontas. Do outro lado, Jayson Tatum vem com 26.0 pts, 7.2 reb, 6.9 ast por jogo e um Celtics com saldo de +8.0 por partida.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Pistons"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Duncan Robinson",
+    "Cade Cunningham",
+    "Jalen Duren"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401909452",
+  "motivos": [
+    "Briga na tabela"
+  ],
+  "ficar_de_olho": "Jayson Tatum contra um Pistons sem Cade Cunningham e Jalen Duren.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-05"
+  },
+  "escrito_em": "2026-12-05T10:06:00.854Z"
+}
