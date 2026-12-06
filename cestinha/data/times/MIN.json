@@ -111,7 +111,10 @@
       "experiencia": 7,
       "universidade": "Washington",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "33.6",
@@ -1737,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-06T08:54:07.617Z"
+  "atualizado_em": "2026-12-06T17:54:55.392Z"
 }

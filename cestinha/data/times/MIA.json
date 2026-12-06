@@ -46,7 +46,7 @@
       "numero": "7",
       "posicao": "Ala",
       "posicao_sigla": "F",
-      "idade": 31,
+      "idade": 32,
       "altura_m": "2.11",
       "peso_kg": 110,
       "experiencia": 14,
@@ -1722,5 +1722,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-06T08:54:06.729Z"
+  "atualizado_em": "2026-12-06T17:54:54.172Z"
 }
