@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "22",
     "sigla": "POR",
-    "posicao": 5,
+    "posicao": 6,
     "v": 15,
-    "d": 7,
-    "pct": ".682",
-    "atras": "3",
-    "sequencia": "W1",
-    "casa": "7-3",
+    "d": 8,
+    "pct": ".652",
+    "atras": "3.5",
+    "sequencia": "L1",
+    "casa": "7-4",
     "fora": "8-4",
     "ultimos10": "6-4",
-    "pontos_pro": "116.0",
-    "pontos_contra": "109.6",
-    "saldo": "+6.4"
+    "pontos_pro": "114.8",
+    "pontos_contra": "109.3",
+    "saldo": "+5.5"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -140,7 +140,7 @@
       "universidade": "UCLA",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -282,10 +282,7 @@
       "experiencia": 9,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "16.6",
@@ -906,6 +903,23 @@
         "id": "29",
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
+      },
+      "finalizado": true,
+      "placar": {
+        "time": 88,
+        "adversario": 102
+      },
+      "resultado": "D"
+    },
+    {
+      "id": "401938765",
+      "data_utc": "2026-12-11T01:00Z",
+      "tipo": 2,
+      "em_casa": false,
+      "adversario": {
+        "id": "6",
+        "sigla": "DAL",
+        "nome_curto": "Mavericks"
       },
       "finalizado": false,
       "placar": null,
@@ -1726,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-05T19:16:27.134Z"
+  "atualizado_em": "2026-12-06T08:54:10.802Z"
 }

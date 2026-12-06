@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "29",
     "sigla": "MEM",
-    "posicao": 6,
-    "v": 15,
+    "posicao": 5,
+    "v": 16,
     "d": 8,
-    "pct": ".652",
-    "atras": "3.5",
-    "sequencia": "L3",
+    "pct": ".667",
+    "atras": "3",
+    "sequencia": "W1",
     "casa": "5-5",
-    "fora": "10-3",
+    "fora": "11-3",
     "ultimos10": "6-4",
-    "pontos_pro": "116.3",
-    "pontos_contra": "109.3",
-    "saldo": "+7.0"
+    "pontos_pro": "115.8",
+    "pontos_contra": "108.5",
+    "saldo": "+7.3"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -977,6 +977,23 @@
         "sigla": "POR",
         "nome_curto": "Trail Blazers"
       },
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 88
+      },
+      "resultado": "V"
+    },
+    {
+      "id": "401937080",
+      "data_utc": "2026-12-09T02:30Z",
+      "tipo": 2,
+      "em_casa": true,
+      "adversario": {
+        "id": "24",
+        "sigla": "SA",
+        "nome_curto": "Spurs"
+      },
       "finalizado": false,
       "placar": null,
       "resultado": null
@@ -1782,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-05T19:16:22.944Z"
+  "atualizado_em": "2026-12-06T08:54:06.291Z"
 }

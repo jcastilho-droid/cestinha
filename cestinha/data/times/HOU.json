@@ -192,7 +192,10 @@
       "experiencia": 5,
       "universidade": "LSU",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "23.8",
@@ -388,7 +391,10 @@
       "experiencia": 3,
       "universidade": "Louisiana Tech",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 13,
         "min": "5.4",
@@ -1709,5 +1715,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-05T19:16:21.250Z"
+  "atualizado_em": "2026-12-06T08:54:04.375Z"
 }

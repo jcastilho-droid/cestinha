@@ -910,6 +910,20 @@
       "resultado": "D"
     },
     {
+      "id": "401938765",
+      "data_utc": "2026-12-11T01:00Z",
+      "tipo": 2,
+      "em_casa": true,
+      "adversario": {
+        "id": "22",
+        "sigla": "POR",
+        "nome_curto": "Trail Blazers"
+      },
+      "finalizado": false,
+      "placar": null,
+      "resultado": null
+    },
+    {
       "id": "401910109",
       "data_utc": "2026-12-15T01:00Z",
       "tipo": 2,
@@ -1738,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-05T19:16:19.715Z"
+  "atualizado_em": "2026-12-06T08:54:02.505Z"
 }

@@ -926,6 +926,20 @@
       "resultado": "D"
     },
     {
+      "id": "401938680",
+      "data_utc": "2026-12-11T00:00Z",
+      "tipo": 2,
+      "em_casa": true,
+      "adversario": {
+        "id": "8",
+        "sigla": "DET",
+        "nome_curto": "Pistons"
+      },
+      "finalizado": false,
+      "placar": null,
+      "resultado": null
+    },
+    {
       "id": "401910092",
       "data_utc": "2026-12-13T00:30Z",
       "tipo": 2,
@@ -1726,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-05T19:16:26.231Z"
+  "atualizado_em": "2026-12-06T08:54:09.938Z"
 }

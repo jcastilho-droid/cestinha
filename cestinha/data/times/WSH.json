@@ -335,7 +335,10 @@
       "experiencia": 9,
       "universidade": "Arizona",
       "pais": "Bahamas",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "12.4",
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-05T19:16:29.369Z"
+  "atualizado_em": "2026-12-06T08:54:13.008Z"
 }

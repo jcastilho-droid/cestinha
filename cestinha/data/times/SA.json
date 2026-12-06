@@ -907,6 +907,20 @@
       "resultado": "V"
     },
     {
+      "id": "401937080",
+      "data_utc": "2026-12-09T02:30Z",
+      "tipo": 2,
+      "em_casa": false,
+      "adversario": {
+        "id": "29",
+        "sigla": "MEM",
+        "nome_curto": "Grizzlies"
+      },
+      "finalizado": false,
+      "placar": null,
+      "resultado": null
+    },
+    {
       "id": "401910102",
       "data_utc": "2026-12-14T00:00Z",
       "tipo": 2,
@@ -1707,5 +1721,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-05T19:16:28.003Z"
+  "atualizado_em": "2026-12-06T08:54:11.680Z"
 }

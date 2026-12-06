@@ -142,7 +142,10 @@
       "experiencia": 10,
       "universidade": "Texas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "28.1",
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-05T19:16:19.272Z"
+  "atualizado_em": "2026-12-06T08:54:02.034Z"
 }

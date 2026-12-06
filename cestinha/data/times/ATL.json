@@ -884,6 +884,20 @@
       "resultado": "V"
     },
     {
+      "id": "401937079",
+      "data_utc": "2026-12-09T00:00Z",
+      "tipo": 2,
+      "em_casa": true,
+      "adversario": {
+        "id": "2",
+        "sigla": "BOS",
+        "nome_curto": "Celtics"
+      },
+      "finalizado": false,
+      "placar": null,
+      "resultado": null
+    },
+    {
       "id": "401910097",
       "data_utc": "2026-12-13T03:00Z",
       "tipo": 2,
@@ -1712,5 +1726,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-05T19:16:16.767Z"
+  "atualizado_em": "2026-12-06T08:53:59.748Z"
 }

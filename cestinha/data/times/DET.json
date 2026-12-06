@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "8",
     "sigla": "DET",
-    "posicao": 3,
+    "posicao": 5,
     "v": 14,
-    "d": 7,
-    "pct": ".667",
-    "atras": "2.5",
-    "sequencia": "W2",
-    "casa": "6-4",
+    "d": 8,
+    "pct": ".636",
+    "atras": "3",
+    "sequencia": "L1",
+    "casa": "6-5",
     "fora": "8-3",
     "ultimos10": "6-4",
-    "pontos_pro": "111.5",
-    "pontos_contra": "105.6",
-    "saldo": "+5.9"
+    "pontos_pro": "111.1",
+    "pontos_contra": "106.1",
+    "saldo": "+5.0"
   },
   "divisao": {
     "nome": "Central",
@@ -229,7 +229,10 @@
       "experiencia": 7,
       "universidade": "DePaul",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "25.9",
@@ -313,7 +316,10 @@
       "experiencia": 8,
       "universidade": "Radford",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "19.1",
@@ -911,6 +917,23 @@
         "id": "2",
         "sigla": "BOS",
         "nome_curto": "Celtics"
+      },
+      "finalizado": true,
+      "placar": {
+        "time": 103,
+        "adversario": 117
+      },
+      "resultado": "D"
+    },
+    {
+      "id": "401938680",
+      "data_utc": "2026-12-11T00:00Z",
+      "tipo": 2,
+      "em_casa": false,
+      "adversario": {
+        "id": "20",
+        "sigla": "PHI",
+        "nome_curto": "76ers"
       },
       "finalizado": false,
       "placar": null,
@@ -1745,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-05T19:16:20.468Z"
+  "atualizado_em": "2026-12-06T08:54:03.396Z"
 }

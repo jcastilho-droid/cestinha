@@ -83,10 +83,7 @@
       "experiencia": 12,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "32.7",
@@ -114,7 +111,10 @@
       "experiencia": 10,
       "universidade": "Indiana",
       "pais": "England",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "34.1",
@@ -255,7 +255,7 @@
       "universidade": "Missouri",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -341,10 +341,7 @@
       "experiencia": 15,
       "universidade": "UConn",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "13.7",
@@ -1750,5 +1747,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-05T19:16:24.954Z"
+  "atualizado_em": "2026-12-06T08:54:08.597Z"
 }
