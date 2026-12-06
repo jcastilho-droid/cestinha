@@ -1,0 +1,33 @@
+{
+  "titulo": "Luka Doncic e o Lakers embalado visitam um Thunder desfalcado",
+  "subtitulo": "Lakers x Thunder, 21h00",
+  "corpo": "Se for para ver um jogo só hoje, vá de Lakers em Oklahoma. O Lakers chega com 17-5, terceiro do Oeste, saldo de +5.8 por jogo e 7-3 nos últimos 10. Luka Doncic está voando, com 36.3 pts, 6.6 reb, 7.9 ast por jogo. Do outro lado, Shai Gilgeous-Alexander faz 32.0 pts por jogo, mas o Thunder vive fase ruim: 11-11, décimo do Oeste, 3-7 nos últimos 10 e sem Jalen Williams e Chet Holmgren. Duelo de estrelas de respeito.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Thunder"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Shai Gilgeous-Alexander",
+    "Jalen Williams",
+    "Chet Holmgren"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401937101",
+  "motivos": [
+    "Duelo de estrelas",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Luka Doncic contra Shai Gilgeous-Alexander, duas máquinas de pontuar frente a frente.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-06"
+  },
+  "escrito_em": "2026-12-06T10:15:21.927Z"
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "Celtics e Grizzlies carimbam vaga na semifinal da NBA Cup",
+  "subtitulo": "O resumo do sábado, 5 de dezembro: 2 jogos",
+  "corpo": "E aí, aqui é o Cestinha. Fecharam as quartas de final da NBA Cup e os dois visitantes saíram vencendo por 14 pontos.\n\n- **Celtics 117 a 103 Pistons**: o Celtics fez 38 a 23 no terceiro quarto e virou em Detroit. Jayson Tatum comandou e Payton Pritchard somou 23 pts. Daniss Jenkins (22 pts) e o triplo-duplo de Ausar Thompson não bastaram.\n- **Grizzlies 102 a 88 Trail Blazers**: Cam Spencer fez 24 pts, 5 reb, 7 ast e o Grizzlies dominou os rebotes em Portland. Ja Morant (26 pts) foi o cestinha da partida, mas o Trail Blazers errou demais de fora. Agora o Grizzlies recebe o Spurs na semifinal.\n\n**Destaque da noite:** Jayson Tatum, com 27 pts, 6 reb, 6 ast, 3 tocos e 4 de 6 de três para eliminar o líder da Central.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Celtics",
+    "Pistons",
+    "Grizzlies",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Payton Pritchard",
+    "Daniss Jenkins",
+    "Ausar Thompson",
+    "Cam Spencer",
+    "Ja Morant"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-05"
+  },
+  "escrito_em": "2026-12-06T10:15:21.928Z"
+}

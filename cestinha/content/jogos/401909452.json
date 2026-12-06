@@ -1,0 +1,53 @@
+{
+  "titulo": "Celtics atropela no terceiro quarto e tira o Pistons da NBA Cup",
+  "subtitulo": "Celtics 117 a 103 Pistons, nas quartas de final da NBA Cup, em Detroit",
+  "corpo": "O Pistons foi para o intervalo na frente, mas o Celtics voltou ligado: fez 38 a 23 no terceiro quarto, virou e venceu por 117 a 103, em Detroit, pelas quartas de final da NBA Cup.\n\nJayson Tatum foi o cestinha da partida com 27 pts, 6 reb, 6 ast e ainda 3 tocos. Payton Pritchard somou 23 pts, 1 reb, 5 ast, com 11 de 18 nos arremessos, e Jordan Walsh saiu do banco para 17 pts, 5 reb, 0 ast sem errar de três (3 de 3). Paul George fez duplo-duplo com 16 pts, 10 reb, 3 ast.\n\nNo Pistons, Ausar Thompson colocou triplo-duplo (18 pts, 13 reb, 10 ast) e Daniss Jenkins fez 22 pts, 2 reb, 3 ast. Não deu: o Celtics dominou os rebotes, 46 a 31.\n\n**E agora?** O Celtics, 15-8, emenda 3 vitórias seguidas e segue vivo na NBA Cup. O Pistons cai para 14-8, ainda líder da Divisão Central.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Celtics",
+    "Pistons"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Payton Pritchard",
+    "Jordan Walsh",
+    "Paul George",
+    "Ausar Thompson",
+    "Daniss Jenkins"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Celtics elimina o líder da Central e avança na NBA Cup.",
+  "notas": [
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 9,
+      "comentario": "27 pontos, 3 tocos e 4 de 6 de três"
+    },
+    {
+      "jogador": "Payton Pritchard",
+      "nota": 8,
+      "comentario": "23 pontos com 11 de 18 nos arremessos"
+    },
+    {
+      "jogador": "Jordan Walsh",
+      "nota": 8,
+      "comentario": "17 pontos em 19 minutos, perfeito de três"
+    },
+    {
+      "jogador": "Ausar Thompson",
+      "nota": 7.5,
+      "comentario": "Triplo-duplo na derrota, carregou o Pistons"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909452",
+    "data_rodada": "2026-12-05"
+  },
+  "escrito_em": "2026-12-06T10:15:21.904Z"
+}

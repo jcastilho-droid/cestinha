@@ -1,0 +1,52 @@
+{
+  "titulo": "Cam Spencer chove de três e Grizzlies elimina o Trail Blazers na NBA Cup",
+  "subtitulo": "Grizzlies 102 a 88 Trail Blazers, nas quartas de final da NBA Cup, em Portland",
+  "corpo": "Chuá, Cam Spencer. O Grizzlies venceu o Trail Blazers por 102 a 88, em Portland, e garantiu vaga na semifinal da NBA Cup. O jogo foi decidido no segundo quarto (32 a 19) e no garrafão: 59 rebotes contra 44.\n\nSpencer liderou o Grizzlies com 24 pts, 5 reb, 7 ast e 5 de 8 de três. Ty Jerome somou 15 pts, 3 reb, 3 ast e Isaiah Stewart fez 13 pts, 7 reb, 2 ast, com 3 tocos.\n\nJa Morant foi o cestinha da partida com 26 pts, 3 reb, 1 ast, e Deni Avdija fez 23 pts, 9 reb, 5 ast. Só que o Trail Blazers acertou 15 de 47 de três e 5 de 14 nos lances livres.\n\n**E agora?** O Grizzlies, 16-8, recebe o Spurs em casa na semifinal da NBA Cup, segundo a ESPN. O Trail Blazers fica em 15-8.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Grizzlies",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Cam Spencer",
+    "Ty Jerome",
+    "Isaiah Stewart",
+    "Ja Morant",
+    "Deni Avdija"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Grizzlies vai à semifinal da NBA Cup e recebe o Spurs em casa.",
+  "notas": [
+    {
+      "jogador": "Cam Spencer",
+      "nota": 9,
+      "comentario": "24 pontos e 5 bolas de três"
+    },
+    {
+      "jogador": "Isaiah Stewart",
+      "nota": 7.5,
+      "comentario": "13 pontos, 7 rebotes e 3 tocos"
+    },
+    {
+      "jogador": "Ty Jerome",
+      "nota": 7,
+      "comentario": "15 pontos, mas 7 de 17 nos arremessos"
+    },
+    {
+      "jogador": "Ja Morant",
+      "nota": 7,
+      "comentario": "Cestinha com 26, mas pouca ajuda"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909453",
+    "data_rodada": "2026-12-05"
+  },
+  "escrito_em": "2026-12-06T10:15:21.904Z"
+}
