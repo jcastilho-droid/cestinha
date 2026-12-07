@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "26",
     "sigla": "UTAH",
-    "posicao": 14,
-    "v": 5,
+    "posicao": 13,
+    "v": 6,
     "d": 18,
-    "pct": ".217",
-    "atras": "13.5",
-    "sequencia": "L1",
-    "casa": "2-10",
+    "pct": ".250",
+    "atras": "13",
+    "sequencia": "W1",
+    "casa": "3-10",
     "fora": "3-8",
-    "ultimos10": "4-6",
-    "pontos_pro": "108.3",
-    "pontos_contra": "115.0",
-    "saldo": "-6.7"
+    "ultimos10": "5-5",
+    "pontos_pro": "109.5",
+    "pontos_contra": "114.8",
+    "saldo": "-5.3"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -959,9 +959,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 136,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401937115",
@@ -1778,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-07T00:16:45.751Z"
+  "atualizado_em": "2026-12-07T08:33:53.619Z"
 }

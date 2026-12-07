@@ -14,17 +14,17 @@
     "id": "27",
     "sigla": "WSH",
     "posicao": 12,
-    "v": 7,
+    "v": 8,
     "d": 15,
-    "pct": ".318",
-    "atras": "10",
-    "sequencia": "L4",
+    "pct": ".348",
+    "atras": "9.5",
+    "sequencia": "W1",
     "casa": "3-7",
-    "fora": "4-8",
-    "ultimos10": "3-7",
-    "pontos_pro": "109.9",
-    "pontos_contra": "116.5",
-    "saldo": "-6.6"
+    "fora": "5-8",
+    "ultimos10": "4-6",
+    "pontos_pro": "110.1",
+    "pontos_contra": "116.3",
+    "saldo": "-6.2"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -336,7 +336,7 @@
       "universidade": "Arizona",
       "pais": "Bahamas",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -919,9 +919,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 112
+      },
+      "resultado": "V"
     },
     {
       "id": "401937109",
@@ -1752,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-07T00:16:46.296Z"
+  "atualizado_em": "2026-12-07T08:33:54.039Z"
 }

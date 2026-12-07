@@ -1,0 +1,111 @@
+{
+  "data_rodada": "2026-12-07",
+  "coletado_em": "2026-12-07T08:33:39.291Z",
+  "fonte": "ESPN",
+  "jogos": [
+    {
+      "id": "401937103",
+      "inicio_utc": "2026-12-08T00:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "11",
+        "sigla": "IND",
+        "nome": "Indiana Pacers",
+        "nome_curto": "Pacers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "cor": "#0c2340",
+        "placar": 0,
+        "campanha": "8-14"
+      },
+      "visitante": {
+        "id": "14",
+        "sigla": "MIA",
+        "nome": "Miami Heat",
+        "nome_curto": "Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "cor": "#98002e",
+        "placar": 0,
+        "campanha": "14-7"
+      }
+    },
+    {
+      "id": "401937104",
+      "inicio_utc": "2026-12-08T00:30Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "28",
+        "sigla": "TOR",
+        "nome": "Toronto Raptors",
+        "nome_curto": "Raptors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "cor": "#d91244",
+        "placar": 0,
+        "campanha": "8-13"
+      },
+      "visitante": {
+        "id": "30",
+        "sigla": "CHA",
+        "nome": "Charlotte Hornets",
+        "nome_curto": "Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "cor": "#008ca8",
+        "placar": 0,
+        "campanha": "5-15"
+      }
+    },
+    {
+      "id": "401937105",
+      "inicio_utc": "2026-12-08T01:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "4",
+        "sigla": "CHI",
+        "nome": "Chicago Bulls",
+        "nome_curto": "Bulls",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "cor": "#ce1141",
+        "placar": 0,
+        "campanha": "8-13"
+      },
+      "visitante": {
+        "id": "17",
+        "sigla": "BKN",
+        "nome": "Brooklyn Nets",
+        "nome_curto": "Nets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "cor": "#000000",
+        "placar": 0,
+        "campanha": "6-15"
+      }
+    },
+    {
+      "id": "401937106",
+      "inicio_utc": "2026-12-08T01:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "3",
+        "sigla": "NO",
+        "nome": "New Orleans Pelicans",
+        "nome_curto": "Pelicans",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "cor": "#0a2240",
+        "placar": 0,
+        "campanha": "7-16"
+      },
+      "visitante": {
+        "id": "9",
+        "sigla": "GS",
+        "nome": "Golden State Warriors",
+        "nome_curto": "Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "cor": "#fdb927",
+        "placar": 0,
+        "campanha": "11-10"
+      }
+    }
+  ]
+}

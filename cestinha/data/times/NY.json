@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "18",
     "sigla": "NY",
-    "posicao": 6,
+    "posicao": 7,
     "v": 12,
-    "d": 10,
-    "pct": ".545",
-    "atras": "5",
-    "sequencia": "L4",
-    "casa": "7-5",
+    "d": 11,
+    "pct": ".522",
+    "atras": "5.5",
+    "sequencia": "L5",
+    "casa": "7-6",
     "fora": "5-5",
-    "ultimos10": "6-4",
-    "pontos_pro": "109.4",
-    "pontos_contra": "106.1",
-    "saldo": "+3.3"
+    "ultimos10": "5-5",
+    "pontos_pro": "109.5",
+    "pontos_contra": "106.5",
+    "saldo": "+3.0"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -112,7 +112,7 @@
       "universidade": "Indiana",
       "pais": "England",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -914,9 +914,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 112,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401937107",
@@ -1747,5 +1750,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-07T00:16:38.298Z"
+  "atualizado_em": "2026-12-07T08:33:49.006Z"
 }

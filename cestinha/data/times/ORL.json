@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "19",
     "sigla": "ORL",
-    "posicao": 7,
-    "v": 10,
+    "posicao": 6,
+    "v": 11,
     "d": 10,
-    "pct": ".500",
-    "atras": "6",
-    "sequencia": "W3",
+    "pct": ".524",
+    "atras": "5.5",
+    "sequencia": "W4",
     "casa": "1-6",
-    "fora": "9-4",
+    "fora": "10-4",
     "ultimos10": "7-3",
-    "pontos_pro": "107.7",
-    "pontos_contra": "109.9",
-    "saldo": "-2.2"
+    "pontos_pro": "108.2",
+    "pontos_contra": "109.7",
+    "saldo": "-1.5"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -869,9 +869,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 105
+      },
+      "resultado": "V"
     },
     {
       "id": "401937108",
@@ -1730,5 +1733,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-07T00:16:40.978Z"
+  "atualizado_em": "2026-12-07T08:33:49.776Z"
 }

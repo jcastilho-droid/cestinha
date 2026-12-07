@@ -15,15 +15,15 @@
     "sigla": "SAC",
     "posicao": 15,
     "v": 2,
-    "d": 19,
-    "pct": ".095",
-    "atras": "15.5",
-    "sequencia": "L5",
+    "d": 20,
+    "pct": ".091",
+    "atras": "16",
+    "sequencia": "L6",
     "casa": "1-12",
-    "fora": "1-7",
+    "fora": "1-8",
     "ultimos10": "1-9",
-    "pontos_pro": "106.2",
-    "pontos_contra": "119.2",
+    "pontos_pro": "106.0",
+    "pontos_contra": "119.0",
     "saldo": "-13.0"
   },
   "divisao": {
@@ -896,9 +896,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401937116",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-07T00:16:43.738Z"
+  "atualizado_em": "2026-12-07T08:33:51.532Z"
 }

@@ -14,17 +14,17 @@
     "id": "7",
     "sigla": "DEN",
     "posicao": 7,
-    "v": 11,
+    "v": 12,
     "d": 9,
-    "pct": ".550",
-    "atras": "6",
-    "sequencia": "L3",
-    "casa": "4-4",
+    "pct": ".571",
+    "atras": "5.5",
+    "sequencia": "W1",
+    "casa": "5-4",
     "fora": "6-5",
     "ultimos10": "5-5",
     "pontos_pro": "114.2",
-    "pontos_contra": "115.2",
-    "saldo": "-1.0"
+    "pontos_contra": "114.6",
+    "saldo": "-0.4"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -871,9 +871,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 102
+      },
+      "resultado": "V"
     },
     {
       "id": "401937114",
@@ -1732,5 +1735,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-07T00:16:29.268Z"
+  "atualizado_em": "2026-12-07T08:33:42.836Z"
 }

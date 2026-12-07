@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "12",
     "sigla": "LAC",
-    "posicao": 13,
+    "posicao": 14,
     "v": 5,
-    "d": 16,
-    "pct": ".238",
-    "atras": "12.5",
-    "sequencia": "L1",
+    "d": 17,
+    "pct": ".227",
+    "atras": "13",
+    "sequencia": "L2",
     "casa": "4-6",
-    "fora": "1-10",
-    "ultimos10": "2-8",
-    "pontos_pro": "109.6",
-    "pontos_contra": "115.4",
-    "saldo": "-5.8"
+    "fora": "1-11",
+    "ultimos10": "1-9",
+    "pontos_pro": "109.3",
+    "pontos_contra": "114.9",
+    "saldo": "-5.6"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -927,9 +927,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 105
+      },
+      "resultado": "D"
     },
     {
       "id": "401937117",
@@ -1774,5 +1777,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-07T00:16:33.104Z"
+  "atualizado_em": "2026-12-07T08:33:45.828Z"
 }

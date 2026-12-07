@@ -14,17 +14,17 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 3,
-    "v": 17,
+    "v": 18,
     "d": 5,
-    "pct": ".773",
-    "atras": "1",
-    "sequencia": "W1",
+    "pct": ".783",
+    "atras": "0.5",
+    "sequencia": "W2",
     "casa": "8-2",
-    "fora": "9-3",
+    "fora": "10-3",
     "ultimos10": "7-3",
-    "pontos_pro": "117.4",
-    "pontos_contra": "111.6",
-    "saldo": "+5.8"
+    "pontos_pro": "117.3",
+    "pontos_contra": "111.7",
+    "saldo": "+5.6"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -935,9 +935,12 @@
         "sigla": "OKC",
         "nome_curto": "Thunder"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 113
+      },
+      "resultado": "V"
     },
     {
       "id": "401937115",
@@ -1768,5 +1771,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-07T00:16:33.728Z"
+  "atualizado_em": "2026-12-07T08:33:46.284Z"
 }

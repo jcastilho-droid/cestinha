@@ -15,16 +15,16 @@
     "sigla": "OKC",
     "posicao": 10,
     "v": 11,
-    "d": 11,
-    "pct": ".500",
-    "atras": "7",
-    "sequencia": "L1",
-    "casa": "6-3",
+    "d": 12,
+    "pct": ".478",
+    "atras": "7.5",
+    "sequencia": "L2",
+    "casa": "6-4",
     "fora": "5-8",
     "ultimos10": "3-7",
-    "pontos_pro": "112.6",
-    "pontos_contra": "110.7",
-    "saldo": "+1.9"
+    "pontos_pro": "112.7",
+    "pontos_contra": "111.0",
+    "saldo": "+1.7"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -932,9 +932,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 117
+      },
+      "resultado": "D"
     },
     {
       "id": "401937113",
@@ -1765,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-07T00:16:38.871Z"
+  "atualizado_em": "2026-12-07T08:33:49.397Z"
 }
