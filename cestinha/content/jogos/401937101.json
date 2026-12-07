@@ -1,0 +1,54 @@
+{
+  "titulo": "Lakers vencem o Thunder no fim com Doncic e Reaves",
+  "subtitulo": "Lakers 117 a 113 Thunder, em Oklahoma City",
+  "corpo": "Jogo pegado em Oklahoma City, decidido nos últimos segundos. Com 113 a 113 no placar, Walker Kessler e Quentin Grimes marcaram, ambos com passe de Austin Reaves, e o Lakers venceu o Thunder por 117 a 113.\n\nLuka Doncic fez duplo-duplo: 27 pts, 10 reb, 8 ast. Reaves somou 26 pts, 6 ast, 12 deles no último quarto. Ziaire Williams acertou 5 de 7 de três e fez 17 pts.\n\nNo Thunder, Shai Gilgeous-Alexander teve 23 pts, 13 ast, e Jared McCain somou 21 pts. Aday Mara fez 14 pts, 14 reb.\n\n**E agora?** O Lakers vai a 18-5, na ponta da Pacífico. O Thunder perde a segunda seguida e cai para 11-12.",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Thunder"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "Ziaire Williams",
+    "Quentin Grimes",
+    "Shai Gilgeous-Alexander",
+    "Jared McCain",
+    "Aday Mara"
+  ],
+  "por_que_importa": "O Lakers chega a 18-5 e o Thunder, com 11-12, segue abaixo de 50% na temporada.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 8.5,
+      "comentario": "27 pts, 10 reb, 8 ast, apesar de 8 de 22"
+    },
+    {
+      "jogador": "Austin Reaves",
+      "nota": 9,
+      "comentario": "12 pts no último quarto e assistências decisivas"
+    },
+    {
+      "jogador": "Ziaire Williams",
+      "nota": 8,
+      "comentario": "5 de 7 de três"
+    },
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 7.5,
+      "comentario": "23 pts e 13 ast na derrota"
+    }
+  ],
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937101",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.919Z"
+}

@@ -1,0 +1,54 @@
+{
+  "titulo": "Jokic faz triplo-duplo e estraga a estreia de Woodson nos Kings",
+  "subtitulo": "Nuggets 115 a 102 Kings, em Denver",
+  "corpo": "Papo reto: o Kings nunca esteve na frente. O Nuggets venceu por 115 a 102, em Denver, e estragou a estreia de Mike Woodson como técnico interino do Kings.\n\nNikola Jokic fez o de sempre, com triplo-duplo de 30 pts, 13 reb, 10 ast. DeMar DeRozan somou 19 pts, com 7 de 11, e Jamal Murray fez 15 pts, 6 ast. Aaron Gordon deu 3 tocos.\n\nNo Kings, De'Andre Hunter teve duplo-duplo de 26 pts, 10 reb, e Darius Acuff Jr. fez 22 pts, mas com 10 de 25. Keegan Murray acertou 5 bolas de três.\n\n**E agora?** O Nuggets vai a 12-9. O Kings perde a sexta seguida e cai para 2-20.",
+  "importancia": 3,
+  "times": [
+    "Nuggets",
+    "Kings"
+  ],
+  "jogadores": [
+    "Nikola Jokic",
+    "DeMar DeRozan",
+    "Jamal Murray",
+    "Aaron Gordon",
+    "De'Andre Hunter",
+    "Darius Acuff Jr.",
+    "Keegan Murray"
+  ],
+  "por_que_importa": "O Kings perde a sexta seguida e afunda em 2-20; o Nuggets chega a 12-9.",
+  "notas": [
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 9.5,
+      "comentario": "Triplo-duplo de 30 pts, 13 reb, 10 ast"
+    },
+    {
+      "jogador": "DeMar DeRozan",
+      "nota": 7.5,
+      "comentario": "19 pts com 7 de 11"
+    },
+    {
+      "jogador": "De'Andre Hunter",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo de 26 pts e 10 reb"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 5.5,
+      "comentario": "22 pts, mas 10 de 25"
+    }
+  ],
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937102",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.920Z"
+}

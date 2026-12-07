@@ -1,0 +1,232 @@
+{
+  "titulo": "Rockets sobem para o 2º lugar e Knicks seguem afundando",
+  "subtitulo": "Power ranking do Cestinha, semana de 7 de dezembro",
+  "corpo": "O Spurs segue no topo, mas o Rockets encostou: seis vitórias seguidas e 13-1 em casa. O Timberwolves também sobe, enquanto o Lakers cai uma casinha depois das derrotas para os dois rivais do Texas. Lá embaixo, o Knicks perdeu cinco seguidas e o Kings trocou de técnico.",
+  "tipo": "power_ranking",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "SA",
+    "HOU",
+    "MIN",
+    "LAL",
+    "PHI",
+    "MEM",
+    "BOS",
+    "MIA",
+    "ATL",
+    "POR",
+    "DET",
+    "ORL",
+    "NY",
+    "DEN",
+    "DAL",
+    "GS",
+    "OKC",
+    "PHX",
+    "CLE",
+    "TOR",
+    "CHI",
+    "IND",
+    "WSH",
+    "NO",
+    "BKN",
+    "UTAH",
+    "LAC",
+    "CHA",
+    "MIL",
+    "SAC"
+  ],
+  "jogadores": [],
+  "fontes": [
+    "ESPN (classificação e resultados)"
+  ],
+  "alertas": [],
+  "ranking": [
+    {
+      "posicao": 1,
+      "time": "SA",
+      "tendencia": "igual",
+      "comentario": "19-5 e o melhor saldo da liga. Perdeu em Milwaukee, mas o trono segue no Texas."
+    },
+    {
+      "posicao": 2,
+      "time": "HOU",
+      "tendencia": "sobe",
+      "comentario": "Seis vitórias seguidas e 13-1 em casa. Sengun está jogando muita bola."
+    },
+    {
+      "posicao": 3,
+      "time": "MIN",
+      "tendencia": "sobe",
+      "comentario": "Quatro seguidas, duas delas apertadas contra o Clippers. Lidera a Noroeste com 18-6."
+    },
+    {
+      "posicao": 4,
+      "time": "LAL",
+      "tendencia": "desce",
+      "comentario": "Perdeu para Spurs e Rockets, mas venceu em Oklahoma City no detalhe. Segue forte."
+    },
+    {
+      "posicao": 5,
+      "time": "PHI",
+      "tendencia": "igual",
+      "comentario": "18-6 e líder da Atlântica, mesmo levando uma surra em Houston na semana."
+    },
+    {
+      "posicao": 6,
+      "time": "MEM",
+      "tendencia": "sobe",
+      "comentario": "Semana irregular, mas fechou atropelando o Blazers em Portland. 16-8."
+    },
+    {
+      "posicao": 7,
+      "time": "BOS",
+      "tendencia": "sobe",
+      "comentario": "Três vitórias seguidas, incluindo a vaga na semi da NBA Cup em Detroit."
+    },
+    {
+      "posicao": 8,
+      "time": "MIA",
+      "tendencia": "sobe",
+      "comentario": "Nove vitórias nos últimos dez. O Heat lidera o Sudeste e ninguém está falando disso."
+    },
+    {
+      "posicao": 9,
+      "time": "ATL",
+      "tendencia": "desce",
+      "comentario": "Bateu o 76ers no fim de semana, mas tropeçou em Miami e contra o Pacers."
+    },
+    {
+      "posicao": 10,
+      "time": "POR",
+      "tendencia": "desce",
+      "comentario": "Caiu nas quartas da NBA Cup em casa. Ainda assim, 15-8 é campanha séria."
+    },
+    {
+      "posicao": 11,
+      "time": "DET",
+      "tendencia": "desce",
+      "comentario": "Perdeu duas em casa na semana, incluindo a eliminação na NBA Cup."
+    },
+    {
+      "posicao": 12,
+      "time": "ORL",
+      "tendencia": "sobe",
+      "comentario": "Quatro seguidas, todas fora de casa. Franz Wagner pegou fogo em Cleveland."
+    },
+    {
+      "posicao": 13,
+      "time": "NY",
+      "tendencia": "igual",
+      "comentario": "Cinco derrotas seguidas, a última para o Wizards no Garden. Alerta vermelho."
+    },
+    {
+      "posicao": 14,
+      "time": "DEN",
+      "tendencia": "igual",
+      "comentario": "Três derrotas na estrada antes de passar pelo Kings. Jokic segura as pontas."
+    },
+    {
+      "posicao": 15,
+      "time": "DAL",
+      "tendencia": "desce",
+      "comentario": "Três derrotas seguidas, em casa, para Celtics, Magic e Spurs."
+    },
+    {
+      "posicao": 16,
+      "time": "GS",
+      "tendencia": "desce",
+      "comentario": "Três vitórias em cinco, mas perdeu em casa para o Jazz. Instável."
+    },
+    {
+      "posicao": 17,
+      "time": "OKC",
+      "tendencia": "desce",
+      "comentario": "Perdeu quatro dos últimos cinco, um deles para o Nets em casa. 11-12."
+    },
+    {
+      "posicao": 18,
+      "time": "PHX",
+      "tendencia": "sobe",
+      "comentario": "Uma vitória em cinco jogos. O Suns está escorregando na Pacífico."
+    },
+    {
+      "posicao": 19,
+      "time": "CLE",
+      "tendencia": "sobe",
+      "comentario": "10-13 e quatro derrotas nos últimos cinco. Harden e Mitchell não estão encaixando."
+    },
+    {
+      "posicao": 20,
+      "time": "TOR",
+      "tendencia": "desce",
+      "comentario": "Duas derrotas no Texas e só três vitórias nos últimos dez."
+    },
+    {
+      "posicao": 21,
+      "time": "CHI",
+      "tendencia": "igual",
+      "comentario": "Quatro vitórias seguidas e depois uma derrota para o Cavaliers. Saldo ainda negativo."
+    },
+    {
+      "posicao": 22,
+      "time": "IND",
+      "tendencia": "sobe",
+      "comentario": "Venceu duas fora de casa no fim da semana. Sinal de vida em Indiana."
+    },
+    {
+      "posicao": 23,
+      "time": "WSH",
+      "tendencia": "desce",
+      "comentario": "Primeira vitória com o técnico interino, em pleno Garden. Já é alguma coisa."
+    },
+    {
+      "posicao": 24,
+      "time": "NO",
+      "tendencia": "igual",
+      "comentario": "Duas vitórias na semana, mas 7-16 ainda pesa."
+    },
+    {
+      "posicao": 25,
+      "time": "BKN",
+      "tendencia": "igual",
+      "comentario": "Venceu o Thunder em Oklahoma City e no Brooklyn. A semana foi boa."
+    },
+    {
+      "posicao": 26,
+      "time": "UTAH",
+      "tendencia": "sobe",
+      "comentario": "Três vitórias em cinco jogos e um atropelo sobre o Bucks no domingo."
+    },
+    {
+      "posicao": 27,
+      "time": "LAC",
+      "tendencia": "desce",
+      "comentario": "Uma vitória nos últimos dez, com três derrotas por um ou dois pontos."
+    },
+    {
+      "posicao": 28,
+      "time": "CHA",
+      "tendencia": "igual",
+      "comentario": "Duas vitórias nos últimos dez e muitas derrotas por pouco."
+    },
+    {
+      "posicao": 29,
+      "time": "MIL",
+      "tendencia": "igual",
+      "comentario": "Bateu Spurs e Knicks, mas levou uma lavada do Jazz. 5-19."
+    },
+    {
+      "posicao": 30,
+      "time": "SAC",
+      "tendencia": "igual",
+      "comentario": "Seis derrotas seguidas e técnico novo. O fundo do poço tem nome."
+    }
+  ],
+  "ref": {
+    "tipo": "power",
+    "data": "2026-12-07"
+  },
+  "escrito_em": "2026-12-07T10:16:37.936Z"
+}

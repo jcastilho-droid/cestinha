@@ -1,0 +1,45 @@
+{
+  "titulo": "Lakers e Wolves vencem no detalhe e Knicks perdem a quinta",
+  "subtitulo": "Os 7 jogos de domingo, 6 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Domingo de sete jogos, com finais apertados, o Knicks afundando e um triplo-duplo de Jokic em Denver.\n\n- **Lakers 117 a 113 Thunder**: empate em 113 a 113 no fim e Austin Reaves deu as duas assistências da vitória. Luka Doncic fez 27 pts, 10 reb, 8 ast.\n- **Timberwolves 105 a 104 Clippers**: Jonathan Kuminga enterrou a 6,4 segundos do fim. Brandon Ingram fez 35 pts e saiu derrotado.\n- **Wizards 115 a 112 Knicks**: Anthony Davis fez 37 pts, 16 reb no Garden, e o Knicks perdeu a quinta seguida, apesar dos 37 pts de Jalen Brunson.\n- **Rockets 121 a 110 Suns**: Alperen Sengun fez 35 pts, 12 reb, 8 ast e o Rockets está 13-1 em casa.\n- **Magic 118 a 105 Cavaliers**: Franz Wagner fez 21 pontos só no último quarto e o Magic venceu a quarta seguida.\n- **Nuggets 115 a 102 Kings**: triplo-duplo de Nikola Jokic e estreia amarga de Mike Woodson no Kings, que vai a 2-20.\n- **Jazz 136 a 109 Bucks**: 44 pontos no último quarto e Ace Bailey como cestinha, com 23 pts.\n\n**Destaque da noite:** Franz Wagner, com 37 pts, 7 reb, 7 ast e 14 de 21 nos arremessos para vencer em Cleveland.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Thunder",
+    "Timberwolves",
+    "Clippers",
+    "Wizards",
+    "Knicks",
+    "Rockets",
+    "Suns",
+    "Magic",
+    "Cavaliers",
+    "Nuggets",
+    "Kings",
+    "Jazz",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Austin Reaves",
+    "Luka Doncic",
+    "Jonathan Kuminga",
+    "Brandon Ingram",
+    "Anthony Davis",
+    "Jalen Brunson",
+    "Alperen Sengun",
+    "Franz Wagner",
+    "Nikola Jokic",
+    "Ace Bailey"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.938Z"
+}

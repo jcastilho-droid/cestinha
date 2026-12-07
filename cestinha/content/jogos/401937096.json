@@ -1,0 +1,52 @@
+{
+  "titulo": "Sengun faz 35 e Rockets fecham sequência em casa com 6 a 0",
+  "subtitulo": "Rockets 121 a 110 Suns, em Houston",
+  "corpo": "O Rockets não deu chance: abriu vantagem de até 25 pontos e venceu o Suns por 121 a 110, em Houston. Com isso, fechou a sequência de seis jogos em casa sem derrota e chegou a 13-1 no Toyota Center, melhor campanha como mandante da liga.\n\nAlperen Sengun foi o nome do jogo, com duplo-duplo de 35 pts, 12 reb, 8 ast e 15 de 25 nos arremessos. Jabari Smith Jr. somou 20 pts, e Reed Sheppard saiu do banco com 18 pts e 4 bolas de três em seis tentativas.\n\nNo Suns, Dillon Brooks fez 32 pts e Devin Booker, 31 pts, com 14 de 15 nos lances livres. Não bastou.\n\n**E agora?** O Rockets vai a 18-5, meio jogo atrás do Spurs na Sudoeste. O Suns cai para 10-12.",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "Suns"
+  ],
+  "jogadores": [
+    "Alperen Sengun",
+    "Jabari Smith Jr.",
+    "Reed Sheppard",
+    "Dillon Brooks",
+    "Devin Booker"
+  ],
+  "por_que_importa": "O Rockets chega a 18-5, 13-1 em casa, e encosta no Spurs na Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 9.5,
+      "comentario": "35 pts, 12 reb, 8 ast: dono do garrafão"
+    },
+    {
+      "jogador": "Reed Sheppard",
+      "nota": 8,
+      "comentario": "18 pts em 24 minutos, 7 de 9"
+    },
+    {
+      "jogador": "Dillon Brooks",
+      "nota": 7.5,
+      "comentario": "32 pts na derrota"
+    },
+    {
+      "jogador": "Devin Booker",
+      "nota": 7,
+      "comentario": "31 pts, quase tudo na linha do lance livre"
+    }
+  ],
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937096",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.915Z"
+}

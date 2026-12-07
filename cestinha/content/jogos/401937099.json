@@ -1,0 +1,52 @@
+{
+  "titulo": "Anthony Davis faz 37 e Wizards afundam o Knicks no Garden",
+  "subtitulo": "Wizards 115 a 112 Knicks, em Nova York",
+  "corpo": "O Wizards foi ao Madison Square Garden e venceu o Knicks por 115 a 112. Foi a primeira vitória sob o comando do técnico interino Adam Caporn, e a quinta derrota seguida do Knicks.\n\nAnthony Davis dominou: 37 pts, 16 reb, com 14 de 23. AJ Dybantsa somou 22 pts, 8 reb, e Trae Young distribuiu 12 ast.\n\nJalen Brunson tentou de tudo, com 37 pts. Nos segundos finais, acertou uma bola de três com falta e outra no estouro, mas a última só fechou o placar em 115 a 112. Karl-Anthony Towns fez 20 pts, 13 reb.\n\n**E agora?** O Wizards vai a 8-15. O Knicks cai para 12-11 e já está 5,5 jogos atrás do 76ers na Atlântica.",
+  "importancia": 3,
+  "times": [
+    "Wizards",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Anthony Davis",
+    "AJ Dybantsa",
+    "Trae Young",
+    "Jalen Brunson",
+    "Karl-Anthony Towns"
+  ],
+  "por_que_importa": "O Knicks perde a quinta seguida e cai para 12-11, longe da ponta da Atlântica.",
+  "notas": [
+    {
+      "jogador": "Anthony Davis",
+      "nota": 9.5,
+      "comentario": "37 pts e 16 reb, decidiu no Garden"
+    },
+    {
+      "jogador": "AJ Dybantsa",
+      "nota": 8,
+      "comentario": "22 pts, 8 reb e 2 tocos"
+    },
+    {
+      "jogador": "Trae Young",
+      "nota": 7,
+      "comentario": "12 ast e lances livres decisivos"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 8,
+      "comentario": "37 pts, mas a reação parou no estouro"
+    }
+  ],
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937099",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.918Z"
+}

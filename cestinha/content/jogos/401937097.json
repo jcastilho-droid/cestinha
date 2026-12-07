@@ -1,0 +1,53 @@
+{
+  "titulo": "Jazz atropela o Bucks e quebra sequência de vitórias rival",
+  "subtitulo": "Jazz 136 a 109 Bucks, em Salt Lake City",
+  "corpo": "Noite de chuá em Salt Lake City. O Jazz fez 44 pontos no último quarto, abriu até 27 de vantagem e passou pelo Bucks por 136 a 109, encerrando a sequência de três vitórias do time de Milwaukee.\n\nAce Bailey foi o cestinha, com 23 pts, 5 reb e 2 tocos, acertando 10 de 17. Keyonte George somou 22 pts, 7 ast, e Darryn Peterson fez 21 pts, 6 ast, com saldo de +29 em quadra. Jaxson Hayes errou só dois arremessos: 18 pts, 9 reb.\n\nNo Bucks, Tyler Herro fez 20 pts e Jaime Jaquez Jr. somou 19 pts, 8 reb.\n\n**E agora?** O Jazz vai a 6-18 e ganha um respiro. O Bucks cai para 5-19, lanterna da Central.",
+  "importancia": 2,
+  "times": [
+    "Jazz",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Ace Bailey",
+    "Keyonte George",
+    "Darryn Peterson",
+    "Jaxson Hayes",
+    "Tyler Herro",
+    "Jaime Jaquez Jr."
+  ],
+  "por_que_importa": "O Bucks perde, cai para 5-19 e segue na lanterna da Central.",
+  "notas": [
+    {
+      "jogador": "Ace Bailey",
+      "nota": 8.5,
+      "comentario": "23 pts e 2 tocos, liderou o atropelo"
+    },
+    {
+      "jogador": "Darryn Peterson",
+      "nota": 8,
+      "comentario": "21 pts, 8 de 13, saldo de +29"
+    },
+    {
+      "jogador": "Jaxson Hayes",
+      "nota": 8,
+      "comentario": "7 de 9 e quase um duplo-duplo"
+    },
+    {
+      "jogador": "Tyler Herro",
+      "nota": 6,
+      "comentario": "20 pts, mas 8 de 19"
+    }
+  ],
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937097",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.916Z"
+}

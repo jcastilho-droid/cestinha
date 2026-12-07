@@ -1,0 +1,30 @@
+{
+  "titulo": "Giannis e o Heat embalado visitam o Pacers",
+  "subtitulo": "Heat x Pacers, 21h00",
+  "corpo": "Se você só puder ver um jogo hoje, vá de Heat x Pacers. O Heat vive a melhor fase do Leste: quatro vitórias seguidas, nove nos últimos dez jogos e a vice-liderança da conferência, com 14-7. O motor é Giannis Antetokounmpo, com média de 28,5 pontos e 12,9 rebotes por jogo.\n\nDo outro lado, o Pacers (8-14) chega com duas vitórias seguidas e quer embalar em casa. Pascal Siakam, com média de 22,7 pontos, é quem precisa segurar o ritmo.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Pascal Siakam"
+  ],
+  "fontes": [
+    "ESPN (agenda, campanhas e médias)"
+  ],
+  "alertas": [],
+  "id_jogo": "401937103",
+  "motivos": [
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Giannis Antetokounmpo contra Pascal Siakam no garrafão do Pacers.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-07"
+  },
+  "escrito_em": "2026-12-07T10:16:37.936Z"
+}

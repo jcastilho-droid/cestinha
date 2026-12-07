@@ -1,0 +1,54 @@
+{
+  "titulo": "Kuminga enterra a 6 segundos do fim e Wolves vencem o Clippers",
+  "subtitulo": "Timberwolves 105 a 104 Clippers, em Minneapolis",
+  "corpo": "Foi brabo até o fim. O Timberwolves, sem Jaden McDaniels (doente), perdia por 104 a 103 quando Jonathan Kuminga infiltrou e enterrou a 6,4 segundos do fim, com passe de Rudy Gobert, para fechar em 105 a 104.\n\nKuminga terminou como cestinha do Wolves, com 21 pts e saldo de +19. Terrence Shannon Jr. fez 18 pts, e Trey Lyles somou duplo-duplo de 17 pts, 10 reb. Bones Hyland, saindo do banco, também fez 17 pts.\n\nNo Clippers, Brandon Ingram foi o cestinha do jogo, com 35 pts, e Darius Garland somou 16 pts, 7 ast.\n\n**E agora?** O Wolves chega à quarta vitória seguida e lidera a Noroeste com 18-6. O Clippers cai para 5-17.",
+  "importancia": 3,
+  "times": [
+    "Timberwolves",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Jonathan Kuminga",
+    "Terrence Shannon Jr.",
+    "Trey Lyles",
+    "Bones Hyland",
+    "Jaden McDaniels",
+    "Brandon Ingram",
+    "Darius Garland"
+  ],
+  "por_que_importa": "O Wolves vence a quarta seguida e segue na ponta da Noroeste com 18-6.",
+  "notas": [
+    {
+      "jogador": "Jonathan Kuminga",
+      "nota": 8.5,
+      "comentario": "21 pts e a enterrada da vitória"
+    },
+    {
+      "jogador": "Trey Lyles",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo de 17 pts e 10 reb"
+    },
+    {
+      "jogador": "Bones Hyland",
+      "nota": 7,
+      "comentario": "17 pts saindo do banco"
+    },
+    {
+      "jogador": "Brandon Ingram",
+      "nota": 8,
+      "comentario": "35 pts, mas viu a vitória escapar"
+    }
+  ],
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937100",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.919Z"
+}

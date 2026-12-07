@@ -1,0 +1,53 @@
+{
+  "titulo": "Franz Wagner faz 21 no último quarto e Magic vence em Cleveland",
+  "subtitulo": "Magic 118 a 105 Cavaliers, em Cleveland",
+  "corpo": "Que isso, Franz! O Magic venceu o Cavaliers por 118 a 105, em Cleveland, com um último quarto de 40 pontos, e Franz Wagner fez 21 dos seus 37 pts justamente nesse período.\n\nWagner terminou com 37 pts, 7 reb, 7 ast, acertando 14 de 21. Desmond Bane somou 20 pts, e Tristan da Silva fez 14 pts, com 4 bolas de três e saldo de +22.\n\nNo Cavaliers, Donovan Mitchell fez 31 pts, 8 ast, e Peyton Watson somou 18 pts. James Harden teve noite ruim: 12 pts, com 4 de 17 nos arremessos.\n\n**E agora?** O Magic chega à quarta vitória seguida e fica 11-10. O Cavaliers cai para 10-13 na Central.",
+  "importancia": 3,
+  "times": [
+    "Magic",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Franz Wagner",
+    "Desmond Bane",
+    "Tristan da Silva",
+    "Donovan Mitchell",
+    "Peyton Watson",
+    "James Harden"
+  ],
+  "por_que_importa": "O Magic emenda a quarta vitória seguida e volta a ter campanha positiva, 11-10.",
+  "notas": [
+    {
+      "jogador": "Franz Wagner",
+      "nota": 9.5,
+      "comentario": "37 pts, 21 só no último quarto"
+    },
+    {
+      "jogador": "Desmond Bane",
+      "nota": 7,
+      "comentario": "20 pts, ainda que com 6 de 16"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 7.5,
+      "comentario": "31 pts e 8 ast na derrota"
+    },
+    {
+      "jogador": "James Harden",
+      "nota": 4,
+      "comentario": "4 de 17 nos arremessos"
+    }
+  ],
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937098",
+    "data_rodada": "2026-12-06"
+  },
+  "escrito_em": "2026-12-07T10:16:37.917Z"
+}
