@@ -14,17 +14,17 @@
     "id": "10",
     "sigla": "HOU",
     "posicao": 2,
-    "v": 17,
+    "v": 18,
     "d": 5,
-    "pct": ".773",
-    "atras": "1",
-    "sequencia": "W5",
-    "casa": "12-1",
+    "pct": ".783",
+    "atras": "0.5",
+    "sequencia": "W6",
+    "casa": "13-1",
     "fora": "5-4",
     "ultimos10": "8-2",
-    "pontos_pro": "118.3",
+    "pontos_pro": "118.4",
     "pontos_contra": "109.1",
-    "saldo": "+9.2"
+    "saldo": "+9.3"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -192,10 +192,7 @@
       "experiencia": 5,
       "universidade": "LSU",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 22,
         "min": "23.8",
@@ -391,10 +388,7 @@
       "experiencia": 3,
       "universidade": "Louisiana Tech",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "5.4",
@@ -882,9 +876,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 121,
+        "adversario": 110
+      },
+      "resultado": "V"
     },
     {
       "id": "401937117",
@@ -1715,5 +1712,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-06T17:54:50.983Z"
+  "atualizado_em": "2026-12-07T00:16:31.795Z"
 }

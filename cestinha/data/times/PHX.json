@@ -15,16 +15,16 @@
     "sigla": "PHX",
     "posicao": 11,
     "v": 10,
-    "d": 11,
-    "pct": ".476",
-    "atras": "7.5",
-    "sequencia": "W1",
+    "d": 12,
+    "pct": ".455",
+    "atras": "8",
+    "sequencia": "L1",
     "casa": "6-6",
-    "fora": "4-5",
+    "fora": "4-6",
     "ultimos10": "5-5",
-    "pontos_pro": "112.3",
-    "pontos_contra": "113.6",
-    "saldo": "-1.3"
+    "pontos_pro": "112.2",
+    "pontos_contra": "114.0",
+    "saldo": "-1.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -868,9 +868,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 110,
+        "adversario": 121
+      },
+      "resultado": "D"
     },
     {
       "id": "401937113",
@@ -1715,5 +1718,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-06T17:54:59.509Z"
+  "atualizado_em": "2026-12-07T00:16:42.366Z"
 }

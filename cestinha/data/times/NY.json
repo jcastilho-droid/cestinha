@@ -112,7 +112,7 @@
       "universidade": "Indiana",
       "pais": "England",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1747,5 +1747,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-06T17:54:56.654Z"
+  "atualizado_em": "2026-12-07T00:16:38.298Z"
 }

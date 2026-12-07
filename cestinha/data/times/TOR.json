@@ -370,7 +370,7 @@
       "universidade": "Indiana",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1731,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-06T17:55:01.954Z"
+  "atualizado_em": "2026-12-07T00:16:45.151Z"
 }
