@@ -361,7 +361,7 @@
       "universidade": null,
       "pais": null,
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -392,7 +392,7 @@
       "universidade": "Arizona",
       "pais": "Canada",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1775,5 +1775,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-07T08:33:48.524Z"
+  "atualizado_em": "2026-12-07T22:55:00.772Z"
 }

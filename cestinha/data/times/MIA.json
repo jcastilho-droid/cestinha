@@ -167,10 +167,7 @@
       "experiencia": 3,
       "universidade": "Arizona",
       "pais": "Sweden",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "28.0",
@@ -1725,5 +1722,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-07T08:33:47.257Z"
+  "atualizado_em": "2026-12-07T22:54:59.498Z"
 }
