@@ -34,7 +34,7 @@
     "ast": "26.5",
     "rb": "7.4",
     "toco": "4.5",
-    "err": "15.2",
+    "err": "15.3",
     "fg_pct": "45.6",
     "tres_pct": "36.3",
     "ll_pct": "77.3"
@@ -1733,5 +1733,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-08T08:14:42.156Z"
+  "atualizado_em": "2026-12-08T20:32:19.140Z"
 }

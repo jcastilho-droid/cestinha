@@ -304,7 +304,10 @@
       "experiencia": 10,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "15.0",
@@ -1721,5 +1724,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-08T08:14:44.158Z"
+  "atualizado_em": "2026-12-08T20:32:21.153Z"
 }

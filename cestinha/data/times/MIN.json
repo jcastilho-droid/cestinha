@@ -34,7 +34,7 @@
     "ast": "25.3",
     "rb": "8.6",
     "toco": "5.2",
-    "err": "15.1",
+    "err": "15.2",
     "fg_pct": "47.9",
     "tres_pct": "38.6",
     "ll_pct": "68.8"
@@ -1743,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-08T08:14:40.568Z"
+  "atualizado_em": "2026-12-08T20:32:17.580Z"
 }
