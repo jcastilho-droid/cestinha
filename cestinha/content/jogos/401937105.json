@@ -1,0 +1,51 @@
+{
+  "titulo": "Nets passeiam em Chicago e vencem duas seguidas pela primeira vez",
+  "subtitulo": "Nets 118 a 91 Bulls, em Chicago",
+  "corpo": "O Nets resolveu cedo: 38 pontos no primeiro quarto e vitória por 118 a 91 sobre o Bulls, em Chicago. É a primeira vez na temporada que o time de Brooklyn vence dois jogos seguidos.\n\nJulius Randle foi o cestinha, com 24 pts, 8 reb, 4 ast. Danny Wolf fez duplo-duplo de 22 pts, 10 reb, com 6 de 8 de três, e Michael Porter Jr. somou 21 pts, 6 reb.\n\nO Bulls fez só 14 pontos no terceiro quarto e não teve ninguém acima de 13 pontos: Jaylin Sellers liderou, com 13 pts.\n\n**E agora?** O Nets sobe para 7-15. O Bulls perde a segunda seguida e fica em 8-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nets",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Julius Randle",
+    "Danny Wolf",
+    "Michael Porter Jr.",
+    "Jaylin Sellers"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nets vence dois jogos seguidos pela primeira vez na temporada; o Bulls perde a segunda seguida.",
+  "notas": [
+    {
+      "jogador": "Danny Wolf",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo e 6 de 8 de três"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 7.5,
+      "comentario": "24 pts e 8 reb, mas 6 de 18"
+    },
+    {
+      "jogador": "Michael Porter Jr.",
+      "nota": 7.5,
+      "comentario": "21 pts com 5 bolas de três"
+    },
+    {
+      "jogador": "Jaylin Sellers",
+      "nota": 5,
+      "comentario": "13 pts com 4 de 11"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937105",
+    "data_rodada": "2026-12-07"
+  },
+  "escrito_em": "2026-12-08T10:15:33.090Z"
+}

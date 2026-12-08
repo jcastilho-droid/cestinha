@@ -1,0 +1,52 @@
+{
+  "titulo": "Scottie Barnes faz 54, iguala recorde do Raptors e decide contra o Hornets",
+  "subtitulo": "Raptors 117 a 111 Hornets, em Toronto",
+  "corpo": "Foi brabo. Scottie Barnes fez 54 pts, 7 reb, 7 ast, recorde da carreira e igualou a maior pontuação da história do Raptors, que venceu o Hornets por 117 a 111, em Toronto.\n\nBarnes acertou 23 de 38 arremessos e decidiu no fim: com o jogo em 112 a 111, fez a bandeja flutuante a 19 segundos do fim. Antes, tinha dado a assistência para Immanuel Quickley, que terminou com 8 pts, 10 ast. Jakob Poeltl teve duplo-duplo de 18 pts, 10 reb e 3 tocos.\n\nNo Hornets, Naz Reid fez 24 pts, 14 reb e Coby White somou 20 pts.\n\n**E agora?** O Raptors vai a 9-13. O Hornets cai para 5-16 e perde a nona seguida fora de casa.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Raptors",
+    "Hornets"
+  ],
+  "jogadores": [
+    "Scottie Barnes",
+    "Immanuel Quickley",
+    "Jakob Poeltl",
+    "Naz Reid",
+    "Coby White"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Scottie Barnes iguala o recorde de pontos do Raptors num jogo e o Hornets perde a nona seguida fora de casa.",
+  "notas": [
+    {
+      "jogador": "Scottie Barnes",
+      "nota": 10,
+      "comentario": "54 pts, recorde da franquia igualado e cesta decisiva"
+    },
+    {
+      "jogador": "Jakob Poeltl",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo com 8 de 11 e 3 tocos"
+    },
+    {
+      "jogador": "Naz Reid",
+      "nota": 7.5,
+      "comentario": "24 pts e 14 reb na derrota"
+    },
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 6,
+      "comentario": "10 ast, mas 3 de 13 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937104",
+    "data_rodada": "2026-12-07"
+  },
+  "escrito_em": "2026-12-08T10:15:33.088Z"
+}

@@ -1,0 +1,52 @@
+{
+  "titulo": "Curry volta com 47 pontos e Warriors seguram o Pelicans por 1",
+  "subtitulo": "Warriors 120 a 119 Pelicans, em New Orleans",
+  "corpo": "Que isso, Curry. De volta depois de nove jogos fora, Stephen Curry fez 47 pts, 2 reb, 3 ast, com 9 de 12 de três, e o Warriors venceu o Pelicans por 120 a 119, em New Orleans.\n\nO final foi no detalhe. Zion Williamson fez cesta com falta e virou para 119 a 118 a 38 segundos do fim. Na resposta, Curry achou Charles Bassey, que fez a bandeja da vitória a 30 segundos do fim. Bassey terminou com duplo-duplo de 14 pts, 11 reb. O brasileiro Gui Santos contribuiu com 13 pts, 8 reb.\n\nZion foi o cestinha do Pelicans, com 29 pts, 9 reb, e Jalen Green fez 19 pts.\n\n**E agora?** O Warriors vai a 12-10. O Pelicans perde a segunda seguida e cai para 7-17.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 5,
+  "times": [
+    "Warriors",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Stephen Curry",
+    "Zion Williamson",
+    "Charles Bassey",
+    "Gui Santos",
+    "Jalen Green"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Curry volta com 47 pontos, o Warriors vai a 12-10 e o Pelicans afunda em 7-17.",
+  "notas": [
+    {
+      "jogador": "Stephen Curry",
+      "nota": 10,
+      "comentario": "47 pts na volta, 9 de 12 de três"
+    },
+    {
+      "jogador": "Charles Bassey",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo e a cesta da vitória"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 6.5,
+      "comentario": "13 pts e 8 reb na vitória"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 8,
+      "comentario": "29 pts e 9 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937106",
+    "data_rodada": "2026-12-07"
+  },
+  "escrito_em": "2026-12-08T10:15:33.090Z"
+}

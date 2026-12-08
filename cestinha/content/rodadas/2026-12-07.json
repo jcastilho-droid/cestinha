@@ -1,0 +1,36 @@
+{
+  "titulo": "Barnes faz 54, Curry volta com 47 e Warriors vencem por 1",
+  "subtitulo": "Os 4 jogos de segunda-feira, 7 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Segunda de só quatro jogos, mas com duas atuações históricas: Scottie Barnes igualou o recorde do Raptors e Stephen Curry voltou de lesão botando fogo em New Orleans.\n\n- **Warriors 120 a 119 Pelicans**: Curry fez 47 pts, com 9 de 12 de três, e deu a assistência para a bandeja de Charles Bassey a 30 segundos do fim. O brasileiro Gui Santos fez 13 pts, 8 reb.\n- **Raptors 117 a 111 Hornets**: Scottie Barnes fez 54 pts, 7 reb, 7 ast e a cesta que decidiu no fim. O Hornets perde a nona seguida fora de casa.\n- **Pacers 138 a 110 Heat**: Tyrese Haliburton fez 33 pts em 21 minutos e o Pacers meteu 20 bolas de três no Heat, que jogou sem Giannis Antetokounmpo.\n- **Nets 118 a 91 Bulls**: Julius Randle fez 24 pts e o Nets venceu duas seguidas pela primeira vez na temporada.\n\n**Destaque da noite:** Scottie Barnes, com 54 pts, 7 reb, 7 ast e 23 de 38 nos arremessos, igualando a maior pontuação da história do Raptors.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 5,
+  "times": [
+    "Warriors",
+    "Pelicans",
+    "Raptors",
+    "Hornets",
+    "Pacers",
+    "Heat",
+    "Nets",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Stephen Curry",
+    "Charles Bassey",
+    "Gui Santos",
+    "Scottie Barnes",
+    "Tyrese Haliburton",
+    "Giannis Antetokounmpo",
+    "Julius Randle"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-07"
+  },
+  "escrito_em": "2026-12-08T10:15:33.110Z"
+}

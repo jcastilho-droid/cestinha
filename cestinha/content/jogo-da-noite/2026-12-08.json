@@ -1,0 +1,32 @@
+{
+  "titulo": "Celtics embalados encaram o Hawks na briga pelo topo do Leste",
+  "subtitulo": "Celtics x Hawks, 21h00",
+  "corpo": "Se você só puder ver um jogo hoje, vá de Celtics x Hawks. É briga direta na parte de cima do Leste: o Celtics chega em 2º, com 15-8, três vitórias seguidas e saldo de +8.3 pontos por jogo. Jayson Tatum carrega o time com média de 26.0 pts, 7.1 reb, 6.9 ast.\n\nO Hawks, 5º com 14-8, venceu 7 dos últimos 10 jogos e joga em casa. Jalen Johnson é o motor, com média de 20.8 pts, 9.4 reb, 6.5 ast, mas o time não terá CJ McCollum, fora por lesão.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Jalen Johnson",
+    "CJ McCollum"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401937079",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Jayson Tatum contra Jalen Johnson, dois alas que fazem de tudo um pouco.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-08"
+  },
+  "escrito_em": "2026-12-08T10:15:33.108Z"
+}

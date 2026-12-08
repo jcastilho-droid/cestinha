@@ -1,0 +1,53 @@
+{
+  "titulo": "Haliburton faz 33 em 21 minutos e Pacers atropelam o Heat",
+  "subtitulo": "Pacers 138 a 110 Heat, em Indianapolis",
+  "corpo": "Que isso, Haliburton. O Pacers massacrou o Heat por 138 a 110, em Indianapolis, com 20 bolas de três e 59% de aproveitamento nos arremessos. A vantagem chegou a 32 pontos.\n\nTyrese Haliburton fez 33 pts, 3 reb, 4 ast em apenas 21 minutos, com 6 de 8 de três: melhor marca dele na temporada. Pascal Siakam somou 22 pts, 4 ast, e Ivica Zubac teve duplo-duplo de 16 pts, 12 reb, sem errar nenhum arremesso.\n\nSem Giannis Antetokounmpo, fora por lesão no dedo do pé, o Heat teve Bam Adebayo como cestinha, com 20 pts. Nikola Jovic deu 9 assistências.\n\n**E agora?** O Pacers ganha a terceira seguida e vai a 9-14. O Heat cai para 14-8 e divide a ponta da Divisão Sudeste com o Hawks.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Pacers",
+    "Heat"
+  ],
+  "jogadores": [
+    "Tyrese Haliburton",
+    "Pascal Siakam",
+    "Ivica Zubac",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Nikola Jovic"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pacers emenda a terceira vitória seguida e o Heat, sem Giannis, perde a liderança isolada do Sudeste.",
+  "notas": [
+    {
+      "jogador": "Tyrese Haliburton",
+      "nota": 9.5,
+      "comentario": "33 pts em 21 minutos, 6 de 8 de três"
+    },
+    {
+      "jogador": "Ivica Zubac",
+      "nota": 8,
+      "comentario": "Duplo-duplo perfeito: 5 de 5 nos arremessos"
+    },
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 8,
+      "comentario": "22 pts com 7 de 12"
+    },
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 5.5,
+      "comentario": "20 pts, mas só 1 rebote"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937103",
+    "data_rodada": "2026-12-07"
+  },
+  "escrito_em": "2026-12-08T10:15:33.087Z"
+}
