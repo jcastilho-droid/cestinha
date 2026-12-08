@@ -14,17 +14,17 @@
     "id": "28",
     "sigla": "TOR",
     "posicao": 9,
-    "v": 8,
+    "v": 9,
     "d": 13,
-    "pct": ".381",
-    "atras": "8.5",
-    "sequencia": "L2",
-    "casa": "4-7",
+    "pct": ".409",
+    "atras": "8",
+    "sequencia": "W1",
+    "casa": "5-7",
     "fora": "4-6",
-    "ultimos10": "3-7",
-    "pontos_pro": "112.4",
+    "ultimos10": "4-6",
+    "pontos_pro": "112.6",
     "pontos_contra": "111.5",
-    "saldo": "+0.9"
+    "saldo": "+1.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -884,9 +884,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 111
+      },
+      "resultado": "V"
     },
     {
       "id": "401937112",
@@ -1731,5 +1734,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-07T22:55:05.755Z"
+  "atualizado_em": "2026-12-08T08:14:44.566Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "NO",
     "posicao": 12,
     "v": 7,
-    "d": 16,
-    "pct": ".304",
-    "atras": "11.5",
-    "sequencia": "L1",
-    "casa": "4-9",
+    "d": 17,
+    "pct": ".292",
+    "atras": "12",
+    "sequencia": "L2",
+    "casa": "4-10",
     "fora": "3-7",
     "ultimos10": "3-7",
-    "pontos_pro": "114.2",
+    "pontos_pro": "114.4",
     "pontos_contra": "120.8",
-    "saldo": "-6.6"
+    "saldo": "-6.4"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -956,9 +956,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 120
+      },
+      "resultado": "D"
     },
     {
       "id": "401937110",
@@ -1775,5 +1778,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-07T22:55:00.772Z"
+  "atualizado_em": "2026-12-08T08:14:40.961Z"
 }

@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 10,
+    "posicao": 11,
     "v": 8,
-    "d": 13,
-    "pct": ".381",
-    "atras": "8.5",
-    "sequencia": "L1",
-    "casa": "4-7",
+    "d": 14,
+    "pct": ".364",
+    "atras": "9",
+    "sequencia": "L2",
+    "casa": "4-8",
     "fora": "4-6",
-    "ultimos10": "6-4",
-    "pontos_pro": "115.7",
-    "pontos_contra": "121.2",
-    "saldo": "-5.5"
+    "ultimos10": "5-5",
+    "pontos_pro": "114.6",
+    "pontos_contra": "121.1",
+    "saldo": "-6.5"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 4
   },
   "tecnico": "Tiago Splitter",
   "estatisticas": {
@@ -229,7 +229,10 @@
       "experiencia": 6,
       "universidade": null,
       "pais": null,
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "28.6",
@@ -909,9 +912,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 91,
+        "adversario": 118
+      },
+      "resultado": "D"
     },
     {
       "id": "401937108",
@@ -1756,5 +1762,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-07T22:54:53.786Z"
+  "atualizado_em": "2026-12-08T08:14:34.968Z"
 }

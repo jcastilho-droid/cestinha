@@ -14,17 +14,17 @@
     "id": "9",
     "sigla": "GS",
     "posicao": 9,
-    "v": 11,
+    "v": 12,
     "d": 10,
-    "pct": ".524",
-    "atras": "6.5",
-    "sequencia": "L1",
+    "pct": ".545",
+    "atras": "6",
+    "sequencia": "W1",
     "casa": "9-2",
-    "fora": "2-8",
-    "ultimos10": "3-7",
-    "pontos_pro": "110.9",
-    "pontos_contra": "111.8",
-    "saldo": "-0.9"
+    "fora": "3-8",
+    "ultimos10": "4-6",
+    "pontos_pro": "111.3",
+    "pontos_contra": "112.1",
+    "saldo": "-0.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -55,10 +55,7 @@
       "experiencia": 18,
       "universidade": "Davidson",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 10,
         "min": "26.3",
@@ -892,9 +889,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 119
+      },
+      "resultado": "V"
     },
     {
       "id": "401937114",
@@ -1739,5 +1739,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-07T22:54:56.458Z"
+  "atualizado_em": "2026-12-08T08:14:37.124Z"
 }

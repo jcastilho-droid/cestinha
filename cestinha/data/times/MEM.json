@@ -52,7 +52,10 @@
       "experiencia": 8,
       "universidade": "Virginia",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "29.2",
@@ -111,7 +114,10 @@
       "experiencia": 2,
       "universidade": "Washington State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "28.9",
@@ -1799,5 +1805,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-07T22:54:59.057Z"
+  "atualizado_em": "2026-12-08T08:14:39.199Z"
 }

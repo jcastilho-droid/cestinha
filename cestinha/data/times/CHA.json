@@ -15,15 +15,15 @@
     "sigla": "CHA",
     "posicao": 14,
     "v": 5,
-    "d": 15,
-    "pct": ".250",
-    "atras": "11",
-    "sequencia": "L1",
+    "d": 16,
+    "pct": ".238",
+    "atras": "11.5",
+    "sequencia": "L2",
     "casa": "4-7",
-    "fora": "1-8",
-    "ultimos10": "2-8",
-    "pontos_pro": "102.3",
-    "pontos_contra": "110.4",
+    "fora": "1-9",
+    "ultimos10": "1-9",
+    "pontos_pro": "102.7",
+    "pontos_contra": "110.7",
     "saldo": "-8.0"
   },
   "divisao": null,
@@ -108,10 +108,7 @@
       "experiencia": 8,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "23.6",
@@ -876,9 +873,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 117
+      },
+      "resultado": "D"
     },
     {
       "id": "401937107",
@@ -1737,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-07T22:54:53.250Z"
+  "atualizado_em": "2026-12-08T08:14:34.538Z"
 }

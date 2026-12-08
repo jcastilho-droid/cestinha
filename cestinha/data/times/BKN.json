@@ -14,17 +14,17 @@
     "id": "17",
     "sigla": "BKN",
     "posicao": 13,
-    "v": 6,
+    "v": 7,
     "d": 15,
-    "pct": ".286",
-    "atras": "10.5",
-    "sequencia": "W1",
+    "pct": ".318",
+    "atras": "10",
+    "sequencia": "W2",
     "casa": "1-7",
-    "fora": "5-8",
-    "ultimos10": "3-7",
-    "pontos_pro": "110.5",
-    "pontos_contra": "118.1",
-    "saldo": "-7.6"
+    "fora": "6-8",
+    "ultimos10": "4-6",
+    "pontos_pro": "110.9",
+    "pontos_contra": "116.9",
+    "saldo": "-6.0"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -909,9 +909,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 91
+      },
+      "resultado": "V"
     },
     {
       "id": "401937110",
@@ -1756,5 +1759,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-07T22:54:52.784Z"
+  "atualizado_em": "2026-12-08T08:14:34.000Z"
 }

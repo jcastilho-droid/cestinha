@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "2",
     "sigla": "BOS",
-    "posicao": 3,
+    "posicao": 2,
     "v": 15,
     "d": 8,
     "pct": ".652",
@@ -1728,5 +1728,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-07T22:54:52.197Z"
+  "atualizado_em": "2026-12-08T08:14:33.563Z"
 }

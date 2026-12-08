@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 11,
-    "v": 8,
+    "posicao": 10,
+    "v": 9,
     "d": 14,
-    "pct": ".364",
-    "atras": "9",
-    "sequencia": "W2",
-    "casa": "3-6",
+    "pct": ".391",
+    "atras": "8.5",
+    "sequencia": "W3",
+    "casa": "4-6",
     "fora": "5-7",
     "ultimos10": "4-6",
-    "pontos_pro": "112.2",
-    "pontos_contra": "114.9",
-    "saldo": "-2.7"
+    "pontos_pro": "113.3",
+    "pontos_contra": "114.7",
+    "saldo": "-1.4"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 4
+    "posicao": 3
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -901,9 +901,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 138,
+        "adversario": 110
+      },
+      "resultado": "V"
     },
     {
       "id": "401937109",
@@ -1734,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-07T22:54:57.553Z"
+  "atualizado_em": "2026-12-08T08:14:37.947Z"
 }

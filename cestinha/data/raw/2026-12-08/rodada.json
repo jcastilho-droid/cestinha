@@ -1,0 +1,59 @@
+{
+  "data_rodada": "2026-12-08",
+  "coletado_em": "2026-12-08T08:14:32.407Z",
+  "fonte": "ESPN",
+  "jogos": [
+    {
+      "id": "401937079",
+      "inicio_utc": "2026-12-09T00:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "1",
+        "sigla": "ATL",
+        "nome": "Atlanta Hawks",
+        "nome_curto": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "cor": "#c8102e",
+        "placar": 0,
+        "campanha": "14-8"
+      },
+      "visitante": {
+        "id": "2",
+        "sigla": "BOS",
+        "nome": "Boston Celtics",
+        "nome_curto": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "cor": "#008348",
+        "placar": 0,
+        "campanha": "15-8"
+      }
+    },
+    {
+      "id": "401937080",
+      "inicio_utc": "2026-12-09T02:30Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "29",
+        "sigla": "MEM",
+        "nome": "Memphis Grizzlies",
+        "nome_curto": "Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "cor": "#5d76a9",
+        "placar": 0,
+        "campanha": "16-8"
+      },
+      "visitante": {
+        "id": "24",
+        "sigla": "SA",
+        "nome": "San Antonio Spurs",
+        "nome_curto": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "cor": "#000000",
+        "placar": 0,
+        "campanha": "19-5"
+      }
+    }
+  ]
+}
