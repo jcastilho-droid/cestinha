@@ -1,67 +1,7 @@
 {
-  "atualizado_em": "2026-12-08T08:14:32.674Z",
+  "atualizado_em": "2026-12-09T05:50:07.461Z",
   "fonte": "ESPN",
   "jogos": [
-    {
-      "id": "401937079",
-      "inicio_utc": "2026-12-09T00:00Z",
-      "status": "agendado",
-      "periodo": 0,
-      "casa": {
-        "id": "1",
-        "sigla": "ATL",
-        "nome": "Atlanta Hawks",
-        "nome_curto": "Hawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "cor": "#c8102e",
-        "placar": 0,
-        "campanha": "14-8"
-      },
-      "visitante": {
-        "id": "2",
-        "sigla": "BOS",
-        "nome": "Boston Celtics",
-        "nome_curto": "Celtics",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "cor": "#008348",
-        "placar": 0,
-        "campanha": "15-8"
-      },
-      "data_rodada": "2026-12-08",
-      "tv_eua": [
-        "Prime Video"
-      ]
-    },
-    {
-      "id": "401937080",
-      "inicio_utc": "2026-12-09T02:30Z",
-      "status": "agendado",
-      "periodo": 0,
-      "casa": {
-        "id": "29",
-        "sigla": "MEM",
-        "nome": "Memphis Grizzlies",
-        "nome_curto": "Grizzlies",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "cor": "#5d76a9",
-        "placar": 0,
-        "campanha": "16-8"
-      },
-      "visitante": {
-        "id": "24",
-        "sigla": "SA",
-        "nome": "San Antonio Spurs",
-        "nome_curto": "Spurs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "cor": "#000000",
-        "placar": 0,
-        "campanha": "19-5"
-      },
-      "data_rodada": "2026-12-08",
-      "tv_eua": [
-        "Prime Video"
-      ]
-    },
     {
       "id": "401937107",
       "inicio_utc": "2026-12-11T00:00Z",
@@ -463,20 +403,22 @@
       "status": "agendado",
       "periodo": 0,
       "casa": {
-        "id": "-1",
-        "sigla": "TBD",
-        "nome": "TBD",
-        "nome_curto": "TBD",
-        "cor": null,
+        "id": "2",
+        "sigla": "BOS",
+        "nome": "Boston Celtics",
+        "nome_curto": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "cor": "#008348",
         "placar": 0,
         "campanha": null
       },
       "visitante": {
-        "id": "-2",
-        "sigla": "TBD",
-        "nome": "TBD",
-        "nome_curto": "TBD",
-        "cor": null,
+        "id": "24",
+        "sigla": "SA",
+        "nome": "San Antonio Spurs",
+        "nome_curto": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "cor": "#000000",
         "placar": 0,
         "campanha": null
       },
@@ -498,7 +440,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "cor": "#5d76a9",
         "placar": 0,
-        "campanha": "16-8"
+        "campanha": "16-9"
       },
       "visitante": {
         "id": "15",
@@ -719,7 +661,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "cor": "#c8102e",
         "placar": 0,
-        "campanha": "14-8"
+        "campanha": "14-9"
       },
       "data_rodada": "2026-12-12",
       "tv_eua": [
@@ -750,7 +692,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "cor": "#008348",
         "placar": 0,
-        "campanha": "15-8"
+        "campanha": "16-8"
       },
       "data_rodada": "2026-12-13",
       "tv_eua": [
@@ -859,7 +801,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "cor": "#000000",
         "placar": 0,
-        "campanha": "19-5"
+        "campanha": "20-5"
       },
       "visitante": {
         "id": "12",
@@ -1009,7 +951,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "cor": "#008348",
         "placar": 0,
-        "campanha": "15-8"
+        "campanha": "16-8"
       },
       "visitante": {
         "id": "27",
@@ -1100,7 +1042,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "cor": "#5d76a9",
         "placar": 0,
-        "campanha": "16-8"
+        "campanha": "16-9"
       },
       "visitante": {
         "id": "9",
@@ -1168,7 +1110,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "cor": "#c8102e",
         "placar": 0,
-        "campanha": "14-8"
+        "campanha": "14-9"
       },
       "data_rodada": "2026-12-14",
       "tv_eua": [
@@ -1240,6 +1182,66 @@
         "Spectrum Sports Net +",
         "GCSEN",
         "Pelicans.com"
+      ]
+    },
+    {
+      "id": "401910115",
+      "inicio_utc": "2026-12-16T01:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "5",
+        "sigla": "CLE",
+        "nome": "Cleveland Cavaliers",
+        "nome_curto": "Cavaliers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "cor": "#860038",
+        "placar": 0,
+        "campanha": "10-13"
+      },
+      "visitante": {
+        "id": "24",
+        "sigla": "SA",
+        "nome": "San Antonio Spurs",
+        "nome_curto": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "cor": "#000000",
+        "placar": 0,
+        "campanha": "20-5"
+      },
+      "data_rodada": "2026-12-15",
+      "tv_eua": [
+        "NBC"
+      ]
+    },
+    {
+      "id": "401910116",
+      "inicio_utc": "2026-12-16T04:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "22",
+        "sigla": "POR",
+        "nome": "Portland Trail Blazers",
+        "nome_curto": "Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "cor": "#e03a3e",
+        "placar": 0,
+        "campanha": "15-8"
+      },
+      "visitante": {
+        "id": "7",
+        "sigla": "DEN",
+        "nome": "Denver Nuggets",
+        "nome_curto": "Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "cor": "#0e2240",
+        "placar": 0,
+        "campanha": "12-9"
+      },
+      "data_rodada": "2026-12-15",
+      "tv_eua": [
+        "NBC"
       ]
     }
   ]

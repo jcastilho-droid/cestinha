@@ -470,32 +470,19 @@
       }
     },
     {
-      "id": "4432187",
-      "nome": "Reece Beekman",
-      "numero": "26",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
+      "id": "5106708",
+      "nome": "John Ukomadu",
+      "numero": "14",
+      "posicao": "Ala",
+      "posicao_sigla": "F",
       "idade": 25,
-      "altura_m": "1.91",
-      "peso_kg": 86,
+      "altura_m": "2.01",
+      "peso_kg": 88,
       "experiencia": 2,
-      "universidade": "Virginia",
+      "universidade": "Eastern Kentucky",
       "pais": "USA",
       "lesao": null,
-      "medias": {
-        "jogos": 1,
-        "min": "1.0",
-        "pts": "0.0",
-        "reb": "0.0",
-        "ast": "0.0",
-        "rb": "0.0",
-        "toco": "0.0",
-        "fg_pct": "0.0",
-        "tres_pct": "0.0",
-        "ll_pct": "0.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
+      "medias": null
     },
     {
       "id": "4997537",
@@ -1755,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-08T20:32:22.521Z"
+  "atualizado_em": "2026-12-09T05:50:29.449Z"
 }

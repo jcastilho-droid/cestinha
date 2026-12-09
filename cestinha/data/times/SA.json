@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 19,
+    "v": 20,
     "d": 5,
-    "pct": ".792",
+    "pct": ".800",
     "atras": "-",
-    "sequencia": "W2",
+    "sequencia": "W3",
     "casa": "10-3",
-    "fora": "9-2",
-    "ultimos10": "7-3",
-    "pontos_pro": "117.8",
-    "pontos_contra": "107.4",
-    "saldo": "+10.4"
+    "fora": "10-2",
+    "ultimos10": "8-2",
+    "pontos_pro": "117.4",
+    "pontos_contra": "106.8",
+    "saldo": "+10.6"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -80,7 +80,10 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "31.2",
@@ -220,7 +223,10 @@
       "experiencia": 8,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "23.6",
@@ -305,7 +311,7 @@
       "universidade": "Vanderbilt",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -918,6 +924,23 @@
         "id": "29",
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
+      },
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 91
+      },
+      "resultado": "V"
+    },
+    {
+      "id": "401909456",
+      "data_utc": "2026-12-12T01:00Z",
+      "tipo": 2,
+      "em_casa": false,
+      "adversario": {
+        "id": "2",
+        "sigla": "BOS",
+        "nome_curto": "Celtics"
       },
       "finalizado": false,
       "placar": null,
@@ -1724,5 +1747,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-08T20:32:21.153Z"
+  "atualizado_em": "2026-12-09T05:50:26.829Z"
 }

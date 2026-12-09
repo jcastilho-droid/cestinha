@@ -15,16 +15,16 @@
     "sigla": "ATL",
     "posicao": 5,
     "v": 14,
-    "d": 8,
-    "pct": ".636",
-    "atras": "3",
-    "sequencia": "W1",
-    "casa": "6-4",
+    "d": 9,
+    "pct": ".609",
+    "atras": "3.5",
+    "sequencia": "L1",
+    "casa": "6-5",
     "fora": "8-4",
     "ultimos10": "7-3",
-    "pontos_pro": "115.0",
+    "pontos_pro": "114.2",
     "pontos_contra": "111.6",
-    "saldo": "+3.4"
+    "saldo": "+2.6"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -893,9 +893,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 97,
+        "adversario": 111
+      },
+      "resultado": "D"
     },
     {
       "id": "401910097",
@@ -1726,5 +1729,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-08T20:32:10.253Z"
+  "atualizado_em": "2026-12-09T05:50:08.131Z"
 }

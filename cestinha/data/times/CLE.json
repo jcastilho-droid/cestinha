@@ -389,34 +389,6 @@
       }
     },
     {
-      "id": "5177362",
-      "nome": "Riley Minix",
-      "numero": "12",
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 26,
-      "altura_m": "2.01",
-      "peso_kg": 104,
-      "experiencia": 3,
-      "universidade": "Morehead State",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 4,
-        "min": "13.8",
-        "pts": "3.0",
-        "reb": "2.0",
-        "ast": "0.0",
-        "rb": "0.0",
-        "toco": "0.0",
-        "fg_pct": "29.4",
-        "tres_pct": "18.2",
-        "ll_pct": "0.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "4701233",
       "nome": "Craig Porter Jr.",
       "numero": "9",
@@ -1768,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-08T20:32:12.325Z"
+  "atualizado_em": "2026-12-09T05:50:10.856Z"
 }

@@ -17,7 +17,7 @@
     "v": 18,
     "d": 5,
     "pct": ".783",
-    "atras": "0.5",
+    "atras": "1",
     "sequencia": "W2",
     "casa": "8-2",
     "fora": "10-3",
@@ -55,7 +55,10 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "Slovenia",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "36.5",
@@ -83,7 +86,10 @@
       "experiencia": 6,
       "universidade": "Oklahoma",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "36.1",
@@ -1771,5 +1777,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-08T20:32:15.893Z"
+  "atualizado_em": "2026-12-09T05:50:15.571Z"
 }

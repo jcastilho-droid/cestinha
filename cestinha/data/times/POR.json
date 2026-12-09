@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "22",
     "sigla": "POR",
-    "posicao": 6,
+    "posicao": 5,
     "v": 15,
     "d": 8,
     "pct": ".652",
-    "atras": "3.5",
+    "atras": "4",
     "sequencia": "L1",
     "casa": "7-4",
     "fora": "8-4",
@@ -1740,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-08T20:32:20.333Z"
+  "atualizado_em": "2026-12-09T05:50:23.555Z"
 }

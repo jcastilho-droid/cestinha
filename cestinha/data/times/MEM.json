@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "29",
     "sigla": "MEM",
-    "posicao": 5,
+    "posicao": 6,
     "v": 16,
-    "d": 8,
-    "pct": ".667",
-    "atras": "3",
-    "sequencia": "W1",
-    "casa": "5-5",
+    "d": 9,
+    "pct": ".640",
+    "atras": "4",
+    "sequencia": "L1",
+    "casa": "5-6",
     "fora": "11-3",
-    "ultimos10": "6-4",
-    "pontos_pro": "115.8",
+    "ultimos10": "5-5",
+    "pontos_pro": "114.8",
     "pontos_contra": "108.5",
-    "saldo": "+7.3"
+    "saldo": "+6.3"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -53,7 +53,7 @@
       "universidade": "Virginia",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -114,10 +114,7 @@
       "experiencia": 2,
       "universidade": "Washington State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "28.9",
@@ -375,10 +372,7 @@
       "experiencia": 5,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 5,
         "min": "16.0",
@@ -1000,9 +994,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 91,
+        "adversario": 109
+      },
+      "resultado": "D"
     },
     {
       "id": "401910090",
@@ -1805,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-08T20:32:16.280Z"
+  "atualizado_em": "2026-12-09T05:50:15.965Z"
 }
