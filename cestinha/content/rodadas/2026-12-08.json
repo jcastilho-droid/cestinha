@@ -1,0 +1,28 @@
+{
+  "titulo": "Wembanyama e Tatum resolvem fora de casa numa terça de visitantes",
+  "subtitulo": "Só dois jogos na noite, e os dois visitantes venceram com folga",
+  "corpo": "Noite curta, mas com recado: Spurs e Celtics foram para a casa do adversário e não deixaram dúvida.\n\n**Os jogos**\n\n- **Spurs 109 a 91 Grizzlies**: liderança de ponta a ponta em Memphis. Victor Wembanyama fez 35 pts, 14 reb, 1 ast e 3 tocos, e o Spurs vai a 20-5.\n- **Celtics 111 a 97 Hawks**: Jayson Tatum (33 pts, 10 reb, 3 ast) comandou a quarta vitória seguida do Celtics, que chega a 16-8. Payton Pritchard ajudou com 20 pts, 2 reb, 5 ast.\n\n**Destaque da noite**\n\nVictor Wembanyama, com 35 pts, 14 reb, 1 ast e 3 tocos. Tatum chegou perto, mas o francês dominou o garrafão de Memphis do começo ao fim.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Grizzlies",
+    "Celtics",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Jayson Tatum",
+    "Payton Pritchard"
+  ],
+  "fontes": [
+    "ESPN (placares e box scores)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-08"
+  },
+  "escrito_em": "2026-12-09T10:15:23.129Z"
+}

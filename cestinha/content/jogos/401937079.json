@@ -1,0 +1,52 @@
+{
+  "titulo": "Tatum faz 33, chove de três e Celtics atropelam o Hawks em Atlanta",
+  "subtitulo": "Celtics 111 a 97 Hawks, na State Farm Arena",
+  "corpo": "Papo reto: o Celtics resolveu cedo. Venceu o Hawks por 111 a 97, em Atlanta, depois de abrir 62 a 45 no intervalo e chegar a liderar por 22.\n\nO nome do jogo foi Jayson Tatum, com 33 pts, 10 reb, 3 ast e 7 de 11 de três. Payton Pritchard somou 20 pts, 2 reb, 5 ast, e Derrick White fez 16 pts, 1 reb, 5 ast.\n\nO Hawks esboçou reação no terceiro quarto, que venceu por 38 a 27, mas parou num aproveitamento de 13 de 47 de três. Nickeil Alexander-Walker fez 20 pts, 6 reb, 4 ast, e Onyeka Okongwu quase saiu com triplo-duplo: 19 pts, 14 reb, 8 ast.\n\n**E agora?** O Celtics emenda a quarta vitória seguida e vai a 16-8, segundo no Atlântico. O Hawks cai para 14-9.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Payton Pritchard",
+    "Derrick White",
+    "Nickeil Alexander-Walker",
+    "Onyeka Okongwu"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e lance a lance)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Quarta vitória seguida do Celtics, que vai a 16-8 e segue na cola da liderança do Atlântico.",
+  "notas": [
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 9.5,
+      "comentario": "33 pts, duplo-duplo e 7 de 11 de três"
+    },
+    {
+      "jogador": "Payton Pritchard",
+      "nota": 7.5,
+      "comentario": "20 pts saindo com energia total"
+    },
+    {
+      "jogador": "Derrick White",
+      "nota": 7,
+      "comentario": "16 pts e o melhor saldo do time"
+    },
+    {
+      "jogador": "Onyeka Okongwu",
+      "nota": 7.5,
+      "comentario": "19 pts, 14 reb e 8 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937079",
+    "data_rodada": "2026-12-08"
+  },
+  "escrito_em": "2026-12-09T10:15:23.125Z"
+}

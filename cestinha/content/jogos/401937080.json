@@ -1,0 +1,52 @@
+{
+  "titulo": "Wembanyama faz 35 e Spurs lideram de ponta a ponta em Memphis",
+  "subtitulo": "Spurs 109 a 91 Grizzlies, no FedExForum",
+  "corpo": "E aí, aqui é o Cestinha. O Spurs não deixou o Grizzlies respirar: venceu por 109 a 91, em Memphis, sem perder a liderança em nenhum momento do jogo. Abriu 62 a 49 no intervalo e chegou a ter 20 de vantagem.\n\nVictor Wembanyama foi brabo, com 35 pts, 14 reb, 1 ast e 3 tocos. Stephon Castle somou 20 pts, 4 reb, 4 ast, e Devin Vassell fez 16 pts, 3 reb, 5 ast.\n\nO Grizzlies pegou mais rebotes (51 a 48), mas acertou só 10 de 40 de três. Cedric Coward foi o cestinha da casa, com 17 pts, 8 reb, 4 ast, e Cam Spencer fez 15 pts, 6 reb, 6 ast.\n\n**E agora?** O Spurs vai a 20-5, terceira vitória seguida, na ponta do Sudoeste. O Grizzlies cai para 16-9.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Stephon Castle",
+    "Devin Vassell",
+    "Cedric Coward",
+    "Cam Spencer"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Spurs chega a 20-5, emenda a terceira vitória e segue na ponta da divisão Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9.5,
+      "comentario": "35 pts, 14 reb e 3 tocos, dono do jogo"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 7.5,
+      "comentario": "20 pts, 10 de 11 nos lances livres"
+    },
+    {
+      "jogador": "Devin Vassell",
+      "nota": 7.5,
+      "comentario": "16 pts, 3 roubos e 3 tocos"
+    },
+    {
+      "jogador": "Cedric Coward",
+      "nota": 6.5,
+      "comentario": "17 pts e 8 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937080",
+    "data_rodada": "2026-12-08"
+  },
+  "escrito_em": "2026-12-09T10:15:23.127Z"
+}
