@@ -139,10 +139,7 @@
       "experiencia": 10,
       "universidade": "Washington",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 9,
         "min": "31.3",
@@ -1718,5 +1715,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-09T05:50:22.203Z"
+  "atualizado_em": "2026-12-09T21:05:32.815Z"
 }

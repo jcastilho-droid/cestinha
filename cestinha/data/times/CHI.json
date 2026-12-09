@@ -55,10 +55,7 @@
       "experiencia": 12,
       "universidade": "UCLA",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "29.5",
@@ -1762,5 +1759,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-09T05:50:10.367Z"
+  "atualizado_em": "2026-12-09T21:05:23.482Z"
 }

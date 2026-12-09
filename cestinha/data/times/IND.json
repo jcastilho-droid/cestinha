@@ -133,7 +133,7 @@
       "numero": "10",
       "posicao": "Armador",
       "posicao_sigla": "G",
-      "idade": 30,
+      "idade": 31,
       "altura_m": "2.03",
       "peso_kg": 92,
       "experiencia": 12,
@@ -1737,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-09T05:50:14.308Z"
+  "atualizado_em": "2026-12-09T21:05:27.070Z"
 }
