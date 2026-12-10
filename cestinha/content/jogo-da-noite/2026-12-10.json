@@ -1,0 +1,34 @@
+{
+  "titulo": "Líder do Leste recebe o Pistons desfalcado em duelo de topo de tabela",
+  "subtitulo": "Pistons x 76ers, 21h00",
+  "corpo": "Se você só puder ver um jogo hoje, vá de Pistons x 76ers. É briga direta lá em cima do Leste: o 76ers é o líder da conferência, com 18-6 e 7 vitórias nos últimos 10 jogos. Tyrese Maxey comanda a casa com média de 24.7 pts, 3.4 reb, 5.7 ast, mas o time não terá Jaylen Brown, fora por lesão.\n\nO Pistons chega em 4º, com 14-8 e o melhor saldo do confronto (+5.0 por jogo). Só que vem bem desfalcado: Cade Cunningham e Jalen Duren estão fora por lesão. Sobra para Duncan Robinson, com média de 15.8 pts, segurar a bronca em Filadélfia.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Pistons",
+    "76ers"
+  ],
+  "jogadores": [
+    "Tyrese Maxey",
+    "Jaylen Brown",
+    "Cade Cunningham",
+    "Jalen Duren",
+    "Duncan Robinson"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401938680",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Tyrese Maxey contra uma defesa do Pistons sem Jalen Duren no garrafão.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-10"
+  },
+  "escrito_em": "2026-12-10T10:14:48.532Z"
+}
