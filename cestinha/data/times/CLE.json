@@ -400,7 +400,10 @@
       "experiencia": 4,
       "universidade": "Wichita State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "10.3",
@@ -1740,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-09T21:05:23.939Z"
+  "atualizado_em": "2026-12-10T09:42:09.629Z"
 }

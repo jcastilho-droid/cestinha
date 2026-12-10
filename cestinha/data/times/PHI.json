@@ -397,7 +397,10 @@
       "experiencia": 3,
       "universidade": "UCLA",
       "pais": "Nigeria",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "14.8",
@@ -1740,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-09T21:05:32.383Z"
+  "atualizado_em": "2026-12-10T09:42:17.141Z"
 }

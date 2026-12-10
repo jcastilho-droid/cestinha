@@ -108,7 +108,10 @@
       "experiencia": 8,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "30.8",
@@ -220,7 +223,10 @@
       "experiencia": 2,
       "universidade": "Florida",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "17.2",
@@ -304,10 +310,7 @@
       "experiencia": 8,
       "universidade": "Nevada",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "21.9",
@@ -394,10 +397,7 @@
       "experiencia": 4,
       "universidade": "Houston",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "13.8",
@@ -1752,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-09T21:05:24.512Z"
+  "atualizado_em": "2026-12-10T09:42:10.046Z"
 }

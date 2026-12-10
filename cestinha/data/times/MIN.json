@@ -111,10 +111,7 @@
       "experiencia": 7,
       "universidade": "Washington",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "33.6",
@@ -201,7 +198,10 @@
       "experiencia": 3,
       "universidade": "Illinois",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "24.8",
@@ -313,7 +313,10 @@
       "experiencia": 2,
       "universidade": null,
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "17.9",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-09T21:05:29.702Z"
+  "atualizado_em": "2026-12-10T09:42:14.856Z"
 }

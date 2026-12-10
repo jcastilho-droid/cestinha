@@ -230,7 +230,7 @@
       "universidade": "DePaul",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -317,7 +317,7 @@
       "universidade": "Radford",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1768,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-09T21:05:25.555Z"
+  "atualizado_em": "2026-12-10T09:42:10.920Z"
 }
