@@ -1,0 +1,53 @@
+{
+  "titulo": "Giddey decide no fim e Bulls quebram a sequência do Magic em Orlando",
+  "subtitulo": "Bulls 106 a 101 Magic, em Orlando",
+  "corpo": "Jogo pegado, com 17 trocas de liderança, e quem respirou no fim foi o Bulls: 106 a 101 sobre o Magic, em Orlando. A derrota encerra uma sequência de quatro vitórias do time da casa.\n\nJosh Giddey foi o cestinha de Chicago, com 18 pts, 8 reb, 4 ast, e acertou o floater no último minuto que ajudou a segurar o resultado. Tre Jones saiu do banco com 17 pts, e Jalen Smith teve 14 pts, 9 reb.\n\nPelo Magic, Kevin Porter Jr. fez 24 pts em 22 minutos, Franz Wagner teve 21 pts, 5 reb, 7 ast, e Wendell Carter Jr. fez duplo-duplo de 18 pts, 11 reb.\n\n**E agora?** O Bulls vai a 9-14. O Magic cai para 11-11.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Bulls",
+    "Magic"
+  ],
+  "jogadores": [
+    "Josh Giddey",
+    "Tre Jones",
+    "Jalen Smith",
+    "Kevin Porter Jr.",
+    "Franz Wagner",
+    "Wendell Carter Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Bulls encerra a série de quatro vitórias do Magic, que volta a 11-11.",
+  "notas": [
+    {
+      "jogador": "Josh Giddey",
+      "nota": 7.5,
+      "comentario": "18 pts, 8 reb e o floater decisivo"
+    },
+    {
+      "jogador": "Tre Jones",
+      "nota": 7,
+      "comentario": "17 pts em 20 minutos saindo do banco"
+    },
+    {
+      "jogador": "Kevin Porter Jr.",
+      "nota": 7,
+      "comentario": "24 pts em 22 minutos na derrota"
+    },
+    {
+      "jogador": "Franz Wagner",
+      "nota": 6,
+      "comentario": "21 pts, mas 0 de 6 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937108",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.787Z"
+}

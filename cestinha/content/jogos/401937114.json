@@ -1,0 +1,54 @@
+{
+  "titulo": "Warriors passam de 140 contra o Nuggets, com Lendeborg e Gui Santos brilhando",
+  "subtitulo": "Warriors 142 a 117 Nuggets, em San Francisco",
+  "corpo": "Chuá atrás de chuá. Mesmo sem Draymond Green e De'Anthony Melton, o Warriors atropelou o Nuggets por 142 a 117 e fez 43 pontos só no último quarto.\n\nYaxel Lendeborg foi o cestinha, com 25 pts, 9 reb, 8 ast e 11 de 13 nos arremessos. Brandin Podziemski não errou nada: 23 pts, 7 reb, 7 ast com 9 de 9. Stephen Curry fez 23 pts, 6 ast, com 6 bolas de três.\n\nE o brasileiro Gui Santos mandou bem: 16 pts, 6 ast, com 4 de 6 de três em 24 minutos.\n\nPelo Nuggets, Nikola Jokic ficou em 18 pts, 4 reb, 7 ast.\n\n**E agora?** O Warriors vai a 13-10 e passa o Nuggets (12-10). Já são 2 a 0 no confronto da temporada.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Warriors",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Yaxel Lendeborg",
+    "Brandin Podziemski",
+    "Stephen Curry",
+    "Gui Santos",
+    "Nikola Jokic",
+    "Draymond Green",
+    "De'Anthony Melton"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Warriors chega a 13-10 e fica à frente do Nuggets na tabela do Oeste.",
+  "notas": [
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 9,
+      "comentario": "25 pts, 9 reb, 8 ast com 11 de 13"
+    },
+    {
+      "jogador": "Brandin Podziemski",
+      "nota": 9,
+      "comentario": "9 de 9 nos arremessos"
+    },
+    {
+      "jogador": "Stephen Curry",
+      "nota": 8,
+      "comentario": "23 pts e 6 bolas de três"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 7.5,
+      "comentario": "16 pts e 6 ast em 24 minutos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937114",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.793Z"
+}

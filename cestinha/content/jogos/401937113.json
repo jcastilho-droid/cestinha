@@ -1,0 +1,54 @@
+{
+  "titulo": "Shai e Ajay Mitchell fazem 25 cada e Thunder voltam aos 50%",
+  "subtitulo": "Thunder 123 a 104 Suns, em Phoenix",
+  "corpo": "O Thunder foi a Phoenix, venceu o Suns por 123 a 104 e voltou ao equilíbrio na campanha: 12-12.\n\nShai Gilgeous-Alexander e Ajay Mitchell dividiram o protagonismo, com 25 pts cada. Shai ainda pegou 9 reb. O banco e os coadjuvantes ajudaram: Bennett Stirtz fez 20 pts (com duas bolas de três no fim), Jared McCain também fez 20 pts e Isaiah Hartenstein teve duplo-duplo de 10 pts, 12 reb. A vantagem chegou a 21 pontos.\n\nPelo Suns, Dillon Brooks foi o cestinha do jogo com 33 pts e 5 de 6 de três. Devin Booker fez 19 pts, 7 ast.\n\n**E agora?** O Thunder chega a 12-12. O Suns cai para 10-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Thunder",
+    "Suns"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Ajay Mitchell",
+    "Bennett Stirtz",
+    "Jared McCain",
+    "Isaiah Hartenstein",
+    "Dillon Brooks",
+    "Devin Booker"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Thunder volta a 12-12, com tantas vitórias quanto derrotas.",
+  "notas": [
+    {
+      "jogador": "Ajay Mitchell",
+      "nota": 8,
+      "comentario": "25 pts com 9 de 17"
+    },
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 7.5,
+      "comentario": "25 pts e 9 reb, mas 8 de 24"
+    },
+    {
+      "jogador": "Bennett Stirtz",
+      "nota": 7.5,
+      "comentario": "20 pts com 8 de 12"
+    },
+    {
+      "jogador": "Dillon Brooks",
+      "nota": 8,
+      "comentario": "33 pts e 5 de 6 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937113",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.792Z"
+}

@@ -1,0 +1,54 @@
+{
+  "titulo": "Barnes comanda e Raptors vencem o Bucks em Milwaukee",
+  "subtitulo": "Raptors 130 a 119 Bucks, em Milwaukee",
+  "corpo": "O Raptors resolveu no terceiro quarto, com 40 pontos, e venceu o Bucks por 130 a 119, em Milwaukee.\n\nScottie Barnes fez de tudo: 27 pts, 6 reb, 11 ast e 3 tocos. Jamison Battle foi o chuá da noite, com 23 pts e 7 de 12 de três em só 22 minutos. Immanuel Quickley teve duplo-duplo de 16 pts, 7 reb, 11 ast, e RJ Barrett somou 17 pts.\n\nPelo Bucks, Tyler Herro fez 25 pts, 5 reb, 7 ast, Jaime Jaquez Jr. teve 20 pts e Nate Ament fez 19 pts sem errar nenhum arremesso de quadra (5 de 5).\n\n**E agora?** O Raptors vai a 10-13. O Bucks segue lá embaixo, com 5-20.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Raptors",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Scottie Barnes",
+    "Jamison Battle",
+    "Immanuel Quickley",
+    "RJ Barrett",
+    "Tyler Herro",
+    "Jaime Jaquez Jr.",
+    "Nate Ament"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Raptors chega a 10-13 e afunda o Bucks em 5-20.",
+  "notas": [
+    {
+      "jogador": "Scottie Barnes",
+      "nota": 8.5,
+      "comentario": "27 pts, 11 ast e 3 tocos"
+    },
+    {
+      "jogador": "Jamison Battle",
+      "nota": 8,
+      "comentario": "23 pts com 7 de 12 de três"
+    },
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo com 11 ast"
+    },
+    {
+      "jogador": "Tyler Herro",
+      "nota": 7,
+      "comentario": "25 pts e 7 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937112",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.791Z"
+}

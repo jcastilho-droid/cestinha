@@ -1,0 +1,52 @@
+{
+  "titulo": "Heat atropelam o Cavaliers por 50 pontos em Miami",
+  "subtitulo": "Heat 139 a 89 Cavaliers, em Miami",
+  "corpo": "Não teve jogo. O Heat liderou do começo ao fim, abriu 39 a 15 no primeiro quarto e massacrou o Cavaliers por 139 a 89, em Miami. A vantagem chegou a 50 pontos.\n\nGiannis Antetokounmpo fez 21 pts, 4 reb, 7 ast em só 27 minutos. Bam Adebayo teve duplo-duplo de 20 pts, 11 reb, 6 ast, sem errar de três (3 de 3). Ryan Conwell saiu do banco com 19 pts e 5 bolas de três. O time acertou 21 de 43 de fora.\n\nPelo Cavaliers, James Harden e Donovan Mitchell fizeram 20 pts cada, e só.\n\n**E agora?** O Heat vai a 15-8, lidera o Sudeste e já fez 3 a 0 no confronto da temporada. O Cavaliers cai para 10-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Ryan Conwell",
+    "James Harden",
+    "Donovan Mitchell"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Heat vai a 15-8 e segue na ponta do Sudeste com uma surra de 50 pontos.",
+  "notas": [
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo em 23 minutos, 6 de 8 nos arremessos"
+    },
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 8,
+      "comentario": "21 pts e 7 ast em 27 minutos"
+    },
+    {
+      "jogador": "Ryan Conwell",
+      "nota": 7.5,
+      "comentario": "19 pts com 5 de 9 de três"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 5,
+      "comentario": "20 pts num time que não apareceu"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937111",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.790Z"
+}

@@ -1,0 +1,54 @@
+{
+  "titulo": "Flagg e Gafford comandam surra do Mavericks no Trail Blazers",
+  "subtitulo": "Mavericks 129 a 95 Trail Blazers, em Dallas",
+  "corpo": "O primeiro quarto foi parelho, 41 a 39. Depois, só deu Mavericks: 129 a 95 sobre o Trail Blazers, em Dallas, com vantagem que chegou a 34 pontos. O segundo quarto, de 28 a 16, mudou o jogo.\n\nCooper Flagg teve duplo-duplo de 25 pts, 8 reb, 10 ast. Daniel Gafford fez 22 pts, 9 reb e 4 tocos, sua melhor marca de tocos na temporada. Kyrie Irving somou 18 pts, 6 ast.\n\nO Trail Blazers, sem Jrue Holiday e Damian Lillard, teve Deni Avdija como cestinha, com 27 pts, 9 reb. Ja Morant ficou em 12 pts, acertando 4 de 16.\n\n**E agora?** O Mavericks vai a 13-10. O Trail Blazers cai para 15-9.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Mavericks",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Daniel Gafford",
+    "Kyrie Irving",
+    "Deni Avdija",
+    "Ja Morant",
+    "Jrue Holiday",
+    "Damian Lillard"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Mavericks chega a 13-10 e o Trail Blazers cai para 15-9.",
+  "notas": [
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 9,
+      "comentario": "25 pts, 8 reb, 10 ast"
+    },
+    {
+      "jogador": "Daniel Gafford",
+      "nota": 8.5,
+      "comentario": "22 pts e 4 tocos, com 9 de 11"
+    },
+    {
+      "jogador": "Deni Avdija",
+      "nota": 7,
+      "comentario": "27 pts e 9 reb na derrota"
+    },
+    {
+      "jogador": "Ja Morant",
+      "nota": 4,
+      "comentario": "4 de 16 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401938765",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.796Z"
+}

@@ -1,0 +1,53 @@
+{
+  "titulo": "Kings tiram 14 no último quarto e surpreendem o Timberwolves",
+  "subtitulo": "Kings 109 a 106 Timberwolves, em Sacramento",
+  "corpo": "Zebra em Sacramento. O Kings perdia por 14 pontos no último quarto, virou e bateu o Timberwolves por 109 a 106. Foi só a terceira vitória do time na temporada.\n\nO período final terminou 36 a 25 para a casa. Darius Acuff Jr. comandou a reação com 29 pts, 8 reb, 7 ast, e De'Andre Hunter fez 25 pts. Keegan Murray somou 15 pts, 9 reb.\n\nPelo Timberwolves, Ayo Dosunmu e Bones Hyland fizeram 21 pts cada (Hyland com 6 bolas de três), e Rudy Gobert teve duplo-duplo de 11 pts, 13 reb.\n\n**E agora?** O Kings vai a 3-20. O Timberwolves cai para 18-7.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Kings",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Darius Acuff Jr.",
+    "De'Andre Hunter",
+    "Keegan Murray",
+    "Ayo Dosunmu",
+    "Bones Hyland",
+    "Rudy Gobert"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Kings, com 3-20, conquista só a terceira vitória do ano contra um Timberwolves de 18-7.",
+  "notas": [
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 8,
+      "comentario": "29 pts, 8 reb, 7 ast liderando a virada"
+    },
+    {
+      "jogador": "De'Andre Hunter",
+      "nota": 7.5,
+      "comentario": "25 pts com 9 de 15"
+    },
+    {
+      "jogador": "Bones Hyland",
+      "nota": 6.5,
+      "comentario": "21 pts e 6 bolas de três na derrota"
+    },
+    {
+      "jogador": "Ayo Dosunmu",
+      "nota": 6.5,
+      "comentario": "21 pts, mas o Wolves deixou escapar"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937116",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.794Z"
+}

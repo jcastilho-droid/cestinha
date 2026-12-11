@@ -1,0 +1,54 @@
+{
+  "titulo": "Pistons desfalcados atropelam o líder do Leste em Filadélfia",
+  "subtitulo": "Pistons 110 a 93 76ers, em Filadélfia",
+  "corpo": "Mesmo desfalcado, o Pistons foi à casa do líder do Leste e venceu o 76ers por 110 a 93. A vantagem chegou a 29 pontos.\n\nDaniss Jenkins foi o cestinha, com 20 pts, 1 reb, 6 ast. John Collins fez 18 pts com 4 de 6 de três, e Ausar Thompson quase fez triplo-duplo: 12 pts, 11 reb, 7 ast. Isaiah Joe deu 8 ast.\n\nO 76ers sofreu no ataque: só 3 de 20 de três. Tyrese Maxey fez 19 pts, Joel Embiid teve 14 pts, 8 reb e LeBron James fez 12 pts, 8 reb, 4 ast.\n\n**E agora?** O Pistons vai a 15-8. O 76ers perde a segunda seguida, cai para 18-7, mas segue na ponta da divisão do Atlântico.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Pistons",
+    "76ers"
+  ],
+  "jogadores": [
+    "Daniss Jenkins",
+    "John Collins",
+    "Ausar Thompson",
+    "Isaiah Joe",
+    "Tyrese Maxey",
+    "Joel Embiid",
+    "LeBron James"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pistons (15-8) impõe a segunda derrota seguida ao 76ers, que cai para 18-7.",
+  "notas": [
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 8,
+      "comentario": "20 pts e 6 ast comandando o time"
+    },
+    {
+      "jogador": "Ausar Thompson",
+      "nota": 8,
+      "comentario": "12 pts, 11 reb, 7 ast"
+    },
+    {
+      "jogador": "John Collins",
+      "nota": 7.5,
+      "comentario": "18 pts com 6 de 8"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 5.5,
+      "comentario": "19 pts num ataque travado"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401938680",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.796Z"
+}

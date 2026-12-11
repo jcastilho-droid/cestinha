@@ -1,0 +1,53 @@
+{
+  "titulo": "Randle faz 32 e Nets batem o Pelicans na prorrogação",
+  "subtitulo": "Nets 121 a 116 Pelicans, no Brooklyn, após prorrogação",
+  "corpo": "Jogo maluco no Brooklyn: 29 trocas de liderança, empate em 108 a 108 no tempo normal e vitória do Nets por 121 a 116 na prorrogação.\n\nNo tempo extra, o Nets fez 13 a 8. Julius Randle foi o cestinha, com 32 pts, 6 reb, 4 ast, incluindo o arremesso de média distância que abriu 118 a 113 no fim. Mikel Brown Jr. fez 29 pts, e o Nets teve dois duplos-duplos: Danny Wolf (21 pts, 12 reb, com 6 de 10 de três) e Michael Porter Jr. (21 pts, 13 reb).\n\nPelo Pelicans, Zion Williamson fez 31 pts, 5 reb, 6 ast e Trey Murphy III teve 22 pts.\n\n**E agora?** O Nets chega à terceira vitória seguida e vai a 8-15. O Pelicans cai para 7-18.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nets",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Julius Randle",
+    "Mikel Brown Jr.",
+    "Danny Wolf",
+    "Michael Porter Jr.",
+    "Zion Williamson",
+    "Trey Murphy III"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nets emenda a terceira vitória seguida e chega a 8-15.",
+  "notas": [
+    {
+      "jogador": "Julius Randle",
+      "nota": 8,
+      "comentario": "32 pts e cesta grande na prorrogação"
+    },
+    {
+      "jogador": "Mikel Brown Jr.",
+      "nota": 7.5,
+      "comentario": "29 pts com 5 de 9 de três"
+    },
+    {
+      "jogador": "Danny Wolf",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo e 6 bolas de três"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 7.5,
+      "comentario": "31 pts, 6 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937110",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.789Z"
+}

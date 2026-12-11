@@ -1,0 +1,53 @@
+{
+  "titulo": "Towns faz 33, Knicks viram em Charlotte e acabam com jejum de cinco derrotas",
+  "subtitulo": "Knicks 114 a 103 Hornets, em Charlotte",
+  "corpo": "Ufa. O Knicks perdia por 13 para o Hornets, mas virou e venceu por 114 a 103 em Charlotte, encerrando uma sequência de cinco derrotas.\n\nO último quarto decidiu: 36 a 17 para Nova York. Karl-Anthony Towns comandou com 33 pts, 10 reb, 6 ast, acertando 14 de 15 lances livres. Jalen Brunson fez 18 dos seus 22 pts no segundo tempo, e Mikal Bridges somou 20 pts.\n\nNo fim, Landry Shamet (15 pts) meteu a bola de três que fez 112 a 103 e matou o jogo.\n\nPelo Hornets, Naz Reid fez 22 pts, 8 reb e Coby White teve 21 pts, 5 reb, 9 ast.\n\n**E agora?** O Knicks sobe para 13-11. O Hornets, lanterna do Sudeste, cai para 5-17.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Knicks",
+    "Hornets"
+  ],
+  "jogadores": [
+    "Karl-Anthony Towns",
+    "Jalen Brunson",
+    "Mikal Bridges",
+    "Landry Shamet",
+    "Naz Reid",
+    "Coby White"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Knicks quebra a série de cinco derrotas e volta a 13-11.",
+  "notas": [
+    {
+      "jogador": "Karl-Anthony Towns",
+      "nota": 9,
+      "comentario": "33 pts, 10 reb e 14 de 15 nos lances livres"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 7.5,
+      "comentario": "18 pts no segundo tempo da virada"
+    },
+    {
+      "jogador": "Mikal Bridges",
+      "nota": 7,
+      "comentario": "20 pts com 9 de 14 nos arremessos"
+    },
+    {
+      "jogador": "Naz Reid",
+      "nota": 6.5,
+      "comentario": "22 pts, mas o Hornets sumiu no fim"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937107",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.786Z"
+}

@@ -1,0 +1,53 @@
+{
+  "titulo": "Trae Young decide a 9 segundos e Wizards dão 20 tocos para bater o Pacers",
+  "subtitulo": "Wizards 106 a 105 Pacers, em Washington",
+  "corpo": "Que final. Pascal Siakam acertou uma bola de três de longe a 14 segundos do fim e colocou o Pacers na frente, 105 a 104. Na resposta, Trae Young achou o floater a 9,1 segundos, com assistência de Anthony Davis, e o Wizards venceu por 106 a 105.\n\nTrae fechou com 26 pts, 5 reb, 12 ast. A defesa foi o diferencial: 20 tocos do Wizards, 6 só de Kyshawn George (17 pts, 8 reb) e 5 de Davis, que ainda fez 15 pts, 14 reb, 7 ast. AJ Dybantsa teve 16 pts, 10 reb.\n\nPelo Pacers, Siakam fez 20 pts e Ivica Zubac teve 14 pts, 13 reb.\n\n**E agora?** O Wizards vence a segunda seguida e corta a sequência de três vitórias do Pacers. Os dois estão 9-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Wizards",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Trae Young",
+    "Anthony Davis",
+    "Kyshawn George",
+    "AJ Dybantsa",
+    "Pascal Siakam",
+    "Ivica Zubac"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Wizards encerra a série de três vitórias do Pacers e iguala a campanha dele, 9-15.",
+  "notas": [
+    {
+      "jogador": "Trae Young",
+      "nota": 8.5,
+      "comentario": "26 pts, 12 ast e o floater da vitória"
+    },
+    {
+      "jogador": "Anthony Davis",
+      "nota": 8,
+      "comentario": "15 pts, 14 reb, 7 ast e 5 tocos"
+    },
+    {
+      "jogador": "Kyshawn George",
+      "nota": 8,
+      "comentario": "17 pts e 6 tocos"
+    },
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 7,
+      "comentario": "20 pts e a bola de três que quase decidiu"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937109",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.788Z"
+}

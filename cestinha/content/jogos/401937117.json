@@ -1,0 +1,53 @@
+{
+  "titulo": "Durant faz 33, Sengun tem triplo-duplo e Rockets chegam a sete vitórias seguidas",
+  "subtitulo": "Rockets 127 a 113 Clippers, em Inglewood",
+  "corpo": "O Rockets não deu chance: liderou do início ao fim e venceu o Clippers por 127 a 113, a sétima vitória seguida.\n\nKevin Durant fez sua melhor marca na temporada, com 33 pts, 3 reb, 8 ast, sendo 18 pontos só no primeiro quarto, que terminou 40 a 28. Alperen Sengun teve triplo-duplo de 21 pts, 10 reb, 11 ast. Jabari Smith Jr. acertou 5 bolas de três e fez 17 pts.\n\nPelo Clippers, Darius Garland fez 22 pts, 7 ast, Brandon Ingram teve 18 pts, 8 ast e Rui Hachimura fez duplo-duplo de 16 pts, 11 reb.\n\n**E agora?** O Rockets vai a 19-5. O Clippers cai para 5-18.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Kevin Durant",
+    "Alperen Sengun",
+    "Jabari Smith Jr.",
+    "Darius Garland",
+    "Brandon Ingram",
+    "Rui Hachimura"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Rockets emenda a sétima vitória seguida e chega a 19-5.",
+  "notas": [
+    {
+      "jogador": "Kevin Durant",
+      "nota": 9,
+      "comentario": "33 pts, melhor marca dele na temporada"
+    },
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 9,
+      "comentario": "Triplo-duplo com 11 ast"
+    },
+    {
+      "jogador": "Jabari Smith Jr.",
+      "nota": 7,
+      "comentario": "17 pts e 5 bolas de três"
+    },
+    {
+      "jogador": "Darius Garland",
+      "nota": 6.5,
+      "comentario": "22 pts na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401937117",
+    "data_rodada": "2026-12-10"
+  },
+  "escrito_em": "2026-12-11T10:08:06.795Z"
+}

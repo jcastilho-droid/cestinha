@@ -1,0 +1,31 @@
+{
+  "titulo": "Melhor do Oeste visita o Celtics embalado: Wembanyama contra Tatum",
+  "subtitulo": "Spurs x Celtics, 22h00",
+  "corpo": "Só tem um jogo hoje, e ele vale a noite. O Spurs, líder do Oeste com 20-5, chega a Boston com 3 vitórias seguidas, 8-2 nos últimos 10 e saldo de +10.6 por jogo. Victor Wembanyama vem com média de 31.6 pts, 12.3 reb, 3.0 ast.\n\nDo outro lado, o Celtics é o 2º do Leste, com 16-8 e 4 vitórias seguidas. Jayson Tatum tem média de 26.3 pts, 7.2 reb, 6.7 ast. Nenhum dos dois times tem desfalque listado: é força máxima contra força máxima.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Celtics"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Jayson Tatum"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401909456",
+  "motivos": [
+    "Boa fase",
+    "Duelo de estrelas"
+  ],
+  "ficar_de_olho": "Victor Wembanyama contra Jayson Tatum, as duas estrelas em sequência de vitórias.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-11"
+  },
+  "escrito_em": "2026-12-11T10:08:06.819Z"
+}
