@@ -15,16 +15,16 @@
     "sigla": "MIN",
     "posicao": 4,
     "v": 18,
-    "d": 6,
-    "pct": ".750",
-    "atras": "1.5",
-    "sequencia": "W4",
+    "d": 7,
+    "pct": ".720",
+    "atras": "2",
+    "sequencia": "L1",
     "casa": "10-4",
-    "fora": "8-2",
-    "ultimos10": "8-2",
-    "pontos_pro": "115.6",
-    "pontos_contra": "106.3",
-    "saldo": "+9.3"
+    "fora": "8-3",
+    "ultimos10": "7-3",
+    "pontos_pro": "115.2",
+    "pontos_contra": "106.4",
+    "saldo": "+8.8"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -311,7 +311,7 @@
       "universidade": null,
       "pais": "France",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -938,9 +938,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 109
+      },
+      "resultado": "D"
     },
     {
       "id": "401910095",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-11T03:32:57.202Z"
+  "atualizado_em": "2026-12-11T10:04:57.016Z"
 }

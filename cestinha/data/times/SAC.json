@@ -14,17 +14,17 @@
     "id": "23",
     "sigla": "SAC",
     "posicao": 15,
-    "v": 2,
+    "v": 3,
     "d": 20,
-    "pct": ".091",
-    "atras": "16.5",
-    "sequencia": "L6",
-    "casa": "1-12",
+    "pct": ".130",
+    "atras": "16",
+    "sequencia": "W1",
+    "casa": "2-12",
     "fora": "1-8",
-    "ultimos10": "1-9",
-    "pontos_pro": "106.0",
-    "pontos_contra": "119.0",
-    "saldo": "-13.0"
+    "ultimos10": "2-8",
+    "pontos_pro": "106.1",
+    "pontos_contra": "118.4",
+    "saldo": "-12.3"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -885,9 +885,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910103",
@@ -1718,5 +1721,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-11T03:33:00.617Z"
+  "atualizado_em": "2026-12-11T10:05:00.285Z"
 }

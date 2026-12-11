@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "22",
     "sigla": "POR",
-    "posicao": 5,
+    "posicao": 6,
     "v": 15,
-    "d": 8,
-    "pct": ".652",
-    "atras": "4",
-    "sequencia": "L1",
+    "d": 9,
+    "pct": ".625",
+    "atras": "4.5",
+    "sequencia": "L2",
     "casa": "7-4",
-    "fora": "8-4",
+    "fora": "8-5",
     "ultimos10": "6-4",
-    "pontos_pro": "114.8",
-    "pontos_contra": "109.3",
-    "saldo": "+5.5"
+    "pontos_pro": "114.0",
+    "pontos_contra": "110.1",
+    "saldo": "+3.9"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -140,7 +140,7 @@
       "universidade": "UCLA",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -918,9 +918,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 95,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401910097",
@@ -1737,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-11T03:33:00.221Z"
+  "atualizado_em": "2026-12-11T10:04:59.879Z"
 }

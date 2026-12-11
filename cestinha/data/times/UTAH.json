@@ -14,17 +14,17 @@
     "id": "26",
     "sigla": "UTAH",
     "posicao": 13,
-    "v": 6,
+    "v": 7,
     "d": 18,
-    "pct": ".250",
-    "atras": "13.5",
-    "sequencia": "W1",
+    "pct": ".280",
+    "atras": "13",
+    "sequencia": "W2",
     "casa": "3-10",
-    "fora": "3-8",
+    "fora": "4-8",
     "ultimos10": "5-5",
-    "pontos_pro": "109.5",
-    "pontos_contra": "114.8",
-    "saldo": "-5.3"
+    "pontos_pro": "109.9",
+    "pontos_contra": "114.9",
+    "saldo": "-5.0"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -973,9 +973,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 119
+      },
+      "resultado": "V"
     },
     {
       "id": "401910096",
@@ -1778,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-11T03:33:01.920Z"
+  "atualizado_em": "2026-12-11T10:05:01.502Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "7",
     "sigla": "DEN",
-    "posicao": 7,
+    "posicao": 9,
     "v": 12,
-    "d": 9,
-    "pct": ".571",
-    "atras": "6",
-    "sequencia": "W1",
+    "d": 10,
+    "pct": ".545",
+    "atras": "6.5",
+    "sequencia": "L1",
     "casa": "5-4",
-    "fora": "6-5",
+    "fora": "6-6",
     "ultimos10": "5-5",
-    "pontos_pro": "114.2",
-    "pontos_contra": "114.6",
-    "saldo": "-0.4"
+    "pontos_pro": "114.3",
+    "pontos_contra": "115.8",
+    "saldo": "-1.5"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -888,9 +888,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 142
+      },
+      "resultado": "D"
     },
     {
       "id": "401910096",
@@ -1735,5 +1738,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-11T03:32:52.808Z"
+  "atualizado_em": "2026-12-11T10:04:52.903Z"
 }

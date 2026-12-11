@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "9",
     "sigla": "GS",
-    "posicao": 9,
-    "v": 12,
+    "posicao": 8,
+    "v": 13,
     "d": 10,
-    "pct": ".545",
-    "atras": "6.5",
-    "sequencia": "W1",
-    "casa": "9-2",
+    "pct": ".565",
+    "atras": "6",
+    "sequencia": "W2",
+    "casa": "10-2",
     "fora": "3-8",
-    "ultimos10": "4-6",
-    "pontos_pro": "111.3",
-    "pontos_contra": "112.1",
-    "saldo": "-0.8"
+    "ultimos10": "5-5",
+    "pontos_pro": "112.7",
+    "pontos_contra": "112.3",
+    "saldo": "+0.4"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -167,7 +167,10 @@
       "experiencia": 9,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "23.2",
@@ -364,7 +367,7 @@
       "universidade": "Michigan State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -906,9 +909,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 142,
+        "adversario": 117
+      },
+      "resultado": "V"
     },
     {
       "id": "401910093",
@@ -1739,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-11T03:32:53.670Z"
+  "atualizado_em": "2026-12-11T10:04:53.778Z"
 }

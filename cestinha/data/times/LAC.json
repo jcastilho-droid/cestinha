@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 5,
-    "d": 17,
-    "pct": ".227",
-    "atras": "13.5",
-    "sequencia": "L2",
-    "casa": "4-6",
+    "d": 18,
+    "pct": ".217",
+    "atras": "14",
+    "sequencia": "L3",
+    "casa": "4-7",
     "fora": "1-11",
     "ultimos10": "1-9",
-    "pontos_pro": "109.3",
-    "pontos_contra": "114.9",
-    "saldo": "-5.6"
+    "pontos_pro": "109.5",
+    "pontos_contra": "115.4",
+    "saldo": "-5.9"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -944,9 +944,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 127
+      },
+      "resultado": "D"
     },
     {
       "id": "401910102",
@@ -1777,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-11T03:32:54.957Z"
+  "atualizado_em": "2026-12-11T10:04:55.033Z"
 }
