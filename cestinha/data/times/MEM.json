@@ -53,7 +53,7 @@
       "universidade": "Virginia",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -210,8 +210,8 @@
         "ast": "1.8",
         "rb": "0.5",
         "toco": "0.9",
-        "fg_pct": "47.0",
-        "tres_pct": "45.6",
+        "fg_pct": "47.4",
+        "tres_pct": "46.4",
         "ll_pct": "76.7",
         "duplos_duplos": 0,
         "triplos_duplos": 0
@@ -322,8 +322,8 @@
         "ast": "4.1",
         "rb": "0.5",
         "toco": "0.1",
-        "fg_pct": "39.5",
-        "tres_pct": "35.2",
+        "fg_pct": "39.2",
+        "tres_pct": "34.5",
         "ll_pct": "85.7",
         "duplos_duplos": 1,
         "triplos_duplos": 0
@@ -1802,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-10T09:42:13.461Z"
+  "atualizado_em": "2026-12-11T03:32:55.899Z"
 }

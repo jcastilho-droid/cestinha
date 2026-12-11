@@ -14,17 +14,17 @@
     "id": "14",
     "sigla": "MIA",
     "posicao": 3,
-    "v": 14,
+    "v": 15,
     "d": 8,
-    "pct": ".636",
-    "atras": "3",
-    "sequencia": "L1",
-    "casa": "8-3",
+    "pct": ".652",
+    "atras": "2",
+    "sequencia": "W1",
+    "casa": "9-3",
     "fora": "6-5",
     "ultimos10": "8-2",
-    "pontos_pro": "118.5",
-    "pontos_contra": "118.4",
-    "saldo": "+0.1"
+    "pontos_pro": "119.4",
+    "pontos_contra": "117.1",
+    "saldo": "+2.3"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -52,10 +52,7 @@
       "experiencia": 14,
       "universidade": null,
       "pais": "Greece",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "32.4",
@@ -139,10 +136,7 @@
       "experiencia": 16,
       "universidade": "Washington State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 21,
         "min": "24.7",
@@ -895,9 +889,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 139,
+        "adversario": 89
+      },
+      "resultado": "V"
     },
     {
       "id": "401910094",
@@ -1728,5 +1725,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-10T09:42:13.964Z"
+  "atualizado_em": "2026-12-11T03:32:56.374Z"
 }

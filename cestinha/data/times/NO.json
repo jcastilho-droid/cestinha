@@ -15,13 +15,13 @@
     "sigla": "NO",
     "posicao": 12,
     "v": 7,
-    "d": 17,
-    "pct": ".292",
-    "atras": "12.5",
-    "sequencia": "L2",
+    "d": 18,
+    "pct": ".280",
+    "atras": "13",
+    "sequencia": "L3",
     "casa": "4-10",
-    "fora": "3-7",
-    "ultimos10": "3-7",
+    "fora": "3-8",
+    "ultimos10": "2-8",
     "pontos_pro": "114.4",
     "pontos_contra": "120.8",
     "saldo": "-6.4"
@@ -361,7 +361,7 @@
       "universidade": null,
       "pais": null,
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -392,7 +392,7 @@
       "universidade": "Arizona",
       "pais": "Canada",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -973,9 +973,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 121
+      },
+      "resultado": "D"
     },
     {
       "id": "401910103",
@@ -1778,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-10T09:42:15.320Z"
+  "atualizado_em": "2026-12-11T03:32:57.642Z"
 }

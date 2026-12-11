@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "18",
     "sigla": "NY",
-    "posicao": 7,
-    "v": 12,
+    "posicao": 6,
+    "v": 13,
     "d": 11,
-    "pct": ".522",
-    "atras": "5.5",
-    "sequencia": "L5",
+    "pct": ".542",
+    "atras": "4.5",
+    "sequencia": "W1",
     "casa": "7-6",
-    "fora": "5-5",
+    "fora": "6-5",
     "ultimos10": "5-5",
-    "pontos_pro": "109.5",
-    "pontos_contra": "106.5",
-    "saldo": "+3.0"
+    "pontos_pro": "109.7",
+    "pontos_contra": "106.3",
+    "saldo": "+3.4"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -112,7 +112,7 @@
       "universidade": "Indiana",
       "pais": "England",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -931,9 +931,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 103
+      },
+      "resultado": "V"
     },
     {
       "id": "401910094",
@@ -1750,5 +1753,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-10T09:42:15.769Z"
+  "atualizado_em": "2026-12-11T03:32:58.118Z"
 }

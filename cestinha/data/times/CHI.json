@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 11,
-    "v": 8,
+    "posicao": 10,
+    "v": 9,
     "d": 14,
-    "pct": ".364",
-    "atras": "9",
-    "sequencia": "L2",
+    "pct": ".391",
+    "atras": "8",
+    "sequencia": "W1",
     "casa": "4-8",
-    "fora": "4-6",
-    "ultimos10": "5-5",
-    "pontos_pro": "114.6",
-    "pontos_contra": "121.1",
-    "saldo": "-6.5"
+    "fora": "5-6",
+    "ultimos10": "6-4",
+    "pontos_pro": "114.2",
+    "pontos_contra": "120.2",
+    "saldo": "-6.0"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 4
+    "posicao": 3
   },
   "tecnico": "Tiago Splitter",
   "estatisticas": {
@@ -226,10 +226,7 @@
       "experiencia": 6,
       "universidade": null,
       "pais": null,
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "28.6",
@@ -926,9 +923,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 101
+      },
+      "resultado": "V"
     },
     {
       "id": "401910101",
@@ -1759,5 +1759,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-10T09:42:09.199Z"
+  "atualizado_em": "2026-12-11T03:32:51.462Z"
 }

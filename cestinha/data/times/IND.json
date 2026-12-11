@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 10,
+    "posicao": 12,
     "v": 9,
-    "d": 14,
-    "pct": ".391",
+    "d": 15,
+    "pct": ".375",
     "atras": "8.5",
-    "sequencia": "W3",
+    "sequencia": "L1",
     "casa": "4-6",
-    "fora": "5-7",
+    "fora": "5-8",
     "ultimos10": "4-6",
-    "pontos_pro": "113.3",
-    "pontos_contra": "114.7",
-    "saldo": "-1.4"
+    "pontos_pro": "113.0",
+    "pontos_contra": "114.3",
+    "saldo": "-1.3"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 4
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -509,10 +509,7 @@
       "experiencia": 3,
       "universidade": "Kansas",
       "pais": "Australia",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": null
     }
   ],
@@ -918,9 +915,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 106
+      },
+      "resultado": "D"
     },
     {
       "id": "401910100",
@@ -1737,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-10T09:42:12.199Z"
+  "atualizado_em": "2026-12-11T03:32:54.570Z"
 }

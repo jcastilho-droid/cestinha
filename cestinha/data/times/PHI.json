@@ -15,16 +15,16 @@
     "sigla": "PHI",
     "posicao": 1,
     "v": 18,
-    "d": 6,
-    "pct": ".750",
+    "d": 7,
+    "pct": ".720",
     "atras": "-",
-    "sequencia": "L1",
-    "casa": "10-3",
+    "sequencia": "L2",
+    "casa": "10-4",
     "fora": "8-3",
-    "ultimos10": "7-3",
-    "pontos_pro": "112.9",
-    "pontos_contra": "111.3",
-    "saldo": "+1.6"
+    "ultimos10": "6-4",
+    "pontos_pro": "112.1",
+    "pontos_contra": "111.2",
+    "saldo": "+0.9"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -397,10 +397,7 @@
       "experiencia": 3,
       "universidade": "UCLA",
       "pais": "Nigeria",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "14.8",
@@ -450,7 +447,7 @@
       "numero": "99",
       "posicao": "Pivô",
       "posicao_sigla": "C",
-      "idade": 30,
+      "idade": 31,
       "altura_m": "2.29",
       "peso_kg": 136,
       "experiencia": 4,
@@ -938,9 +935,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 93,
+        "adversario": 110
+      },
+      "resultado": "D"
     },
     {
       "id": "401910092",
@@ -1743,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-10T09:42:17.141Z"
+  "atualizado_em": "2026-12-11T03:32:59.296Z"
 }

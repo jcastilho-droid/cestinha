@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "19",
     "sigla": "ORL",
-    "posicao": 6,
+    "posicao": 7,
     "v": 11,
-    "d": 10,
-    "pct": ".524",
+    "d": 11,
+    "pct": ".500",
     "atras": "5.5",
-    "sequencia": "W4",
-    "casa": "1-6",
+    "sequencia": "L1",
+    "casa": "1-7",
     "fora": "10-4",
-    "ultimos10": "7-3",
-    "pontos_pro": "108.2",
-    "pontos_contra": "109.7",
-    "saldo": "-1.5"
+    "ultimos10": "6-4",
+    "pontos_pro": "107.9",
+    "pontos_contra": "109.5",
+    "saldo": "-1.6"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -886,9 +886,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 101,
+        "adversario": 106
+      },
+      "resultado": "D"
     },
     {
       "id": "401910092",
@@ -1733,5 +1736,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-10T09:42:16.649Z"
+  "atualizado_em": "2026-12-11T03:32:58.885Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 12,
-    "v": 8,
+    "posicao": 11,
+    "v": 9,
     "d": 15,
-    "pct": ".348",
-    "atras": "9.5",
-    "sequencia": "W1",
-    "casa": "3-7",
+    "pct": ".375",
+    "atras": "8.5",
+    "sequencia": "W2",
+    "casa": "4-7",
     "fora": "5-8",
-    "ultimos10": "4-6",
-    "pontos_pro": "110.1",
-    "pontos_contra": "116.3",
-    "saldo": "-6.2"
+    "ultimos10": "5-5",
+    "pontos_pro": "109.9",
+    "pontos_contra": "115.9",
+    "saldo": "-6.0"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -920,9 +920,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 105
+      },
+      "resultado": "V"
     },
     {
       "id": "401910091",
@@ -1739,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-10T09:42:20.150Z"
+  "atualizado_em": "2026-12-11T03:33:02.282Z"
 }

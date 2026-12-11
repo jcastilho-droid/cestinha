@@ -17,7 +17,7 @@
     "v": 5,
     "d": 19,
     "pct": ".208",
-    "atras": "13",
+    "atras": "12.5",
     "sequencia": "L1",
     "casa": "4-9",
     "fora": "1-10",
@@ -304,7 +304,7 @@
       "numero": "15",
       "posicao": "Ala",
       "posicao_sigla": "F",
-      "idade": 19,
+      "idade": 20,
       "altura_m": "2.08",
       "peso_kg": 96,
       "experiencia": 0,
@@ -394,7 +394,10 @@
       "experiencia": 9,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 10,
         "min": "11.7",
@@ -944,9 +947,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 130
+      },
+      "resultado": "D"
     },
     {
       "id": "401910090",
@@ -1749,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-10T09:42:14.414Z"
+  "atualizado_em": "2026-12-11T03:32:56.788Z"
 }

@@ -80,10 +80,7 @@
       "experiencia": 10,
       "universidade": "Arizona",
       "pais": "Finland",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 8,
         "min": "30.9",
@@ -478,7 +475,7 @@
       "numero": "13",
       "posicao": "Pivô",
       "posicao_sigla": "C",
-      "idade": 23,
+      "idade": 24,
       "altura_m": "2.11",
       "peso_kg": 109,
       "experiencia": 0,
@@ -1781,5 +1778,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-10T09:42:19.702Z"
+  "atualizado_em": "2026-12-11T03:33:01.920Z"
 }

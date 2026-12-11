@@ -251,7 +251,10 @@
       "experiencia": 10,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "17.2",
@@ -1715,5 +1718,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-10T09:42:17.551Z"
+  "atualizado_em": "2026-12-11T03:32:59.793Z"
 }

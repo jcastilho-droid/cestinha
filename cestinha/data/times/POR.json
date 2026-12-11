@@ -366,10 +366,7 @@
       "experiencia": 2,
       "universidade": null,
       "pais": null,
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 11,
         "min": "8.4",
@@ -1740,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-10T09:42:17.984Z"
+  "atualizado_em": "2026-12-11T03:33:00.221Z"
 }

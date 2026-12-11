@@ -335,10 +335,7 @@
       "experiencia": 11,
       "universidade": "Oregon State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "14.1",
@@ -366,7 +363,10 @@
       "experiencia": 15,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "25.7",
@@ -1739,5 +1739,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-10T09:42:11.350Z"
+  "atualizado_em": "2026-12-11T03:32:53.670Z"
 }

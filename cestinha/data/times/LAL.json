@@ -450,10 +450,7 @@
       "experiencia": 2,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 8,
         "min": "7.5",
@@ -503,7 +500,7 @@
       "numero": "30",
       "posicao": "Armador",
       "posicao_sigla": "G",
-      "idade": 24,
+      "idade": 25,
       "altura_m": "1.93",
       "peso_kg": 95,
       "experiencia": 2,
@@ -1777,5 +1774,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-10T09:42:13.041Z"
+  "atualizado_em": "2026-12-11T03:32:55.350Z"
 }

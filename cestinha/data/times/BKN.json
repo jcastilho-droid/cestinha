@@ -14,17 +14,17 @@
     "id": "17",
     "sigla": "BKN",
     "posicao": 13,
-    "v": 7,
+    "v": 8,
     "d": 15,
-    "pct": ".318",
-    "atras": "10",
-    "sequencia": "W2",
-    "casa": "1-7",
+    "pct": ".348",
+    "atras": "9",
+    "sequencia": "W3",
+    "casa": "2-7",
     "fora": "6-8",
-    "ultimos10": "4-6",
-    "pontos_pro": "110.9",
+    "ultimos10": "5-5",
+    "pontos_pro": "111.3",
     "pontos_contra": "116.9",
-    "saldo": "-6.0"
+    "saldo": "-5.6"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -453,7 +453,10 @@
       "experiencia": 2,
       "universidade": "Alabama",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 7,
         "min": "15.1",
@@ -939,9 +942,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 121,
+        "adversario": 116
+      },
+      "resultado": "V"
     },
     {
       "id": "401910098",
@@ -1772,5 +1778,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-10T09:42:08.333Z"
+  "atualizado_em": "2026-12-11T03:32:50.542Z"
 }
