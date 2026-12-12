@@ -164,7 +164,10 @@
       "experiencia": 3,
       "universidade": "Arizona",
       "pais": "Sweden",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "27.8",
@@ -940,7 +943,7 @@
     },
     {
       "id": "401910134",
-      "data_utc": "2026-12-19T00:00Z",
+      "data_utc": "2026-12-19T01:00Z",
       "tipo": 2,
       "em_casa": true,
       "adversario": {
@@ -1725,5 +1728,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-11T20:57:29.865Z"
+  "atualizado_em": "2026-12-12T10:04:55.790Z"
 }

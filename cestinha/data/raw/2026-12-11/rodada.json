@@ -1,13 +1,13 @@
 {
   "data_rodada": "2026-12-11",
-  "coletado_em": "2026-12-11T10:04:49.363Z",
+  "coletado_em": "2026-12-12T10:04:41.867Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401909456",
       "inicio_utc": "2026-12-12T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "2",
         "sigla": "BOS",
@@ -15,7 +15,7 @@
         "nome_curto": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "cor": "#008348",
-        "placar": 0,
+        "placar": 94,
         "campanha": null
       },
       "visitante": {
@@ -25,7 +25,7 @@
         "nome_curto": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "cor": "#000000",
-        "placar": 0,
+        "placar": 84,
         "campanha": null
       }
     }

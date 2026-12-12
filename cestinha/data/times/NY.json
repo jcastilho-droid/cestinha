@@ -226,7 +226,10 @@
       "experiencia": 6,
       "universidade": "West Virginia",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "18.0",
@@ -1750,5 +1753,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-11T20:57:32.132Z"
+  "atualizado_em": "2026-12-12T10:04:57.711Z"
 }

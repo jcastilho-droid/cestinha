@@ -981,7 +981,7 @@
     },
     {
       "id": "401910134",
-      "data_utc": "2026-12-19T00:00Z",
+      "data_utc": "2026-12-19T01:00Z",
       "tipo": 2,
       "em_casa": false,
       "adversario": {
@@ -1780,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-11T20:57:28.416Z"
+  "atualizado_em": "2026-12-12T10:04:54.500Z"
 }

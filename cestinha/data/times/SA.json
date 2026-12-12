@@ -52,10 +52,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "31.3",
@@ -83,10 +80,7 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "30.0",
@@ -142,7 +136,10 @@
       "experiencia": 10,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "29.6",
@@ -945,9 +942,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 84,
+        "adversario": 94
+      },
+      "resultado": "D"
     },
     {
       "id": "401910102",
@@ -1750,5 +1750,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-11T20:57:35.475Z"
+  "atualizado_em": "2026-12-12T10:05:04.144Z"
 }

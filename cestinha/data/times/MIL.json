@@ -111,7 +111,10 @@
       "experiencia": 10,
       "universidade": "Utah",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "27.4",
@@ -1755,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-11T20:57:30.393Z"
+  "atualizado_em": "2026-12-12T10:04:56.346Z"
 }

@@ -338,7 +338,10 @@
       "experiencia": 13,
       "universidade": null,
       "pais": "Bosnia & Herzegovina",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 6,
         "min": "20.5",
@@ -1781,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-11T20:57:36.528Z"
+  "atualizado_em": "2026-12-12T10:05:05.377Z"
 }

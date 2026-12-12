@@ -926,9 +926,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 94,
+        "adversario": 84
+      },
+      "resultado": "V"
     },
     {
       "id": "401910098",
@@ -1745,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-11T20:57:23.003Z"
+  "atualizado_em": "2026-12-12T10:04:44.244Z"
 }

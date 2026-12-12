@@ -447,7 +447,10 @@
       "experiencia": 2,
       "universidade": "Wagner",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 11,
         "min": "10.0",
@@ -1736,5 +1739,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-11T20:57:33.084Z"
+  "atualizado_em": "2026-12-12T10:04:58.800Z"
 }

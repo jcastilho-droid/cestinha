@@ -198,10 +198,7 @@
       "experiencia": 13,
       "universidade": "Syracuse",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "22.3",
@@ -1802,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-11T20:57:29.331Z"
+  "atualizado_em": "2026-12-12T10:04:55.364Z"
 }

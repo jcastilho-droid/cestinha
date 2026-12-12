@@ -963,7 +963,7 @@
     },
     {
       "id": "401910139",
-      "data_utc": "2026-12-19T00:30Z",
+      "data_utc": "2026-12-19T00:00Z",
       "tipo": 2,
       "em_casa": false,
       "adversario": {
@@ -1748,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-11T20:57:26.915Z"
+  "atualizado_em": "2026-12-12T10:04:53.057Z"
 }
