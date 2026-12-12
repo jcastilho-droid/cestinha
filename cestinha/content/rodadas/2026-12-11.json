@@ -1,0 +1,26 @@
+{
+  "titulo": "Celtics campeões da NBA Cup em noite de jogo único",
+  "subtitulo": "Só a final da NBA Cup na sexta: Celtics 94 a 84 Spurs",
+  "corpo": "E aí, aqui é o Cestinha. A sexta teve um jogo só, mas valia taça: o Celtics venceu o Spurs na final da NBA Cup, em Indianapolis.\n\n**Celtics 94 a 84 Spurs**: final pegada e de pouca pontaria. Paul George (22 pts, 6 reb, 5 ast) e Derrick White (19 pts, 4 reb, 2 ast) puxaram o ataque, e a defesa do Celtics segurou o resto do Spurs.\n\n**Destaque da noite:** Victor Wembanyama, com 30 pts, 14 reb, 1 ast. Foi brabo, mas saiu sem o troféu.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Celtics",
+    "Spurs"
+  ],
+  "jogadores": [
+    "Paul George",
+    "Derrick White",
+    "Victor Wembanyama"
+  ],
+  "fontes": [
+    "ESPN"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-11"
+  },
+  "escrito_em": "2026-12-12T10:05:44.111Z"
+}

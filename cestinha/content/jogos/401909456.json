@@ -1,0 +1,53 @@
+{
+  "titulo": "Celtics seguram Wembanyama e ficam com o título da NBA Cup",
+  "subtitulo": "Celtics 94 a 84 Spurs, na final em Indianapolis",
+  "corpo": "E aí, aqui é o Cestinha. Teve taça na sexta: o Celtics bateu o Spurs por 94 a 84 na final da NBA Cup, no Hinkle Fieldhouse, em Indianapolis. Jogo truncado, decidido na defesa: o Celtics acertou só 34 de 98 arremessos, mas cometeu apenas 5 erros de ataque e chegou a abrir 16 pontos.\n\nPaul George foi o cestinha do time, com 22 pts, 6 reb, 5 ast. Derrick White somou 19 pts, 4 reb, 2 ast, e Jayson Tatum, mesmo errando a mão (5 de 21), fez duplo-duplo de 14 pts, 18 reb, 7 ast.\n\nDo outro lado, Victor Wembanyama foi brabo, com 30 pts, 14 reb, 1 ast, mas faltou companhia. O Spurs ainda encostou no fim com Dylan Harper e Stephon Castle, só que White e George fecharam nos lances livres.\n\n**E agora?** Taça na estante do Celtics.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Celtics",
+    "Spurs"
+  ],
+  "jogadores": [
+    "Paul George",
+    "Derrick White",
+    "Jayson Tatum",
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "Stephon Castle"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Celtics conquista o título da NBA Cup em cima do Spurs.",
+  "notas": [
+    {
+      "jogador": "Paul George",
+      "nota": 8.5,
+      "comentario": "22 pts e 4 bolas de três na final"
+    },
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 7.5,
+      "comentario": "Mão fria, mas 18 rebotes e 7 assistências"
+    },
+    {
+      "jogador": "Derrick White",
+      "nota": 8,
+      "comentario": "19 pts e frieza nos lances livres do fim"
+    },
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 8,
+      "comentario": "30 pts e 14 reb, mas faltou ajuda"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909456",
+    "data_rodada": "2026-12-11"
+  },
+  "escrito_em": "2026-12-12T10:05:44.087Z"
+}
