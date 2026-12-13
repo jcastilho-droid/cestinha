@@ -1,0 +1,53 @@
+{
+  "titulo": "Giannis segura o Knicks e Heat afunda a crise dos campeões",
+  "subtitulo": "Heat 104 a 98 Knicks, em Miami",
+  "corpo": "O Heat venceu o Knicks por 104 a 98 em Miami e aprofundou a fase ruim dos atuais campeões da NBA, que perderam seis dos últimos sete jogos.\n\nGiannis Antetokounmpo foi o nome do jogo, com 23 pts, 16 reb, 7 ast, incluindo uma bola de três enorme a 2min01 do fim para segurar a reação nova-iorquina. Klay Thompson fez 15 pts e fechou o jogo na linha de lance livre, e Ryan Conwell somou 17 pts, 4 reb, 0 ast.\n\nNo Knicks, Jalen Brunson fez 24 pts, 3 reb, 6 ast, mas acertou só 9 de 26. OG Anunoby anotou 21 pts com 7 bolas de três e Karl-Anthony Towns teve duplo-duplo de 15 pts, 15 reb, 1 ast.\n\n**E agora?** O Heat vai a 16-8, líder da Divisão Sudeste, e fecha 2 a 0 na série da temporada. O Knicks cai para 13-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Klay Thompson",
+    "Ryan Conwell",
+    "Jalen Brunson",
+    "OG Anunoby",
+    "Karl-Anthony Towns"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Heat lidera a Divisão Sudeste com 16-8, e o Knicks, atual campeão, tem 1-6 nos últimos sete jogos.",
+  "notas": [
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 9,
+      "comentario": "23 pts, 16 reb e a bola de três decisiva"
+    },
+    {
+      "jogador": "Klay Thompson",
+      "nota": 7,
+      "comentario": "15 pts e frieza nos lances livres"
+    },
+    {
+      "jogador": "OG Anunoby",
+      "nota": 7.5,
+      "comentario": "21 pts com 7 de 13 de três"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 6,
+      "comentario": "24 pts, mas 9 de 26 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910094",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.901Z"
+}

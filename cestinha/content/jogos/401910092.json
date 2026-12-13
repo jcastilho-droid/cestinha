@@ -1,0 +1,53 @@
+{
+  "titulo": "Magic domina do início ao fim e 76ers perde a terceira seguida",
+  "subtitulo": "Magic 118 a 100 76ers, na Filadélfia",
+  "corpo": "O Magic não deixou o 76ers liderar nem por um segundo: abriu 37 a 25 no primeiro quarto e venceu por 118 a 100 na Filadélfia, mandando o time da casa para a terceira derrota seguida, a pior sequência dele na temporada.\n\nJalen Suggs foi o cestinha do Magic, com 22 pts, 5 reb, 4 ast e 5 bolas de três. Desmond Bane somou 20 pts, 4 reb, 4 ast, e Franz Wagner fez 18 pts, 2 reb, 6 ast antes de deixar a quadra com uma entorse no tornozelo esquerdo.\n\nNo 76ers, Tyrese Maxey fez 29 pts, 1 reb, 2 ast, com 15 de 18 nos lances livres. LeBron James marcou 16 pts e Joel Embiid teve 14 pts, 11 reb, 5 ast, com 4 de 13.\n\n**E agora?** O Magic chega a 12-11. O 76ers, 18-8, segue líder da Divisão Atlântico, um jogo à frente do Celtics.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Magic",
+    "76ers"
+  ],
+  "jogadores": [
+    "Jalen Suggs",
+    "Desmond Bane",
+    "Franz Wagner",
+    "Tyrese Maxey",
+    "LeBron James",
+    "Joel Embiid"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O 76ers perde a terceira seguida e vê a vantagem na liderança do Atlântico cair para um jogo sobre o Celtics.",
+  "notas": [
+    {
+      "jogador": "Jalen Suggs",
+      "nota": 8.5,
+      "comentario": "22 pts com 5 bolas de três, +20"
+    },
+    {
+      "jogador": "Desmond Bane",
+      "nota": 8,
+      "comentario": "20 pts em só 9 arremessos"
+    },
+    {
+      "jogador": "Franz Wagner",
+      "nota": 7.5,
+      "comentario": "18 pts com 7 de 11"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 7,
+      "comentario": "29 pts, mas 0 de 5 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910092",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.900Z"
+}

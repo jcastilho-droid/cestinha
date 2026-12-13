@@ -1,0 +1,56 @@
+{
+  "titulo": "Flemings dá 17 assistências e Hawks viram em Portland",
+  "subtitulo": "Hawks 121 a 114 Trail Blazers, em Portland",
+  "corpo": "O Hawks perdeu o primeiro quarto por 39 a 24, chegou a estar 16 atrás, mas virou com 76 pontos nos dois quartos do meio e venceu o Trail Blazers por 121 a 114 em Portland.\n\nNickeil Alexander-Walker foi o cestinha, com 24 pts, 3 reb, 2 ast. Kingston Flemings fez duplo-duplo de 16 pts, 4 reb, 17 ast, e Onyeka Okongwu somou 22 pts. Jock Landale acertou os 5 arremessos de três que tentou.\n\nNo Blazers, sem Damian Lillard e Jrue Holiday, Deni Avdija teve duplo-duplo de 25 pts, 8 reb, 11 ast, e Ja Morant fez 20 pts, 1 reb, 7 ast. Toumani Camara anotou 20 pts.\n\n**E agora?** O Hawks vai a 15-9, um jogo atrás do Heat na Divisão Sudeste. O Blazers perde a terceira seguida e cai para 15-10.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Nickeil Alexander-Walker",
+    "Kingston Flemings",
+    "Onyeka Okongwu",
+    "Jock Landale",
+    "Damian Lillard",
+    "Jrue Holiday",
+    "Deni Avdija",
+    "Ja Morant",
+    "Toumani Camara"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Virada de 16 pontos que deixa o Hawks a um jogo da liderança da Sudeste e afunda o Blazers em três derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Kingston Flemings",
+      "nota": 9,
+      "comentario": "Duplo-duplo com 17 ast"
+    },
+    {
+      "jogador": "Nickeil Alexander-Walker",
+      "nota": 8.5,
+      "comentario": "24 pts com 7 de 7 na linha"
+    },
+    {
+      "jogador": "Jock Landale",
+      "nota": 8,
+      "comentario": "19 pts, 5 de 5 de três"
+    },
+    {
+      "jogador": "Deni Avdija",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo de 25 pts e 11 ast"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910097",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.903Z"
+}

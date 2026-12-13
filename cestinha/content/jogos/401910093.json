@@ -1,0 +1,54 @@
+{
+  "titulo": "Calouro Lendeborg faz 27, Curry soma 24 e Warriors vencem em Cleveland",
+  "subtitulo": "Warriors 116 a 106 Cavaliers, em Cleveland",
+  "corpo": "O Warriors abriu a viagem de cinco jogos com vitória por 116 a 106 sobre o Cavaliers, virando no segundo tempo com 65 pontos nos dois últimos quartos.\n\nO calouro Yaxel Lendeborg comandou com 27 pts, 7 reb, 9 ast. Stephen Curry, no terceiro jogo desde a volta de lesão, fez 24 pts, 4 reb, 2 ast, e Brandin Podziemski também anotou 24 pts, 6 reb, 6 ast, com 8 de 10 nos arremessos. O brasileiro Gui Santos foi titular. Draymond Green, com problema no ombro direito, não jogou.\n\nDo outro lado, Donovan Mitchell foi o cestinha da partida, com 38 pts, 4 reb, 4 ast, e Evan Mobley teve 25 pts, 10 reb, 4 ast. Mas o Cavaliers acertou só 10 de 41 de três.\n\n**E agora?** O Warriors vence a terceira seguida e vai a 14-10. O Cavaliers perde a terceira e cai para 10-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Warriors",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Yaxel Lendeborg",
+    "Stephen Curry",
+    "Brandin Podziemski",
+    "Gui Santos",
+    "Draymond Green",
+    "Donovan Mitchell",
+    "Evan Mobley"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Terceira vitória seguida do Warriors, que chega a 14-10 e é o segundo da Divisão Pacífico.",
+  "notas": [
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 9,
+      "comentario": "Calouro quase triplo-duplo: 27 pts, 9 ast"
+    },
+    {
+      "jogador": "Brandin Podziemski",
+      "nota": 8.5,
+      "comentario": "24 pts com 8 de 10, +11"
+    },
+    {
+      "jogador": "Stephen Curry",
+      "nota": 8,
+      "comentario": "24 pts no terceiro jogo de volta, +15"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 8,
+      "comentario": "38 pts na derrota, 6 de 10 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910093",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.900Z"
+}

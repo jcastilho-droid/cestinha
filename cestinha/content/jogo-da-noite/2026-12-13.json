@@ -1,0 +1,31 @@
+{
+  "titulo": "Celtics embalado encara um Nets que também chegou em boa fase",
+  "subtitulo": "Celtics x Nets, 17h00",
+  "corpo": "Se você só puder ver um jogo neste domingo, fica com Celtics x Nets, às 17h00, no Brooklyn. Os dois times chegam embalados: o Celtics, 3º do Leste com 16-8, tem 4 vitórias seguidas e saldo de +8.6 pontos por jogo. O Nets, 8-15, emendou 3 vitórias seguidas.\n\nNa quadra, Jayson Tatum, com médias de 26.3 pts, 7.2 reb e 6.7 ast, mede forças com Julius Randle, que tem 22.4 pts por jogo. O Nets não terá Nolan Traore, lesionado. Papo reto: é sequência contra sequência, e uma delas acaba hoje.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Nets"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Julius Randle",
+    "Nolan Traore"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910098",
+  "motivos": [
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Jayson Tatum contra Julius Randle: quem decide a briga de sequências.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-13"
+  },
+  "escrito_em": "2026-12-13T10:07:11.926Z"
+}

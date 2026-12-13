@@ -1,0 +1,53 @@
+{
+  "titulo": "Murray faz 31 e Nuggets atropelam o Jazz após expulsão do técnico",
+  "subtitulo": "Nuggets 137 a 123 Jazz, em Salt Lake City",
+  "corpo": "Nem a expulsão do técnico David Adelman segurou o Nuggets: o time acertou 55% dos arremessos, nunca esteve atrás e venceu o Jazz por 137 a 123 em Salt Lake City.\n\nJamal Murray foi o cestinha, com 31 pts, 5 reb, 4 ast e 5 bolas de três. Nikola Jokic fez duplo-duplo de 19 pts, 5 reb, 10 ast e terminou com +34 em quadra. Christian Braun somou 19 pts e Julian Strawther, 17 pts.\n\nNo Jazz, Brice Sensabaugh foi o grande nome da noite com 35 pts, 9 reb, 0 ast, acertando 12 de 17. Jusuf Nurkic teve duplo-duplo de 15 pts, 11 reb, 6 ast, sem errar nenhum arremesso.\n\n**E agora?** O Nuggets vai a 13-10, terceiro da Divisão Noroeste, e lidera a série da temporada por 2 a 0. O Jazz cai para 7-19.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nuggets",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Jamal Murray",
+    "Nikola Jokic",
+    "Christian Braun",
+    "Julian Strawther",
+    "Brice Sensabaugh",
+    "Jusuf Nurkic"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nuggets chega a 13-10 e abre 2 a 0 na série da temporada contra o Jazz.",
+  "notas": [
+    {
+      "jogador": "Jamal Murray",
+      "nota": 9,
+      "comentario": "31 pts com 11 de 18"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo com 10 ast e +34"
+    },
+    {
+      "jogador": "Brice Sensabaugh",
+      "nota": 8.5,
+      "comentario": "35 pts com 12 de 17 na derrota"
+    },
+    {
+      "jogador": "Jusuf Nurkic",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo perfeito: 6 de 6"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910096",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.903Z"
+}

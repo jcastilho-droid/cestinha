@@ -1,0 +1,56 @@
+{
+  "titulo": "Bones Hyland faz 28 e Timberwolves passam pelo Suns sem sustos",
+  "subtitulo": "Timberwolves 131 a 119 Suns, em Phoenix",
+  "corpo": "O Timberwolves fez 43 pontos no primeiro quarto, nunca esteve atrás no placar e venceu o Suns por 131 a 119 em Phoenix, com 53% de acerto de três.\n\nBones Hyland foi o cestinha, com 28 pts, 5 reb, 6 ast e 7 bolas de três. Zyon Pullin fez 25 pts, 1 reb, 4 ast, recorde da carreira, com 8 de 9 nos arremessos. Jonathan Kuminga também anotou 25 pts, 6 reb, 2 ast, e Ayo Dosunmu somou 23 pts, 2 reb, 8 ast. O time jogou sem Joan Beringer e Jaylen Clark.\n\nNo Suns, Dillon Brooks fez 28 pts, 4 reb, 1 ast, Miles Bridges anotou 26 pts com 10 de 11, e Devin Booker teve 22 pts, 0 reb, 3 ast.\n\n**E agora?** O Timberwolves vai a 19-7 e segue líder da Divisão Noroeste. O Suns perde a terceira seguida e cai para 10-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Timberwolves",
+    "Suns"
+  ],
+  "jogadores": [
+    "Bones Hyland",
+    "Zyon Pullin",
+    "Jonathan Kuminga",
+    "Ayo Dosunmu",
+    "Joan Beringer",
+    "Jaylen Clark",
+    "Dillon Brooks",
+    "Miles Bridges",
+    "Devin Booker"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Timberwolves chega a 19-7 e amplia a liderança da Noroeste; o Suns soma três derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Bones Hyland",
+      "nota": 9,
+      "comentario": "28 pts com 7 bolas de três"
+    },
+    {
+      "jogador": "Zyon Pullin",
+      "nota": 9,
+      "comentario": "Recorde da carreira com 8 de 9"
+    },
+    {
+      "jogador": "Jonathan Kuminga",
+      "nota": 8,
+      "comentario": "25 pts com 5 de 7 de três"
+    },
+    {
+      "jogador": "Miles Bridges",
+      "nota": 7.5,
+      "comentario": "26 pts com 10 de 11 na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910095",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.902Z"
+}

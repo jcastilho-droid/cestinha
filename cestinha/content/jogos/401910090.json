@@ -1,0 +1,53 @@
+{
+  "titulo": "Spencer e Coward fazem 25 cada e Grizzlies atropelam o Bucks",
+  "subtitulo": "Grizzlies 136 a 103 Bucks, em Memphis",
+  "corpo": "Passeio em Memphis. O Grizzlies abriu 39 a 22 no segundo quarto, chegou a liderar por 35 e despachou o Bucks por 136 a 103, com 19 bolas de três e 38 assistências.\n\nCedric Coward fez duplo-duplo com 25 pts, 11 reb, 7 ast, acertando 6 de 11 de fora. Cam Spencer também anotou 25 pts, 3 reb, 8 ast, com 10 de 16 nos arremessos. Zach Edey foi quase perfeito: 19 pts, 8 reb, 2 ast, com 7 de 8. Javon Small distribuiu 9 assistências.\n\nNo Bucks, Jaime Jaquez Jr. fez 22 pts, 0 reb, 3 ast e Tyler Herro somou 17 pts, 1 reb, 4 ast, com 6 de 17.\n\n**E agora?** O Grizzlies vai a 17-9, terceiro da Divisão Sudoeste. O Bucks perde a terceira seguida e cai para 5-21.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Grizzlies",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Cedric Coward",
+    "Cam Spencer",
+    "Zach Edey",
+    "Javon Small",
+    "Jaime Jaquez Jr.",
+    "Tyler Herro"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Grizzlies chega a 17-9, enquanto o Bucks soma três derrotas seguidas e vai a 5-21.",
+  "notas": [
+    {
+      "jogador": "Cedric Coward",
+      "nota": 9,
+      "comentario": "Duplo-duplo com 6 de 11 de três, +30"
+    },
+    {
+      "jogador": "Cam Spencer",
+      "nota": 8.5,
+      "comentario": "25 pts com 10 de 16 e 8 ast"
+    },
+    {
+      "jogador": "Zach Edey",
+      "nota": 8,
+      "comentario": "19 pts com 7 de 8 em 23 minutos"
+    },
+    {
+      "jogador": "Jaime Jaquez Jr.",
+      "nota": 6,
+      "comentario": "22 pts, mas sem reação do Bucks"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910090",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.898Z"
+}

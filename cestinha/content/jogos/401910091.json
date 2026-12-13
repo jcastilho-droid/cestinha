@@ -1,0 +1,52 @@
+{
+  "titulo": "Hornets apagam 23 de desvantagem e viram em cima do Wizards",
+  "subtitulo": "Hornets 96 a 90 Wizards, em Washington",
+  "corpo": "Que isso, Hornets. O Wizards abriu 23 pontos ainda no começo do jogo e voltou a ter 11 de frente no fim, mas o Charlotte reagiu e venceu por 96 a 90 em Washington.\n\nBrandon Miller foi o cestinha, com 25 pts, 9 reb, 1 ast, e acertou a bola de três que empatou em 90 a 90 a 38 segundos do fim. Na sequência, Coby White fez a bandeja da virada; ele terminou com 16 pts, 2 reb, 8 ast. Dennis Schroder fechou a conta nos lances livres.\n\nNo Wizards, que fez só 32 pontos no segundo tempo, Trae Young anotou 16 pts, 1 reb, 4 ast e Anthony Davis teve duplo-duplo de 12 pts, 11 reb, 2 ast.\n\n**E agora?** O Hornets vai a 6-17 e fecha a série da temporada em 3 a 1. O Wizards cai para 9-16.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hornets",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Brandon Miller",
+    "Coby White",
+    "Dennis Schroder",
+    "Trae Young",
+    "Anthony Davis"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Virada de 23 pontos que garante ao Hornets a série da temporada contra o Wizards por 3 a 1.",
+  "notas": [
+    {
+      "jogador": "Brandon Miller",
+      "nota": 9,
+      "comentario": "25 pts e a bola de três do empate no fim"
+    },
+    {
+      "jogador": "Coby White",
+      "nota": 7,
+      "comentario": "8 ast e a bandeja da virada"
+    },
+    {
+      "jogador": "Anthony Davis",
+      "nota": 6.5,
+      "comentario": "Duplo-duplo, mas Wizards travou no segundo tempo"
+    },
+    {
+      "jogador": "Trae Young",
+      "nota": 6,
+      "comentario": "16 pts com 6 de 16"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910091",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.899Z"
+}

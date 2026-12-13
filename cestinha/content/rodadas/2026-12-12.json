@@ -1,0 +1,52 @@
+{
+  "titulo": "Giannis segura o Knicks e Warriors embalam em noite de viradas",
+  "subtitulo": "Os 8 jogos de sábado, 12 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. O sábado teve crise dos campeões em Miami, calouro brilhando em Cleveland e duas viradas de respeito no Leste e em Portland.\n\n**Heat 104 a 98 Knicks** – Giannis Antetokounmpo fez 23 pts, 16 reb, 7 ast e acertou a bola de três decisiva. O Knicks, atual campeão, tem 1-6 nos últimos sete.\n\n**Warriors 116 a 106 Cavaliers** – O calouro Yaxel Lendeborg fez 27 pts, 7 reb, 9 ast, Stephen Curry somou 24 e o brasileiro Gui Santos foi titular. Terceira vitória seguida do Warriors.\n\n**Magic 118 a 100 76ers** – O Magic nunca esteve atrás e mandou o 76ers para a terceira derrota seguida. Jalen Suggs fez 22 pts; Franz Wagner saiu com entorse no tornozelo.\n\n**Hornets 96 a 90 Wizards** – Virada de 23 pontos, com Brandon Miller (25 pts, 9 reb, 1 ast) empatando de três no fim.\n\n**Hawks 121 a 114 Trail Blazers** – Kingston Flemings deu 17 assistências e o Hawks apagou 16 de desvantagem.\n\n**Timberwolves 131 a 119 Suns** – Bones Hyland fez 28 pts e Zyon Pullin bateu o recorde da carreira com 25. O líder da Noroeste vai a 19-7.\n\n**Nuggets 137 a 123 Jazz** – Jamal Murray anotou 31 pts mesmo com o técnico David Adelman expulso. Brice Sensabaugh fez 35 pelo Jazz.\n\n**Grizzlies 136 a 103 Bucks** – Passeio com 25 pts de Cam Spencer e de Cedric Coward. O Bucks vai a 5-21.\n\n**Destaque da noite:** Donovan Mitchell, com 38 pts, 4 reb, 4 ast e 6 de 10 de três. Foi brabo, mas não evitou a derrota do Cavaliers.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Knicks",
+    "Warriors",
+    "Cavaliers",
+    "Magic",
+    "76ers",
+    "Hornets",
+    "Wizards",
+    "Hawks",
+    "Trail Blazers",
+    "Timberwolves",
+    "Suns",
+    "Nuggets",
+    "Jazz",
+    "Grizzlies",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Yaxel Lendeborg",
+    "Stephen Curry",
+    "Gui Santos",
+    "Jalen Suggs",
+    "Franz Wagner",
+    "Brandon Miller",
+    "Kingston Flemings",
+    "Bones Hyland",
+    "Zyon Pullin",
+    "Jamal Murray",
+    "Brice Sensabaugh",
+    "Cam Spencer",
+    "Cedric Coward",
+    "Donovan Mitchell"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-12"
+  },
+  "escrito_em": "2026-12-13T10:07:11.927Z"
+}
