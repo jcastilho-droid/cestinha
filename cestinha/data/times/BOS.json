@@ -83,7 +83,10 @@
       "experiencia": 17,
       "universidade": "Fresno State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "30.5",
@@ -167,7 +170,10 @@
       "experiencia": 6,
       "universidade": "Utah State",
       "pais": "Portugal",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "23.6",
@@ -1748,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-12T10:04:44.244Z"
+  "atualizado_em": "2026-12-13T02:57:46.654Z"
 }

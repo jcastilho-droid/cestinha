@@ -13,17 +13,17 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 11,
+    "posicao": 12,
     "v": 9,
-    "d": 15,
-    "pct": ".375",
-    "atras": "8.5",
-    "sequencia": "W2",
-    "casa": "4-7",
+    "d": 16,
+    "pct": ".360",
+    "atras": "9",
+    "sequencia": "L1",
+    "casa": "4-8",
     "fora": "5-8",
     "ultimos10": "5-5",
-    "pontos_pro": "109.9",
-    "pontos_contra": "115.9",
+    "pontos_pro": "109.1",
+    "pontos_contra": "115.1",
     "saldo": "-6.0"
   },
   "divisao": null,
@@ -58,7 +58,7 @@
         "min": "34.6",
         "pts": "25.0",
         "reb": "10.8",
-        "ast": "2.7",
+        "ast": "2.6",
         "rb": "1.1",
         "toco": "1.5",
         "fg_pct": "53.0",
@@ -74,7 +74,7 @@
       "numero": "18",
       "posicao": "Ala",
       "posicao_sigla": "F",
-      "idade": 22,
+      "idade": 23,
       "altura_m": "2.03",
       "peso_kg": 91,
       "experiencia": 3,
@@ -86,7 +86,7 @@
         "min": "33.9",
         "pts": "18.1",
         "reb": "4.7",
-        "ast": "4.4",
+        "ast": "4.5",
         "rb": "0.8",
         "toco": "1.3",
         "fg_pct": "47.8",
@@ -447,10 +447,7 @@
       "experiencia": 0,
       "universidade": "Tennessee",
       "pais": "Nigeria",
-      "lesao": {
-        "status": "Suspension",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 3,
         "min": "1.7",
@@ -937,9 +934,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 90,
+        "adversario": 96
+      },
+      "resultado": "D"
     },
     {
       "id": "401910107",
@@ -1742,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-12T10:05:05.880Z"
+  "atualizado_em": "2026-12-13T02:57:58.142Z"
 }

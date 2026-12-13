@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 20,
-    "pct": ".200",
-    "atras": "13",
-    "sequencia": "L2",
+    "d": 21,
+    "pct": ".192",
+    "atras": "13.5",
+    "sequencia": "L3",
     "casa": "4-10",
-    "fora": "1-10",
+    "fora": "1-11",
     "ultimos10": "4-6",
-    "pontos_pro": "110.5",
-    "pontos_contra": "120.1",
-    "saldo": "-9.6"
+    "pontos_pro": "110.2",
+    "pontos_contra": "120.7",
+    "saldo": "-10.5"
   },
   "divisao": {
     "nome": "Central",
@@ -398,7 +398,7 @@
       "universidade": "Duke",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -967,9 +967,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 103,
+        "adversario": 136
+      },
+      "resultado": "D"
     },
     {
       "id": "401910109",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-12T10:04:56.346Z"
+  "atualizado_em": "2026-12-13T02:57:52.866Z"
 }

@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 12,
+    "posicao": 11,
     "v": 9,
     "d": 15,
     "pct": ".375",
@@ -83,7 +83,10 @@
       "experiencia": 7,
       "universidade": "Iowa State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 7,
         "min": "27.9",
@@ -1737,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-12T10:04:54.019Z"
+  "atualizado_em": "2026-12-13T02:57:50.864Z"
 }

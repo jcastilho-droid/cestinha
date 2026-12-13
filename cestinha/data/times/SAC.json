@@ -83,10 +83,7 @@
       "experiencia": 13,
       "universidade": "UCLA",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "33.0",
@@ -170,7 +167,10 @@
       "experiencia": 5,
       "universidade": "Iowa",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "31.8",
@@ -1721,5 +1721,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-12T10:05:02.205Z"
+  "atualizado_em": "2026-12-13T02:57:56.511Z"
 }

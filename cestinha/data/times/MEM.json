@@ -14,17 +14,17 @@
     "id": "29",
     "sigla": "MEM",
     "posicao": 5,
-    "v": 16,
+    "v": 17,
     "d": 9,
-    "pct": ".640",
-    "atras": "4",
-    "sequencia": "L1",
-    "casa": "5-6",
+    "pct": ".654",
+    "atras": "3.5",
+    "sequencia": "W1",
+    "casa": "6-6",
     "fora": "11-3",
     "ultimos10": "5-5",
-    "pontos_pro": "114.8",
-    "pontos_contra": "108.5",
-    "saldo": "+6.3"
+    "pontos_pro": "115.6",
+    "pontos_contra": "108.3",
+    "saldo": "+7.3"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -1008,9 +1008,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 136,
+        "adversario": 103
+      },
+      "resultado": "V"
     },
     {
       "id": "401910110",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-12T10:04:55.364Z"
+  "atualizado_em": "2026-12-13T02:57:52.036Z"
 }

@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T10:05:06.133Z",
+  "atualizado_em": "2026-12-13T02:57:58.392Z",
   "fonte": "ESPN",
   "classificacao": {
     "Leste": [
@@ -164,25 +164,9 @@
         "saldo": "-6.0"
       },
       {
-        "id": "27",
-        "sigla": "WSH",
-        "posicao": 11,
-        "v": 9,
-        "d": 15,
-        "pct": ".375",
-        "atras": "8.5",
-        "sequencia": "W2",
-        "casa": "4-7",
-        "fora": "5-8",
-        "ultimos10": "5-5",
-        "pontos_pro": "109.9",
-        "pontos_contra": "115.9",
-        "saldo": "-6.0"
-      },
-      {
         "id": "11",
         "sigla": "IND",
-        "posicao": 12,
+        "posicao": 11,
         "v": 9,
         "d": 15,
         "pct": ".375",
@@ -194,6 +178,22 @@
         "pontos_pro": "113.0",
         "pontos_contra": "114.3",
         "saldo": "-1.3"
+      },
+      {
+        "id": "27",
+        "sigla": "WSH",
+        "posicao": 12,
+        "v": 9,
+        "d": 16,
+        "pct": ".360",
+        "atras": "9",
+        "sequencia": "L1",
+        "casa": "4-8",
+        "fora": "5-8",
+        "ultimos10": "5-5",
+        "pontos_pro": "109.1",
+        "pontos_contra": "115.1",
+        "saldo": "-6.0"
       },
       {
         "id": "17",
@@ -215,33 +215,33 @@
         "id": "30",
         "sigla": "CHA",
         "posicao": 14,
-        "v": 5,
+        "v": 6,
         "d": 17,
-        "pct": ".227",
-        "atras": "11.5",
-        "sequencia": "L3",
+        "pct": ".261",
+        "atras": "11",
+        "sequencia": "W1",
         "casa": "4-8",
-        "fora": "1-9",
-        "ultimos10": "1-9",
-        "pontos_pro": "102.7",
-        "pontos_contra": "110.8",
-        "saldo": "-8.1"
+        "fora": "2-9",
+        "ultimos10": "2-8",
+        "pontos_pro": "102.4",
+        "pontos_contra": "109.9",
+        "saldo": "-7.5"
       },
       {
         "id": "15",
         "sigla": "MIL",
         "posicao": 15,
         "v": 5,
-        "d": 20,
-        "pct": ".200",
-        "atras": "13",
-        "sequencia": "L2",
+        "d": 21,
+        "pct": ".192",
+        "atras": "13.5",
+        "sequencia": "L3",
         "casa": "4-10",
-        "fora": "1-10",
+        "fora": "1-11",
         "ultimos10": "4-6",
-        "pontos_pro": "110.5",
-        "pontos_contra": "120.1",
-        "saldo": "-9.6"
+        "pontos_pro": "110.2",
+        "pontos_contra": "120.7",
+        "saldo": "-10.5"
       }
     ],
     "Oeste": [
@@ -313,17 +313,17 @@
         "id": "29",
         "sigla": "MEM",
         "posicao": 5,
-        "v": 16,
+        "v": 17,
         "d": 9,
-        "pct": ".640",
-        "atras": "4",
-        "sequencia": "L1",
-        "casa": "5-6",
+        "pct": ".654",
+        "atras": "3.5",
+        "sequencia": "W1",
+        "casa": "6-6",
         "fora": "11-3",
         "ultimos10": "5-5",
-        "pontos_pro": "114.8",
-        "pontos_contra": "108.5",
-        "saldo": "+6.3"
+        "pontos_pro": "115.6",
+        "pontos_contra": "108.3",
+        "saldo": "+7.3"
       },
       {
         "id": "22",

@@ -55,7 +55,10 @@
       "experiencia": 12,
       "universidade": "UCLA",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 14,
         "min": "29.3",
@@ -422,7 +425,10 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 14,
         "min": "13.5",
@@ -1759,5 +1765,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-12T10:04:48.205Z"
+  "atualizado_em": "2026-12-13T02:57:48.015Z"
 }

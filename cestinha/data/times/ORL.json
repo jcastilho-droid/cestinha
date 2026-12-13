@@ -52,7 +52,10 @@
       "experiencia": 6,
       "universidade": "Michigan",
       "pais": "Germany",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "36.4",
@@ -448,7 +451,7 @@
       "universidade": "Wagner",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1739,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-12T10:04:58.800Z"
+  "atualizado_em": "2026-12-13T02:57:54.864Z"
 }

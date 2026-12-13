@@ -167,10 +167,7 @@
       "experiencia": 6,
       "universidade": "Western Kentucky",
       "pais": "Nigeria",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 21,
         "min": "17.2",
@@ -198,10 +195,7 @@
       "experiencia": 9,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 22,
         "min": "23.2",
@@ -398,7 +392,7 @@
       "universidade": "Michigan State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1748,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-12T10:04:53.057Z"
+  "atualizado_em": "2026-12-13T02:57:50.063Z"
 }

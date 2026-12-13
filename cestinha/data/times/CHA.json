@@ -14,17 +14,17 @@
     "id": "30",
     "sigla": "CHA",
     "posicao": 14,
-    "v": 5,
+    "v": 6,
     "d": 17,
-    "pct": ".227",
-    "atras": "11.5",
-    "sequencia": "L3",
+    "pct": ".261",
+    "atras": "11",
+    "sequencia": "W1",
     "casa": "4-8",
-    "fora": "1-9",
-    "ultimos10": "1-9",
-    "pontos_pro": "102.7",
-    "pontos_contra": "110.8",
-    "saldo": "-8.1"
+    "fora": "2-9",
+    "ultimos10": "2-8",
+    "pontos_pro": "102.4",
+    "pontos_contra": "109.9",
+    "saldo": "-7.5"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -907,9 +907,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 96,
+        "adversario": 90
+      },
+      "resultado": "V"
     },
     {
       "id": "401910104",
@@ -1740,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-12T10:04:47.699Z"
+  "atualizado_em": "2026-12-13T02:57:47.545Z"
 }
