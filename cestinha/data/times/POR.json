@@ -15,16 +15,16 @@
     "sigla": "POR",
     "posicao": 6,
     "v": 15,
-    "d": 9,
-    "pct": ".625",
-    "atras": "4.5",
-    "sequencia": "L2",
-    "casa": "7-4",
+    "d": 10,
+    "pct": ".600",
+    "atras": "5",
+    "sequencia": "L3",
+    "casa": "7-5",
     "fora": "8-5",
-    "ultimos10": "6-4",
+    "ultimos10": "5-5",
     "pontos_pro": "114.0",
-    "pontos_contra": "110.1",
-    "saldo": "+3.9"
+    "pontos_contra": "110.6",
+    "saldo": "+3.4"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -935,9 +935,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 121
+      },
+      "resultado": "D"
     },
     {
       "id": "401910116",
@@ -1740,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-13T02:57:56.045Z"
+  "atualizado_em": "2026-12-13T10:05:10.559Z"
 }

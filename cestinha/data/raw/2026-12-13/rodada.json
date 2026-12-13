@@ -1,0 +1,163 @@
+{
+  "data_rodada": "2026-12-13",
+  "coletado_em": "2026-12-13T10:04:51.834Z",
+  "fonte": "ESPN",
+  "jogos": [
+    {
+      "id": "401910098",
+      "inicio_utc": "2026-12-13T20:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "17",
+        "sigla": "BKN",
+        "nome": "Brooklyn Nets",
+        "nome_curto": "Nets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "cor": "#000000",
+        "placar": 0,
+        "campanha": "8-15"
+      },
+      "visitante": {
+        "id": "2",
+        "sigla": "BOS",
+        "nome": "Boston Celtics",
+        "nome_curto": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "cor": "#008348",
+        "placar": 0,
+        "campanha": "16-8"
+      }
+    },
+    {
+      "id": "401910099",
+      "inicio_utc": "2026-12-13T20:30Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "25",
+        "sigla": "OKC",
+        "nome": "Oklahoma City Thunder",
+        "nome_curto": "Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "cor": "#007ac1",
+        "placar": 0,
+        "campanha": "12-12"
+      },
+      "visitante": {
+        "id": "28",
+        "sigla": "TOR",
+        "nome": "Toronto Raptors",
+        "nome_curto": "Raptors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "cor": "#d91244",
+        "placar": 0,
+        "campanha": "10-13"
+      }
+    },
+    {
+      "id": "401910100",
+      "inicio_utc": "2026-12-13T22:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "11",
+        "sigla": "IND",
+        "nome": "Indiana Pacers",
+        "nome_curto": "Pacers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "cor": "#0c2340",
+        "placar": 0,
+        "campanha": "9-15"
+      },
+      "visitante": {
+        "id": "8",
+        "sigla": "DET",
+        "nome": "Detroit Pistons",
+        "nome_curto": "Pistons",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+        "cor": "#1d428a",
+        "placar": 0,
+        "campanha": "15-8"
+      }
+    },
+    {
+      "id": "401910101",
+      "inicio_utc": "2026-12-13T23:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "4",
+        "sigla": "CHI",
+        "nome": "Chicago Bulls",
+        "nome_curto": "Bulls",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "cor": "#ce1141",
+        "placar": 0,
+        "campanha": "9-14"
+      },
+      "visitante": {
+        "id": "10",
+        "sigla": "HOU",
+        "nome": "Houston Rockets",
+        "nome_curto": "Rockets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "cor": "#ce0e2d",
+        "placar": 0,
+        "campanha": "19-5"
+      }
+    },
+    {
+      "id": "401910102",
+      "inicio_utc": "2026-12-14T00:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "24",
+        "sigla": "SA",
+        "nome": "San Antonio Spurs",
+        "nome_curto": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "cor": "#000000",
+        "placar": 0,
+        "campanha": "20-5"
+      },
+      "visitante": {
+        "id": "12",
+        "sigla": "LAC",
+        "nome": "LA Clippers",
+        "nome_curto": "Clippers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "cor": "#12173f",
+        "placar": 0,
+        "campanha": "5-18"
+      }
+    },
+    {
+      "id": "401910103",
+      "inicio_utc": "2026-12-14T02:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "23",
+        "sigla": "SAC",
+        "nome": "Sacramento Kings",
+        "nome_curto": "Kings",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "cor": "#5a2d81",
+        "placar": 0,
+        "campanha": "3-20"
+      },
+      "visitante": {
+        "id": "3",
+        "sigla": "NO",
+        "nome": "New Orleans Pelicans",
+        "nome_curto": "Pelicans",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "cor": "#0a2240",
+        "placar": 0,
+        "campanha": "7-18"
+      }
+    }
+  ]
+}

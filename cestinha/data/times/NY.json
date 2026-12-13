@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "18",
     "sigla": "NY",
-    "posicao": 6,
+    "posicao": 7,
     "v": 13,
-    "d": 11,
-    "pct": ".542",
+    "d": 12,
+    "pct": ".520",
     "atras": "4.5",
-    "sequencia": "W1",
+    "sequencia": "L1",
     "casa": "7-6",
-    "fora": "6-5",
-    "ultimos10": "5-5",
-    "pontos_pro": "109.7",
-    "pontos_contra": "106.3",
-    "saldo": "+3.4"
+    "fora": "6-6",
+    "ultimos10": "4-6",
+    "pontos_pro": "109.2",
+    "pontos_contra": "106.2",
+    "saldo": "+3.0"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -945,9 +945,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 98,
+        "adversario": 104
+      },
+      "resultado": "D"
     },
     {
       "id": "401910111",
@@ -1750,5 +1753,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-13T02:57:54.085Z"
+  "atualizado_em": "2026-12-13T10:05:07.894Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 3,
-    "v": 15,
+    "posicao": 2,
+    "v": 16,
     "d": 8,
-    "pct": ".652",
-    "atras": "2",
-    "sequencia": "W1",
-    "casa": "9-3",
+    "pct": ".667",
+    "atras": "1",
+    "sequencia": "W2",
+    "casa": "10-3",
     "fora": "6-5",
     "ultimos10": "8-2",
-    "pontos_pro": "119.4",
-    "pontos_contra": "117.1",
-    "saldo": "+2.3"
+    "pontos_pro": "118.8",
+    "pontos_contra": "116.3",
+    "saldo": "+2.5"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -909,9 +909,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 98
+      },
+      "resultado": "V"
     },
     {
       "id": "401910108",
@@ -1728,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-13T02:57:52.456Z"
+  "atualizado_em": "2026-12-13T10:05:05.732Z"
 }

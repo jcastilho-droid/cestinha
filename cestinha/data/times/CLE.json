@@ -15,16 +15,16 @@
     "sigla": "CLE",
     "posicao": 9,
     "v": 10,
-    "d": 14,
-    "pct": ".417",
+    "d": 15,
+    "pct": ".400",
     "atras": "7.5",
-    "sequencia": "L2",
-    "casa": "7-6",
+    "sequencia": "L3",
+    "casa": "7-7",
     "fora": "3-8",
-    "ultimos10": "3-7",
-    "pontos_pro": "115.3",
-    "pontos_contra": "118.0",
-    "saldo": "-2.7"
+    "ultimos10": "2-8",
+    "pontos_pro": "114.9",
+    "pontos_contra": "117.9",
+    "saldo": "-3.0"
   },
   "divisao": {
     "nome": "Central",
@@ -932,9 +932,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 116
+      },
+      "resultado": "D"
     },
     {
       "id": "401910115",
@@ -1737,5 +1740,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-13T02:57:48.457Z"
+  "atualizado_em": "2026-12-13T10:04:57.353Z"
 }

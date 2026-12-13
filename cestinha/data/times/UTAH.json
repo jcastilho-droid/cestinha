@@ -15,16 +15,16 @@
     "sigla": "UTAH",
     "posicao": 13,
     "v": 7,
-    "d": 18,
-    "pct": ".280",
-    "atras": "13",
-    "sequencia": "W2",
-    "casa": "3-10",
+    "d": 19,
+    "pct": ".269",
+    "atras": "13.5",
+    "sequencia": "L1",
+    "casa": "3-11",
     "fora": "4-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "109.9",
-    "pontos_contra": "114.9",
-    "saldo": "-5.0"
+    "ultimos10": "4-6",
+    "pontos_pro": "110.4",
+    "pontos_contra": "115.8",
+    "saldo": "-5.4"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -987,9 +987,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 137
+      },
+      "resultado": "D"
     },
     {
       "id": "401910113",
@@ -1778,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-13T02:57:57.711Z"
+  "atualizado_em": "2026-12-13T10:05:12.683Z"
 }

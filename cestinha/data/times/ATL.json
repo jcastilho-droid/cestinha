@@ -14,17 +14,17 @@
     "id": "1",
     "sigla": "ATL",
     "posicao": 5,
-    "v": 14,
+    "v": 15,
     "d": 9,
-    "pct": ".609",
-    "atras": "3",
-    "sequencia": "L1",
+    "pct": ".625",
+    "atras": "2",
+    "sequencia": "W1",
     "casa": "6-5",
-    "fora": "8-4",
+    "fora": "9-4",
     "ultimos10": "7-3",
-    "pontos_pro": "114.2",
-    "pontos_contra": "111.6",
-    "saldo": "+2.6"
+    "pontos_pro": "114.5",
+    "pontos_contra": "111.7",
+    "saldo": "+2.8"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -52,7 +52,10 @@
       "experiencia": 6,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "34.3",
@@ -910,9 +913,12 @@
         "sigla": "POR",
         "nome_curto": "Trail Blazers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 121,
+        "adversario": 114
+      },
+      "resultado": "V"
     },
     {
       "id": "401910112",
@@ -1729,5 +1735,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-13T02:57:46.223Z"
+  "atualizado_em": "2026-12-13T10:04:52.570Z"
 }

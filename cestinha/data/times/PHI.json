@@ -15,16 +15,16 @@
     "sigla": "PHI",
     "posicao": 1,
     "v": 18,
-    "d": 7,
-    "pct": ".720",
+    "d": 8,
+    "pct": ".692",
     "atras": "-",
-    "sequencia": "L2",
-    "casa": "10-4",
+    "sequencia": "L3",
+    "casa": "10-5",
     "fora": "8-3",
-    "ultimos10": "6-4",
-    "pontos_pro": "112.1",
-    "pontos_contra": "111.2",
-    "saldo": "+0.9"
+    "ultimos10": "5-5",
+    "pontos_pro": "111.7",
+    "pontos_contra": "111.5",
+    "saldo": "+0.2"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -952,9 +952,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 100,
+        "adversario": 118
+      },
+      "resultado": "D"
     },
     {
       "id": "401910106",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-13T02:57:55.274Z"
+  "atualizado_em": "2026-12-13T10:05:09.560Z"
 }

@@ -14,17 +14,17 @@
     "id": "7",
     "sigla": "DEN",
     "posicao": 9,
-    "v": 12,
+    "v": 13,
     "d": 10,
-    "pct": ".545",
-    "atras": "6.5",
-    "sequencia": "L1",
+    "pct": ".565",
+    "atras": "6",
+    "sequencia": "W1",
     "casa": "5-4",
-    "fora": "6-6",
+    "fora": "7-6",
     "ultimos10": "5-5",
-    "pontos_pro": "114.3",
-    "pontos_contra": "115.8",
-    "saldo": "-1.5"
+    "pontos_pro": "115.3",
+    "pontos_contra": "116.1",
+    "saldo": "-0.8"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -905,9 +905,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 137,
+        "adversario": 123
+      },
+      "resultado": "V"
     },
     {
       "id": "401910116",
@@ -1738,5 +1741,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-13T02:57:49.229Z"
+  "atualizado_em": "2026-12-13T10:04:59.613Z"
 }

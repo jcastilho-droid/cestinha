@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "2",
     "sigla": "BOS",
-    "posicao": 2,
+    "posicao": 3,
     "v": 16,
     "d": 8,
     "pct": ".667",
-    "atras": "1.5",
+    "atras": "1",
     "sequencia": "W4",
     "casa": "7-2",
     "fora": "9-6",
@@ -1754,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-13T02:57:46.654Z"
+  "atualizado_em": "2026-12-13T10:04:53.154Z"
 }

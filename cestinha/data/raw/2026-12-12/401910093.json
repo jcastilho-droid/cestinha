@@ -1,0 +1,2258 @@
+{
+  "id": "401910093",
+  "inicio_utc": "2026-12-13T01:00Z",
+  "status": "final",
+  "periodo": 4,
+  "casa": {
+    "id": "5",
+    "sigla": "CLE",
+    "nome": "Cleveland Cavaliers",
+    "nome_curto": "Cavaliers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "cor": "#860038",
+    "placar": 106,
+    "campanha": "10-15",
+    "jogadores": [
+      {
+        "nome": "Jarrett Allen",
+        "titular": true,
+        "min": 24,
+        "pts": 4,
+        "fg": "2-3",
+        "tres": "0-0",
+        "ll": "0-0",
+        "reb": 3,
+        "ast": 0,
+        "err": 1,
+        "rb": 0,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 2,
+        "faltas": 1,
+        "mais_menos": -6
+      },
+      {
+        "nome": "Evan Mobley",
+        "titular": true,
+        "min": 36,
+        "pts": 25,
+        "fg": "11-16",
+        "tres": "1-4",
+        "ll": "2-8",
+        "reb": 10,
+        "ast": 4,
+        "err": 2,
+        "rb": 2,
+        "toco": 0,
+        "reb_of": 3,
+        "reb_def": 7,
+        "faltas": 2,
+        "mais_menos": -6
+      },
+      {
+        "nome": "James Harden",
+        "titular": true,
+        "min": 37,
+        "pts": 16,
+        "fg": "4-10",
+        "tres": "3-8",
+        "ll": "5-5",
+        "reb": 3,
+        "ast": 9,
+        "err": 2,
+        "rb": 2,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 2,
+        "faltas": 1,
+        "mais_menos": -11
+      },
+      {
+        "nome": "Donovan Mitchell",
+        "titular": true,
+        "min": 37,
+        "pts": 38,
+        "fg": "15-25",
+        "tres": "6-10",
+        "ll": "2-3",
+        "reb": 4,
+        "ast": 4,
+        "err": 4,
+        "rb": 1,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 3,
+        "faltas": 0,
+        "mais_menos": -4
+      },
+      {
+        "nome": "Meleek Thomas",
+        "titular": true,
+        "min": 21,
+        "pts": 6,
+        "fg": "3-8",
+        "tres": "0-3",
+        "ll": "0-0",
+        "reb": 3,
+        "ast": 2,
+        "err": 0,
+        "rb": 1,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 2,
+        "faltas": 4,
+        "mais_menos": -15
+      },
+      {
+        "nome": "Norchad Omier",
+        "titular": false,
+        "min": 15,
+        "pts": 2,
+        "fg": "1-4",
+        "tres": "0-2",
+        "ll": "0-0",
+        "reb": 5,
+        "ast": 2,
+        "err": 1,
+        "rb": 1,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 4,
+        "faltas": 5,
+        "mais_menos": 5
+      },
+      {
+        "nome": "Sam Merrill",
+        "titular": false,
+        "min": 28,
+        "pts": 6,
+        "fg": "2-7",
+        "tres": "0-4",
+        "ll": "2-2",
+        "reb": 4,
+        "ast": 2,
+        "err": 2,
+        "rb": 4,
+        "toco": 2,
+        "reb_of": 2,
+        "reb_def": 2,
+        "faltas": 4,
+        "mais_menos": -1
+      },
+      {
+        "nome": "Peyton Watson",
+        "titular": false,
+        "min": 31,
+        "pts": 7,
+        "fg": "3-8",
+        "tres": "0-5",
+        "ll": "1-2",
+        "reb": 4,
+        "ast": 4,
+        "err": 2,
+        "rb": 1,
+        "toco": 0,
+        "reb_of": 0,
+        "reb_def": 4,
+        "faltas": 1,
+        "mais_menos": -1
+      },
+      {
+        "nome": "Zack Austin",
+        "titular": false,
+        "min": 5,
+        "pts": 2,
+        "fg": "0-3",
+        "tres": "0-3",
+        "ll": "2-2",
+        "reb": 0,
+        "ast": 0,
+        "err": 0,
+        "rb": 1,
+        "toco": 1,
+        "reb_of": 0,
+        "reb_def": 0,
+        "faltas": 0,
+        "mais_menos": -7
+      },
+      {
+        "nome": "Tyrese Proctor",
+        "titular": false,
+        "min": 6,
+        "pts": 0,
+        "fg": "0-2",
+        "tres": "0-2",
+        "ll": "0-0",
+        "reb": 0,
+        "ast": 0,
+        "err": 0,
+        "rb": 0,
+        "toco": 0,
+        "reb_of": 0,
+        "reb_def": 0,
+        "faltas": 2,
+        "mais_menos": -4
+      }
+    ],
+    "nao_jogaram": [
+      {
+        "nome": "Mario Hezonja",
+        "motivo": "COACH'S DECISION"
+      },
+      {
+        "nome": "Thomas Bryant",
+        "motivo": "COACH'S DECISION"
+      },
+      {
+        "nome": "Jaylon Tyson",
+        "motivo": "COACH'S DECISION"
+      },
+      {
+        "nome": "Craig Porter Jr.",
+        "motivo": "COACH'S DECISION"
+      }
+    ],
+    "estatisticas": {
+      "fg": "41-86",
+      "fg_pct": "48",
+      "tres": "10-41",
+      "tres_pct": "24",
+      "ll": "14-22",
+      "reb": "36",
+      "ast": "27",
+      "err": "15",
+      "pontos_garrafao": "60",
+      "pontos_contra_ataque": "15",
+      "maior_vantagem": "13"
+    },
+    "parciais": [
+      31,
+      26,
+      24,
+      25
+    ],
+    "vencedor": false
+  },
+  "visitante": {
+    "id": "9",
+    "sigla": "GS",
+    "nome": "Golden State Warriors",
+    "nome_curto": "Warriors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "cor": "#fdb927",
+    "placar": 116,
+    "campanha": "14-10",
+    "jogadores": [
+      {
+        "nome": "Gui Santos",
+        "titular": true,
+        "min": 25,
+        "pts": 6,
+        "fg": "1-6",
+        "tres": "0-4",
+        "ll": "4-6",
+        "reb": 1,
+        "ast": 4,
+        "err": 2,
+        "rb": 0,
+        "toco": 0,
+        "reb_of": 0,
+        "reb_def": 1,
+        "faltas": 0,
+        "mais_menos": 14
+      },
+      {
+        "nome": "Yaxel Lendeborg",
+        "titular": true,
+        "min": 36,
+        "pts": 27,
+        "fg": "12-20",
+        "tres": "3-7",
+        "ll": "0-0",
+        "reb": 7,
+        "ast": 9,
+        "err": 3,
+        "rb": 2,
+        "toco": 2,
+        "reb_of": 1,
+        "reb_def": 6,
+        "faltas": 0,
+        "mais_menos": -7
+      },
+      {
+        "nome": "Charles Bassey",
+        "titular": true,
+        "min": 24,
+        "pts": 12,
+        "fg": "4-5",
+        "tres": "0-0",
+        "ll": "4-6",
+        "reb": 7,
+        "ast": 3,
+        "err": 2,
+        "rb": 1,
+        "toco": 1,
+        "reb_of": 1,
+        "reb_def": 6,
+        "faltas": 3,
+        "mais_menos": 12
+      },
+      {
+        "nome": "Stephen Curry",
+        "titular": true,
+        "min": 30,
+        "pts": 24,
+        "fg": "9-16",
+        "tres": "3-9",
+        "ll": "3-3",
+        "reb": 4,
+        "ast": 2,
+        "err": 2,
+        "rb": 0,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 3,
+        "faltas": 1,
+        "mais_menos": 15
+      },
+      {
+        "nome": "Brandin Podziemski",
+        "titular": true,
+        "min": 37,
+        "pts": 24,
+        "fg": "8-10",
+        "tres": "4-5",
+        "ll": "4-4",
+        "reb": 6,
+        "ast": 6,
+        "err": 1,
+        "rb": 1,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 5,
+        "faltas": 2,
+        "mais_menos": 11
+      },
+      {
+        "nome": "Georges Niang",
+        "titular": false,
+        "min": 18,
+        "pts": 6,
+        "fg": "2-5",
+        "tres": "2-3",
+        "ll": "0-0",
+        "reb": 2,
+        "ast": 0,
+        "err": 2,
+        "rb": 0,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 1,
+        "faltas": 1,
+        "mais_menos": 15
+      },
+      {
+        "nome": "Graham Ike",
+        "titular": false,
+        "min": 2,
+        "pts": 0,
+        "fg": "0-0",
+        "tres": "0-0",
+        "ll": "0-0",
+        "reb": 0,
+        "ast": 0,
+        "err": 0,
+        "rb": 0,
+        "toco": 0,
+        "reb_of": 0,
+        "reb_def": 0,
+        "faltas": 1,
+        "mais_menos": 4
+      },
+      {
+        "nome": "Al Horford",
+        "titular": false,
+        "min": 21,
+        "pts": 5,
+        "fg": "2-5",
+        "tres": "1-3",
+        "ll": "0-0",
+        "reb": 4,
+        "ast": 2,
+        "err": 2,
+        "rb": 0,
+        "toco": 1,
+        "reb_of": 0,
+        "reb_def": 4,
+        "faltas": 1,
+        "mais_menos": -9
+      },
+      {
+        "nome": "Gary Payton II",
+        "titular": false,
+        "min": 10,
+        "pts": 0,
+        "fg": "0-1",
+        "tres": "0-1",
+        "ll": "0-0",
+        "reb": 4,
+        "ast": 2,
+        "err": 2,
+        "rb": 2,
+        "toco": 0,
+        "reb_of": 1,
+        "reb_def": 3,
+        "faltas": 1,
+        "mais_menos": 6
+      },
+      {
+        "nome": "De'Anthony Melton",
+        "titular": false,
+        "min": 24,
+        "pts": 10,
+        "fg": "3-7",
+        "tres": "2-4",
+        "ll": "2-3",
+        "reb": 3,
+        "ast": 3,
+        "err": 3,
+        "rb": 2,
+        "toco": 1,
+        "reb_of": 0,
+        "reb_def": 3,
+        "faltas": 2,
+        "mais_menos": 0
+      },
+      {
+        "nome": "Brandon Williams",
+        "titular": false,
+        "min": 13,
+        "pts": 2,
+        "fg": "0-1",
+        "tres": "0-0",
+        "ll": "2-4",
+        "reb": 0,
+        "ast": 0,
+        "err": 1,
+        "rb": 0,
+        "toco": 0,
+        "reb_of": 0,
+        "reb_def": 0,
+        "faltas": 2,
+        "mais_menos": -11
+      }
+    ],
+    "nao_jogaram": [
+      {
+        "nome": "Draymond Green",
+        "motivo": "RIGHT SHOULDER"
+      },
+      {
+        "nome": "Malevy Leons",
+        "motivo": "COACH'S DECISION"
+      },
+      {
+        "nome": "LJ Cryer",
+        "motivo": "COACH'S DECISION"
+      },
+      {
+        "nome": "Will Richard",
+        "motivo": "COACH'S DECISION"
+      }
+    ],
+    "estatisticas": {
+      "fg": "41-76",
+      "fg_pct": "54",
+      "tres": "15-36",
+      "tres_pct": "42",
+      "ll": "19-26",
+      "reb": "38",
+      "ast": "31",
+      "err": "22",
+      "pontos_garrafao": "44",
+      "pontos_contra_ataque": "14",
+      "maior_vantagem": "17"
+    },
+    "parciais": [
+      23,
+      28,
+      32,
+      33
+    ],
+    "vencedor": true
+  },
+  "fonte": "ESPN",
+  "link_fonte": "https://www.espn.com/nba/game/_/gameId/401910093",
+  "data_rodada": "2026-12-12",
+  "prorrogacoes": 0,
+  "local": "Rocket Arena, Cleveland",
+  "arena": {
+    "id": "3417",
+    "nome": "Rocket Arena",
+    "cidade": "Cleveland",
+    "foto": "https://a.espncdn.com/i/venues/nba/day/3417.jpg"
+  },
+  "serie": {
+    "tipo": "season",
+    "resumo_en": "GS leads series 1-0"
+  },
+  "temporada": {
+    "ano": 2027,
+    "tipo": 2
+  },
+  "lances_finais": [
+    {
+      "periodo": 4,
+      "relogio": "1:56",
+      "lance_en": "Brandin Podziemski makes driving layup (Yaxel Lendeborg assists)",
+      "placar": "110-98"
+    },
+    {
+      "periodo": 4,
+      "relogio": "1:39",
+      "lance_en": "Donovan Mitchell makes free throw 1 of 3",
+      "placar": "110-99"
+    },
+    {
+      "periodo": 4,
+      "relogio": "1:39",
+      "lance_en": "Donovan Mitchell makes free throw 3 of 3",
+      "placar": "110-100"
+    },
+    {
+      "periodo": 4,
+      "relogio": "1:21",
+      "lance_en": "Al Horford makes layup (Stephen Curry assists)",
+      "placar": "112-100"
+    },
+    {
+      "periodo": 4,
+      "relogio": "1:11",
+      "lance_en": "Peyton Watson makes 1-foot layup (James Harden assists)",
+      "placar": "112-102"
+    },
+    {
+      "periodo": 4,
+      "relogio": "56.5",
+      "lance_en": "Yaxel Lendeborg makes 1-foot dunk (Al Horford assists)",
+      "placar": "114-102"
+    },
+    {
+      "periodo": 4,
+      "relogio": "43.0",
+      "lance_en": "Donovan Mitchell makes driving layup (Evan Mobley assists)",
+      "placar": "114-104"
+    },
+    {
+      "periodo": 4,
+      "relogio": "38.9",
+      "lance_en": "Brandin Podziemski makes free throw 1 of 2",
+      "placar": "115-104"
+    },
+    {
+      "periodo": 4,
+      "relogio": "38.9",
+      "lance_en": "Brandin Podziemski makes free throw 2 of 2",
+      "placar": "116-104"
+    },
+    {
+      "periodo": 4,
+      "relogio": "30.9",
+      "lance_en": "Peyton Watson makes 8-foot two point shot",
+      "placar": "116-106"
+    }
+  ],
+  "fluxo": [
+    [
+      0,
+      0
+    ],
+    [
+      43,
+      -1
+    ],
+    [
+      43,
+      -2
+    ],
+    [
+      60,
+      -1
+    ],
+    [
+      95,
+      1
+    ],
+    [
+      124,
+      3
+    ],
+    [
+      157,
+      5
+    ],
+    [
+      174,
+      7
+    ],
+    [
+      200,
+      5
+    ],
+    [
+      242,
+      2
+    ],
+    [
+      267,
+      5
+    ],
+    [
+      295,
+      8
+    ],
+    [
+      310,
+      6
+    ],
+    [
+      351,
+      4
+    ],
+    [
+      399,
+      6
+    ],
+    [
+      419,
+      5
+    ],
+    [
+      419,
+      4
+    ],
+    [
+      443,
+      2
+    ],
+    [
+      476,
+      1
+    ],
+    [
+      488,
+      3
+    ],
+    [
+      514,
+      6
+    ],
+    [
+      542,
+      7
+    ],
+    [
+      542,
+      8
+    ],
+    [
+      567,
+      6
+    ],
+    [
+      577,
+      9
+    ],
+    [
+      603,
+      6
+    ],
+    [
+      665,
+      8
+    ],
+    [
+      688,
+      7
+    ],
+    [
+      688,
+      6
+    ],
+    [
+      713,
+      8
+    ],
+    [
+      736,
+      11
+    ],
+    [
+      777,
+      13
+    ],
+    [
+      788,
+      10
+    ],
+    [
+      796,
+      11
+    ],
+    [
+      857,
+      9
+    ],
+    [
+      902,
+      11
+    ],
+    [
+      916,
+      10
+    ],
+    [
+      916,
+      9
+    ],
+    [
+      942,
+      10
+    ],
+    [
+      942,
+      11
+    ],
+    [
+      981,
+      9
+    ],
+    [
+      1012,
+      7
+    ],
+    [
+      1043,
+      4
+    ],
+    [
+      1064,
+      1
+    ],
+    [
+      1095,
+      2
+    ],
+    [
+      1095,
+      3
+    ],
+    [
+      1095,
+      4
+    ],
+    [
+      1142,
+      1
+    ],
+    [
+      1186,
+      3
+    ],
+    [
+      1211,
+      5
+    ],
+    [
+      1254,
+      8
+    ],
+    [
+      1308,
+      11
+    ],
+    [
+      1349,
+      8
+    ],
+    [
+      1361,
+      9
+    ],
+    [
+      1385,
+      6
+    ],
+    [
+      1422,
+      7
+    ],
+    [
+      1440,
+      9
+    ],
+    [
+      1476,
+      4
+    ],
+    [
+      1509,
+      2
+    ],
+    [
+      1525,
+      4
+    ],
+    [
+      1562,
+      2
+    ],
+    [
+      1588,
+      4
+    ],
+    [
+      1603,
+      1
+    ],
+    [
+      1603,
+      0
+    ],
+    [
+      1614,
+      2
+    ],
+    [
+      1668,
+      4
+    ],
+    [
+      1690,
+      1
+    ],
+    [
+      1718,
+      3
+    ],
+    [
+      1730,
+      2
+    ],
+    [
+      1730,
+      1
+    ],
+    [
+      1773,
+      -2
+    ],
+    [
+      1808,
+      -5
+    ],
+    [
+      1835,
+      -4
+    ],
+    [
+      1853,
+      -2
+    ],
+    [
+      1886,
+      0
+    ],
+    [
+      1920,
+      2
+    ],
+    [
+      1947,
+      0
+    ],
+    [
+      1970,
+      -2
+    ],
+    [
+      1970,
+      -1
+    ],
+    [
+      1994,
+      1
+    ],
+    [
+      2053,
+      3
+    ],
+    [
+      2061,
+      2
+    ],
+    [
+      2072,
+      0
+    ],
+    [
+      2083,
+      2
+    ],
+    [
+      2109,
+      1
+    ],
+    [
+      2160,
+      -2
+    ],
+    [
+      2178,
+      -4
+    ],
+    [
+      2219,
+      -1
+    ],
+    [
+      2264,
+      -3
+    ],
+    [
+      2290,
+      -5
+    ],
+    [
+      2317,
+      -3
+    ],
+    [
+      2340,
+      -6
+    ],
+    [
+      2367,
+      -7
+    ],
+    [
+      2367,
+      -8
+    ],
+    [
+      2452,
+      -10
+    ],
+    [
+      2478,
+      -7
+    ],
+    [
+      2505,
+      -9
+    ],
+    [
+      2550,
+      -11
+    ],
+    [
+      2569,
+      -9
+    ],
+    [
+      2583,
+      -10
+    ],
+    [
+      2606,
+      -12
+    ],
+    [
+      2626,
+      -14
+    ],
+    [
+      2656,
+      -17
+    ],
+    [
+      2667,
+      -15
+    ],
+    [
+      2696,
+      -12
+    ],
+    [
+      2729,
+      -10
+    ],
+    [
+      2764,
+      -12
+    ],
+    [
+      2781,
+      -11
+    ],
+    [
+      2781,
+      -10
+    ],
+    [
+      2799,
+      -12
+    ],
+    [
+      2809,
+      -10
+    ],
+    [
+      2824,
+      -12
+    ],
+    [
+      2837,
+      -10
+    ],
+    [
+      2841,
+      -11
+    ],
+    [
+      2841,
+      -12
+    ],
+    [
+      2849,
+      -10
+    ]
+  ],
+  "arremessos": [
+    [
+      44,
+      17,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      0,
+      1,
+      "c",
+      2
+    ],
+    [
+      27,
+      0,
+      0,
+      "v",
+      2
+    ],
+    [
+      24,
+      4,
+      1,
+      "c",
+      2
+    ],
+    [
+      25,
+      11,
+      0,
+      "v",
+      2
+    ],
+    [
+      25,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      24,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      23,
+      6,
+      1,
+      "v",
+      2
+    ],
+    [
+      48,
+      10,
+      1,
+      "v",
+      3
+    ],
+    [
+      48,
+      10,
+      1,
+      "c",
+      3
+    ],
+    [
+      40,
+      22,
+      0,
+      "c",
+      3
+    ],
+    [
+      38,
+      21,
+      1,
+      "c",
+      3
+    ],
+    [
+      34,
+      13,
+      1,
+      "v",
+      2
+    ],
+    [
+      36,
+      7,
+      0,
+      "c",
+      2
+    ],
+    [
+      25,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      46,
+      15,
+      0,
+      "c",
+      3
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      24,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      25,
+      1,
+      0,
+      "c",
+      2
+    ],
+    [
+      37,
+      23,
+      0,
+      "c",
+      3
+    ],
+    [
+      25,
+      2,
+      1,
+      "c",
+      2
+    ],
+    [
+      2,
+      0,
+      1,
+      "c",
+      3
+    ],
+    [
+      25,
+      13,
+      1,
+      "v",
+      2
+    ],
+    [
+      45,
+      15,
+      1,
+      "c",
+      3
+    ],
+    [
+      47,
+      14,
+      1,
+      "v",
+      3
+    ],
+    [
+      48,
+      0,
+      0,
+      "c",
+      3
+    ],
+    [
+      37,
+      5,
+      0,
+      "c",
+      2
+    ],
+    [
+      49,
+      4,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      49,
+      -2,
+      0,
+      "c",
+      3
+    ],
+    [
+      32,
+      2,
+      0,
+      "v",
+      2
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      38,
+      31,
+      0,
+      "v",
+      3
+    ],
+    [
+      49,
+      6,
+      1,
+      "c",
+      3
+    ],
+    [
+      30,
+      20,
+      0,
+      "v",
+      2
+    ],
+    [
+      12,
+      22,
+      0,
+      "c",
+      3
+    ],
+    [
+      40,
+      15,
+      1,
+      "c",
+      2
+    ],
+    [
+      24,
+      36,
+      1,
+      "v",
+      3
+    ],
+    [
+      22,
+      7,
+      0,
+      "v",
+      2
+    ],
+    [
+      7,
+      19,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      3,
+      0,
+      "c",
+      2
+    ],
+    [
+      24,
+      2,
+      0,
+      "c",
+      2
+    ],
+    [
+      26,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      1,
+      -1,
+      0,
+      "c",
+      3
+    ],
+    [
+      26,
+      3,
+      0,
+      "v",
+      2
+    ],
+    [
+      25,
+      2,
+      1,
+      "c",
+      2
+    ],
+    [
+      10,
+      19,
+      0,
+      "c",
+      3
+    ],
+    [
+      41,
+      19,
+      0,
+      "v",
+      3
+    ],
+    [
+      48,
+      0,
+      0,
+      "c",
+      3
+    ],
+    [
+      31,
+      3,
+      1,
+      "v",
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      "c",
+      3
+    ],
+    [
+      27,
+      2,
+      1,
+      "v",
+      2
+    ],
+    [
+      27,
+      7,
+      0,
+      "c",
+      2
+    ],
+    [
+      4,
+      15,
+      1,
+      "v",
+      3
+    ],
+    [
+      38,
+      23,
+      0,
+      "c",
+      3
+    ],
+    [
+      49,
+      -1,
+      1,
+      "v",
+      3
+    ],
+    [
+      2,
+      1,
+      0,
+      "c",
+      3
+    ],
+    [
+      26,
+      1,
+      0,
+      "v",
+      2
+    ],
+    [
+      42,
+      18,
+      0,
+      "v",
+      3
+    ],
+    [
+      29,
+      25,
+      0,
+      "c",
+      3
+    ],
+    [
+      6,
+      17,
+      1,
+      "v",
+      3
+    ],
+    [
+      36,
+      22,
+      0,
+      "c",
+      3
+    ],
+    [
+      25,
+      2,
+      1,
+      "c",
+      2
+    ],
+    [
+      46,
+      13,
+      0,
+      "v",
+      3
+    ],
+    [
+      33,
+      2,
+      1,
+      "c",
+      2
+    ],
+    [
+      26,
+      10,
+      0,
+      "v",
+      2
+    ],
+    [
+      2,
+      3,
+      1,
+      "c",
+      3
+    ],
+    [
+      7,
+      19,
+      0,
+      "v",
+      3
+    ],
+    [
+      43,
+      17,
+      0,
+      "c",
+      3
+    ],
+    [
+      26,
+      2,
+      0,
+      "c",
+      2
+    ],
+    [
+      38,
+      22,
+      1,
+      "c",
+      3
+    ],
+    [
+      2,
+      3,
+      1,
+      "v",
+      3
+    ],
+    [
+      5,
+      18,
+      0,
+      "v",
+      3
+    ],
+    [
+      25,
+      2,
+      0,
+      "c",
+      2
+    ],
+    [
+      47,
+      15,
+      1,
+      "v",
+      3
+    ],
+    [
+      49,
+      11,
+      0,
+      "c",
+      3
+    ],
+    [
+      25,
+      2,
+      0,
+      "v",
+      2
+    ],
+    [
+      25,
+      -1,
+      1,
+      "v",
+      2
+    ],
+    [
+      25,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      1,
+      10,
+      0,
+      "c",
+      3
+    ],
+    [
+      45,
+      19,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      4,
+      15,
+      0,
+      "c",
+      3
+    ],
+    [
+      24,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      22,
+      3,
+      0,
+      "c",
+      2
+    ],
+    [
+      26,
+      0,
+      1,
+      "c",
+      2
+    ],
+    [
+      46,
+      14,
+      0,
+      "v",
+      3
+    ],
+    [
+      18,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      21,
+      8,
+      1,
+      "c",
+      2
+    ],
+    [
+      10,
+      21,
+      1,
+      "v",
+      3
+    ],
+    [
+      22,
+      4,
+      1,
+      "c",
+      2
+    ],
+    [
+      44,
+      19,
+      0,
+      "v",
+      3
+    ],
+    [
+      44,
+      15,
+      0,
+      "c",
+      3
+    ],
+    [
+      29,
+      3,
+      0,
+      "v",
+      2
+    ],
+    [
+      1,
+      1,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      2,
+      1,
+      "c",
+      2
+    ],
+    [
+      2,
+      -1,
+      1,
+      "v",
+      3
+    ],
+    [
+      27,
+      7,
+      1,
+      "c",
+      2
+    ],
+    [
+      47,
+      13,
+      0,
+      "c",
+      3
+    ],
+    [
+      26,
+      1,
+      0,
+      "c",
+      2
+    ],
+    [
+      26,
+      25,
+      0,
+      "v",
+      3
+    ],
+    [
+      19,
+      25,
+      1,
+      "v",
+      3
+    ],
+    [
+      18,
+      6,
+      0,
+      "c",
+      2
+    ],
+    [
+      48,
+      -3,
+      1,
+      "v",
+      3
+    ],
+    [
+      30,
+      8,
+      1,
+      "c",
+      2
+    ],
+    [
+      25,
+      7,
+      0,
+      "v",
+      2
+    ],
+    [
+      26,
+      3,
+      0,
+      "v",
+      2
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      "v",
+      3
+    ],
+    [
+      2,
+      1,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      3,
+      1,
+      "c",
+      2
+    ],
+    [
+      25,
+      0,
+      1,
+      "v",
+      2
+    ],
+    [
+      17,
+      23,
+      0,
+      "c",
+      3
+    ],
+    [
+      28,
+      11,
+      1,
+      "v",
+      2
+    ],
+    [
+      11,
+      22,
+      0,
+      "c",
+      3
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      34,
+      12,
+      1,
+      "v",
+      2
+    ],
+    [
+      25,
+      2,
+      1,
+      "c",
+      2
+    ],
+    [
+      27,
+      16,
+      0,
+      "v",
+      2
+    ],
+    [
+      9,
+      20,
+      0,
+      "c",
+      3
+    ],
+    [
+      48,
+      4,
+      0,
+      "c",
+      3
+    ],
+    [
+      2,
+      0,
+      1,
+      "v",
+      3
+    ],
+    [
+      5,
+      14,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      2,
+      1,
+      "v",
+      2
+    ],
+    [
+      9,
+      21,
+      0,
+      "c",
+      3
+    ],
+    [
+      25,
+      29,
+      0,
+      "v",
+      3
+    ],
+    [
+      36,
+      24,
+      1,
+      "c",
+      3
+    ],
+    [
+      48,
+      4,
+      0,
+      "v",
+      3
+    ],
+    [
+      33,
+      15,
+      1,
+      "v",
+      2
+    ],
+    [
+      26,
+      2,
+      0,
+      "c",
+      2
+    ],
+    [
+      28,
+      26,
+      0,
+      "c",
+      3
+    ],
+    [
+      35,
+      21,
+      1,
+      "v",
+      2
+    ],
+    [
+      36,
+      22,
+      0,
+      "c",
+      3
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      2,
+      -1,
+      1,
+      "v",
+      3
+    ],
+    [
+      8,
+      20,
+      0,
+      "c",
+      3
+    ],
+    [
+      48,
+      -1,
+      0,
+      "v",
+      3
+    ],
+    [
+      26,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      48,
+      0,
+      1,
+      "c",
+      3
+    ],
+    [
+      25,
+      5,
+      1,
+      "v",
+      2
+    ],
+    [
+      42,
+      18,
+      0,
+      "c",
+      3
+    ],
+    [
+      25,
+      3,
+      1,
+      "v",
+      2
+    ],
+    [
+      25,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      30,
+      25,
+      0,
+      "c",
+      3
+    ],
+    [
+      24,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      34,
+      3,
+      0,
+      "c",
+      2
+    ],
+    [
+      24,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      21,
+      26,
+      0,
+      "c",
+      3
+    ],
+    [
+      2,
+      12,
+      1,
+      "v",
+      3
+    ],
+    [
+      25,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      12,
+      22,
+      1,
+      "c",
+      3
+    ],
+    [
+      26,
+      2,
+      0,
+      "v",
+      2
+    ],
+    [
+      25,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      45,
+      18,
+      0,
+      "v",
+      3
+    ],
+    [
+      25,
+      0,
+      1,
+      "v",
+      2
+    ],
+    [
+      25,
+      0,
+      1,
+      "v",
+      2
+    ],
+    [
+      25,
+      1,
+      0,
+      "c",
+      2
+    ],
+    [
+      25,
+      -1,
+      1,
+      "c",
+      2
+    ],
+    [
+      25,
+      1,
+      1,
+      "v",
+      2
+    ],
+    [
+      26,
+      1,
+      1,
+      "c",
+      2
+    ],
+    [
+      30,
+      7,
+      1,
+      "c",
+      2
+    ]
+  ],
+  "trocas_de_lideranca": "6",
+  "classificacao_divisao": [
+    {
+      "grupo_en": "2026-27 Pacific Standings",
+      "times": [
+        {
+          "time": "LA Lakers",
+          "v": "18",
+          "d": "6",
+          "atras": "-",
+          "sequencia": "L1"
+        },
+        {
+          "time": "Golden State",
+          "v": "14",
+          "d": "10",
+          "atras": "4",
+          "sequencia": "W3"
+        },
+        {
+          "time": "Phoenix",
+          "v": "10",
+          "d": "14",
+          "atras": "8",
+          "sequencia": "L3"
+        },
+        {
+          "time": "LA Clippers",
+          "v": "5",
+          "d": "18",
+          "atras": "12.5",
+          "sequencia": "L3"
+        },
+        {
+          "time": "Sacramento",
+          "v": "3",
+          "d": "20",
+          "atras": "14.5",
+          "sequencia": "W1"
+        }
+      ]
+    },
+    {
+      "grupo_en": "2026-27 Central Standings",
+      "times": [
+        {
+          "time": "Detroit",
+          "v": "15",
+          "d": "8",
+          "atras": "-",
+          "sequencia": "W1"
+        },
+        {
+          "time": "Cleveland",
+          "v": "10",
+          "d": "15",
+          "atras": "6",
+          "sequencia": "L3"
+        },
+        {
+          "time": "Chicago",
+          "v": "9",
+          "d": "14",
+          "atras": "6",
+          "sequencia": "W1"
+        },
+        {
+          "time": "Indiana",
+          "v": "9",
+          "d": "15",
+          "atras": "6.5",
+          "sequencia": "L1"
+        },
+        {
+          "time": "Milwaukee",
+          "v": "5",
+          "d": "21",
+          "atras": "11.5",
+          "sequencia": "L3"
+        }
+      ]
+    }
+  ],
+  "fotos_jogo": [],
+  "foto_jogo": null,
+  "foto_jogo_verificada": true,
+  "materia_fonte": {
+    "titulo_en": "Yaxel Lendeborg scores 27, Stephen Curry 24 as Warriors roll to 116-106 win over slumping Cavaliers",
+    "resumo_en": "Rookie Yaxel Lendeborg scored 27, Stephen Curry added 24 in his third game back from injury and the Golden State Warriors began a five-game road trip with a 116-106 win over the slumping Cleveland Cavaliers on Saturday night.",
+    "link": "http://www.espn.com/nba/recap?gameId=401910093"
+  }
+}
