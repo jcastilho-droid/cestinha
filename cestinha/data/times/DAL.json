@@ -422,7 +422,10 @@
       "experiencia": 4,
       "universidade": "Michigan",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 8,
         "min": "3.6",
@@ -1752,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-13T10:04:58.749Z"
+  "atualizado_em": "2026-12-13T17:49:38.014Z"
 }
