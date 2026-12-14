@@ -14,17 +14,17 @@
     "id": "3",
     "sigla": "NO",
     "posicao": 12,
-    "v": 7,
+    "v": 8,
     "d": 18,
-    "pct": ".280",
+    "pct": ".308",
     "atras": "13",
-    "sequencia": "L3",
+    "sequencia": "W1",
     "casa": "4-10",
-    "fora": "3-8",
-    "ultimos10": "2-8",
-    "pontos_pro": "114.4",
-    "pontos_contra": "120.8",
-    "saldo": "-6.4"
+    "fora": "4-8",
+    "ultimos10": "3-7",
+    "pontos_pro": "114.7",
+    "pontos_contra": "120.3",
+    "saldo": "-5.6"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -71,7 +71,7 @@
     {
       "id": "4278104",
       "nome": "Michael Porter Jr.",
-      "numero": null,
+      "numero": "5",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 28,
@@ -155,7 +155,7 @@
     {
       "id": "4437244",
       "nome": "Jalen Green",
-      "numero": null,
+      "numero": "4",
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 24,
@@ -469,7 +469,7 @@
     {
       "id": "3907823",
       "nome": "Terance Mann",
-      "numero": null,
+      "numero": "3",
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 30,
@@ -987,9 +987,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 122,
+        "adversario": 110
+      },
+      "resultado": "V"
     },
     {
       "id": "401910114",
@@ -1778,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-13T17:49:43.101Z"
+  "atualizado_em": "2026-12-14T07:58:26.657Z"
 }

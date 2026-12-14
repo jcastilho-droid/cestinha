@@ -15,16 +15,16 @@
     "sigla": "HOU",
     "posicao": 2,
     "v": 19,
-    "d": 5,
-    "pct": ".792",
-    "atras": "0.5",
-    "sequencia": "W7",
+    "d": 6,
+    "pct": ".760",
+    "atras": "1.5",
+    "sequencia": "L1",
     "casa": "13-1",
-    "fora": "6-4",
+    "fora": "6-5",
     "ultimos10": "8-2",
-    "pontos_pro": "118.8",
-    "pontos_contra": "109.3",
-    "saldo": "+9.5"
+    "pontos_pro": "118.3",
+    "pontos_contra": "109.5",
+    "saldo": "+8.8"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -910,9 +910,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401910111",
@@ -1715,5 +1718,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-13T17:49:39.823Z"
+  "atualizado_em": "2026-12-14T07:58:21.749Z"
 }

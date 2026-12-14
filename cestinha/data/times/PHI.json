@@ -198,7 +198,10 @@
       "experiencia": 5,
       "universidade": null,
       "pais": null,
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 8,
         "min": "19.3",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-13T17:49:44.863Z"
+  "atualizado_em": "2026-12-14T07:58:29.967Z"
 }

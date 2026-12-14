@@ -13,17 +13,17 @@
   "classificacao": {
     "id": "2",
     "sigla": "BOS",
-    "posicao": 3,
-    "v": 16,
+    "posicao": 2,
+    "v": 17,
     "d": 8,
-    "pct": ".667",
-    "atras": "1",
-    "sequencia": "W4",
+    "pct": ".680",
+    "atras": "0.5",
+    "sequencia": "W5",
     "casa": "7-2",
-    "fora": "9-6",
-    "ultimos10": "5-5",
-    "pontos_pro": "111.3",
-    "pontos_contra": "102.7",
+    "fora": "10-6",
+    "ultimos10": "6-4",
+    "pontos_pro": "111.4",
+    "pontos_contra": "102.8",
     "saldo": "+8.6"
   },
   "divisao": {
@@ -84,7 +84,7 @@
       "universidade": "Fresno State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -174,7 +174,7 @@
       "universidade": "Utah State",
       "pais": "Portugal",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -952,9 +952,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 105
+      },
+      "resultado": "V"
     },
     {
       "id": "401910107",
@@ -1757,5 +1760,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-13T17:49:35.721Z"
+  "atualizado_em": "2026-12-14T07:58:16.510Z"
 }

@@ -17,7 +17,7 @@
     "v": 19,
     "d": 7,
     "pct": ".731",
-    "atras": "1.5",
+    "atras": "2",
     "sequencia": "W1",
     "casa": "10-4",
     "fora": "9-3",
@@ -199,7 +199,7 @@
       "universidade": "Illinois",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -342,7 +342,7 @@
       "universidade": null,
       "pais": "France",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1752,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-13T17:49:42.687Z"
+  "atualizado_em": "2026-12-14T07:58:26.146Z"
 }

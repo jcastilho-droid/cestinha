@@ -55,7 +55,10 @@
       "experiencia": 9,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "35.0",
@@ -1753,5 +1756,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-13T17:49:43.521Z"
+  "atualizado_em": "2026-12-14T07:58:27.424Z"
 }

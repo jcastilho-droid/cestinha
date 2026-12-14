@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 5,
-    "d": 18,
-    "pct": ".217",
-    "atras": "14",
-    "sequencia": "L3",
+    "d": 19,
+    "pct": ".208",
+    "atras": "15",
+    "sequencia": "L4",
     "casa": "4-7",
-    "fora": "1-11",
+    "fora": "1-12",
     "ultimos10": "1-9",
-    "pontos_pro": "109.5",
-    "pontos_contra": "115.4",
-    "saldo": "-5.9"
+    "pontos_pro": "109.3",
+    "pontos_contra": "115.3",
+    "saldo": "-6.0"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -961,9 +961,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 111
+      },
+      "resultado": "D"
     },
     {
       "id": "401910118",
@@ -1780,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-13T17:49:40.700Z"
+  "atualizado_em": "2026-12-14T07:58:22.910Z"
 }

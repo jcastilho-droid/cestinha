@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 2,
+    "posicao": 3,
     "v": 16,
     "d": 8,
     "pct": ".667",
@@ -165,7 +165,7 @@
       "universidade": "Arizona",
       "pais": "Sweden",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1731,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-13T17:49:41.898Z"
+  "atualizado_em": "2026-12-14T07:58:24.709Z"
 }

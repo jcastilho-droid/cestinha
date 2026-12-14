@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 10,
-    "v": 9,
+    "posicao": 9,
+    "v": 10,
     "d": 14,
-    "pct": ".391",
-    "atras": "7.5",
-    "sequencia": "W1",
-    "casa": "4-8",
+    "pct": ".417",
+    "atras": "7",
+    "sequencia": "W2",
+    "casa": "5-8",
     "fora": "5-6",
     "ultimos10": "6-4",
-    "pontos_pro": "114.2",
-    "pontos_contra": "120.2",
-    "saldo": "-6.0"
+    "pontos_pro": "114.3",
+    "pontos_contra": "119.7",
+    "saldo": "-5.4"
   },
   "divisao": {
     "nome": "Central",
@@ -426,7 +426,7 @@
       "universidade": null,
       "pais": "Canada",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -527,6 +527,21 @@
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
+    },
+    {
+      "id": "4397689",
+      "nome": "Drew Peterson",
+      "numero": "13",
+      "posicao": "Ala",
+      "posicao_sigla": "F",
+      "idade": 27,
+      "altura_m": "2.03",
+      "peso_kg": 93,
+      "experiencia": null,
+      "universidade": "USC",
+      "pais": "USA",
+      "lesao": null,
+      "medias": null
     },
     {
       "id": "4593049",
@@ -946,9 +961,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910108",
@@ -1765,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-13T17:49:37.098Z"
+  "atualizado_em": "2026-12-14T07:58:18.149Z"
 }

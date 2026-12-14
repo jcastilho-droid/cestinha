@@ -17,7 +17,7 @@
     "v": 10,
     "d": 14,
     "pct": ".417",
-    "atras": "9.5",
+    "atras": "10",
     "sequencia": "L3",
     "casa": "6-8",
     "fora": "4-6",
@@ -130,7 +130,7 @@
     {
       "id": "3907497",
       "nome": "Dejounte Murray",
-      "numero": "5",
+      "numero": null,
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 30,
@@ -223,7 +223,10 @@
       "experiencia": 2,
       "universidade": "Duke",
       "pais": "South Sudan",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "19.3",
@@ -1724,5 +1727,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-13T17:49:45.276Z"
+  "atualizado_em": "2026-12-14T07:58:30.451Z"
 }

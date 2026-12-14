@@ -80,7 +80,10 @@
       "experiencia": 3,
       "universidade": "Miami",
       "pais": "Switzerland",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "33.8",
@@ -1742,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-13T17:49:48.069Z"
+  "atualizado_em": "2026-12-14T07:58:33.960Z"
 }

@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "1",
     "sigla": "ATL",
-    "posicao": 5,
+    "posicao": 4,
     "v": 15,
     "d": 9,
     "pct": ".625",
@@ -81,7 +81,7 @@
       "universidade": "Duke",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1735,5 +1735,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-13T17:49:35.304Z"
+  "atualizado_em": "2026-12-14T07:58:15.741Z"
 }

@@ -14,17 +14,17 @@
     "id": "25",
     "sigla": "OKC",
     "posicao": 10,
-    "v": 12,
+    "v": 13,
     "d": 12,
-    "pct": ".500",
+    "pct": ".520",
     "atras": "7.5",
-    "sequencia": "W1",
-    "casa": "6-4",
+    "sequencia": "W2",
+    "casa": "7-4",
     "fora": "6-8",
-    "ultimos10": "3-7",
-    "pontos_pro": "113.1",
+    "ultimos10": "4-6",
+    "pontos_pro": "113.2",
     "pontos_contra": "110.7",
-    "saldo": "+2.4"
+    "saldo": "+2.5"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -310,7 +310,10 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "26.5",
@@ -963,9 +966,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 110
+      },
+      "resultado": "V"
     },
     {
       "id": "401910127",
@@ -1768,5 +1774,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-13T17:49:43.915Z"
+  "atualizado_em": "2026-12-14T07:58:28.392Z"
 }

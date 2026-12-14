@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 20,
+    "v": 21,
     "d": 5,
-    "pct": ".800",
+    "pct": ".808",
     "atras": "-",
-    "sequencia": "W3",
-    "casa": "10-3",
+    "sequencia": "W4",
+    "casa": "11-3",
     "fora": "10-2",
     "ultimos10": "8-2",
-    "pontos_pro": "117.4",
-    "pontos_contra": "106.8",
-    "saldo": "+10.6"
+    "pontos_pro": "117.2",
+    "pontos_contra": "106.7",
+    "saldo": "+10.5"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -52,10 +52,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "31.3",
@@ -84,7 +81,7 @@
       "universidade": "Rutgers",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -484,10 +481,7 @@
       "experiencia": 16,
       "universidade": "Tennessee",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": null
     },
     {
@@ -962,9 +956,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910115",
@@ -1753,5 +1750,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-13T17:49:46.677Z"
+  "atualizado_em": "2026-12-14T07:58:32.071Z"
 }

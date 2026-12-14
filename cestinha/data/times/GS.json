@@ -17,7 +17,7 @@
     "v": 14,
     "d": 10,
     "pct": ".583",
-    "atras": "5.5",
+    "atras": "6",
     "sequencia": "W3",
     "casa": "10-2",
     "fora": "4-8",
@@ -335,7 +335,10 @@
       "experiencia": 11,
       "universidade": "Oregon State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "13.9",
@@ -392,7 +395,7 @@
       "universidade": "Michigan State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1745,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-13T17:49:39.407Z"
+  "atualizado_em": "2026-12-14T07:58:21.224Z"
 }
