@@ -1,0 +1,52 @@
+{
+  "titulo": "Tatum faz 36 e Celtics passam pelo Nets na volta após o título da Copa",
+  "subtitulo": "Celtics 115 a 105 Nets, no Brooklyn",
+  "corpo": "Primeiro jogo depois do título da NBA Cup e o Celtics não deu bobeira. Atrás no intervalo, o time de Boston fez 44 pontos no terceiro quarto e venceu o Nets por 115 a 105 no Brooklyn.\n\nJayson Tatum comandou com duplo-duplo de 36 pts, 6 reb, 11 ast. Derrick White somou 22 pts, 0 reb, 4 ast, e Sam Hauser (16 pts, 3 reb, 3 ast) matou duas bolas de três seguidas a menos de 3 minutos do fim para esfriar a reação.\n\nNo Nets, Julius Randle foi o cestinha com 26 pts, 8 reb, 4 ast, e Mikel Brown Jr. anotou 18 pts, 5 reb, 4 ast.\n\n**E agora?** O Celtics chega a cinco vitórias seguidas, vai a 17-8 e fica a meio jogo do 76ers na Divisão Atlântico. O Nets cai para 8-16.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "alertas": [],
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Nets"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Derrick White",
+    "Sam Hauser",
+    "Julius Randle",
+    "Mikel Brown Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "Quinta vitória seguida deixa o Celtics a meio jogo da liderança da Divisão Atlântico.",
+  "notas": [
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 9,
+      "comentario": "36 pontos e 11 assistências, dono do jogo"
+    },
+    {
+      "jogador": "Sam Hauser",
+      "nota": 8,
+      "comentario": "4 de 6 de três e bolas decisivas"
+    },
+    {
+      "jogador": "Derrick White",
+      "nota": 7,
+      "comentario": "22 pontos para segurar o ritmo"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 7,
+      "comentario": "26 pontos eficientes, mas sem vitória"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910098",
+    "data_rodada": "2026-12-13"
+  },
+  "escrito_em": "2026-12-14T10:16:13.694Z"
+}

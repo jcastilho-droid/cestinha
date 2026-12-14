@@ -1,0 +1,53 @@
+{
+  "titulo": "Bulls quebram a sequência de sete vitórias do Rockets",
+  "subtitulo": "Bulls 115 a 107 Rockets, em Chicago",
+  "corpo": "O Rockets chegou a Chicago com sete vitórias seguidas e saiu com derrota. Depois de oito trocas de liderança, o Bulls abriu vantagem no fim e venceu por 115 a 107.\n\nNo Bulls, o placar foi dividido: Jordan Hawkins fez 19 pts, 1 reb, 0 ast, Matas Buzelis somou 18 pts, 8 reb, 2 ast e Isaac Okoro anotou 18 pts, 7 reb, 2 ast, com 3 de 3 de três, incluindo a bola que matou o jogo a 26 segundos do fim.\n\nNo Rockets, Amen Thompson foi o cestinha da partida com 31 pts, 7 reb, 1 ast. Kevin Durant fez 26 pts, 3 reb, 6 ast, e Alperen Sengun teve duplo-duplo de 18 pts, 8 reb, 11 ast.\n\n**E agora?** O Bulls vai a 10-14 e emenda duas vitórias. O Rockets cai para 19-6, um jogo e meio atrás do Spurs na Sudoeste.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "alertas": [],
+  "importancia": 3,
+  "times": [
+    "Bulls",
+    "Rockets"
+  ],
+  "jogadores": [
+    "Jordan Hawkins",
+    "Matas Buzelis",
+    "Isaac Okoro",
+    "Amen Thompson",
+    "Kevin Durant",
+    "Alperen Sengun"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "Fim da sequência de sete vitórias do Rockets, que fica a um jogo e meio do Spurs na Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Isaac Okoro",
+      "nota": 8,
+      "comentario": "Perfeito de três e bola do jogo"
+    },
+    {
+      "jogador": "Jordan Hawkins",
+      "nota": 7.5,
+      "comentario": "Cestinha do Bulls com 19 pontos"
+    },
+    {
+      "jogador": "Amen Thompson",
+      "nota": 8,
+      "comentario": "31 pontos, mas sem vitória"
+    },
+    {
+      "jogador": "Matas Buzelis",
+      "nota": 7.5,
+      "comentario": "18 pontos e 8 rebotes"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910101",
+    "data_rodada": "2026-12-13"
+  },
+  "escrito_em": "2026-12-14T10:16:13.699Z"
+}

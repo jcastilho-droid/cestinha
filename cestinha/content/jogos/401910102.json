@@ -1,0 +1,48 @@
+{
+  "titulo": "Wembanyama faz 46 e Spurs tiram 24 de desvantagem na prorrogação",
+  "subtitulo": "Spurs 111 a 106 Clippers, na prorrogação, em San Antonio",
+  "corpo": "Que isso, Wemby. O Spurs levou 36 a 15 no primeiro quarto, chegou a perder por 24 no primeiro tempo e mesmo assim venceu o Clippers por 111 a 106 na prorrogação.\n\nVictor Wembanyama foi absurdo: 46 pts, 15 reb, 8 ast, com 3 roubos e 3 tocos. No tempo extra, marcou duas cestas de meia distância e deu a assistência para a bola de três de Carter Bryant que fechou o jogo. Stephon Castle e Ja'Kobi Gillespie somaram 17 pts cada.\n\nNo Clippers, Darius Garland fez 28 pts, 4 reb, 7 ast, e Brandon Ingram anotou 22 pts, 6 reb, 6 ast.\n\n**E agora?** O Spurs chega a quatro vitórias seguidas e vai a 21-5, na liderança da Sudoeste. O Clippers perde a quarta seguida e cai para 5-19.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "alertas": [],
+  "importancia": 4,
+  "times": [
+    "Spurs",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Carter Bryant",
+    "Stephon Castle",
+    "Ja'Kobi Gillespie",
+    "Darius Garland",
+    "Brandon Ingram"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "Virada de 24 pontos mantém o Spurs na ponta da Sudoeste, com quatro vitórias seguidas.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 10,
+      "comentario": "46 pontos, 15 rebotes e o jogo nas mãos"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 7,
+      "comentario": "17 pontos e bola de três na prorrogação"
+    },
+    {
+      "jogador": "Darius Garland",
+      "nota": 7,
+      "comentario": "28 pontos, mas o Clippers desmoronou"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910102",
+    "data_rodada": "2026-12-13"
+  },
+  "escrito_em": "2026-12-14T10:16:13.700Z"
+}

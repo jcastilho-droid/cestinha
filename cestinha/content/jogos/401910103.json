@@ -1,0 +1,47 @@
+{
+  "titulo": "Porter Jr. faz 28 na estreia e Pelicans vencem o Kings",
+  "subtitulo": "Pelicans 122 a 110 Kings, em Sacramento",
+  "corpo": "Estreia com o pé direito. Michael Porter Jr. fez 28 pts, 7 reb, 1 ast no primeiro jogo pelo Pelicans, que venceu o Kings por 122 a 110 em Sacramento e encerrou uma sequência de três derrotas.\n\nO jogo foi decidido no segundo quarto, quando o Pelicans fez 41 pontos. Zion Williamson somou 23 pts, 3 reb, 3 ast e ainda deu 3 tocos, e Derik Queen teve duplo-duplo de 14 pts, 10 reb, 5 ast.\n\nNo Kings, Darius Acuff Jr. foi o cestinha da partida com 36 pts, 5 reb, 5 ast, acertando 7 de 10 bolas de três. Zach LaVine anotou 20 pts, 8 reb, 3 ast.\n\n**E agora?** O Pelicans vai a 8-18. O Kings cai para 3-21, a pior campanha da Divisão Pacífico.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "alertas": [],
+  "importancia": 2,
+  "times": [
+    "Pelicans",
+    "Kings"
+  ],
+  "jogadores": [
+    "Michael Porter Jr.",
+    "Zion Williamson",
+    "Derik Queen",
+    "Darius Acuff Jr.",
+    "Zach LaVine"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Pelicans encerra a sequência de três derrotas na estreia de Michael Porter Jr.",
+  "notas": [
+    {
+      "jogador": "Michael Porter Jr.",
+      "nota": 8.5,
+      "comentario": "28 pontos na estreia pelo Pelicans"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 7.5,
+      "comentario": "23 pontos e 3 tocos"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 8,
+      "comentario": "36 pontos e 7 bolas de três na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910103",
+    "data_rodada": "2026-12-13"
+  },
+  "escrito_em": "2026-12-14T10:16:13.701Z"
+}

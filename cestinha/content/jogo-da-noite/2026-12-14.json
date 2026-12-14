@@ -1,0 +1,35 @@
+{
+  "titulo": "Curry embalado e Gui Santos em Memphis na briga do Oeste",
+  "subtitulo": "Warriors x Grizzlies, 22h00",
+  "corpo": "Se você só puder ver um jogo nesta segunda, fica com Warriors x Grizzlies, às 22h00, em Memphis. É briga direta no Oeste: o Grizzlies é 5º com 17-9, e o Warriors, 7º com 14-10, chega com três vitórias seguidas.\n\nStephen Curry tem média de 28.6 pts, 3.4 reb, 3.8 ast por jogo, e do outro lado Cedric Coward lidera o Grizzlies com 16.0 pts, 8.1 reb, 3.4 ast. Memphis não terá Ty Jerome nem Cameron Boozer, lesionados. E tem brasileiro em quadra: Gui Santos está no elenco do Warriors.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Warriors",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Stephen Curry",
+    "Cedric Coward",
+    "Ty Jerome",
+    "Cameron Boozer",
+    "Gui Santos"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910110",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase",
+    "Brasileiro em quadra"
+  ],
+  "ficar_de_olho": "Stephen Curry contra um Grizzlies desfalcado de Ty Jerome e Cameron Boozer.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-14"
+  },
+  "escrito_em": "2026-12-14T10:16:13.725Z"
+}

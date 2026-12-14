@@ -1,0 +1,236 @@
+{
+  "titulo": "Spurs seguem no topo e Celtics campeão da Copa sobe no ranking",
+  "subtitulo": "Power ranking do Cestinha, semana de 14 de dezembro",
+  "corpo": "O Spurs segue absoluto no topo com Wembanyama jogando o fino. O Celtics, campeão da NBA Cup e com cinco vitórias seguidas, é a grande subida da semana, enquanto o Warriors embala e o Cavaliers afunda.",
+  "tipo": "power_ranking",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "SA",
+    "HOU",
+    "MIN",
+    "BOS",
+    "LAL",
+    "MEM",
+    "PHI",
+    "MIA",
+    "DET",
+    "ATL",
+    "POR",
+    "GS",
+    "ORL",
+    "NY",
+    "DAL",
+    "DEN",
+    "OKC",
+    "TOR",
+    "IND",
+    "CHI",
+    "CLE",
+    "PHX",
+    "WSH",
+    "BKN",
+    "NO",
+    "UTAH",
+    "CHA",
+    "LAC",
+    "MIL",
+    "SAC"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Michael Porter Jr.",
+    "Tyrese Haliburton"
+  ],
+  "fontes": [
+    "ESPN (classificação e resultados)"
+  ],
+  "alertas": [],
+  "ranking": [
+    {
+      "posicao": 1,
+      "time": "SA",
+      "tendencia": "igual",
+      "comentario": "Wembanyama fez 46 na virada sobre o Clippers. Quatro seguidas, 21-5 e saldo de +10.5 por jogo."
+    },
+    {
+      "posicao": 2,
+      "time": "HOU",
+      "tendencia": "igual",
+      "comentario": "Sequência de sete vitórias acabou em Chicago, mas 8-2 nos últimos 10 segura o posto."
+    },
+    {
+      "posicao": 3,
+      "time": "MIN",
+      "tendencia": "igual",
+      "comentario": "19-7, líder da Noroeste e 8-2 nos últimos 10. O último tropeço foi para o Kings."
+    },
+    {
+      "posicao": 4,
+      "time": "BOS",
+      "tendencia": "sobe",
+      "comentario": "Campeão da NBA Cup e cinco vitórias seguidas. Saldo de +8.6, o melhor do Leste."
+    },
+    {
+      "posicao": 5,
+      "time": "LAL",
+      "tendencia": "desce",
+      "comentario": "18-6 e líder do Pacífico, mas perder em casa para o Jazz dói."
+    },
+    {
+      "posicao": 6,
+      "time": "MEM",
+      "tendencia": "igual",
+      "comentario": "Atropelou o Bucks por 33, mas tem só 5-5 nos últimos 10."
+    },
+    {
+      "posicao": 7,
+      "time": "PHI",
+      "tendencia": "desce",
+      "comentario": "Lidera o Leste com 18-8, mas perdeu três seguidas e o saldo é só +0.2."
+    },
+    {
+      "posicao": 8,
+      "time": "MIA",
+      "tendencia": "igual",
+      "comentario": "8-2 nos últimos 10 e vitória sobre o Knicks. O Heat está chato de enfrentar."
+    },
+    {
+      "posicao": 9,
+      "time": "DET",
+      "tendencia": "sobe",
+      "comentario": "Líder da Central com 15-9, mesmo levando 14 do Pacers no domingo."
+    },
+    {
+      "posicao": 10,
+      "time": "ATL",
+      "tendencia": "desce",
+      "comentario": "Virada em Portland, mas três derrotas nos últimos cinco."
+    },
+    {
+      "posicao": 11,
+      "time": "POR",
+      "tendencia": "desce",
+      "comentario": "Três derrotas seguidas, incluindo uma surra de 34 em Dallas."
+    },
+    {
+      "posicao": 12,
+      "time": "GS",
+      "tendencia": "sobe",
+      "comentario": "Três vitórias seguidas, com 142 pontos no Nuggets. O Warriors acordou."
+    },
+    {
+      "posicao": 13,
+      "time": "ORL",
+      "tendencia": "desce",
+      "comentario": "Ganhou de 18 na Filadélfia e tem 4-1 nos últimos cinco jogos."
+    },
+    {
+      "posicao": 14,
+      "time": "NY",
+      "tendencia": "desce",
+      "comentario": "4-6 nos últimos 10 e quatro derrotas nos últimos cinco. Fase ruim."
+    },
+    {
+      "posicao": 15,
+      "time": "DAL",
+      "tendencia": "igual",
+      "comentario": "Fechou a semana com 34 de vantagem sobre o Blazers, depois de três derrotas."
+    },
+    {
+      "posicao": 16,
+      "time": "DEN",
+      "tendencia": "desce",
+      "comentario": "Levou 142 do Warriors e saldo negativo na temporada. Instável."
+    },
+    {
+      "posicao": 17,
+      "time": "OKC",
+      "tendencia": "igual",
+      "comentario": "Duas vitórias seguidas e 13-12, mas só 4-6 nos últimos 10."
+    },
+    {
+      "posicao": 18,
+      "time": "TOR",
+      "tendencia": "sobe",
+      "comentario": "Saldo positivo apesar de 10-14. Perdeu em Oklahoma City com muita briga."
+    },
+    {
+      "posicao": 19,
+      "time": "IND",
+      "tendencia": "sobe",
+      "comentario": "Quatro vitórias nos últimos cinco, incluindo 138 no Heat. Sem Haliburton, o Pacers reagiu."
+    },
+    {
+      "posicao": 20,
+      "time": "CHI",
+      "tendencia": "sobe",
+      "comentario": "Duas seguidas e acabou com a sequência do Rockets. Saldo ainda pede cautela."
+    },
+    {
+      "posicao": 21,
+      "time": "CLE",
+      "tendencia": "desce",
+      "comentario": "2-8 nos últimos 10 e levou 50 de diferença do Heat. Crise instalada."
+    },
+    {
+      "posicao": 22,
+      "time": "PHX",
+      "tendencia": "desce",
+      "comentario": "Três derrotas seguidas e 3-7 nos últimos 10. Ladeira abaixo."
+    },
+    {
+      "posicao": 23,
+      "time": "WSH",
+      "tendencia": "igual",
+      "comentario": "Ganhou do Knicks e do Pacers, mas tomou virada do Hornets em casa."
+    },
+    {
+      "posicao": 24,
+      "time": "BKN",
+      "tendencia": "sobe",
+      "comentario": "Três vitórias seguidas na semana antes de parar no Celtics."
+    },
+    {
+      "posicao": 25,
+      "time": "NO",
+      "tendencia": "desce",
+      "comentario": "Estreia boa de Michael Porter Jr., mas 3-7 nos últimos 10."
+    },
+    {
+      "posicao": 26,
+      "time": "UTAH",
+      "tendencia": "igual",
+      "comentario": "Derrubou o Lakers em Los Angeles, mas segue com 7-19."
+    },
+    {
+      "posicao": 27,
+      "time": "CHA",
+      "tendencia": "sobe",
+      "comentario": "Duas vitórias sobre o Wizards na semana. Já é alguma coisa."
+    },
+    {
+      "posicao": 28,
+      "time": "LAC",
+      "tendencia": "desce",
+      "comentario": "Quatro derrotas seguidas, 1-9 nos últimos 10 e uma vantagem de 24 jogada fora."
+    },
+    {
+      "posicao": 29,
+      "time": "MIL",
+      "tendencia": "igual",
+      "comentario": "5-21 e saldo de -10.5. Levou 33 do Grizzlies."
+    },
+    {
+      "posicao": 30,
+      "time": "SAC",
+      "tendencia": "igual",
+      "comentario": "3-21 e saldo de -12.3. Duas derrotas para o Pelicans na mesma semana."
+    }
+  ],
+  "ref": {
+    "tipo": "power",
+    "data": "2026-12-14"
+  },
+  "escrito_em": "2026-12-14T10:16:13.726Z"
+}

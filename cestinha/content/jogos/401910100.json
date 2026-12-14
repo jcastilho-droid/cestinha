@@ -1,0 +1,49 @@
+{
+  "titulo": "Nesmith e Zubac atropelam e Pacers derrubam o Pistons",
+  "subtitulo": "Pacers 122 a 108 Pistons, em Indianápolis",
+  "corpo": "O Pacers decidiu no segundo quarto, com 41 pontos na parcial, e não deixou o líder da Divisão Central voltar: 122 a 108 em Indianápolis, mesmo sem Tyrese Haliburton.\n\nAaron Nesmith foi o cestinha com 32 pts, 6 reb, 3 ast, acertando 6 de 8 bolas de três. Ivica Zubac fez seu melhor jogo na temporada, com duplo-duplo de 28 pts, 16 reb, 3 ast. Pascal Siakam somou 19 pts e Andrew Nembhard deu 10 assistências.\n\nNo Pistons, Daniss Jenkins anotou 23 pts, 2 reb, 4 ast, e John Collins fez 19 pts, 9 reb, 2 ast.\n\n**E agora?** O Pacers vai a 10-15. O Pistons cai para 15-9, mas segue na ponta da Central, cinco jogos à frente do Bulls.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "alertas": [],
+  "importancia": 2,
+  "times": [
+    "Pacers",
+    "Pistons"
+  ],
+  "jogadores": [
+    "Tyrese Haliburton",
+    "Aaron Nesmith",
+    "Ivica Zubac",
+    "Pascal Siakam",
+    "Andrew Nembhard",
+    "Daniss Jenkins",
+    "John Collins"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Pacers derruba o líder da Central, que mantém cinco jogos de folga na divisão.",
+  "notas": [
+    {
+      "jogador": "Aaron Nesmith",
+      "nota": 9,
+      "comentario": "32 pontos com 6 de 8 de três"
+    },
+    {
+      "jogador": "Ivica Zubac",
+      "nota": 9,
+      "comentario": "28 pontos e 16 rebotes, melhor jogo na temporada"
+    },
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 6.5,
+      "comentario": "23 pontos, pouco para segurar o Pacers"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910100",
+    "data_rodada": "2026-12-13"
+  },
+  "escrito_em": "2026-12-14T10:16:13.698Z"
+}

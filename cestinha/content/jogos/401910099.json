@@ -1,0 +1,48 @@
+{
+  "titulo": "Shai faz 32 e Thunder vira no último quarto contra o Raptors",
+  "subtitulo": "Thunder 116 a 110 Raptors, em Oklahoma City",
+  "corpo": "Jogo pegado em Oklahoma City, com cinco trocas de liderança. O Raptors entrou no último quarto na frente, mas o Thunder venceu a parcial por 31 a 22 e fechou em 116 a 110.\n\nShai Gilgeous-Alexander foi o cestinha com 32 pts, 1 reb, 4 ast e decidiu no fim, com um arremesso de meia distância a 30 segundos e dois lances livres. Sem Isaiah Hartenstein, Aday Mara segurou o garrafão com duplo-duplo de 17 pts, 12 reb, 4 ast e ainda 4 tocos. Jared McCain somou 17 pts.\n\nNo Raptors, Scottie Barnes fez 24 pts, 14 reb, 6 ast, e Ja'Kobe Walter anotou 21 pts.\n\n**E agora?** O Thunder chega a duas vitórias seguidas e vai a 13-12. O Raptors cai para 10-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "alertas": [],
+  "importancia": 3,
+  "times": [
+    "Thunder",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Isaiah Hartenstein",
+    "Aday Mara",
+    "Jared McCain",
+    "Scottie Barnes",
+    "Ja'Kobe Walter"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "Segunda vitória seguida do Thunder, que volta a ficar acima dos 50% de aproveitamento.",
+  "notas": [
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 8.5,
+      "comentario": "32 pontos e frieza no fim"
+    },
+    {
+      "jogador": "Aday Mara",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo e 4 tocos no lugar de Hartenstein"
+    },
+    {
+      "jogador": "Scottie Barnes",
+      "nota": 7.5,
+      "comentario": "24 pontos e 14 rebotes na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910099",
+    "data_rodada": "2026-12-13"
+  },
+  "escrito_em": "2026-12-14T10:16:13.696Z"
+}

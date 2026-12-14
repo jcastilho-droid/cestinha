@@ -1,0 +1,43 @@
+{
+  "titulo": "Wembanyama faz 46 na virada do Spurs e Bulls freiam o Rockets",
+  "subtitulo": "Os 6 jogos de domingo, 13 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. O domingo teve virada de 24 pontos em San Antonio, fim de sequência do Rockets e o Celtics voltando da Copa sem perder o embalo.\n\n**Spurs 111 a 106 Clippers (prorrogação)** – O Spurs perdia por 24 no primeiro tempo e virou com Victor Wembanyama decidindo no tempo extra. Quarta vitória seguida e 21-5.\n\n**Bulls 115 a 107 Rockets** – Jordan Hawkins (19 pts, 1 reb, 0 ast) e Matas Buzelis comandaram e acabaram com as sete vitórias seguidas do Rockets, que teve 31 de Amen Thompson.\n\n**Celtics 115 a 105 Nets** – Na volta após o título da NBA Cup, Jayson Tatum fez 36 pts, 6 reb, 11 ast. Cinco seguidas do Celtics.\n\n**Thunder 116 a 110 Raptors** – Shai Gilgeous-Alexander anotou 32 pts, 1 reb, 4 ast e o Thunder virou no último quarto.\n\n**Pacers 122 a 108 Pistons** – Aaron Nesmith (32 pts, 6 reb, 3 ast) e Ivica Zubac (28 pts, 16 reb, 3 ast) derrubaram o líder da Central.\n\n**Pelicans 122 a 110 Kings** – Michael Porter Jr. fez 28 na estreia e o Pelicans encerrou uma série de três derrotas. Darius Acuff Jr. anotou 36 pelo Kings, que vai a 3-21.\n\n**Destaque da noite:** Victor Wembanyama, com 46 pts, 15 reb, 8 ast, 3 roubos e 3 tocos. Foi brabo.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Spurs",
+    "Clippers",
+    "Bulls",
+    "Rockets",
+    "Celtics",
+    "Nets",
+    "Thunder",
+    "Raptors",
+    "Pacers",
+    "Pistons",
+    "Pelicans",
+    "Kings"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Jordan Hawkins",
+    "Matas Buzelis",
+    "Amen Thompson",
+    "Jayson Tatum",
+    "Shai Gilgeous-Alexander",
+    "Aaron Nesmith",
+    "Ivica Zubac",
+    "Michael Porter Jr.",
+    "Darius Acuff Jr."
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-13"
+  },
+  "escrito_em": "2026-12-14T10:16:13.727Z"
+}
