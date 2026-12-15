@@ -1,6 +1,6 @@
 {
   "data_rodada": "2026-12-14",
-  "coletado_em": "2026-12-15T05:13:22.926Z",
+  "coletado_em": "2026-12-15T10:04:43.888Z",
   "fonte": "ESPN",
   "jogos": [
     {
@@ -266,7 +266,7 @@
     {
       "id": "401910114",
       "inicio_utc": "2026-12-15T03:00Z",
-      "status": "em_andamento",
+      "status": "final",
       "periodo": 4,
       "casa": {
         "id": "13",
@@ -275,8 +275,8 @@
         "nome_curto": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "cor": "#552583",
-        "placar": 104,
-        "campanha": "18-6"
+        "placar": 111,
+        "campanha": "19-6"
       },
       "visitante": {
         "id": "3",
@@ -285,8 +285,8 @@
         "nome_curto": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
         "cor": "#0a2240",
-        "placar": 94,
-        "campanha": "8-18"
+        "placar": 103,
+        "campanha": "8-19"
       }
     }
   ]
