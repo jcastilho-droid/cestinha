@@ -1,0 +1,53 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Mikal Bridges faz 30 e Knicks derrubam o Rockets em Houston",
+  "subtitulo": "Knicks 113 a 107 Rockets no Toyota Center",
+  "importancia": 3,
+  "times": [
+    "Knicks",
+    "Rockets"
+  ],
+  "corpo": "O Knicks foi a Houston e venceu o Rockets por 113 a 107. O terceiro quarto, de 37 a 23, abriu caminho, e o time ainda segurou a reação no fim. O Rockets jogou sem Alperen Sengun, doente.\n\nMikal Bridges fez a melhor partida da temporada: 30 pts, 3 reb, 3 ast, com 6 bolas de três e duas enterradas no último minuto. Landry Shamet somou 19 pts, 5 reb, 2 ast, e Karl-Anthony Towns teve duplo-duplo com 17 pts, 13 reb, 2 ast.\n\nNo Rockets, Kevin Durant fez 27 pts, 9 reb, 3 ast, mas acertou só 9 de 29 arremessos. Amen Thompson somou 26 pts, 17 reb, 6 ast.\n\n**E agora?** O Knicks vai a 14-12. O Rockets, 19-7, perde a segunda seguida.",
+  "jogadores": [
+    "Mikal Bridges",
+    "Landry Shamet",
+    "Karl-Anthony Towns",
+    "Kevin Durant",
+    "Amen Thompson",
+    "Alperen Sengun"
+  ],
+  "por_que_importa": "Vitória fora de casa contra o vice-líder da Sudoeste, que perde a segunda seguida.",
+  "notas": [
+    {
+      "jogador": "Mikal Bridges",
+      "nota": 9,
+      "comentario": "30 pontos, melhor marca da temporada"
+    },
+    {
+      "jogador": "Karl-Anthony Towns",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo com 6 de 8"
+    },
+    {
+      "jogador": "Amen Thompson",
+      "nota": 8,
+      "comentario": "26 pontos e 17 rebotes"
+    },
+    {
+      "jogador": "Kevin Durant",
+      "nota": 5.5,
+      "comentario": "27 pontos, mas 9 de 29 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910111",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.061Z"
+}

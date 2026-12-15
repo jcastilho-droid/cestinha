@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Magic atropela o 76ers por 32 e Suggs brilha com duplo-duplo",
+  "subtitulo": "Magic 133 a 101 76ers no Kia Center",
+  "importancia": 3,
+  "times": [
+    "Magic",
+    "76ers"
+  ],
+  "corpo": "Passeio em Orlando. O Magic venceu o 76ers por 133 a 101, fez pelo menos 32 pontos em todos os quartos e chegou a abrir 34 de vantagem. Foram 56% nos arremessos, 19 bolas de três e 33 assistências.\n\nJalen Suggs fez a melhor partida da temporada: 26 pts, 10 reb, 7 ast. Anthony Black também anotou 26 pts, 3 reb, 8 ast, errando só 3 dos 13 arremessos. Desmond Bane somou 18 pts, 3 reb, 4 ast.\n\nNo 76ers, Joel Embiid fez 26 pts, 9 reb, 4 ast, e LeBron James ficou em 14 pts, 1 reb, 6 ast.\n\n**E agora?** O Magic vai a 13-11 e fecha a série da temporada em 2 a 1. O 76ers, 18-9, chega a quatro derrotas seguidas, a pior sequência do ano, e perde a ponta da Atlântico para o Celtics.",
+  "jogadores": [
+    "Jalen Suggs",
+    "Anthony Black",
+    "Desmond Bane",
+    "Joel Embiid",
+    "LeBron James"
+  ],
+  "por_que_importa": "O 76ers emenda a quarta derrota seguida, pior sequência da temporada, e fica meio jogo atrás do Celtics na Atlântico.",
+  "notas": [
+    {
+      "jogador": "Jalen Suggs",
+      "nota": 9,
+      "comentario": "Duplo-duplo, melhor jogo da temporada"
+    },
+    {
+      "jogador": "Anthony Black",
+      "nota": 9,
+      "comentario": "10 de 13 nos arremessos, 5 de 6 de três"
+    },
+    {
+      "jogador": "Joel Embiid",
+      "nota": 6.5,
+      "comentario": "26 pontos num time que afundou"
+    },
+    {
+      "jogador": "LeBron James",
+      "nota": 5,
+      "comentario": "14 pontos e -19 em quadra"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910106",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.058Z"
+}

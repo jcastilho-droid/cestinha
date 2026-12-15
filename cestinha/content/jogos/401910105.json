@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Randle acerta no estouro do cronômetro e Nets derrubam o Pistons em Detroit",
+  "subtitulo": "Nets 108 a 106 Pistons na Little Caesars Arena",
+  "importancia": 3,
+  "times": [
+    "Nets",
+    "Pistons"
+  ],
+  "corpo": "Que final! O Nets venceu o Pistons por 108 a 106 em Detroit com cesta de Julius Randle no último segundo. A 1,8s do fim, Daniss Jenkins empatou em 106 a 106 com uma bola de três de longe. Na reposição, Randle girou e acertou o arremesso de meia distância no estouro.\n\nRandle foi o cestinha do jogo, com 25 pts, 11 reb, 1 ast. Mikel Brown Jr. fez 22 pts, 2 reb, 8 ast, e Egor Demin somou 19 pts, 4 reb, 3 ast, com 9 de 9 nos lances livres.\n\nNo Pistons, Jenkins terminou com 21 pts, 2 reb, 3 ast, e Ausar Thompson quase fez triplo-duplo: 12 pts, 9 reb, 6 ast.\n\n**E agora?** O Nets vai a 9-16. O Pistons, 15-10, perde a segunda seguida mas segue líder da Central.",
+  "jogadores": [
+    "Julius Randle",
+    "Daniss Jenkins",
+    "Mikel Brown Jr.",
+    "Egor Demin",
+    "Ausar Thompson"
+  ],
+  "por_que_importa": "Vitória no estouro empata a série da temporada em 1 a 1 e deixa o líder da Central com duas derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Julius Randle",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo e a cesta da vitória no estouro"
+    },
+    {
+      "jogador": "Mikel Brown Jr.",
+      "nota": 7.5,
+      "comentario": "22 pontos e 8 assistências"
+    },
+    {
+      "jogador": "Egor Demin",
+      "nota": 7.5,
+      "comentario": "9 de 9 no lance livre, decisivo"
+    },
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 7,
+      "comentario": "Empatou de três, mas não bastou"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910105",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.057Z"
+}

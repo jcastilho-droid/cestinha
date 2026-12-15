@@ -1,0 +1,32 @@
+{
+  "titulo": "Wembanyama e o líder do Oeste contra um Cavaliers em crise",
+  "subtitulo": "Spurs x Cavaliers, 22h00",
+  "corpo": "Só tem um jogo nesta terça, e ele vale a madrugada: Spurs x Cavaliers, às 22h00, em Cleveland. O Spurs é o líder do Oeste, com 21-5, chega com 4 vitórias seguidas e venceu 8 dos últimos 10.\n\nVictor Wembanyama tem média de 32.2 pts, 12.4 reb, 3.3 ast por jogo, mas o Spurs não terá De'Aaron Fox, lesionado. Do outro lado, o Cavaliers vive fase ruim: 10-15, 3 derrotas seguidas e 2-8 nos últimos 10. Donovan Mitchell, com 25.6 pts, 4.5 reb, 5.1 ast por jogo, precisa carregar o time.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Donovan Mitchell",
+    "De'Aaron Fox"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910115",
+  "motivos": [
+    "Boa fase",
+    "Duelo de estrelas"
+  ],
+  "ficar_de_olho": "Victor Wembanyama contra Donovan Mitchell, num Spurs sem De'Aaron Fox.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-15"
+  },
+  "escrito_em": "2026-12-15T10:07:06.077Z"
+}

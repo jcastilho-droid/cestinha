@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Celtics sobram contra o Wizards e chegam a seis vitórias seguidas",
+  "subtitulo": "Celtics 134 a 103 Wizards no TD Garden",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Wizards"
+  ],
+  "corpo": "O Celtics nunca saiu de trás no TD Garden e bateu o Wizards por 134 a 103. Abriu 40 pontos só no primeiro quarto, chegou a 33 de vantagem e terminou com 23 bolas de três e 43 assistências.\n\nBaylor Scheierman foi o cestinha do Celtics, com 25 pts, 14 reb, 5 ast em 26 minutos, acertando 9 de 12 arremessos. Derrick White fez 23 pts, 4 reb, 9 ast, e Luka Garza saiu do banco com 20 pts, 1 reb, 3 ast.\n\nNo Wizards, Anthony Davis fez 25 pts, 13 reb, 1 ast, e Trae Young somou 17 pts, 3 reb, 6 ast.\n\n**E agora?** O Celtics vai a 18-8, emenda a sexta vitória seguida e assume a liderança da Divisão Atlântico. O Wizards cai para 9-17.",
+  "jogadores": [
+    "Baylor Scheierman",
+    "Derrick White",
+    "Luka Garza",
+    "Anthony Davis",
+    "Trae Young"
+  ],
+  "por_que_importa": "Sexta vitória seguida coloca o Celtics na liderança da Divisão Atlântico, meio jogo à frente do 76ers.",
+  "notas": [
+    {
+      "jogador": "Baylor Scheierman",
+      "nota": 9,
+      "comentario": "Duplo-duplo com 9 de 12 nos arremessos"
+    },
+    {
+      "jogador": "Derrick White",
+      "nota": 8,
+      "comentario": "23 pontos e 9 assistências"
+    },
+    {
+      "jogador": "Luka Garza",
+      "nota": 8,
+      "comentario": "20 pontos em 21 minutos"
+    },
+    {
+      "jogador": "Anthony Davis",
+      "nota": 6.5,
+      "comentario": "Duplo-duplo, mas -29 em quadra"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910107",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.058Z"
+}

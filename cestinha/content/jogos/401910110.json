@@ -1,0 +1,45 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Coward faz 44, supera os 40 de Curry e Grizzlies batem o Warriors",
+  "subtitulo": "Grizzlies 135 a 129 Warriors no FedExForum",
+  "importancia": 4,
+  "times": [
+    "Grizzlies",
+    "Warriors"
+  ],
+  "corpo": "Que duelo em Memphis! O Grizzlies venceu o Warriors por 135 a 129 num jogo com 14 trocas de liderança, decidido por Cedric Coward. Ele fez 44 pts, 6 reb, 6 ast, recorde da carreira, com 16 de 26 nos arremessos.\n\nDo outro lado, Stephen Curry anotou 40 pts, 4 reb, 3 ast, com 8 bolas de três. O Warriors ainda encostou em 133 a 129 a 9s do fim, mas Coward converteu os dois lances livres. Jerami Grant ajudou com 18 pts, 3 reb, 2 ast. O brasileiro Gui Santos estava no elenco do Warriors.\n\n**E agora?** O Grizzlies vai a 18-9, com duas vitórias seguidas, e lidera a série da temporada por 3 a 0. O Warriors cai para 14-11.",
+  "jogadores": [
+    "Cedric Coward",
+    "Stephen Curry",
+    "Jerami Grant"
+  ],
+  "por_que_importa": "Confronto direto no Oeste: o Grizzlies vai a 18-9 e abre 3 a 0 na série da temporada contra o Warriors.",
+  "notas": [
+    {
+      "jogador": "Cedric Coward",
+      "nota": 10,
+      "comentario": "44 pontos, recorde da carreira, e frieza no fim"
+    },
+    {
+      "jogador": "Stephen Curry",
+      "nota": 9,
+      "comentario": "40 pontos e 8 bolas de três"
+    },
+    {
+      "jogador": "Jerami Grant",
+      "nota": 7,
+      "comentario": "18 pontos com 4 de 7 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910110",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.060Z"
+}

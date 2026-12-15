@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Hornets passam pelo Raptors e emendam a primeira sequência de vitórias desde outubro",
+  "subtitulo": "Hornets 110 a 99 Raptors no Spectrum Center",
+  "importancia": 2,
+  "times": [
+    "Hornets",
+    "Raptors"
+  ],
+  "corpo": "O Hornets abriu a série de cinco jogos em casa vencendo o Raptors por 110 a 99, em Charlotte. Foram 13 trocas de liderança, mas a bola de três fez a diferença: 16 de 39 contra 8 de 29 do Raptors.\n\nBrandon Miller passou o primeiro quarto zerado e terminou com 23 pts, 4 reb, 4 ast. Coby White somou 21 pts, 2 reb, 6 ast, com 12 de 12 nos lances livres. Moussa Diabate pegou tudo no garrafão: 10 pts, 16 reb, 2 ast.\n\nNo Raptors, Scottie Barnes foi o cestinha da partida, com 29 pts, 6 reb, 6 ast, mas não teve companhia à altura.\n\n**E agora?** O Hornets vai a 7-17 e ganha dois seguidos pela primeira vez desde outubro. O Raptors cai para 10-15, com duas derrotas seguidas.",
+  "jogadores": [
+    "Brandon Miller",
+    "Coby White",
+    "Moussa Diabate",
+    "Scottie Barnes"
+  ],
+  "por_que_importa": "Primeira sequência de vitórias do Hornets desde outubro; o Raptors perde a segunda seguida e fica com 10-15.",
+  "notas": [
+    {
+      "jogador": "Brandon Miller",
+      "nota": 7.5,
+      "comentario": "Zerado no 1º quarto, terminou com 23"
+    },
+    {
+      "jogador": "Coby White",
+      "nota": 7.5,
+      "comentario": "12 de 12 na linha do lance livre"
+    },
+    {
+      "jogador": "Moussa Diabate",
+      "nota": 7.5,
+      "comentario": "16 rebotes e +10 em quadra"
+    },
+    {
+      "jogador": "Scottie Barnes",
+      "nota": 7,
+      "comentario": "29 pontos, mas pregou no deserto"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910104",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.056Z"
+}

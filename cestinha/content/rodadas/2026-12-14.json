@@ -1,0 +1,57 @@
+{
+  "titulo": "Coward faz 44 contra Curry e Randle decide no estouro em noite de 11 jogos",
+  "subtitulo": "Os 11 jogos de segunda-feira, 14 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. A segunda teve duelo de artilheiros em Memphis, cesta no estouro em Detroit e o Celtics assumindo a ponta da Atlântico.\n\n**Grizzlies 135 a 129 Warriors** – Cedric Coward fez 44, recorde da carreira, e superou os 40 de Stephen Curry.\n\n**Nets 108 a 106 Pistons** – Julius Randle acertou o arremesso da vitória no último segundo, logo depois do empate de três de Daniss Jenkins.\n\n**Heat 125 a 120 Bulls** – Giannis Antetokounmpo fez triplo-duplo (28 pts, 13 reb, 10 ast) e Bam Adebayo fechou o jogo de três.\n\n**Celtics 134 a 103 Wizards** – Sexta vitória seguida, sem sair de trás em nenhum momento. Baylor Scheierman fez 25 pts, 14 reb, 5 ast.\n\n**Magic 133 a 101 76ers** – Jalen Suggs teve duplo-duplo e o 76ers chegou a quatro derrotas seguidas.\n\n**Knicks 113 a 107 Rockets** – Mikal Bridges fez 30, melhor marca da temporada, em Houston.\n\n**Timberwolves 119 a 115 Jazz** – LaMelo Ball voltou de lesão com 29 e o Timberwolves chegou a 20 vitórias.\n\n**Mavericks 119 a 104 Bucks** – Cooper Flagg anotou 35 pts, 7 reb, 11 ast.\n\n**Lakers 111 a 103 Pelicans** – Austin Reaves fez 31 com duplo-duplo e o Lakers foi a 19-6.\n\n**Suns 124 a 106 Hawks** – Devin Booker fez 33 e o Suns encerrou três derrotas seguidas.\n\n**Hornets 110 a 99 Raptors** – Brandon Miller anotou 23 e o Hornets ganhou dois seguidos pela primeira vez desde outubro.\n\n**Destaque da noite:** Cedric Coward, com 44 pts, 6 reb, 6 ast e 16 de 26 nos arremessos, vencendo o duelo com Curry. Foi brabo.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Grizzlies",
+    "Warriors",
+    "Nets",
+    "Pistons",
+    "Heat",
+    "Bulls",
+    "Celtics",
+    "Wizards",
+    "Magic",
+    "76ers",
+    "Knicks",
+    "Rockets",
+    "Timberwolves",
+    "Jazz",
+    "Mavericks",
+    "Bucks",
+    "Lakers",
+    "Pelicans",
+    "Suns",
+    "Hawks",
+    "Hornets",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Cedric Coward",
+    "Stephen Curry",
+    "Julius Randle",
+    "Daniss Jenkins",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Baylor Scheierman",
+    "Jalen Suggs",
+    "Mikal Bridges",
+    "LaMelo Ball",
+    "Cooper Flagg",
+    "Austin Reaves",
+    "Devin Booker",
+    "Brandon Miller"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.079Z"
+}

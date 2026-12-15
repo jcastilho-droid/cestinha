@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Reaves faz 31 com duplo-duplo e Lakers vencem o Pelicans",
+  "subtitulo": "Lakers 111 a 103 Pelicans na crypto.com Arena",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Pelicans"
+  ],
+  "corpo": "Jogo pegado em Los Angeles: 17 trocas de liderança até o Lakers vencer o Pelicans por 111 a 103. O último quarto, de 32 a 22, decidiu, e o time fechou nos lances livres.\n\nAustin Reaves foi o cestinha, com 31 pts, 3 reb, 10 ast. Quentin Grimes somou 19 pts, 8 reb, 5 ast, com 5 bolas de três, e Walker Kessler dominou o garrafão: 10 pts, 10 reb, 2 ast e 6 tocos.\n\nNo Pelicans, Zion Williamson fez 24 pts, 5 reb, 3 ast, e Jalen Green somou 21 pts, 6 reb, 4 ast.\n\n**E agora?** O Lakers vai a 19-6, segue líder da Pacífico e abre 2 a 0 na série da temporada. O Pelicans cai para 8-19.",
+  "jogadores": [
+    "Austin Reaves",
+    "Quentin Grimes",
+    "Walker Kessler",
+    "Zion Williamson",
+    "Jalen Green"
+  ],
+  "por_que_importa": "O Lakers volta a vencer e chega a 19-6, mantendo a liderança da Divisão Pacífico.",
+  "notas": [
+    {
+      "jogador": "Austin Reaves",
+      "nota": 8.5,
+      "comentario": "31 pontos e 10 assistências"
+    },
+    {
+      "jogador": "Walker Kessler",
+      "nota": 8,
+      "comentario": "Duplo-duplo com 6 tocos"
+    },
+    {
+      "jogador": "Quentin Grimes",
+      "nota": 7.5,
+      "comentario": "19 pontos e 5 bolas de três"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 7,
+      "comentario": "24 pontos com 8 de 14"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910114",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.062Z"
+}

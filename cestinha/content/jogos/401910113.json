@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "LaMelo volta de lesão com 29 e Timberwolves seguram o Jazz",
+  "subtitulo": "Timberwolves 119 a 115 Jazz no Delta Center",
+  "importancia": 3,
+  "times": [
+    "Timberwolves",
+    "Jazz"
+  ],
+  "corpo": "O Timberwolves liderou do começo ao fim, chegou a abrir 21 pontos, mas teve que suar para vencer o Jazz por 119 a 115 em Salt Lake City. O Jazz fez 73 pontos no segundo tempo e encostou em 117 a 115 a 37s do fim.\n\nLaMelo Ball, de volta após sete jogos fora com entorse no tornozelo, foi o cestinha: 29 pts, 4 reb, 7 ast, com 7 bolas de três, e fechou o jogo nos lances livres. Jaden McDaniels fez duplo-duplo com 21 pts, 13 reb, 7 ast, e Bones Hyland somou 20 pts, 8 reb, 5 ast.\n\nNo Jazz, Keyonte George fez 25 pts, 2 reb, 8 ast.\n\n**E agora?** O Timberwolves vai a 20-7 e segue líder da Noroeste. O Jazz cai para 7-20.",
+  "jogadores": [
+    "LaMelo Ball",
+    "Jaden McDaniels",
+    "Bones Hyland",
+    "Keyonte George"
+  ],
+  "por_que_importa": "O Timberwolves chega a 20 vitórias e mantém a liderança da Divisão Noroeste, com quatro jogos de folga.",
+  "notas": [
+    {
+      "jogador": "LaMelo Ball",
+      "nota": 9,
+      "comentario": "Volta com 29 pontos e 7 de 12 de três"
+    },
+    {
+      "jogador": "Jaden McDaniels",
+      "nota": 8,
+      "comentario": "Duplo-duplo com 13 rebotes"
+    },
+    {
+      "jogador": "Bones Hyland",
+      "nota": 7.5,
+      "comentario": "20 pontos saindo do banco"
+    },
+    {
+      "jogador": "Keyonte George",
+      "nota": 7,
+      "comentario": "25 pontos na reação do Jazz"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910113",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.061Z"
+}

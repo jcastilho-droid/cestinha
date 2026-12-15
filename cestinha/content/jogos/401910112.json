@@ -1,0 +1,55 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Booker faz 33 e Suns encerram sequência de derrotas contra o Hawks",
+  "subtitulo": "Suns 124 a 106 Hawks em Phoenix",
+  "importancia": 2,
+  "times": [
+    "Suns",
+    "Hawks"
+  ],
+  "corpo": "O Suns voltou a vencer. Bateu o Hawks por 124 a 106 em Phoenix e encerrou uma sequência de três derrotas. O time abriu vantagem no segundo e no terceiro quartos e chegou a liderar por 23.\n\nDevin Booker foi o cestinha, com 33 pts, 1 reb, 2 ast. Collin Gillespie estava com a mão quente: 25 pts, 4 reb, 4 ast, com 7 de 11 de três. Miles Bridges somou 19 pts, 8 reb, 2 ast, e Khaman Maluach teve duplo-duplo com 12 pts, 10 reb, 3 ast.\n\nNo Hawks, Kingston Flemings, Onyeka Okongwu e Aaron Wiggins fizeram 18 cada. Dyson Daniels teve 15 rebotes e 11 assistências.\n\n**E agora?** O Suns vai a 11-14. O Hawks cai para 15-10.",
+  "jogadores": [
+    "Devin Booker",
+    "Collin Gillespie",
+    "Miles Bridges",
+    "Khaman Maluach",
+    "Kingston Flemings",
+    "Onyeka Okongwu",
+    "Aaron Wiggins",
+    "Dyson Daniels"
+  ],
+  "por_que_importa": "O Suns encerra três derrotas seguidas; o Hawks fica dois jogos atrás do Heat no Sudeste.",
+  "notas": [
+    {
+      "jogador": "Devin Booker",
+      "nota": 8.5,
+      "comentario": "33 pontos com 12 de 21"
+    },
+    {
+      "jogador": "Collin Gillespie",
+      "nota": 9,
+      "comentario": "7 de 11 de três e +29"
+    },
+    {
+      "jogador": "Khaman Maluach",
+      "nota": 7,
+      "comentario": "Duplo-duplo em 24 minutos"
+    },
+    {
+      "jogador": "Dyson Daniels",
+      "nota": 6.5,
+      "comentario": "15 rebotes e 11 assistências, só 7 pontos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910112",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.061Z"
+}

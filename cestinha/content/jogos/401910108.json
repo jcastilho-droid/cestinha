@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "titulo": "Giannis faz triplo-duplo e Adebayo fecha a vitória do Heat em Chicago",
+  "subtitulo": "Heat 125 a 120 Bulls no United Center",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Bulls"
+  ],
+  "corpo": "O Heat chegou a abrir 24 pontos, viu o Bulls encostar no fim, mas segurou a vitória por 125 a 120 em Chicago. O segundo quarto foi brabo: 47 a 24 para o Heat.\n\nBam Adebayo foi o cestinha, com 30 pts, 7 reb, 1 ast, e decidiu no final: com o placar em 120 a 118, fez a cesta de meia distância e depois a bola de três que fechou o jogo. Giannis Antetokounmpo teve seu terceiro triplo-duplo pelo Heat: 28 pts, 13 reb, 10 ast. Davion Mitchell distribuiu 14 assistências.\n\nNo Bulls, Norman Powell fez 34 pts, 3 reb, 2 ast, maior pontuação da partida.\n\n**E agora?** O Heat vai a 17-8, com três vitórias seguidas, e segue líder do Sudeste. O Bulls cai para 10-15.",
+  "jogadores": [
+    "Bam Adebayo",
+    "Giannis Antetokounmpo",
+    "Davion Mitchell",
+    "Norman Powell"
+  ],
+  "por_que_importa": "Terceira vitória seguida mantém o Heat na liderança da Divisão Sudeste, dois jogos à frente do Hawks.",
+  "notas": [
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 9,
+      "comentario": "Triplo-duplo com 11 de 16 nos arremessos"
+    },
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 9,
+      "comentario": "30 pontos e as cestas que fecharam o jogo"
+    },
+    {
+      "jogador": "Davion Mitchell",
+      "nota": 7.5,
+      "comentario": "14 assistências no comando"
+    },
+    {
+      "jogador": "Norman Powell",
+      "nota": 7.5,
+      "comentario": "34 pontos, o melhor do lado do Bulls"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910108",
+    "data_rodada": "2026-12-14"
+  },
+  "escrito_em": "2026-12-15T10:07:06.059Z"
+}
