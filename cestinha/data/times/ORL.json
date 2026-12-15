@@ -14,17 +14,17 @@
     "id": "19",
     "sigla": "ORL",
     "posicao": 6,
-    "v": 12,
+    "v": 13,
     "d": 11,
-    "pct": ".522",
-    "atras": "4.5",
-    "sequencia": "W1",
-    "casa": "1-7",
+    "pct": ".542",
+    "atras": "4",
+    "sequencia": "W2",
+    "casa": "2-7",
     "fora": "11-4",
-    "ultimos10": "6-4",
-    "pontos_pro": "108.3",
-    "pontos_contra": "109.1",
-    "saldo": "-0.8"
+    "ultimos10": "7-3",
+    "pontos_pro": "109.3",
+    "pontos_contra": "108.8",
+    "saldo": "+0.5"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -923,9 +923,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 133,
+        "adversario": 101
+      },
+      "resultado": "V"
     },
     {
       "id": "401910121",
@@ -1742,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-14T07:58:29.175Z"
+  "atualizado_em": "2026-12-15T05:13:34.115Z"
 }

@@ -170,7 +170,10 @@
       "experiencia": 4,
       "universidade": "Dayton",
       "pais": "Belgium",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "31.2",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-14T07:58:30.995Z"
+  "atualizado_em": "2026-12-15T05:13:35.386Z"
 }

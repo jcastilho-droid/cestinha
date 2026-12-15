@@ -14,17 +14,17 @@
     "id": "30",
     "sigla": "CHA",
     "posicao": 14,
-    "v": 6,
+    "v": 7,
     "d": 17,
-    "pct": ".261",
-    "atras": "10.5",
-    "sequencia": "W1",
-    "casa": "4-8",
+    "pct": ".292",
+    "atras": "10",
+    "sequencia": "W2",
+    "casa": "5-8",
     "fora": "2-9",
-    "ultimos10": "2-8",
-    "pontos_pro": "102.4",
-    "pontos_contra": "109.9",
-    "saldo": "-7.5"
+    "ultimos10": "3-7",
+    "pontos_pro": "102.7",
+    "pontos_contra": "109.5",
+    "saldo": "-6.8"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -924,9 +924,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 110,
+        "adversario": 99
+      },
+      "resultado": "V"
     },
     {
       "id": "401910118",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-14T07:58:17.550Z"
+  "atualizado_em": "2026-12-15T05:13:25.231Z"
 }

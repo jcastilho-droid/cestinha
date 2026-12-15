@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "9",
     "sigla": "GS",
-    "posicao": 7,
+    "posicao": 9,
     "v": 14,
-    "d": 10,
-    "pct": ".583",
-    "atras": "6",
-    "sequencia": "W3",
+    "d": 11,
+    "pct": ".560",
+    "atras": "6.5",
+    "sequencia": "L1",
     "casa": "10-2",
-    "fora": "4-8",
+    "fora": "4-9",
     "ultimos10": "6-4",
-    "pontos_pro": "112.8",
-    "pontos_contra": "112.1",
-    "saldo": "+0.7"
+    "pontos_pro": "113.4",
+    "pontos_contra": "113.0",
+    "saldo": "+0.4"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -335,10 +335,7 @@
       "experiencia": 11,
       "universidade": "Oregon State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 21,
         "min": "13.9",
@@ -394,10 +391,7 @@
       "experiencia": 15,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "25.7",
@@ -943,9 +937,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 135
+      },
+      "resultado": "D"
     },
     {
       "id": "401910120",
@@ -1748,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-14T07:58:21.224Z"
+  "atualizado_em": "2026-12-15T05:13:27.743Z"
 }

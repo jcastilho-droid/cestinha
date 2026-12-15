@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "5",
     "sigla": "CLE",
-    "posicao": 10,
+    "posicao": 9,
     "v": 10,
     "d": 15,
     "pct": ".400",
@@ -28,7 +28,7 @@
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 2
   },
   "tecnico": "Kenny Atkinson",
   "estatisticas": {
@@ -363,10 +363,7 @@
       "experiencia": 0,
       "universidade": "Baylor",
       "pais": "Nicaragua",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 9,
         "min": "13.1",
@@ -1740,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-14T07:58:18.667Z"
+  "atualizado_em": "2026-12-15T05:13:26.043Z"
 }

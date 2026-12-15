@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "16",
     "sigla": "MIN",
-    "posicao": 4,
-    "v": 19,
+    "posicao": 3,
+    "v": 20,
     "d": 7,
-    "pct": ".731",
-    "atras": "2",
-    "sequencia": "W1",
+    "pct": ".741",
+    "atras": "1.5",
+    "sequencia": "W2",
     "casa": "10-4",
-    "fora": "9-3",
+    "fora": "10-3",
     "ultimos10": "8-2",
-    "pontos_pro": "115.8",
-    "pontos_contra": "106.9",
-    "saldo": "+8.9"
+    "pontos_pro": "116.0",
+    "pontos_contra": "107.2",
+    "saldo": "+8.8"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -111,10 +111,7 @@
       "experiencia": 7,
       "universidade": null,
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "28.4",
@@ -975,9 +972,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 115
+      },
+      "resultado": "V"
     },
     {
       "id": "401910129",
@@ -1752,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-14T07:58:26.146Z"
+  "atualizado_em": "2026-12-15T05:13:32.531Z"
 }

@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "20",
     "sigla": "PHI",
-    "posicao": 1,
+    "posicao": 3,
     "v": 18,
-    "d": 8,
-    "pct": ".692",
-    "atras": "-",
-    "sequencia": "L3",
+    "d": 9,
+    "pct": ".667",
+    "atras": "0.5",
+    "sequencia": "L4",
     "casa": "10-5",
-    "fora": "8-3",
-    "ultimos10": "5-5",
-    "pontos_pro": "111.7",
-    "pontos_contra": "111.5",
-    "saldo": "+0.2"
+    "fora": "8-4",
+    "ultimos10": "4-6",
+    "pontos_pro": "111.3",
+    "pontos_contra": "112.3",
+    "saldo": "-1.0"
   },
   "divisao": {
     "nome": "Atlântico",
-    "posicao": 1
+    "posicao": 2
   },
   "tecnico": "Nick Nurse",
   "estatisticas": {
@@ -198,10 +198,7 @@
       "experiencia": 5,
       "universidade": null,
       "pais": null,
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 8,
         "min": "19.3",
@@ -972,9 +969,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 101,
+        "adversario": 133
+      },
+      "resultado": "D"
     },
     {
       "id": "401910131",
@@ -1749,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-14T07:58:29.967Z"
+  "atualizado_em": "2026-12-15T05:13:34.549Z"
 }

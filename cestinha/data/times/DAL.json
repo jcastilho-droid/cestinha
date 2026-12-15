@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "6",
     "sigla": "DAL",
-    "posicao": 8,
-    "v": 13,
+    "posicao": 7,
+    "v": 14,
     "d": 10,
-    "pct": ".565",
-    "atras": "6.5",
-    "sequencia": "W1",
-    "casa": "8-5",
+    "pct": ".583",
+    "atras": "6",
+    "sequencia": "W2",
+    "casa": "9-5",
     "fora": "5-5",
-    "ultimos10": "6-4",
-    "pontos_pro": "112.7",
-    "pontos_contra": "112.0",
-    "saldo": "+0.7"
+    "ultimos10": "7-3",
+    "pontos_pro": "113.0",
+    "pontos_contra": "111.6",
+    "saldo": "+1.4"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -111,7 +111,10 @@
       "experiencia": 8,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "30.7",
@@ -481,10 +484,7 @@
       "experiencia": 2,
       "universidade": "Memphis",
       "pais": "Guinea",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "3.5",
@@ -939,9 +939,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910122",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-14T07:58:19.364Z"
+  "atualizado_em": "2026-12-15T05:13:26.435Z"
 }

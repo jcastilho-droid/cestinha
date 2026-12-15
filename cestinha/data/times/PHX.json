@@ -14,17 +14,17 @@
     "id": "21",
     "sigla": "PHX",
     "posicao": 11,
-    "v": 10,
+    "v": 11,
     "d": 14,
-    "pct": ".417",
-    "atras": "10",
-    "sequencia": "L3",
-    "casa": "6-8",
+    "pct": ".440",
+    "atras": "9.5",
+    "sequencia": "W1",
+    "casa": "7-8",
     "fora": "4-6",
     "ultimos10": "3-7",
-    "pontos_pro": "112.2",
-    "pontos_contra": "115.0",
-    "saldo": "-2.8"
+    "pontos_pro": "112.6",
+    "pontos_contra": "114.7",
+    "saldo": "-2.1"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -167,7 +167,10 @@
       "experiencia": 4,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "25.4",
@@ -223,10 +226,7 @@
       "experiencia": 2,
       "universidade": "Duke",
       "pais": "South Sudan",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "19.3",
@@ -341,7 +341,10 @@
       "experiencia": 0,
       "universidade": "Arizona",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 14,
         "min": "4.4",
@@ -922,9 +925,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 124,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910119",
@@ -1727,5 +1733,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-14T07:58:30.451Z"
+  "atualizado_em": "2026-12-15T05:13:35.003Z"
 }

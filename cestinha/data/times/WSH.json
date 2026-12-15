@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 12,
+    "posicao": 13,
     "v": 9,
-    "d": 16,
-    "pct": ".360",
-    "atras": "8.5",
-    "sequencia": "L1",
+    "d": 17,
+    "pct": ".346",
+    "atras": "9",
+    "sequencia": "L2",
     "casa": "4-8",
-    "fora": "5-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "109.1",
-    "pontos_contra": "115.1",
-    "saldo": "-6.0"
+    "fora": "5-9",
+    "ultimos10": "4-6",
+    "pontos_pro": "108.9",
+    "pontos_contra": "115.8",
+    "saldo": "-6.9"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -80,10 +80,7 @@
       "experiencia": 3,
       "universidade": "Miami",
       "pais": "Switzerland",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "33.8",
@@ -954,9 +951,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 103,
+        "adversario": 134
+      },
+      "resultado": "D"
     },
     {
       "id": "401910117",
@@ -1745,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-14T07:58:33.960Z"
+  "atualizado_em": "2026-12-15T05:13:37.514Z"
 }

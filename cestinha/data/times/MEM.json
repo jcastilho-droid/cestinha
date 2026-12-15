@@ -14,16 +14,16 @@
     "id": "29",
     "sigla": "MEM",
     "posicao": 5,
-    "v": 17,
+    "v": 18,
     "d": 9,
-    "pct": ".654",
-    "atras": "4",
-    "sequencia": "W1",
-    "casa": "6-6",
+    "pct": ".667",
+    "atras": "3.5",
+    "sequencia": "W2",
+    "casa": "7-6",
     "fora": "11-3",
-    "ultimos10": "5-5",
-    "pontos_pro": "115.6",
-    "pontos_contra": "108.3",
+    "ultimos10": "6-4",
+    "pontos_pro": "116.3",
+    "pontos_contra": "109.0",
     "saldo": "+7.3"
   },
   "divisao": null,
@@ -481,7 +481,10 @@
       "experiencia": 0,
       "universidade": null,
       "pais": "Mexico",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 7,
         "min": "3.0",
@@ -1025,9 +1028,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 135,
+        "adversario": 129
+      },
+      "resultado": "V"
     },
     {
       "id": "401910125",
@@ -1802,5 +1808,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-14T07:58:24.131Z"
+  "atualizado_em": "2026-12-15T05:13:29.772Z"
 }

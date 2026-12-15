@@ -13,17 +13,17 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 3,
-    "v": 16,
+    "posicao": 2,
+    "v": 17,
     "d": 8,
-    "pct": ".667",
-    "atras": "1",
-    "sequencia": "W2",
+    "pct": ".680",
+    "atras": "0.5",
+    "sequencia": "W3",
     "casa": "10-3",
-    "fora": "6-5",
+    "fora": "7-5",
     "ultimos10": "8-2",
-    "pontos_pro": "118.8",
-    "pontos_contra": "116.3",
+    "pontos_pro": "119.0",
+    "pontos_contra": "116.5",
     "saldo": "+2.5"
   },
   "divisao": null,
@@ -164,10 +164,7 @@
       "experiencia": 3,
       "universidade": "Arizona",
       "pais": "Sweden",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "27.8",
@@ -926,9 +923,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 125,
+        "adversario": 120
+      },
+      "resultado": "V"
     },
     {
       "id": "401910125",
@@ -1731,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-14T07:58:24.709Z"
+  "atualizado_em": "2026-12-15T05:13:30.150Z"
 }

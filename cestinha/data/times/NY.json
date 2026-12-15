@@ -14,16 +14,16 @@
     "id": "18",
     "sigla": "NY",
     "posicao": 7,
-    "v": 13,
+    "v": 14,
     "d": 12,
-    "pct": ".520",
-    "atras": "4.5",
-    "sequencia": "L1",
+    "pct": ".538",
+    "atras": "4",
+    "sequencia": "W1",
     "casa": "7-6",
-    "fora": "6-6",
+    "fora": "7-6",
     "ultimos10": "4-6",
-    "pontos_pro": "109.2",
-    "pontos_contra": "106.2",
+    "pontos_pro": "109.3",
+    "pontos_contra": "106.3",
     "saldo": "+3.0"
   },
   "divisao": {
@@ -55,10 +55,7 @@
       "experiencia": 9,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "35.0",
@@ -227,7 +224,7 @@
       "universidade": "West Virginia",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -400,7 +397,10 @@
       "experiencia": 2,
       "universidade": null,
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 15,
         "min": "11.4",
@@ -965,9 +965,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910126",
@@ -1756,5 +1759,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-14T07:58:27.424Z"
+  "atualizado_em": "2026-12-15T05:13:33.330Z"
 }

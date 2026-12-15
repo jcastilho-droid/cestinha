@@ -15,16 +15,16 @@
     "sigla": "UTAH",
     "posicao": 13,
     "v": 7,
-    "d": 19,
-    "pct": ".269",
-    "atras": "14",
-    "sequencia": "L1",
-    "casa": "3-11",
+    "d": 20,
+    "pct": ".259",
+    "atras": "14.5",
+    "sequencia": "L2",
+    "casa": "3-12",
     "fora": "4-8",
     "ultimos10": "4-6",
-    "pontos_pro": "110.4",
-    "pontos_contra": "115.8",
-    "saldo": "-5.4"
+    "pontos_pro": "110.6",
+    "pontos_contra": "115.9",
+    "saldo": "-5.3"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -108,10 +108,7 @@
       "experiencia": 9,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 4,
         "min": "26.0",
@@ -139,7 +136,10 @@
       "experiencia": 0,
       "universidade": "Kansas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "31.3",
@@ -1004,9 +1004,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401910124",
@@ -1781,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-14T07:58:33.135Z"
+  "atualizado_em": "2026-12-15T05:13:37.126Z"
 }
