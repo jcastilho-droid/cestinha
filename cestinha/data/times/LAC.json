@@ -391,7 +391,10 @@
       "experiencia": 2,
       "universidade": "Penn State",
       "pais": "Switzerland",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 5,
         "min": "12.4",
@@ -1780,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-15T05:13:29.030Z"
+  "atualizado_em": "2026-12-16T01:16:55.525Z"
 }

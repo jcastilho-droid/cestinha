@@ -512,7 +512,10 @@
       "experiencia": 3,
       "universidade": "Kansas",
       "pais": "Australia",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": null
     }
   ],
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-15T05:13:28.633Z"
+  "atualizado_em": "2026-12-16T01:16:54.722Z"
 }

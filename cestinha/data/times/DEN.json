@@ -369,7 +369,7 @@
         "ast": "2.5",
         "rb": "0.5",
         "toco": "0.1",
-        "fg_pct": "41.5",
+        "fg_pct": "40.5",
         "tres_pct": "21.4",
         "ll_pct": "83.3",
         "duplos_duplos": 0,
@@ -428,7 +428,7 @@
         "ast": "0.1",
         "rb": "0.3",
         "toco": "0.1",
-        "fg_pct": "42.9",
+        "fg_pct": "50.0",
         "tres_pct": "100.0",
         "ll_pct": "66.7",
         "duplos_duplos": 0,
@@ -1741,5 +1741,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-15T05:13:26.873Z"
+  "atualizado_em": "2026-12-16T01:16:51.319Z"
 }

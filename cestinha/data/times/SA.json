@@ -81,7 +81,7 @@
       "universidade": "Rutgers",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1766,5 +1766,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-15T05:13:36.279Z"
+  "atualizado_em": "2026-12-16T01:17:07.167Z"
 }

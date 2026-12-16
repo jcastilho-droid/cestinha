@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T05:13:37.765Z",
+  "atualizado_em": "2026-12-16T01:17:09.403Z",
   "fonte": "ESPN",
   "classificacao": {
     "Leste": [
@@ -265,17 +265,17 @@
         "id": "13",
         "sigla": "LAL",
         "posicao": 2,
-        "v": 18,
+        "v": 19,
         "d": 6,
-        "pct": ".750",
-        "atras": "2",
-        "sequencia": "L1",
-        "casa": "8-3",
+        "pct": ".760",
+        "atras": "1.5",
+        "sequencia": "W1",
+        "casa": "9-3",
         "fora": "10-3",
         "ultimos10": "6-4",
-        "pontos_pro": "117.4",
-        "pontos_contra": "112.0",
-        "saldo": "+5.4"
+        "pontos_pro": "117.2",
+        "pontos_contra": "111.7",
+        "saldo": "+5.5"
       },
       {
         "id": "16",
@@ -426,16 +426,16 @@
         "sigla": "NO",
         "posicao": 12,
         "v": 8,
-        "d": 18,
-        "pct": ".308",
-        "atras": "13",
-        "sequencia": "W1",
+        "d": 19,
+        "pct": ".296",
+        "atras": "13.5",
+        "sequencia": "L1",
         "casa": "4-10",
-        "fora": "4-8",
+        "fora": "4-9",
         "ultimos10": "3-7",
-        "pontos_pro": "114.7",
-        "pontos_contra": "120.3",
-        "saldo": "-5.6"
+        "pontos_pro": "114.3",
+        "pontos_contra": "120.0",
+        "saldo": "-5.7"
       },
       {
         "id": "26",
