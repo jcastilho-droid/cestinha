@@ -1,0 +1,32 @@
+{
+  "titulo": "Lakers e Timberwolves brigam pelo topo do Oeste",
+  "subtitulo": "Lakers x Timberwolves, 23h30",
+  "corpo": "Se der para ver um só, fique com Lakers x Timberwolves, às 23h30, em Minneapolis. É duelo direto na parte de cima do Oeste: o Lakers é o 2º, com 19-6, e o Timberwolves é o 3º, com 20-7.\n\nO Timberwolves vive grande fase, com 2 vitórias seguidas e 8-2 nos últimos 10, mas não terá Anthony Edwards, lesionado, que tem média de 33.3 pts. Ayo Dosunmu assume a responsa. Do outro lado, Luka Doncic chega voando: 35.9 pts, 6.8 reb, 7.9 ast por jogo.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Ayo Dosunmu",
+    "Anthony Edwards"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910129",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Luka Doncic contra um Timberwolves sem Anthony Edwards, com Ayo Dosunmu no comando.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-16"
+  },
+  "escrito_em": "2026-12-16T10:06:06.830Z"
+}

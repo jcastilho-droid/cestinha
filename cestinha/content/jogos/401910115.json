@@ -1,0 +1,51 @@
+{
+  "titulo": "Wembanyama faz 39, domina o fim e Spurs vencem o Cavaliers",
+  "subtitulo": "Spurs 117 a 113 Cavaliers em Cleveland",
+  "corpo": "E aí, aqui é o Cestinha. Jogo de 20 trocas de liderança em Cleveland, e quem resolveu foi Victor Wembanyama: Spurs 117 a 113 no Cavaliers, quinta vitória seguida do time.\n\nO francês fez 39 pts, 12 reb, 1 ast, com 19 pontos só no último quarto. Com o Cavaliers na frente por 111 a 107, ele emendou bola de três, arremesso de média e enterrada para virar para 116 a 111. Quase tudo com passe de Stephon Castle, que fechou com 23 pts, 6 reb, 14 ast. Foi brabo.\n\nNo Cavaliers, James Harden fez 24 pts, 5 reb, 9 ast e Donovan Mitchell somou 23 pts, 6 reb, 7 ast.\n\n**E agora?** O Spurs vai a 22-5 e segue líder da Sudoeste. O Cavaliers cai para 10-16, com quatro derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Stephon Castle",
+    "James Harden",
+    "Donovan Mitchell"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Spurs chega a cinco vitórias seguidas e 22-5, enquanto o Cavaliers soma a quarta derrota em sequência.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9.5,
+      "comentario": "39 pontos e virada praticamente sozinho no fim"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 9,
+      "comentario": "14 assistências, quase todas para o Wemby decidir"
+    },
+    {
+      "jogador": "James Harden",
+      "nota": 7.5,
+      "comentario": "24 pontos com 11 de 12 nos lances livres"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 7,
+      "comentario": "23 pontos, mas 8 de 20 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910115",
+    "data_rodada": "2026-12-15"
+  },
+  "escrito_em": "2026-12-16T10:06:06.808Z"
+}

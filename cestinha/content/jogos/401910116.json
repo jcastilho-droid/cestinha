@@ -1,0 +1,52 @@
+{
+  "titulo": "Jokic faz 30 antes de ser expulso e Nuggets vencem em Portland",
+  "subtitulo": "Nuggets 120 a 111 Trail Blazers no Moda Center",
+  "corpo": "O Nuggets venceu o Trail Blazers por 120 a 111 em Portland numa noite quente. Nikola Jokic fez 30 pts, 5 reb, 6 ast, mas acabou expulso no último quarto depois de uma confusão com Ja Morant.\n\nDenver controlou o jogo, chegou a abrir 24 de vantagem e viu o Trail Blazers reagir só no fim, com 38 pontos no último quarto. Jamal Murray somou 20 pts, 2 reb, 2 ast e DeMar DeRozan saiu do banco com 17 pts, 4 reb, 1 ast.\n\nNo Trail Blazers, Deni Avdija foi o cestinha com 25 pts, 3 reb, 6 ast, e Ja Morant fez 21 pts, 7 reb, 4 ast.\n\n**E agora?** O Nuggets vai a 14-10 e empata a série da temporada em 1 a 1. O Trail Blazers cai para 15-11, com quatro derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Nuggets",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Nikola Jokic",
+    "Ja Morant",
+    "Jamal Murray",
+    "DeMar DeRozan",
+    "Deni Avdija"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nuggets passa o Trail Blazers na Divisão Noroeste e impõe a quarta derrota seguida aos rivais.",
+  "notas": [
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8,
+      "comentario": "30 pontos, mas saiu expulso no último quarto"
+    },
+    {
+      "jogador": "Jamal Murray",
+      "nota": 7.5,
+      "comentario": "20 pontos, perfeito nos lances livres"
+    },
+    {
+      "jogador": "DeMar DeRozan",
+      "nota": 7.5,
+      "comentario": "17 pontos em 22 minutos saindo do banco"
+    },
+    {
+      "jogador": "Deni Avdija",
+      "nota": 7,
+      "comentario": "25 pontos, 14 deles na linha do lance livre"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910116",
+    "data_rodada": "2026-12-15"
+  },
+  "escrito_em": "2026-12-16T10:06:06.809Z"
+}

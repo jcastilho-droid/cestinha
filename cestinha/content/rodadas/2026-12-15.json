@@ -1,0 +1,30 @@
+{
+  "titulo": "Wembanyama vira o jogo em Cleveland e Jokic é expulso em Portland",
+  "subtitulo": "Os 2 jogos de terça-feira, 15 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Terça de só dois jogos, mas com assunto de sobra: Wembanyama decidiu sozinho no fim e Jokic saiu de quadra antes da hora.\n\n**Spurs 117 a 113 Cavaliers** – Jogo de 20 trocas de liderança. Wembanyama fez 19 no último quarto, virou o placar com passes de Stephon Castle e o Spurs chegou a cinco vitórias seguidas (22-5). O Cavaliers perdeu a quarta seguida.\n\n**Nuggets 120 a 111 Trail Blazers** – Nikola Jokic fez 30 pts, 5 reb, 6 ast antes de ser expulso no último quarto por uma confusão com Ja Morant. O Nuggets chegou a abrir 24 e impôs a quarta derrota seguida ao Trail Blazers, apesar dos 25 pts, 3 reb, 6 ast de Deni Avdija.\n\n**Destaque da noite:** Victor Wembanyama, com 39 pts, 12 reb, 1 ast e a virada nas costas em Cleveland. Foi brabo.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Cavaliers",
+    "Nuggets",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Stephon Castle",
+    "Nikola Jokic",
+    "Ja Morant",
+    "Deni Avdija"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-15"
+  },
+  "escrito_em": "2026-12-16T10:06:06.830Z"
+}
