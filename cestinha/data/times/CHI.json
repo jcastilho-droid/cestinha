@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 10,
+    "posicao": 9,
     "v": 10,
     "d": 15,
     "pct": ".400",
@@ -1783,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-16T01:16:48.327Z"
+  "atualizado_em": "2026-12-16T10:04:50.377Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "7",
     "sigla": "DEN",
-    "posicao": 8,
-    "v": 13,
+    "posicao": 7,
+    "v": 14,
     "d": 10,
-    "pct": ".565",
+    "pct": ".583",
     "atras": "6.5",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "5-4",
-    "fora": "7-6",
+    "fora": "8-6",
     "ultimos10": "5-5",
-    "pontos_pro": "115.3",
-    "pontos_contra": "116.1",
-    "saldo": "-0.8"
+    "pontos_pro": "115.5",
+    "pontos_contra": "115.9",
+    "saldo": "-0.4"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -922,9 +922,12 @@
         "sigla": "POR",
         "nome_curto": "Trail Blazers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 111
+      },
+      "resultado": "V"
     },
     {
       "id": "401910132",
@@ -1741,5 +1744,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-16T01:16:51.319Z"
+  "atualizado_em": "2026-12-16T10:04:51.987Z"
 }

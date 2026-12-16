@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "22",
     "sigla": "POR",
-    "posicao": 6,
+    "posicao": 8,
     "v": 15,
-    "d": 10,
-    "pct": ".600",
-    "atras": "5.5",
-    "sequencia": "L3",
-    "casa": "7-5",
+    "d": 11,
+    "pct": ".577",
+    "atras": "6.5",
+    "sequencia": "L4",
+    "casa": "7-6",
     "fora": "8-5",
     "ultimos10": "5-5",
-    "pontos_pro": "114.0",
-    "pontos_contra": "110.6",
-    "saldo": "+3.4"
+    "pontos_pro": "113.8",
+    "pontos_contra": "110.9",
+    "saldo": "+2.9"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -170,10 +170,7 @@
       "experiencia": 4,
       "universidade": "Dayton",
       "pais": "Belgium",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "31.2",
@@ -958,9 +955,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 120
+      },
+      "resultado": "D"
     },
     {
       "id": "401910130",
@@ -1749,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-16T01:17:05.567Z"
+  "atualizado_em": "2026-12-16T10:05:00.412Z"
 }

@@ -1,13 +1,13 @@
 {
   "data_rodada": "2026-12-15",
-  "coletado_em": "2026-12-16T01:16:43.626Z",
+  "coletado_em": "2026-12-16T10:04:47.064Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910115",
       "inicio_utc": "2026-12-16T01:00Z",
-      "status": "em_andamento",
-      "periodo": 1,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "5",
         "sigla": "CLE",
@@ -15,8 +15,8 @@
         "nome_curto": "Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
         "cor": "#860038",
-        "placar": 7,
-        "campanha": "10-15"
+        "placar": 113,
+        "campanha": "10-16"
       },
       "visitante": {
         "id": "24",
@@ -25,15 +25,15 @@
         "nome_curto": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "cor": "#000000",
-        "placar": 4,
-        "campanha": "21-5"
+        "placar": 117,
+        "campanha": "22-5"
       }
     },
     {
       "id": "401910116",
       "inicio_utc": "2026-12-16T04:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "22",
         "sigla": "POR",
@@ -41,8 +41,8 @@
         "nome_curto": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "cor": "#e03a3e",
-        "placar": 0,
-        "campanha": "15-10"
+        "placar": 111,
+        "campanha": "15-11"
       },
       "visitante": {
         "id": "7",
@@ -51,8 +51,8 @@
         "nome_curto": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "cor": "#0e2240",
-        "placar": 0,
-        "campanha": "13-10"
+        "placar": 120,
+        "campanha": "14-10"
       }
     }
   ]

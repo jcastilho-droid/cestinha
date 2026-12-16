@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 21,
+    "v": 22,
     "d": 5,
-    "pct": ".808",
+    "pct": ".815",
     "atras": "-",
-    "sequencia": "W4",
+    "sequencia": "W5",
     "casa": "11-3",
-    "fora": "10-2",
+    "fora": "11-2",
     "ultimos10": "8-2",
     "pontos_pro": "117.2",
-    "pontos_contra": "106.7",
-    "saldo": "+10.5"
+    "pontos_contra": "107.0",
+    "saldo": "+10.2"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -989,9 +989,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 113
+      },
+      "resultado": "V"
     },
     {
       "id": "401910123",
@@ -1766,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-16T01:17:07.167Z"
+  "atualizado_em": "2026-12-16T10:05:01.352Z"
 }
