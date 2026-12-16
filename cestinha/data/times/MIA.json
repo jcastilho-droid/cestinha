@@ -276,10 +276,7 @@
       "experiencia": 5,
       "universidade": null,
       "pais": null,
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "13.8",
@@ -1734,5 +1731,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-16T10:04:55.847Z"
+  "atualizado_em": "2026-12-16T21:46:20.581Z"
 }

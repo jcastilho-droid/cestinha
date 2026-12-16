@@ -310,10 +310,7 @@
       "experiencia": 8,
       "universidade": "Kansas State",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "26.6",
@@ -341,7 +338,10 @@
       "experiencia": 0,
       "universidade": "Alabama",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "7.8",
@@ -391,7 +391,7 @@
       "numero": "11",
       "posicao": "Ala",
       "posicao_sigla": "F",
-      "idade": 22,
+      "idade": 23,
       "altura_m": "2.01",
       "peso_kg": 101,
       "experiencia": 3,
@@ -1749,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-16T10:04:59.399Z"
+  "atualizado_em": "2026-12-16T21:46:23.565Z"
 }

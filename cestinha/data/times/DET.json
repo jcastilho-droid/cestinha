@@ -142,7 +142,10 @@
       "experiencia": 7,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 15,
         "min": "25.9",
@@ -1777,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-16T10:04:52.472Z"
+  "atualizado_em": "2026-12-16T21:46:17.025Z"
 }

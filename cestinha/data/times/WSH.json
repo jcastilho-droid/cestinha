@@ -164,10 +164,7 @@
       "experiencia": 3,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "26.4",
@@ -1761,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-16T10:05:02.869Z"
+  "atualizado_em": "2026-12-16T21:46:26.480Z"
 }

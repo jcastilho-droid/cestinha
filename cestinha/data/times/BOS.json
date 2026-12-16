@@ -111,10 +111,7 @@
       "experiencia": 7,
       "universidade": "Oregon",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "28.3",
@@ -143,7 +140,7 @@
       "universidade": "Colorado",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1773,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-16T10:04:48.924Z"
+  "atualizado_em": "2026-12-16T21:46:13.385Z"
 }

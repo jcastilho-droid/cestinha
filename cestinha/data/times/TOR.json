@@ -257,7 +257,10 @@
       "experiencia": 3,
       "universidade": "Ohio State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "20.2",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-16T10:05:01.931Z"
+  "atualizado_em": "2026-12-16T21:46:25.659Z"
 }

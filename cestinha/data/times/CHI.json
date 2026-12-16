@@ -422,10 +422,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "Canada",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 14,
         "min": "13.5",
@@ -1783,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-16T10:04:50.377Z"
+  "atualizado_em": "2026-12-16T21:46:15.023Z"
 }

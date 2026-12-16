@@ -167,10 +167,7 @@
       "experiencia": 5,
       "universidade": "Iowa",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "31.8",
@@ -1724,5 +1721,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-16T10:05:00.886Z"
+  "atualizado_em": "2026-12-16T21:46:24.884Z"
 }
