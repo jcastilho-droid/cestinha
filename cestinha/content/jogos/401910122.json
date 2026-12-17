@@ -1,0 +1,48 @@
+{
+  "titulo": "Flagg faz 35 e Mavericks seguram o Nets no Brooklyn",
+  "subtitulo": "Mavericks 124 a 118 Nets, no Brooklyn",
+  "corpo": "O Mavericks foi ao Brooklyn e venceu o Nets por 124 a 118, mesmo depois de levar um segundo quarto de 44 a 23. O time de Dallas chegou a abrir 18 pontos e fechou o jogo nos lances livres, com Caleb Martin e Walter Clayton Jr.\n\nCooper Flagg foi o cestinha, com 35 pts, acertando 8 de 16, e ainda teve 4 roubos de bola. Naji Marshall saiu do banco para somar 24 pts.\n\nNo Nets, Julius Randle fez 28 pts, com 9 de 14, e o calouro Mikel Brown Jr. somou 21 pts, com 5 bolas de três.\n\n**E agora?** O Mavericks emenda 3 vitórias seguidas e vai a 15-10. O Nets cai para 9-17 e fecha a temporada perdendo os 2 duelos para Dallas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Mavericks",
+    "Nets"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Naji Marshall",
+    "Caleb Martin",
+    "Walter Clayton Jr.",
+    "Julius Randle",
+    "Mikel Brown Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Mavericks chega a 3 vitórias seguidas e vai a 15-10.",
+  "notas": [
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 9,
+      "comentario": "35 pts e 4 roubos de bola"
+    },
+    {
+      "jogador": "Naji Marshall",
+      "nota": 8,
+      "comentario": "24 pts vindo do banco"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 7.5,
+      "comentario": "28 pts com 9 de 14"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910122",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.373Z"
+}

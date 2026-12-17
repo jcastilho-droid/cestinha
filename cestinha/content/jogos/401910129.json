@@ -1,0 +1,51 @@
+{
+  "titulo": "Doncic faz 42 e Lakers seguram o Timberwolves em Minneapolis",
+  "subtitulo": "Lakers 121 a 118 Timberwolves, em Minneapolis",
+  "corpo": "Duelo de topo do Oeste e deu Lakers: 121 a 118 em Minneapolis. Luka Doncic voltou de lesão com tudo e, segundo a ESPN, fez 31 pontos só no primeiro quarto, recorde da franquia. O Lakers abriu 49 a 30 no primeiro período.\n\nO Timberwolves reagiu e virou com uma bola de três de LaMelo Ball a 1min43 do fim, mas Doncic acertou 2 lances livres e Austin Reaves fechou a conta na linha, a 12.6s do fim.\n\nDoncic terminou com 42 pts, 4 reb, 4 ast, com 8 bolas de três. Reaves fez 35 pts, 10 reb, 4 ast.\n\nNo Timberwolves, Ayo Dosunmu fez 28 pts, 10 reb, e LaMelo Ball deu 17 assistências.\n\n**E agora?** O Lakers vai a 20-6. O Timberwolves fica em 20-8.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "Ayo Dosunmu",
+    "LaMelo Ball"
+  ],
+  "fontes": [
+    "ESPN (placar, box score, lances finais e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Lakers vence o confronto direto no topo do Oeste e vai a 20-6.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 9.5,
+      "comentario": "42 pts e 8 bolas de três"
+    },
+    {
+      "jogador": "Austin Reaves",
+      "nota": 9,
+      "comentario": "35 pts, 10 reb e lances livres finais"
+    },
+    {
+      "jogador": "Ayo Dosunmu",
+      "nota": 8,
+      "comentario": "Duplo-duplo com 12 de 19"
+    },
+    {
+      "jogador": "LaMelo Ball",
+      "nota": 7,
+      "comentario": "17 ast, mas 8 de 27"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910129",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.377Z"
+}

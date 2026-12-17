@@ -1,0 +1,52 @@
+{
+  "titulo": "Oubre faz chover de três e Pacers passam fácil pelo Warriors",
+  "subtitulo": "Pacers 129 a 106 Warriors, em Indianápolis",
+  "corpo": "Noite de chuá em Indianápolis. O Pacers venceu o Warriors por 129 a 106, com vantagem que chegou a 29 pontos, e ganhou todos os três primeiros quartos.\n\nKelly Oubre Jr. foi o cestinha, com 33 pts, acertando 8 de 12 bolas de três. Obi Toppin fez 15 pts com 6 de 7 nos arremessos, e Tyrese Haliburton somou 13 pts, 2 reb, 7 ast.\n\nNo Warriors, Brandin Podziemski fez 26 pts. O brasileiro Gui Santos foi o segundo cestinha do time, com 16 pts, 2 reb, 2 ast. O time acertou só 10 de 40 de três.\n\n**E agora?** O Pacers vence a segunda seguida e vai a 11-15. O Warriors perde a segunda seguida e fica em 14-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Pacers",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Kelly Oubre Jr.",
+    "Obi Toppin",
+    "Tyrese Haliburton",
+    "Brandin Podziemski",
+    "Gui Santos"
+  ],
+  "fontes": [
+    "ESPN (placar e box score)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pacers emenda 2 vitórias seguidas e o Warriors chega a 2 derrotas em sequência.",
+  "notas": [
+    {
+      "jogador": "Kelly Oubre Jr.",
+      "nota": 9.5,
+      "comentario": "33 pts com 8 de 12 de três"
+    },
+    {
+      "jogador": "Obi Toppin",
+      "nota": 7.5,
+      "comentario": "6 de 7 vindo do banco"
+    },
+    {
+      "jogador": "Brandin Podziemski",
+      "nota": 7,
+      "comentario": "26 pts na derrota"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 6,
+      "comentario": "16 pts, segundo cestinha do Warriors"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910120",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.372Z"
+}

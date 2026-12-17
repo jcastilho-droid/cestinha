@@ -1,0 +1,52 @@
+{
+  "titulo": "Brunson resolve no fim e Knicks vencem o Pelicans por 1 ponto",
+  "subtitulo": "Knicks 114 a 113 Pelicans, em Nova Orleans",
+  "corpo": "Foi brabo em Nova Orleans, com 18 trocas de liderança. Com o jogo empatado em 111, Jalen Brunson fez a bandeja com falta a 1min08 do fim. Zion Williamson empatou e virou nos lances livres, mas Brunson acertou o arremesso de média distância a 29s do fim: Knicks 114 a 113.\n\nBrunson foi o cestinha, com 25 pts, 1 reb, 12 ast. OG Anunoby fez duplo-duplo de 20 pts, 10 reb, e Josh Hart somou 18 pts, com 5 de 6 de três.\n\nNo Pelicans, Zion Williamson fez 28 pts, 5 reb, 2 ast, e Jalen Green somou 18 pts.\n\n**E agora?** O Knicks emenda 2 vitórias seguidas e vai a 15-12. O Pelicans cai para 8-20.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Knicks",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Jalen Brunson",
+    "OG Anunoby",
+    "Josh Hart",
+    "Zion Williamson",
+    "Jalen Green"
+  ],
+  "fontes": [
+    "ESPN (placar, box score, lances finais e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Knicks chega a 2 vitórias seguidas e vai a 15-12.",
+  "notas": [
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 9,
+      "comentario": "25 pts, 12 ast e a cesta decisiva"
+    },
+    {
+      "jogador": "OG Anunoby",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo sólido"
+    },
+    {
+      "jogador": "Josh Hart",
+      "nota": 7.5,
+      "comentario": "5 de 6 de três"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 8,
+      "comentario": "28 pts com 9 de 16"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910126",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.375Z"
+}

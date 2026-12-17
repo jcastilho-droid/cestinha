@@ -1,0 +1,53 @@
+{
+  "titulo": "Rockets lideram de ponta a ponta e passam pelo Bucks",
+  "subtitulo": "Rockets 122 a 111 Bucks, em Houston",
+  "corpo": "O Rockets voltou a vencer depois de 2 derrotas seguidas: 122 a 111 sobre o Bucks em Houston, sem nenhuma troca de liderança. A vantagem chegou a 36 pontos, e o placar só ficou mais apertado por causa de um último quarto de 45 a 20 para o Bucks.\n\nKevin Durant foi o cestinha, com 21 pts em 29 minutos, segundo a ESPN. Alperen Sengun e Tari Eason fizeram 15 pts cada, e Jabari Smith Jr. teve duplo-duplo de 14 pts, 10 reb.\n\nNo Bucks, o calouro Brayden Burries fez 18 pts, 3 reb, 6 ast. Tyler Herro ficou em 15 pts, com 5 de 18.\n\n**E agora?** O Rockets vai a 20-7. O Bucks cai para 5-23, com 5 derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Rockets",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Kevin Durant",
+    "Alperen Sengun",
+    "Tari Eason",
+    "Jabari Smith Jr.",
+    "Brayden Burries",
+    "Tyler Herro"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Rockets encerra uma sequência de 2 derrotas e vai a 20-7.",
+  "notas": [
+    {
+      "jogador": "Kevin Durant",
+      "nota": 8,
+      "comentario": "21 pts em 29 minutos, eficiente"
+    },
+    {
+      "jogador": "Tari Eason",
+      "nota": 7.5,
+      "comentario": "15 pts com 6 de 7"
+    },
+    {
+      "jogador": "Brayden Burries",
+      "nota": 7,
+      "comentario": "18 pts e 6 ast na derrota"
+    },
+    {
+      "jogador": "Tyler Herro",
+      "nota": 4,
+      "comentario": "Só 5 de 18 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910128",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.377Z"
+}

@@ -1,0 +1,49 @@
+{
+  "titulo": "Tatum acerta a bola de três da virada e Celtics passam pelo Wizards",
+  "subtitulo": "Celtics 119 a 114 Wizards, em Boston",
+  "corpo": "Jogo pegado em Boston, com 18 trocas de liderança. O Wizards vencia por 114 a 112 quando Jayson Tatum meteu uma bola de três a 22.7s do fim, com assistência de Mike Conley. Dali em diante, só deu Celtics: Sam Hauser fez a bandeja e Baylor Scheierman fechou nos lances livres. Final: 119 a 114.\n\nTatum foi o cestinha, com 36 pts, 7 reb, 6 ast. Neemias Queta fez de tudo: 18 pts, 11 reb, 6 ast e 4 tocos. Conley distribuiu 8 assistências.\n\nDo outro lado, Anthony Davis foi um monstro, com 31 pts, 19 reb, e Trae Young deu 12 assistências, mas não bastou.\n\n**E agora?** O Celtics vai a 19-8, na ponta da Divisão Atlântico, e lidera a série da temporada por 3 a 0. O Wizards cai para 9-18, com 3 derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Neemias Queta",
+    "Mike Conley",
+    "Sam Hauser",
+    "Baylor Scheierman",
+    "Anthony Davis",
+    "Trae Young"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Celtics chega a 19-8 e segue na liderança da Divisão Atlântico.",
+  "notas": [
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 9,
+      "comentario": "36 pts e a bola de três da virada"
+    },
+    {
+      "jogador": "Neemias Queta",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo com 4 tocos, fez de tudo"
+    },
+    {
+      "jogador": "Anthony Davis",
+      "nota": 8,
+      "comentario": "31 pts e 19 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910117",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.369Z"
+}

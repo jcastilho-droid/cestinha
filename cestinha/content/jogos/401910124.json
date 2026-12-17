@@ -1,0 +1,53 @@
+{
+  "titulo": "Banco brilha e Bulls atropelam o Jazz por 35 pontos",
+  "subtitulo": "Bulls 131 a 96 Jazz, em Chicago",
+  "corpo": "Que isso, Bulls. O time de Chicago massacrou o Jazz por 131 a 96, com vantagem que chegou a 38 pontos. Segundo a ESPN, foi a maior vitória do Bulls em quase quatro anos, com 62 pontos vindos do banco.\n\nMatas Buzelis foi o cestinha, com 19 pts, 3 reb, 4 ast. Buddy Hield, saindo do banco, fez 16 pts com 4 de 5 de três, e Tre Jones distribuiu 11 assistências, com 13 pts.\n\nNo Jazz, Keyonte George fez 17 pts e Brice Sensabaugh teve duplo-duplo de 13 pts, 13 reb. Lauri Markkanen ficou em 11 pts, com 3 de 12.\n\n**E agora?** O Bulls vai a 11-15. O Jazz cai para 7-21, com 3 derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Bulls",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Matas Buzelis",
+    "Buddy Hield",
+    "Tre Jones",
+    "Keyonte George",
+    "Brice Sensabaugh",
+    "Lauri Markkanen"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Segundo a ESPN, foi a maior vitória do Bulls em quase quatro anos.",
+  "notas": [
+    {
+      "jogador": "Matas Buzelis",
+      "nota": 8,
+      "comentario": "19 pts, cestinha do massacre"
+    },
+    {
+      "jogador": "Buddy Hield",
+      "nota": 8,
+      "comentario": "4 de 5 de três vindo do banco"
+    },
+    {
+      "jogador": "Tre Jones",
+      "nota": 8,
+      "comentario": "11 ast e 6 de 8"
+    },
+    {
+      "jogador": "Lauri Markkanen",
+      "nota": 4,
+      "comentario": "Só 3 de 12 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910124",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.374Z"
+}

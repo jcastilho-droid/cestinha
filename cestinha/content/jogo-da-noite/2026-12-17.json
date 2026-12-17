@@ -1,0 +1,33 @@
+{
+  "titulo": "Flagg embalado encara um 76ers em crise",
+  "subtitulo": "Mavericks x 76ers, 21h00",
+  "corpo": "Se der para ver um só, fique com Mavericks x 76ers, às 21h00, na Filadélfia. O Mavericks chega voando: 3 vitórias seguidas e 7-3 nos últimos 10, puxado por Cooper Flagg, que tem média de 25.7 pts, 6.6 reb, 7.2 ast por jogo.\n\nDo outro lado, o 76ers é o 2º do Leste, com 18-9, mas vive fase ruim, com 4 derrotas seguidas, e não terá Jaylen Brown, lesionado. Tyrese Maxey, com 24.3 pts por jogo, carrega a responsa. O Mavericks também tem desfalque: P.J. Washington está fora.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Mavericks",
+    "76ers"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Tyrese Maxey",
+    "Jaylen Brown",
+    "P.J. Washington"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910131",
+  "motivos": [
+    "Boa fase",
+    "Duelo de estrelas"
+  ],
+  "ficar_de_olho": "Cooper Flagg contra Tyrese Maxey, num 76ers sem Jaylen Brown.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-17"
+  },
+  "escrito_em": "2026-12-17T10:18:02.394Z"
+}

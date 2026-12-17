@@ -1,0 +1,52 @@
+{
+  "titulo": "Booker faz 40 e Suns vencem o Pistons em Detroit",
+  "subtitulo": "Suns 120 a 108 Pistons, em Detroit",
+  "corpo": "O Suns foi a Detroit e voltou com a vitória: 120 a 108 sobre o Pistons, com vantagem que chegou a 26 pontos. Os três primeiros quartos foram todos do time de Phoenix.\n\nDevin Booker foi o dono do jogo, com 40 pts, 4 reb, 4 ast. Dillon Brooks somou 28 pts e o calouro Khaman Maluach foi perfeito: 15 pts, acertando os 6 arremessos que tentou.\n\nO Pistons até reagiu no fim, mas não chegou perto. Duncan Robinson foi o cestinha, com 17 pts, e Ausar Thompson fez duplo-duplo de 12 pts, 11 reb, 5 ast.\n\n**E agora?** O Suns emenda 2 vitórias seguidas e vai a 12-14. O Pistons perde a terceira seguida e fica em 15-11.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Suns",
+    "Pistons"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "Dillon Brooks",
+    "Khaman Maluach",
+    "Duncan Robinson",
+    "Ausar Thompson"
+  ],
+  "fontes": [
+    "ESPN (placar e box score)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Suns chega a 2 vitórias seguidas e o Pistons perde a terceira em sequência.",
+  "notas": [
+    {
+      "jogador": "Devin Booker",
+      "nota": 9,
+      "comentario": "40 pts, dono do jogo em Detroit"
+    },
+    {
+      "jogador": "Khaman Maluach",
+      "nota": 8,
+      "comentario": "6 de 6 nos arremessos, perfeito"
+    },
+    {
+      "jogador": "Dillon Brooks",
+      "nota": 7.5,
+      "comentario": "28 pts como segunda opção"
+    },
+    {
+      "jogador": "Ausar Thompson",
+      "nota": 6.5,
+      "comentario": "Duplo-duplo na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910119",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.371Z"
+}

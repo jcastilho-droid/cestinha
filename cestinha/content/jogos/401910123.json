@@ -1,0 +1,47 @@
+{
+  "titulo": "Wembanyama dá 8 tocos e Spurs chegam a 6 vitórias seguidas",
+  "subtitulo": "Spurs 106 a 93 Raptors, em Toronto",
+  "corpo": "O Spurs venceu o Raptors por 106 a 93 em Toronto e emendou a sexta vitória seguida. O segundo e o terceiro quartos, somados 64 a 45, decidiram o jogo, com vantagem que chegou a 19 pontos.\n\nVictor Wembanyama foi o cestinha e o dono do garrafão: 26 pts, 16 reb, 3 ast e 8 tocos, igualando seu recorde na temporada, segundo a ESPN. Stephon Castle somou 21 pts, 2 reb, 8 ast, e Dylan Harper fez 17 pts.\n\nNo Raptors, Jakob Poeltl fez 24 pts, com 11 de 16. Segundo a ESPN, Scottie Barnes deixou o jogo com uma lesão na perna direita.\n\n**E agora?** O Spurs vai a 23-5, na ponta da Divisão Sudoeste. O Raptors cai para 10-16, com 3 derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Stephon Castle",
+    "Dylan Harper",
+    "Jakob Poeltl",
+    "Scottie Barnes"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Spurs chega a 6 vitórias seguidas e vai a 23-5.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9.5,
+      "comentario": "Duplo-duplo e 8 tocos, muralha em Toronto"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 8,
+      "comentario": "21 pts e 8 ast"
+    },
+    {
+      "jogador": "Jakob Poeltl",
+      "nota": 7,
+      "comentario": "24 pts com 11 de 16"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910123",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.374Z"
+}

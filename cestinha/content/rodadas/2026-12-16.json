@@ -1,0 +1,62 @@
+{
+  "titulo": "Doncic faz 42, Lakers vencem o duelo do Oeste e Tatum decide em Boston",
+  "subtitulo": "Os 13 jogos da quarta-feira, 16 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. A quarta teve 13 jogos e o assunto foi Minneapolis: o Lakers venceu o confronto direto no topo do Oeste com show de Luka Doncic.\n\n**Os principais**\n- **Lakers 121 a 118 Timberwolves**: Doncic fez 42 pts, 4 reb, 4 ast e Austin Reaves somou 35 pts, 10 reb, 4 ast. Lakers vai a 20-6.\n- **Celtics 119 a 114 Wizards**: Jayson Tatum (36 pts) acertou a bola de três da virada a 22.7s do fim.\n- **Knicks 114 a 113 Pelicans**: Jalen Brunson (25 pts, 12 ast) decidiu com arremesso a 29s do fim.\n\n**O resto da noite**\n- **Spurs 106 a 93 Raptors**: Victor Wembanyama deu 8 tocos e o Spurs chega a 6 vitórias seguidas.\n- **Grizzlies 113 a 106 Heat**: Cedric Coward fez 27 pts e decidiu no último quarto.\n- **Mavericks 124 a 118 Nets**: Cooper Flagg fez 35 pts e o Mavericks emenda a terceira.\n- **Suns 120 a 108 Pistons**: Devin Booker fez 40 pts em Detroit.\n- **Rockets 122 a 111 Bucks**: Kevin Durant (21 pts) e o Rockets voltam a vencer.\n- **Thunder 113 a 102 Kings**: Shai Gilgeous-Alexander fez 27 pts e o calouro Aday Mara deu 5 tocos.\n- **Cavaliers 130 a 112 Magic**: James Harden (26 pts) ajudou a quebrar 4 derrotas seguidas.\n- **Pacers 129 a 106 Warriors**: Kelly Oubre Jr. fez 33 pts, com 8 bolas de três. O brasileiro Gui Santos fez 16 pts pelo Warriors.\n- **Bulls 131 a 96 Jazz**: o banco do Bulls fez 62 pontos no massacre.\n- **Hornets 109 a 86 Clippers**: Brandon Miller teve duplo-duplo e o Hornets vence a terceira seguida.\n\n**Destaque da noite**: Luka Doncic, com 42 pts, 4 reb, 4 ast e 8 bolas de três, no jogo mais importante da rodada.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Timberwolves",
+    "Celtics",
+    "Wizards",
+    "Knicks",
+    "Pelicans",
+    "Spurs",
+    "Raptors",
+    "Grizzlies",
+    "Heat",
+    "Mavericks",
+    "Nets",
+    "Suns",
+    "Pistons",
+    "Rockets",
+    "Bucks",
+    "Thunder",
+    "Kings",
+    "Cavaliers",
+    "Magic",
+    "Pacers",
+    "Warriors",
+    "Bulls",
+    "Jazz",
+    "Hornets",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "Jayson Tatum",
+    "Jalen Brunson",
+    "Victor Wembanyama",
+    "Cedric Coward",
+    "Cooper Flagg",
+    "Devin Booker",
+    "Kevin Durant",
+    "Shai Gilgeous-Alexander",
+    "Aday Mara",
+    "James Harden",
+    "Kelly Oubre Jr.",
+    "Gui Santos",
+    "Brandon Miller"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.396Z"
+}

@@ -1,0 +1,52 @@
+{
+  "titulo": "Harden e Mobley comandam o Cavaliers, que quebra jejum em Orlando",
+  "subtitulo": "Cavaliers 130 a 112 Magic, em Orlando",
+  "corpo": "O Cavaliers estava com 4 derrotas seguidas e desencantou em Orlando: 130 a 112 sobre o Magic, com vantagem que chegou a 32 pontos. O terceiro quarto, de 39 a 28, matou o jogo.\n\nJames Harden foi o cestinha, com 26 pts, 4 reb, 7 ast. Evan Mobley fez duplo-duplo de 24 pts, 12 reb, e Donovan Mitchell somou 18 pts, 3 reb, 7 ast. O time acertou 19 bolas de três.\n\nNo Magic, Desmond Bane fez 22 pts, com 7 de 11 de três. Jalen Suggs teve noite difícil, acertando só 2 de 12. O último quarto, de 39 a 28 para o Magic, só diminuiu o estrago.\n\n**E agora?** O Cavaliers vai a 11-16. O Magic cai para 13-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Cavaliers",
+    "Magic"
+  ],
+  "jogadores": [
+    "James Harden",
+    "Evan Mobley",
+    "Donovan Mitchell",
+    "Desmond Bane",
+    "Jalen Suggs"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Cavaliers encerra uma sequência de 4 derrotas e vai a 11-16.",
+  "notas": [
+    {
+      "jogador": "James Harden",
+      "nota": 8.5,
+      "comentario": "26 pts e 7 ast, conduziu o time"
+    },
+    {
+      "jogador": "Evan Mobley",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo com 10 de 17"
+    },
+    {
+      "jogador": "Desmond Bane",
+      "nota": 7,
+      "comentario": "7 de 11 de três na derrota"
+    },
+    {
+      "jogador": "Jalen Suggs",
+      "nota": 4,
+      "comentario": "Só 2 de 12 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910121",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.372Z"
+}

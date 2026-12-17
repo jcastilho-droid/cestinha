@@ -1,0 +1,49 @@
+{
+  "titulo": "Shai e o calouro Aday Mara levam o Thunder à terceira vitória seguida",
+  "subtitulo": "Thunder 113 a 102 Kings, em Oklahoma City",
+  "corpo": "O Thunder venceu o Kings por 113 a 102 em Oklahoma City e emendou a terceira vitória seguida. O jogo teve 16 trocas de liderança, mas o time da casa abriu no segundo tempo e chegou a ter 22 pontos de vantagem.\n\nShai Gilgeous-Alexander foi o cestinha, com 27 pts, 5 reb, 5 ast, mesmo acertando só 6 de 18. Aday Mara foi o destaque no garrafão: 21 pts, 8 reb e 5 tocos, com 10 de 13. Ajay Mitchell e Jared McCain fizeram 16 pts cada.\n\nNo Kings, De'Andre Hunter e Zach LaVine somaram 14 pts cada, e Domantas Sabonis fez duplo-duplo de 12 pts, 10 reb.\n\n**E agora?** O Thunder vai a 14-12. O Kings cai para 3-22.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Thunder",
+    "Kings"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Aday Mara",
+    "Ajay Mitchell",
+    "Jared McCain",
+    "De'Andre Hunter",
+    "Zach LaVine",
+    "Domantas Sabonis"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Thunder chega a 3 vitórias seguidas e vai a 14-12.",
+  "notas": [
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 7.5,
+      "comentario": "27 pts, mas só 6 de 18"
+    },
+    {
+      "jogador": "Aday Mara",
+      "nota": 9,
+      "comentario": "21 pts e 5 tocos, com 10 de 13"
+    },
+    {
+      "jogador": "Jared McCain",
+      "nota": 7,
+      "comentario": "16 pts com 6 de 9"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910127",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.376Z"
+}

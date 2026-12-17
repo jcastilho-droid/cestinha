@@ -1,0 +1,47 @@
+{
+  "titulo": "Brandon Miller faz duplo-duplo e Hornets atropelam o Clippers",
+  "subtitulo": "Hornets 109 a 86 Clippers, em Charlotte",
+  "corpo": "O Hornets não tomou conhecimento do Clippers e venceu por 109 a 86 em Charlotte, com vantagem que chegou a 28 pontos. O terceiro quarto, de 32 a 16, enterrou o jogo.\n\nBrandon Miller foi o cestinha, com duplo-duplo de 23 pts, 13 reb, 6 ast, mesmo errando muito de fora (1 de 9 nas bolas de três). Coby White ajudou com 21 pts, acertando 8 de 13, e Moussa Diabate pegou 11 rebotes.\n\nNo Clippers, o ataque travou: Keaton Wagler foi o cestinha com só 14 pts, e Brandon Ingram ficou em 12 pts.\n\n**E agora?** O Hornets chega a 3 vitórias seguidas e vai a 8-17. O Clippers cai para 5-20, com 5 derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Hornets",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Brandon Miller",
+    "Coby White",
+    "Moussa Diabate",
+    "Keaton Wagler",
+    "Brandon Ingram"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hornets emenda a terceira vitória seguida e o Clippers chega a 5 derrotas em sequência.",
+  "notas": [
+    {
+      "jogador": "Brandon Miller",
+      "nota": 8,
+      "comentario": "Duplo-duplo, mesmo com 1 de 9 de três"
+    },
+    {
+      "jogador": "Coby White",
+      "nota": 8,
+      "comentario": "21 pts com 8 de 13"
+    },
+    {
+      "jogador": "Keaton Wagler",
+      "nota": 5,
+      "comentario": "Cestinha do Clippers com só 14 pts"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910118",
+    "data_rodada": "2026-12-16"
+  },
+  "escrito_em": "2026-12-17T10:18:02.370Z"
+}
