@@ -108,17 +108,20 @@
       "experiencia": 8,
       "universidade": "Gonzaga",
       "pais": "Japan",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
-        "jogos": 21,
-        "min": "30.2",
-        "pts": "14.4",
-        "reb": "6.3",
-        "ast": "1.7",
+        "jogos": 22,
+        "min": "29.7",
+        "pts": "14.0",
+        "reb": "6.2",
+        "ast": "1.6",
         "rb": "0.9",
         "toco": "0.3",
-        "fg_pct": "44.9",
-        "tres_pct": "41.4",
+        "fg_pct": "44.5",
+        "tres_pct": "41.7",
         "ll_pct": "68.1",
         "duplos_duplos": 2,
         "triplos_duplos": 0
@@ -181,34 +184,6 @@
       }
     },
     {
-      "id": "3936099",
-      "nome": "Derrick Jones Jr.",
-      "numero": null,
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 29,
-      "altura_m": "1.98",
-      "peso_kg": 95,
-      "experiencia": 11,
-      "universidade": "UNLV",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 23,
-        "min": "28.1",
-        "pts": "11.0",
-        "reb": "4.5",
-        "ast": "1.2",
-        "rb": "1.1",
-        "toco": "0.8",
-        "fg_pct": "53.5",
-        "tres_pct": "44.4",
-        "ll_pct": "62.7",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "4432181",
       "nome": "Julian Strawther",
       "numero": "1",
@@ -232,6 +207,37 @@
         "fg_pct": "44.1",
         "tres_pct": "33.3",
         "ll_pct": "83.3",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "3936099",
+      "nome": "Derrick Jones Jr.",
+      "numero": null,
+      "posicao": "Ala",
+      "posicao_sigla": "F",
+      "idade": 29,
+      "altura_m": "1.98",
+      "peso_kg": 95,
+      "experiencia": 11,
+      "universidade": "UNLV",
+      "pais": "USA",
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
+      "medias": {
+        "jogos": 24,
+        "min": "27.8",
+        "pts": "10.8",
+        "reb": "4.4",
+        "ast": "1.1",
+        "rb": "1.1",
+        "toco": "0.8",
+        "fg_pct": "53.7",
+        "tres_pct": "43.4",
+        "ll_pct": "64.2",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -265,34 +271,6 @@
       }
     },
     {
-      "id": "2991139",
-      "nome": "Kris Dunn",
-      "numero": null,
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 32,
-      "altura_m": "1.91",
-      "peso_kg": 93,
-      "experiencia": 11,
-      "universidade": "Providence",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 24,
-        "min": "24.0",
-        "pts": "6.4",
-        "reb": "3.9",
-        "ast": "3.7",
-        "rb": "1.7",
-        "toco": "0.4",
-        "fg_pct": "45.0",
-        "tres_pct": "28.6",
-        "ll_pct": "84.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "4277848",
       "nome": "Marvin Bagley III",
       "numero": "3",
@@ -316,6 +294,37 @@
         "fg_pct": "54.2",
         "tres_pct": "44.4",
         "ll_pct": "68.8",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "2991139",
+      "nome": "Kris Dunn",
+      "numero": null,
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 32,
+      "altura_m": "1.91",
+      "peso_kg": 93,
+      "experiencia": 11,
+      "universidade": "Providence",
+      "pais": "USA",
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
+      "medias": {
+        "jogos": 25,
+        "min": "23.7",
+        "pts": "6.1",
+        "reb": "3.8",
+        "ast": "3.7",
+        "rb": "1.6",
+        "toco": "0.4",
+        "fg_pct": "44.0",
+        "tres_pct": "27.5",
+        "ll_pct": "84.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -1772,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-17T09:54:56.877Z"
+  "atualizado_em": "2026-12-17T16:38:02.365Z"
 }
