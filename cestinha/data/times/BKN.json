@@ -15,15 +15,15 @@
     "sigla": "BKN",
     "posicao": 12,
     "v": 9,
-    "d": 16,
-    "pct": ".360",
-    "atras": "8.5",
-    "sequencia": "W1",
-    "casa": "2-8",
+    "d": 17,
+    "pct": ".346",
+    "atras": "9.5",
+    "sequencia": "L1",
+    "casa": "2-9",
     "fora": "7-8",
     "ultimos10": "6-4",
-    "pontos_pro": "110.9",
-    "pontos_contra": "116.4",
+    "pontos_pro": "111.2",
+    "pontos_contra": "116.7",
     "saldo": "-5.5"
   },
   "divisao": {
@@ -990,9 +990,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 124
+      },
+      "resultado": "D"
     },
     {
       "id": "401910137",
@@ -1781,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-16T21:46:13.815Z"
+  "atualizado_em": "2026-12-17T09:54:54.249Z"
 }

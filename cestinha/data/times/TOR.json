@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "28",
     "sigla": "TOR",
-    "posicao": 8,
+    "posicao": 11,
     "v": 10,
-    "d": 15,
-    "pct": ".400",
-    "atras": "7.5",
-    "sequencia": "L2",
-    "casa": "5-7",
+    "d": 16,
+    "pct": ".385",
+    "atras": "8.5",
+    "sequencia": "L3",
+    "casa": "5-8",
     "fora": "5-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "112.7",
-    "pontos_contra": "111.9",
-    "saldo": "+0.8"
+    "ultimos10": "4-6",
+    "pontos_pro": "111.9",
+    "pontos_contra": "111.7",
+    "saldo": "+0.2"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -227,7 +227,7 @@
       "universidade": "South Carolina",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -258,7 +258,7 @@
       "universidade": "Ohio State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -955,9 +955,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 93,
+        "adversario": 106
+      },
+      "resultado": "D"
     },
     {
       "id": "401910139",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-16T21:46:25.659Z"
+  "atualizado_em": "2026-12-17T09:55:08.247Z"
 }

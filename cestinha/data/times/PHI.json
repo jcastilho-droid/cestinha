@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "20",
     "sigla": "PHI",
-    "posicao": 3,
+    "posicao": 2,
     "v": 18,
     "d": 9,
     "pct": ".667",
-    "atras": "0.5",
+    "atras": "1",
     "sequencia": "L4",
     "casa": "10-5",
     "fora": "8-4",
@@ -310,7 +310,10 @@
       "experiencia": 8,
       "universidade": "Kansas State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 15,
         "min": "26.6",
@@ -339,7 +342,7 @@
       "universidade": "Alabama",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-16T21:46:23.565Z"
+  "atualizado_em": "2026-12-17T09:55:05.387Z"
 }

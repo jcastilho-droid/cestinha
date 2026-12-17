@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "16",
     "sigla": "MIN",
-    "posicao": 3,
+    "posicao": 4,
     "v": 20,
-    "d": 7,
-    "pct": ".741",
-    "atras": "2",
-    "sequencia": "W2",
-    "casa": "10-4",
+    "d": 8,
+    "pct": ".714",
+    "atras": "3",
+    "sequencia": "L1",
+    "casa": "10-5",
     "fora": "10-3",
-    "ultimos10": "8-2",
+    "ultimos10": "7-3",
     "pontos_pro": "116.0",
-    "pontos_contra": "107.2",
-    "saldo": "+8.8"
+    "pontos_contra": "107.7",
+    "saldo": "+8.3"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -227,7 +227,7 @@
       "universidade": "VCU",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -372,10 +372,7 @@
       "experiencia": 3,
       "universidade": "UCLA",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 12,
         "min": "13.6",
@@ -984,7 +981,7 @@
     },
     {
       "id": "401910129",
-      "data_utc": "2026-12-17T02:30Z",
+      "data_utc": "2026-12-17T02:47Z",
       "tipo": 2,
       "em_casa": true,
       "adversario": {
@@ -992,9 +989,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 121
+      },
+      "resultado": "D"
     },
     {
       "id": "401910142",
@@ -1755,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-16T21:46:21.425Z"
+  "atualizado_em": "2026-12-17T09:55:02.671Z"
 }

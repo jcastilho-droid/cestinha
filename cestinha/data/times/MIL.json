@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 22,
-    "pct": ".185",
-    "atras": "13.5",
-    "sequencia": "L4",
+    "d": 23,
+    "pct": ".179",
+    "atras": "14.5",
+    "sequencia": "L5",
     "casa": "4-10",
-    "fora": "1-12",
-    "ultimos10": "4-6",
+    "fora": "1-13",
+    "ultimos10": "3-7",
     "pontos_pro": "110.0",
-    "pontos_contra": "120.6",
-    "saldo": "-10.6"
+    "pontos_contra": "120.7",
+    "saldo": "-10.7"
   },
   "divisao": {
     "nome": "Central",
@@ -115,7 +115,7 @@
       "universidade": "Utah",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1020,9 +1020,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 122
+      },
+      "resultado": "D"
     },
     {
       "id": "401910141",
@@ -1783,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-16T21:46:20.992Z"
+  "atualizado_em": "2026-12-17T09:55:02.059Z"
 }

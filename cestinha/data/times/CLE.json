@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "5",
     "sigla": "CLE",
-    "posicao": 11,
-    "v": 10,
+    "posicao": 10,
+    "v": 11,
     "d": 16,
-    "pct": ".385",
+    "pct": ".407",
     "atras": "8",
-    "sequencia": "L4",
+    "sequencia": "W1",
     "casa": "7-8",
-    "fora": "3-8",
+    "fora": "4-8",
     "ultimos10": "2-8",
-    "pontos_pro": "114.8",
-    "pontos_contra": "117.9",
-    "saldo": "-3.1"
+    "pontos_pro": "115.4",
+    "pontos_contra": "117.7",
+    "saldo": "-2.3"
   },
   "divisao": {
     "nome": "Central",
@@ -963,9 +963,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 130,
+        "adversario": 112
+      },
+      "resultado": "V"
     },
     {
       "id": "401910138",
@@ -1740,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-16T21:46:15.547Z"
+  "atualizado_em": "2026-12-17T09:54:55.820Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "UTAH",
     "posicao": 13,
     "v": 7,
-    "d": 20,
-    "pct": ".259",
-    "atras": "15",
-    "sequencia": "L2",
+    "d": 21,
+    "pct": ".250",
+    "atras": "16",
+    "sequencia": "L3",
     "casa": "3-12",
-    "fora": "4-8",
+    "fora": "4-9",
     "ultimos10": "4-6",
-    "pontos_pro": "110.6",
-    "pontos_contra": "115.9",
-    "saldo": "-5.3"
+    "pontos_pro": "110.0",
+    "pontos_contra": "116.4",
+    "saldo": "-6.4"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -1021,9 +1021,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 96,
+        "adversario": 131
+      },
+      "resultado": "D"
     },
     {
       "id": "401910136",
@@ -1784,5 +1787,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-16T21:46:26.068Z"
+  "atualizado_em": "2026-12-17T09:55:08.799Z"
 }

@@ -14,17 +14,17 @@
     "id": "30",
     "sigla": "CHA",
     "posicao": 14,
-    "v": 7,
+    "v": 8,
     "d": 17,
-    "pct": ".292",
+    "pct": ".320",
     "atras": "10",
-    "sequencia": "W2",
-    "casa": "5-8",
+    "sequencia": "W3",
+    "casa": "6-8",
     "fora": "2-9",
-    "ultimos10": "3-7",
-    "pontos_pro": "102.7",
-    "pontos_contra": "109.5",
-    "saldo": "-6.8"
+    "ultimos10": "4-6",
+    "pontos_pro": "103.0",
+    "pontos_contra": "108.5",
+    "saldo": "-5.5"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -941,9 +941,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 86
+      },
+      "resultado": "V"
     },
     {
       "id": "401910133",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-16T21:46:14.340Z"
+  "atualizado_em": "2026-12-17T09:54:54.799Z"
 }

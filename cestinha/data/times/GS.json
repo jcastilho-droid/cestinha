@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "9",
     "sigla": "GS",
-    "posicao": 9,
+    "posicao": 10,
     "v": 14,
-    "d": 11,
-    "pct": ".560",
-    "atras": "7",
-    "sequencia": "L1",
+    "d": 12,
+    "pct": ".538",
+    "atras": "8",
+    "sequencia": "L2",
     "casa": "10-2",
-    "fora": "4-9",
+    "fora": "4-10",
     "ultimos10": "6-4",
-    "pontos_pro": "113.4",
-    "pontos_contra": "113.0",
-    "saldo": "+0.4"
+    "pontos_pro": "113.2",
+    "pontos_contra": "113.6",
+    "saldo": "-0.4"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -170,7 +170,10 @@
       "experiencia": 9,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "23.3",
@@ -366,10 +369,7 @@
       "experiencia": 15,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "26.0",
@@ -960,9 +960,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401910139",
@@ -1751,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-16T21:46:17.507Z"
+  "atualizado_em": "2026-12-17T09:54:57.947Z"
 }

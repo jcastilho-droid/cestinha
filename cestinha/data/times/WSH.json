@@ -15,16 +15,16 @@
     "sigla": "WSH",
     "posicao": 13,
     "v": 9,
-    "d": 17,
-    "pct": ".346",
-    "atras": "9",
-    "sequencia": "L2",
+    "d": 18,
+    "pct": ".333",
+    "atras": "10",
+    "sequencia": "L3",
     "casa": "4-8",
-    "fora": "5-9",
-    "ultimos10": "4-6",
-    "pontos_pro": "108.9",
-    "pontos_contra": "115.8",
-    "saldo": "-6.9"
+    "fora": "5-10",
+    "ultimos10": "3-7",
+    "pontos_pro": "109.1",
+    "pontos_contra": "115.9",
+    "saldo": "-6.8"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -981,9 +981,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401910135",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-16T21:46:26.480Z"
+  "atualizado_em": "2026-12-17T09:55:09.346Z"
 }

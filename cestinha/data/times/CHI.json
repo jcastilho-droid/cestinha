@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 9,
-    "v": 10,
+    "posicao": 8,
+    "v": 11,
     "d": 15,
-    "pct": ".400",
+    "pct": ".423",
     "atras": "7.5",
-    "sequencia": "L1",
-    "casa": "5-9",
+    "sequencia": "W1",
+    "casa": "6-9",
     "fora": "5-6",
-    "ultimos10": "6-4",
-    "pontos_pro": "114.5",
-    "pontos_contra": "119.9",
-    "saldo": "-5.4"
+    "ultimos10": "7-3",
+    "pontos_pro": "115.1",
+    "pontos_contra": "119.0",
+    "saldo": "-3.9"
   },
   "divisao": {
     "nome": "Central",
@@ -989,9 +989,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 131,
+        "adversario": 96
+      },
+      "resultado": "V"
     },
     {
       "id": "401910144",
@@ -1780,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-16T21:46:15.023Z"
+  "atualizado_em": "2026-12-17T09:54:55.312Z"
 }

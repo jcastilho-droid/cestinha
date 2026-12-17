@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 2,
+    "posicao": 3,
     "v": 17,
-    "d": 8,
-    "pct": ".680",
-    "atras": "0.5",
-    "sequencia": "W3",
+    "d": 9,
+    "pct": ".654",
+    "atras": "1.5",
+    "sequencia": "L1",
     "casa": "10-3",
-    "fora": "7-5",
-    "ultimos10": "8-2",
-    "pontos_pro": "119.0",
-    "pontos_contra": "116.5",
-    "saldo": "+2.5"
+    "fora": "7-6",
+    "ultimos10": "7-3",
+    "pontos_pro": "118.5",
+    "pontos_contra": "116.3",
+    "saldo": "+2.2"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -940,9 +940,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 113
+      },
+      "resultado": "D"
     },
     {
       "id": "401910134",
@@ -1731,5 +1734,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-16T21:46:20.581Z"
+  "atualizado_em": "2026-12-17T09:55:01.481Z"
 }

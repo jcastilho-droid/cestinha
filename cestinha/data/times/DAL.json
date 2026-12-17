@@ -14,17 +14,17 @@
     "id": "6",
     "sigla": "DAL",
     "posicao": 6,
-    "v": 14,
+    "v": 15,
     "d": 10,
-    "pct": ".583",
+    "pct": ".600",
     "atras": "6.5",
-    "sequencia": "W2",
+    "sequencia": "W3",
     "casa": "9-5",
-    "fora": "5-5",
+    "fora": "6-5",
     "ultimos10": "7-3",
-    "pontos_pro": "113.0",
-    "pontos_contra": "111.6",
-    "saldo": "+1.4"
+    "pontos_pro": "113.4",
+    "pontos_contra": "111.9",
+    "saldo": "+1.5"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -453,7 +453,10 @@
       "experiencia": 0,
       "universidade": "Virginia Tech",
       "pais": "England",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 8,
         "min": "4.5",
@@ -953,9 +956,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 124,
+        "adversario": 118
+      },
+      "resultado": "V"
     },
     {
       "id": "401910131",
@@ -1758,5 +1764,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-16T21:46:16.023Z"
+  "atualizado_em": "2026-12-17T09:54:56.357Z"
 }

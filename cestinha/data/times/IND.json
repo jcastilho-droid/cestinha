@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 10,
-    "v": 10,
+    "posicao": 9,
+    "v": 11,
     "d": 15,
-    "pct": ".400",
+    "pct": ".423",
     "atras": "7.5",
-    "sequencia": "W1",
-    "casa": "5-6",
+    "sequencia": "W2",
+    "casa": "6-6",
     "fora": "5-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "113.3",
-    "pontos_contra": "114.1",
-    "saldo": "-0.8"
+    "ultimos10": "6-4",
+    "pontos_pro": "113.9",
+    "pontos_contra": "113.8",
+    "saldo": "+0.1"
   },
   "divisao": {
     "nome": "Central",
@@ -955,9 +955,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910130",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-16T21:46:18.422Z"
+  "atualizado_em": "2026-12-17T09:54:59.044Z"
 }

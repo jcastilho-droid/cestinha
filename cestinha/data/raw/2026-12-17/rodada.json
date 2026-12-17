@@ -1,0 +1,85 @@
+{
+  "data_rodada": "2026-12-17",
+  "coletado_em": "2026-12-17T09:54:51.795Z",
+  "fonte": "ESPN",
+  "jogos": [
+    {
+      "id": "401910130",
+      "inicio_utc": "2026-12-18T00:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "11",
+        "sigla": "IND",
+        "nome": "Indiana Pacers",
+        "nome_curto": "Pacers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "cor": "#0c2340",
+        "placar": 0,
+        "campanha": "11-15"
+      },
+      "visitante": {
+        "id": "22",
+        "sigla": "POR",
+        "nome": "Portland Trail Blazers",
+        "nome_curto": "Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "cor": "#e03a3e",
+        "placar": 0,
+        "campanha": "15-11"
+      }
+    },
+    {
+      "id": "401910131",
+      "inicio_utc": "2026-12-18T00:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "20",
+        "sigla": "PHI",
+        "nome": "Philadelphia 76ers",
+        "nome_curto": "76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "cor": "#1d428a",
+        "placar": 0,
+        "campanha": "18-9"
+      },
+      "visitante": {
+        "id": "6",
+        "sigla": "DAL",
+        "nome": "Dallas Mavericks",
+        "nome_curto": "Mavericks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "cor": "#0064b1",
+        "placar": 0,
+        "campanha": "15-10"
+      }
+    },
+    {
+      "id": "401910132",
+      "inicio_utc": "2026-12-18T02:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "7",
+        "sigla": "DEN",
+        "nome": "Denver Nuggets",
+        "nome_curto": "Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "cor": "#0e2240",
+        "placar": 0,
+        "campanha": "14-10"
+      },
+      "visitante": {
+        "id": "1",
+        "sigla": "ATL",
+        "nome": "Atlanta Hawks",
+        "nome_curto": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "cor": "#c8102e",
+        "placar": 0,
+        "campanha": "15-10"
+      }
+    }
+  ]
+}

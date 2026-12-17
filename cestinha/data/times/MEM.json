@@ -14,16 +14,16 @@
     "id": "29",
     "sigla": "MEM",
     "posicao": 5,
-    "v": 18,
+    "v": 19,
     "d": 9,
-    "pct": ".667",
+    "pct": ".679",
     "atras": "4",
-    "sequencia": "W2",
-    "casa": "7-6",
+    "sequencia": "W3",
+    "casa": "8-6",
     "fora": "11-3",
     "ultimos10": "6-4",
-    "pontos_pro": "116.3",
-    "pontos_contra": "109.0",
+    "pontos_pro": "116.2",
+    "pontos_contra": "108.9",
     "saldo": "+7.3"
   },
   "divisao": null,
@@ -453,7 +453,10 @@
       "experiencia": 3,
       "universidade": "Boston College",
       "pais": "Netherlands",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "9.8",
@@ -1048,9 +1051,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910140",
@@ -1811,5 +1817,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-16T21:46:20.071Z"
+  "atualizado_em": "2026-12-17T09:55:00.866Z"
 }

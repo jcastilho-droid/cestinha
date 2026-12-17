@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 22,
+    "v": 23,
     "d": 5,
-    "pct": ".815",
+    "pct": ".821",
     "atras": "-",
-    "sequencia": "W5",
+    "sequencia": "W6",
     "casa": "11-3",
-    "fora": "11-2",
+    "fora": "12-2",
     "ultimos10": "8-2",
-    "pontos_pro": "117.2",
-    "pontos_contra": "107.0",
-    "saldo": "+10.2"
+    "pontos_pro": "116.8",
+    "pontos_contra": "106.5",
+    "saldo": "+10.3"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -52,10 +52,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "31.6",
@@ -83,10 +80,7 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "30.0",
@@ -1012,9 +1006,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 93
+      },
+      "resultado": "V"
     },
     {
       "id": "401910144",
@@ -1775,5 +1772,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-16T21:46:25.264Z"
+  "atualizado_em": "2026-12-17T09:55:07.620Z"
 }

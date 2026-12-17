@@ -13,17 +13,17 @@
   "classificacao": {
     "id": "18",
     "sigla": "NY",
-    "posicao": 7,
-    "v": 14,
+    "posicao": 6,
+    "v": 15,
     "d": 12,
-    "pct": ".538",
+    "pct": ".556",
     "atras": "4",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "7-6",
-    "fora": "7-6",
+    "fora": "8-6",
     "ultimos10": "4-6",
-    "pontos_pro": "109.3",
-    "pontos_contra": "106.3",
+    "pontos_pro": "109.5",
+    "pontos_contra": "106.5",
     "saldo": "+3.0"
   },
   "divisao": {
@@ -982,9 +982,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 113
+      },
+      "resultado": "V"
     },
     {
       "id": "401910135",
@@ -1759,5 +1762,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-16T21:46:22.284Z"
+  "atualizado_em": "2026-12-17T09:55:03.786Z"
 }

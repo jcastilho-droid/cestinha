@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "25",
     "sigla": "OKC",
-    "posicao": 10,
-    "v": 13,
+    "posicao": 9,
+    "v": 14,
     "d": 12,
-    "pct": ".520",
+    "pct": ".538",
     "atras": "8",
-    "sequencia": "W2",
-    "casa": "7-4",
+    "sequencia": "W3",
+    "casa": "8-4",
     "fora": "6-8",
     "ultimos10": "4-6",
     "pontos_pro": "113.2",
-    "pontos_contra": "110.7",
-    "saldo": "+2.5"
+    "pontos_contra": "110.3",
+    "saldo": "+2.9"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -226,7 +226,10 @@
       "experiencia": 10,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "22.3",
@@ -311,7 +314,7 @@
       "universidade": null,
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -983,9 +986,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 102
+      },
+      "resultado": "V"
     },
     {
       "id": "401910133",
@@ -1774,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-16T21:46:22.668Z"
+  "atualizado_em": "2026-12-17T09:55:04.307Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "NO",
     "posicao": 12,
     "v": 8,
-    "d": 19,
-    "pct": ".296",
-    "atras": "14",
-    "sequencia": "L1",
-    "casa": "4-10",
+    "d": 20,
+    "pct": ".286",
+    "atras": "15",
+    "sequencia": "L2",
+    "casa": "4-11",
     "fora": "4-9",
     "ultimos10": "3-7",
     "pontos_pro": "114.3",
-    "pontos_contra": "120.0",
-    "saldo": "-5.7"
+    "pontos_contra": "119.8",
+    "saldo": "-5.5"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -1024,9 +1024,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 114
+      },
+      "resultado": "D"
     },
     {
       "id": "401910143",
@@ -1787,5 +1790,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-16T21:46:21.892Z"
+  "atualizado_em": "2026-12-17T09:55:03.254Z"
 }

@@ -14,17 +14,17 @@
     "id": "21",
     "sigla": "PHX",
     "posicao": 11,
-    "v": 11,
+    "v": 12,
     "d": 14,
-    "pct": ".440",
+    "pct": ".462",
     "atras": "10",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "7-8",
-    "fora": "4-6",
+    "fora": "5-6",
     "ultimos10": "3-7",
-    "pontos_pro": "112.6",
-    "pontos_contra": "114.7",
-    "saldo": "-2.1"
+    "pontos_pro": "112.9",
+    "pontos_contra": "114.4",
+    "saldo": "-1.5"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -130,7 +130,7 @@
     {
       "id": "3907497",
       "nome": "Dejounte Murray",
-      "numero": "5",
+      "numero": null,
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 30,
@@ -955,9 +955,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 108
+      },
+      "resultado": "V"
     },
     {
       "id": "401910141",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-16T21:46:24.015Z"
+  "atualizado_em": "2026-12-17T09:55:05.948Z"
 }

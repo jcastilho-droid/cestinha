@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 5,
-    "d": 19,
-    "pct": ".208",
-    "atras": "15.5",
-    "sequencia": "L4",
+    "d": 20,
+    "pct": ".200",
+    "atras": "16.5",
+    "sequencia": "L5",
     "casa": "4-7",
-    "fora": "1-12",
+    "fora": "1-13",
     "ultimos10": "1-9",
-    "pontos_pro": "109.3",
-    "pontos_contra": "115.3",
-    "saldo": "-6.0"
+    "pontos_pro": "108.4",
+    "pontos_contra": "115.0",
+    "saldo": "-6.6"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -100,34 +100,6 @@
       }
     },
     {
-      "id": "4066648",
-      "nome": "Rui Hachimura",
-      "numero": "28",
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 28,
-      "altura_m": "2.03",
-      "peso_kg": 104,
-      "experiencia": 8,
-      "universidade": "Gonzaga",
-      "pais": "Japan",
-      "lesao": null,
-      "medias": {
-        "jogos": 21,
-        "min": "30.2",
-        "pts": "14.4",
-        "reb": "6.3",
-        "ast": "1.7",
-        "rb": "0.9",
-        "toco": "0.3",
-        "fg_pct": "44.9",
-        "tres_pct": "41.4",
-        "ll_pct": "68.1",
-        "duplos_duplos": 2,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "3448",
       "nome": "Brook Lopez",
       "numero": "11",
@@ -156,34 +128,6 @@
       }
     },
     {
-      "id": "3936099",
-      "nome": "Derrick Jones Jr.",
-      "numero": "5",
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 29,
-      "altura_m": "1.98",
-      "peso_kg": 95,
-      "experiencia": 11,
-      "universidade": "UNLV",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 23,
-        "min": "28.1",
-        "pts": "11.0",
-        "reb": "4.5",
-        "ast": "1.2",
-        "rb": "1.1",
-        "toco": "0.8",
-        "fg_pct": "53.5",
-        "tres_pct": "44.4",
-        "ll_pct": "62.7",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "5254165",
       "nome": "Keaton Wagler",
       "numero": "1",
@@ -208,6 +152,34 @@
         "tres_pct": "32.0",
         "ll_pct": "89.6",
         "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "3064290",
+      "nome": "Aaron Gordon",
+      "numero": null,
+      "posicao": "Ala",
+      "posicao_sigla": "F",
+      "idade": 31,
+      "altura_m": "2.03",
+      "peso_kg": 107,
+      "experiencia": 13,
+      "universidade": "Arizona",
+      "pais": "USA",
+      "lesao": null,
+      "medias": {
+        "jogos": 23,
+        "min": "28.2",
+        "pts": "10.0",
+        "reb": "4.9",
+        "ast": "2.4",
+        "rb": "0.8",
+        "toco": "0.5",
+        "fg_pct": "42.8",
+        "tres_pct": "26.7",
+        "ll_pct": "76.9",
+        "duplos_duplos": 1,
         "triplos_duplos": 0
       }
     },
@@ -291,34 +263,6 @@
         "fg_pct": "50.6",
         "tres_pct": "48.0",
         "ll_pct": "75.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
-      "id": "2991139",
-      "nome": "Kris Dunn",
-      "numero": "8",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 32,
-      "altura_m": "1.91",
-      "peso_kg": 93,
-      "experiencia": 11,
-      "universidade": "Providence",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 24,
-        "min": "24.0",
-        "pts": "6.4",
-        "reb": "3.9",
-        "ast": "3.7",
-        "rb": "1.7",
-        "toco": "0.4",
-        "fg_pct": "45.0",
-        "tres_pct": "28.6",
-        "ll_pct": "84.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -434,6 +378,34 @@
         "fg_pct": "63.6",
         "tres_pct": "66.7",
         "ll_pct": "100.0",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
+      "id": "4431690",
+      "nome": "Zeke Nnaji",
+      "numero": null,
+      "posicao": "Ala",
+      "posicao_sigla": "F",
+      "idade": 25,
+      "altura_m": "2.08",
+      "peso_kg": 109,
+      "experiencia": 7,
+      "universidade": "Arizona",
+      "pais": "USA",
+      "lesao": null,
+      "medias": {
+        "jogos": 7,
+        "min": "3.6",
+        "pts": "2.1",
+        "reb": "0.4",
+        "ast": "0.1",
+        "rb": "0.3",
+        "toco": "0.1",
+        "fg_pct": "50.0",
+        "tres_pct": "100.0",
+        "ll_pct": "66.7",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -978,9 +950,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 86,
+        "adversario": 109
+      },
+      "resultado": "D"
     },
     {
       "id": "401910134",
@@ -1783,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-16T21:46:19.021Z"
+  "atualizado_em": "2026-12-17T09:54:59.762Z"
 }

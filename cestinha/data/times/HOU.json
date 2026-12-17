@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "10",
     "sigla": "HOU",
-    "posicao": 4,
-    "v": 19,
+    "posicao": 3,
+    "v": 20,
     "d": 7,
-    "pct": ".731",
+    "pct": ".741",
     "atras": "2.5",
-    "sequencia": "L2",
-    "casa": "13-2",
+    "sequencia": "W1",
+    "casa": "14-2",
     "fora": "6-5",
-    "ultimos10": "7-3",
-    "pontos_pro": "117.8",
+    "ultimos10": "8-2",
+    "pontos_pro": "118.0",
     "pontos_contra": "109.7",
-    "saldo": "+8.1"
+    "saldo": "+8.3"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -52,10 +52,7 @@
       "experiencia": 6,
       "universidade": null,
       "pais": "Türkiye",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "33.3",
@@ -947,9 +944,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 122,
+        "adversario": 111
+      },
+      "resultado": "V"
     },
     {
       "id": "401910140",
@@ -1724,5 +1724,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-16T21:46:18.025Z"
+  "atualizado_em": "2026-12-17T09:54:58.481Z"
 }
