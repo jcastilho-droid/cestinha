@@ -1,0 +1,53 @@
+{
+  "titulo": "Maxey e Embiid somam 61, e 76ers estragam o primeiro triplo-duplo de Flagg",
+  "subtitulo": "76ers 111 a 108 Mavericks, na Filadélfia",
+  "corpo": "Jogo pegado na Filadélfia, com 7 trocas de liderança. O 76ers venceu o Mavericks por 111 a 108 e quebrou uma sequência de 4 derrotas.\n\nTyrese Maxey foi o cestinha, com 31 pts, 2 reb, 4 ast, e acertou 8 de 8 nos lances livres. Joel Embiid fez 30 pts, e LeBron James somou 21 pts, 7 reb, 6 ast.\n\nO lance do jogo: com o Mavericks a um ponto, Maxey meteu uma bola de três a 53 segundos do fim e abriu 108 a 104. Daniel Gafford ainda diminuiu com duas enterradas, mas não deu.\n\nCooper Flagg teve o primeiro triplo-duplo da carreira, com 19 pts, 13 reb, 13 ast. Santi Aldama fez 23 pts.\n\n**E agora?** O 76ers vai a 19-9, meio jogo atrás do Celtics na Divisão do Atlântico. O Mavericks cai para 15-11.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "76ers",
+    "Mavericks"
+  ],
+  "jogadores": [
+    "Tyrese Maxey",
+    "Joel Embiid",
+    "LeBron James",
+    "Daniel Gafford",
+    "Cooper Flagg",
+    "Santi Aldama"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O 76ers encerra 4 derrotas seguidas e fica a meio jogo do Celtics na divisão.",
+  "notas": [
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 9,
+      "comentario": "Bola de três decisiva e 8 de 8 nos lances livres"
+    },
+    {
+      "jogador": "Joel Embiid",
+      "nota": 8.5,
+      "comentario": "30 pontos com 11 de 19 nos arremessos"
+    },
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 8,
+      "comentario": "Primeiro triplo-duplo da carreira, mas na derrota"
+    },
+    {
+      "jogador": "Santi Aldama",
+      "nota": 7.5,
+      "comentario": "Cestinha do Mavericks, com 10 de 15"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910131",
+    "data_rodada": "2026-12-17"
+  },
+  "escrito_em": "2026-12-18T10:06:24.815Z"
+}

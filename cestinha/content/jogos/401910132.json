@@ -1,0 +1,52 @@
+{
+  "titulo": "Hawks tiram 19 de desvantagem e derrubam o Nuggets em Denver",
+  "subtitulo": "Hawks 122 a 115 Nuggets, em Denver",
+  "corpo": "Que isso, Hawks. O Nuggets abriu 19 pontos de vantagem, mas o Hawks virou e venceu por 122 a 115, em Denver. A virada veio no segundo tempo, com parciais de 35 a 25 e 31 a 24.\n\nNickeil Alexander-Walker foi o nome do jogo: 32 pts, 4 reb, 4 ast, incluindo dois arremessos de média distância seguidos nos últimos dois minutos que esfriaram a reação de Denver. O calouro Kingston Flemings fez 19 pts, e Dyson Daniels teve duplo-duplo de 12 pts, 11 reb, 8 ast.\n\nDo lado do Nuggets, Jamal Murray foi o cestinha da partida, com 33 pts, 5 reb, 10 ast, e Nikola Jokic somou 29 pts, 11 reb, 9 ast. Não bastou.\n\n**E agora?** O Hawks vai a 16-10, a um jogo do Heat na Divisão Sudeste. O Nuggets cai para 14-11.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Nickeil Alexander-Walker",
+    "Kingston Flemings",
+    "Dyson Daniels",
+    "Jamal Murray",
+    "Nikola Jokic"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hawks vai a 16-10 e fica a um jogo do Heat na liderança da Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Nickeil Alexander-Walker",
+      "nota": 9,
+      "comentario": "Decidiu a virada no fim, 7 de 7 nos lances livres"
+    },
+    {
+      "jogador": "Dyson Daniels",
+      "nota": 8,
+      "comentario": "Duplo-duplo, 5 roubos e saldo de mais 15"
+    },
+    {
+      "jogador": "Jamal Murray",
+      "nota": 8,
+      "comentario": "Cestinha da partida, mas Denver perdeu a vantagem"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8,
+      "comentario": "Quase triplo-duplo, com 12 de 20"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910132",
+    "data_rodada": "2026-12-17"
+  },
+  "escrito_em": "2026-12-18T10:06:24.817Z"
+}

@@ -1,0 +1,33 @@
+{
+  "titulo": "Doncic e o Lakers testam um Timberwolves sem Anthony Edwards",
+  "subtitulo": "Lakers x Timberwolves, 22h00",
+  "corpo": "Se der para ver um só, fique com Lakers x Timberwolves, às 22h00, em Minneapolis. É briga de cima no Oeste: o Lakers é o 2º, com 20-6 e 2 vitórias seguidas; o Timberwolves é o 4º, com 20-8.\n\nO Lakers tem Luka Doncic voando, com média de 36.1 pts, 6.6 reb, 7.7 ast por jogo. Do outro lado, o Timberwolves tem o melhor saldo de pontos entre os dois (+8.3 por jogo), mas não terá Anthony Edwards nem Terrence Shannon Jr., lesionados. A responsa fica com Ayo Dosunmu, que tem 18.6 pts por jogo.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Anthony Edwards",
+    "Terrence Shannon Jr.",
+    "Ayo Dosunmu"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910142",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Luka Doncic contra um Timberwolves que aposta em Ayo Dosunmu sem Anthony Edwards.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-18"
+  },
+  "escrito_em": "2026-12-18T10:06:24.837Z"
+}

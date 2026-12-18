@@ -1,0 +1,51 @@
+{
+  "titulo": "Morant e Avdija comandam, e Trail Blazers quebram jejum em Indianapolis",
+  "subtitulo": "Trail Blazers 108 a 100 Pacers, em Indianapolis",
+  "corpo": "Acabou a seca. O Trail Blazers venceu o Pacers por 108 a 100, em Indianapolis, e encerrou uma sequência de 4 derrotas. Portland não ficou atrás no placar em nenhum momento: fez 62 pontos no primeiro tempo e chegou a abrir 15.\n\nDeni Avdija teve duplo-duplo de 22 pts, 10 reb, 7 ast. Ja Morant fez 21 pts, 5 reb, 13 ast, e Toumani Camara somou 18 pts, todos em bolas de três (6 de 10).\n\nNo último quarto, o Pacers chegou a encostar, mas Morant e Avdija emendaram cestas e abriram 108 a 95 a menos de dois minutos do fim. Aaron Nesmith foi o cestinha do Pacers, com 22 pts.\n\n**E agora?** O Trail Blazers vai a 16-11, segundo da Divisão Noroeste. O Pacers cai para 11-16.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Trail Blazers",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Deni Avdija",
+    "Ja Morant",
+    "Toumani Camara",
+    "Aaron Nesmith"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Trail Blazers encerra 4 derrotas seguidas e vai a 16-11; o Pacers cai para 11-16.",
+  "notas": [
+    {
+      "jogador": "Deni Avdija",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo e cestas decisivas no fim"
+    },
+    {
+      "jogador": "Ja Morant",
+      "nota": 8.5,
+      "comentario": "13 assistências e 10 de 17 nos arremessos"
+    },
+    {
+      "jogador": "Toumani Camara",
+      "nota": 8,
+      "comentario": "Todos os pontos vieram de bolas de três"
+    },
+    {
+      "jogador": "Aaron Nesmith",
+      "nota": 7,
+      "comentario": "Cestinha do Pacers, com 7 de 11"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910130",
+    "data_rodada": "2026-12-17"
+  },
+  "escrito_em": "2026-12-18T10:06:24.815Z"
+}

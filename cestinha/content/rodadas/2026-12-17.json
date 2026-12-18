@@ -1,0 +1,35 @@
+{
+  "titulo": "Hawks viram em Denver, 76ers estragam festa de Flagg e Blazers voltam a vencer",
+  "subtitulo": "Os 3 jogos da quinta-feira, 17 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Noite curta, só 3 jogos, mas com virada de 19 pontos e decisão no último minuto.\n\n**Os jogos**\n- **Hawks 122 a 115 Nuggets**: o Hawks tirou 19 de desvantagem em Denver. Nickeil Alexander-Walker fez 32 pts, 4 reb, 4 ast e decidiu no fim. Jamal Murray (33 pts) e Nikola Jokic (29 pts, 11 reb, 9 ast) não seguraram.\n- **76ers 111 a 108 Mavericks**: Tyrese Maxey (31 pts) acertou a bola de três que decidiu a 53 segundos do fim, e Joel Embiid fez 30 pts. Cooper Flagg teve o primeiro triplo-duplo da carreira, com 19 pts, 13 reb, 13 ast, na derrota.\n- **Trail Blazers 108 a 100 Pacers**: Deni Avdija (22 pts, 10 reb, 7 ast) e Ja Morant (21 pts, 5 reb, 13 ast) encerraram a sequência de 4 derrotas de Portland.\n\n**Destaque da noite**: Nickeil Alexander-Walker, com 32 pts, 4 reb, 4 ast, comandando a virada do Hawks fora de casa.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Nuggets",
+    "76ers",
+    "Mavericks",
+    "Trail Blazers",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Nickeil Alexander-Walker",
+    "Jamal Murray",
+    "Nikola Jokic",
+    "Tyrese Maxey",
+    "Joel Embiid",
+    "Cooper Flagg",
+    "Deni Avdija",
+    "Ja Morant"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-17"
+  },
+  "escrito_em": "2026-12-18T10:06:24.838Z"
+}
