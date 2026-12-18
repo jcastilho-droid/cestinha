@@ -80,7 +80,10 @@
       "experiencia": 8,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "25.7",
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-17T16:38:00.521Z"
+  "atualizado_em": "2026-12-18T00:45:45.184Z"
 }

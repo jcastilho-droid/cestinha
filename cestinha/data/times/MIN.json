@@ -167,7 +167,10 @@
       "experiencia": 6,
       "universidade": null,
       "pais": "Democratic Republic of Congo",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 27,
         "min": "32.0",
@@ -1755,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-17T16:38:06.694Z"
+  "atualizado_em": "2026-12-18T00:45:51.717Z"
 }

@@ -109,7 +109,7 @@
       "universidade": "Gonzaga",
       "pais": "Japan",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -224,7 +224,7 @@
       "universidade": "UNLV",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -311,7 +311,7 @@
       "universidade": "Providence",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1781,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-17T16:38:02.365Z"
+  "atualizado_em": "2026-12-18T00:45:47.039Z"
 }

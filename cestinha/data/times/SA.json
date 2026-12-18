@@ -223,10 +223,7 @@
       "experiencia": 16,
       "universidade": "Tennessee",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 2,
         "min": "18.5",
@@ -341,10 +338,7 @@
       "experiencia": 10,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "14.9",
@@ -1772,5 +1766,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-17T16:38:10.500Z"
+  "atualizado_em": "2026-12-18T00:45:56.080Z"
 }

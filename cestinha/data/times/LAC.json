@@ -168,7 +168,7 @@
       "universidade": "Arizona",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -338,10 +338,7 @@
       "experiencia": 2,
       "universidade": "Penn State",
       "pais": "Switzerland",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 5,
         "min": "12.4",
@@ -398,7 +395,7 @@
       "universidade": "Arizona",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1764,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-17T16:38:04.539Z"
+  "atualizado_em": "2026-12-18T00:45:49.316Z"
 }

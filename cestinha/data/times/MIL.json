@@ -55,7 +55,10 @@
       "experiencia": 8,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "31.6",
@@ -84,7 +87,7 @@
       "universidade": "UCLA",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -229,10 +232,7 @@
       "experiencia": 2,
       "universidade": "Illinois",
       "pais": "Lithuania",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "16.8",
@@ -1786,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-17T16:38:06.256Z"
+  "atualizado_em": "2026-12-18T00:45:51.203Z"
 }
