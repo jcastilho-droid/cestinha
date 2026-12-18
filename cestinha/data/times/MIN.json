@@ -167,10 +167,7 @@
       "experiencia": 6,
       "universidade": null,
       "pais": "Democratic Republic of Congo",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "32.0",
@@ -229,10 +226,7 @@
       "experiencia": 6,
       "universidade": "VCU",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "17.9",
@@ -1758,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-18T10:05:03.772Z"
+  "atualizado_em": "2026-12-18T18:57:19.638Z"
 }

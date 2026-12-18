@@ -192,7 +192,7 @@
       "numero": "7",
       "posicao": "Armador",
       "posicao_sigla": "G",
-      "idade": 33,
+      "idade": 34,
       "altura_m": "1.93",
       "peso_kg": 100,
       "experiencia": 11,
@@ -388,7 +388,7 @@
       "numero": "2",
       "posicao": "Ala",
       "posicao_sigla": "F",
-      "idade": 19,
+      "idade": 20,
       "altura_m": "2.11",
       "peso_kg": 93,
       "experiencia": 2,
@@ -1799,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-18T10:04:57.630Z"
+  "atualizado_em": "2026-12-18T18:57:10.006Z"
 }

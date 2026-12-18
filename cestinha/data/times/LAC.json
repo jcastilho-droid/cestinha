@@ -37,7 +37,7 @@
     "ast": "25.7",
     "rb": "8.8",
     "toco": "4.5",
-    "err": "16.0",
+    "err": "15.9",
     "fg_pct": "45.2",
     "tres_pct": "37.0",
     "ll_pct": "79.5"
@@ -1761,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-18T10:05:01.579Z"
+  "atualizado_em": "2026-12-18T18:57:16.036Z"
 }
