@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T06:38:17.695Z",
+  "atualizado_em": "2026-12-18T22:49:49.845Z",
   "fonte": "ESPN",
   "jogos": [
     {
@@ -29,6 +29,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "KSBI",
         "Thunder App"
       ]
@@ -60,6 +61,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "MNMT"
       ]
     },
@@ -120,6 +122,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
       ]
@@ -151,6 +154,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "DAZN (YES)"
       ]
     },
@@ -180,7 +184,9 @@
         "campanha": "11-16"
       },
       "data_rodada": "2026-12-18",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910134",
@@ -209,6 +215,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "ClipperVision"
       ]
     },
@@ -239,6 +246,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "DAZN MEM"
       ]
     },
@@ -269,6 +277,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "Suns Live",
         "Arizona's Family 3TV",
         "MyMi",
@@ -302,6 +311,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "Spectrum Sports Net",
         "Spectrum Sports Net +"
       ]
@@ -333,6 +343,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "GCSEN",
         "Pelicans.com"
       ]
@@ -364,6 +375,7 @@
       },
       "data_rodada": "2026-12-18",
       "tv_eua": [
+        "NBA League Pass",
         "DAZN SAS"
       ]
     },
@@ -394,6 +406,7 @@
       },
       "data_rodada": "2026-12-19",
       "tv_eua": [
+        "NBA League Pass",
         "KUNP 16",
         "BlazerVision"
       ]
@@ -424,7 +437,9 @@
         "campanha": "13-12"
       },
       "data_rodada": "2026-12-19",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910147",
@@ -453,6 +468,7 @@
       },
       "data_rodada": "2026-12-19",
       "tv_eua": [
+        "NBA League Pass",
         "KFAA-TV",
         "MavsTV"
       ]
@@ -516,8 +532,9 @@
       },
       "data_rodada": "2026-12-20",
       "tv_eua": [
-        "DAZN (YES)",
-        "MNMT"
+        "NBA League Pass",
+        "MNMT",
+        "DAZN (YES)"
       ]
     },
     {
@@ -546,7 +563,9 @@
         "campanha": "20-7"
       },
       "data_rodada": "2026-12-20",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910151",
@@ -575,6 +594,7 @@
       },
       "data_rodada": "2026-12-20",
       "tv_eua": [
+        "NBA League Pass",
         "Suns Live",
         "Arizona's Family 3TV",
         "DAZN MEM"
@@ -607,9 +627,10 @@
       },
       "data_rodada": "2026-12-20",
       "tv_eua": [
-        "DAZN CLE",
+        "NBA League Pass",
         "KJZZ-TV",
-        "Jazz+"
+        "Jazz+",
+        "DAZN CLE"
       ]
     },
     {
@@ -638,7 +659,9 @@
         "campanha": "3-22"
       },
       "data_rodada": "2026-12-20",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910154",
@@ -667,6 +690,7 @@
       },
       "data_rodada": "2026-12-20",
       "tv_eua": [
+        "NBA League Pass",
         "KSBI",
         "Thunder App"
       ]
@@ -698,9 +722,10 @@
       },
       "data_rodada": "2026-12-20",
       "tv_eua": [
+        "NBA League Pass",
+        "DAZN SAS",
         "GCSEN",
-        "Pelicans.com",
-        "DAZN SAS"
+        "Pelicans.com"
       ]
     },
     {
@@ -729,7 +754,9 @@
         "campanha": "15-11"
       },
       "data_rodada": "2026-12-20",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910157",
@@ -758,6 +785,7 @@
       },
       "data_rodada": "2026-12-20",
       "tv_eua": [
+        "NBA League Pass",
         "MyMi",
         "Bucks App"
       ]
@@ -789,8 +817,9 @@
       },
       "data_rodada": "2026-12-20",
       "tv_eua": [
-        "ClipperVision",
-        "DAZN IND"
+        "NBA League Pass",
+        "DAZN IND",
+        "ClipperVision"
       ]
     },
     {
@@ -819,7 +848,9 @@
         "campanha": "19-9"
       },
       "data_rodada": "2026-12-21",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910160",
@@ -877,7 +908,9 @@
         "campanha": "3-22"
       },
       "data_rodada": "2026-12-21",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910162",
@@ -906,6 +939,7 @@
       },
       "data_rodada": "2026-12-21",
       "tv_eua": [
+        "NBA League Pass",
         "KUNP 16",
         "BlazerVision",
         "DAZN (YES)"
@@ -937,7 +971,9 @@
         "campanha": "11-15"
       },
       "data_rodada": "2026-12-21",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910164",
@@ -966,6 +1002,7 @@
       },
       "data_rodada": "2026-12-21",
       "tv_eua": [
+        "NBA League Pass",
         "Suns Live",
         "Arizona's Family CBS5",
         "KPHE",
@@ -999,9 +1036,10 @@
       },
       "data_rodada": "2026-12-21",
       "tv_eua": [
+        "NBA League Pass",
+        "DAZN MEM",
         "GCSEN",
-        "Pelicans.com",
-        "DAZN MEM"
+        "Pelicans.com"
       ]
     },
     {
@@ -1031,9 +1069,10 @@
       },
       "data_rodada": "2026-12-21",
       "tv_eua": [
-        "DAZN SAS",
+        "NBA League Pass",
         "MyMi",
-        "Bucks App"
+        "Bucks App",
+        "DAZN SAS"
       ]
     },
     {
@@ -1096,6 +1135,7 @@
       },
       "data_rodada": "2026-12-21",
       "tv_eua": [
+        "NBA League Pass",
         "ClipperVision"
       ]
     },
@@ -1126,6 +1166,7 @@
       },
       "data_rodada": "2026-12-22",
       "tv_eua": [
+        "NBA League Pass",
         "MNMT"
       ]
     },
@@ -1219,7 +1260,9 @@
         "campanha": "15-11"
       },
       "data_rodada": "2026-12-23",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910173",
@@ -1247,7 +1290,9 @@
         "campanha": "8-17"
       },
       "data_rodada": "2026-12-23",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910174",
@@ -1276,6 +1321,7 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
         "MNMT"
       ]
     },
@@ -1306,6 +1352,7 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
         "BlazerVision"
       ]
     },
@@ -1336,6 +1383,7 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
         "DAZN (YES)"
       ]
     },
@@ -1365,7 +1413,9 @@
         "campanha": "11-15"
       },
       "data_rodada": "2026-12-23",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910178",
@@ -1394,6 +1444,7 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
         "KJZZ-TV",
         "Jazz+"
       ]
@@ -1454,7 +1505,9 @@
         "campanha": "10-16"
       },
       "data_rodada": "2026-12-23",
-      "tv_eua": []
+      "tv_eua": [
+        "NBA League Pass"
+      ]
     },
     {
       "id": "401910181",
@@ -1483,9 +1536,10 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
+        "DAZN MIN",
         "MyMi",
-        "Bucks App",
-        "DAZN MIN"
+        "Bucks App"
       ]
     },
     {
@@ -1515,6 +1569,7 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
         "KSBI",
         "Thunder App",
         "GCSEN",
@@ -1548,12 +1603,13 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
+        "DAZN IND",
         "Suns Live",
         "Arizona's Family CBS5",
         "KPHE",
         "KPHO",
-        "Arizona's Family 3TV",
-        "DAZN IND"
+        "Arizona's Family 3TV"
       ]
     },
     {
@@ -1615,6 +1671,7 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
         "KFAA-TV",
         "MavsTV"
       ]
@@ -1646,6 +1703,7 @@
       },
       "data_rodada": "2026-12-23",
       "tv_eua": [
+        "NBA League Pass",
         "ClipperVision"
       ]
     }
