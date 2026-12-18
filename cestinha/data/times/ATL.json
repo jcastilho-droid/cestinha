@@ -14,17 +14,17 @@
     "id": "1",
     "sigla": "ATL",
     "posicao": 4,
-    "v": 15,
+    "v": 16,
     "d": 10,
-    "pct": ".600",
-    "atras": "3",
-    "sequencia": "L1",
+    "pct": ".615",
+    "atras": "2.5",
+    "sequencia": "W1",
     "casa": "6-5",
-    "fora": "9-5",
+    "fora": "10-5",
     "ultimos10": "6-4",
-    "pontos_pro": "114.1",
-    "pontos_contra": "112.2",
-    "saldo": "+1.9"
+    "pontos_pro": "114.4",
+    "pontos_contra": "112.3",
+    "saldo": "+2.1"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -170,7 +170,10 @@
       "experiencia": 6,
       "universidade": "Maryland",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "26.2",
@@ -957,9 +960,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 122,
+        "adversario": 115
+      },
+      "resultado": "V"
     },
     {
       "id": "401910146",
@@ -1748,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-18T00:45:43.794Z"
+  "atualizado_em": "2026-12-18T10:04:55.849Z"
 }

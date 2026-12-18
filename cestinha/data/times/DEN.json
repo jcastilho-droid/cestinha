@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "7",
     "sigla": "DEN",
-    "posicao": 7,
+    "posicao": 8,
     "v": 14,
-    "d": 10,
-    "pct": ".583",
-    "atras": "7",
-    "sequencia": "W2",
-    "casa": "5-4",
+    "d": 11,
+    "pct": ".560",
+    "atras": "7.5",
+    "sequencia": "L1",
+    "casa": "5-5",
     "fora": "8-6",
-    "ultimos10": "5-5",
+    "ultimos10": "4-6",
     "pontos_pro": "115.5",
-    "pontos_contra": "115.9",
-    "saldo": "-0.4"
+    "pontos_contra": "116.2",
+    "saldo": "-0.7"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -109,7 +109,7 @@
       "universidade": "Gonzaga",
       "pais": "Japan",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -224,7 +224,7 @@
       "universidade": "UNLV",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -311,7 +311,7 @@
       "universidade": "Providence",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -976,9 +976,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 122
+      },
+      "resultado": "D"
     },
     {
       "id": "401910148",
@@ -1781,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-18T00:45:47.039Z"
+  "atualizado_em": "2026-12-18T10:04:59.069Z"
 }

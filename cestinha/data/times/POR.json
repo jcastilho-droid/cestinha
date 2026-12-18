@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "22",
     "sigla": "POR",
-    "posicao": 8,
-    "v": 15,
+    "posicao": 6,
+    "v": 16,
     "d": 11,
-    "pct": ".577",
-    "atras": "7",
-    "sequencia": "L4",
+    "pct": ".593",
+    "atras": "6.5",
+    "sequencia": "W1",
     "casa": "7-6",
-    "fora": "8-5",
+    "fora": "9-5",
     "ultimos10": "5-5",
-    "pontos_pro": "113.8",
-    "pontos_contra": "110.9",
-    "saldo": "+2.9"
+    "pontos_pro": "113.6",
+    "pontos_contra": "110.5",
+    "saldo": "+3.1"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -972,9 +972,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 108,
+        "adversario": 100
+      },
+      "resultado": "V"
     },
     {
       "id": "401910145",
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-18T00:45:55.237Z"
+  "atualizado_em": "2026-12-18T10:05:07.039Z"
 }

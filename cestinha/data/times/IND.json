@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 9,
+    "posicao": 10,
     "v": 11,
-    "d": 15,
-    "pct": ".423",
-    "atras": "7.5",
-    "sequencia": "W2",
-    "casa": "6-6",
+    "d": 16,
+    "pct": ".407",
+    "atras": "8",
+    "sequencia": "L1",
+    "casa": "6-7",
     "fora": "5-8",
     "ultimos10": "6-4",
-    "pontos_pro": "113.9",
-    "pontos_contra": "113.8",
-    "saldo": "+0.1"
+    "pontos_pro": "113.4",
+    "pontos_contra": "113.6",
+    "saldo": "-0.2"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 2
+    "posicao": 3
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -84,7 +84,7 @@
       "universidade": "Iowa State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -972,9 +972,12 @@
         "sigla": "POR",
         "nome_curto": "Trail Blazers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 100,
+        "adversario": 108
+      },
+      "resultado": "D"
     },
     {
       "id": "401910158",
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-18T00:45:48.871Z"
+  "atualizado_em": "2026-12-18T10:05:01.026Z"
 }

@@ -130,7 +130,7 @@
     {
       "id": "3907497",
       "nome": "Dejounte Murray",
-      "numero": "5",
+      "numero": null,
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 30,
@@ -1749,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-18T00:45:54.788Z"
+  "atualizado_em": "2026-12-18T10:05:06.608Z"
 }
