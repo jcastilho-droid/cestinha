@@ -1,0 +1,52 @@
+{
+  "titulo": "Tatum faz 35 e Celtics chegam a oito vitórias seguidas",
+  "subtitulo": "Celtics 144 a 129 Jazz, em Boston",
+  "corpo": "Que isso, Boston. O Celtics atropelou o Jazz por 144 a 129, com 28 bolas de três, a melhor marca do time na temporada. A vantagem chegou a 39 pontos, construída num segundo e terceiro quartos de 42 e 44 pontos.\n\nJayson Tatum comandou a festa com duplo-duplo de 35 pts, 6 reb, 11 ast e 7 de 11 de fora. Paul George somou 23 pts, com 5 de 7 de três, e Payton Pritchard fez 16 pts.\n\nO Jazz só reagiu com o jogo decidido, num último quarto de 44 a 29. Brice Sensabaugh foi o cestinha do time, com 20 pts, e Cam Thomas fez 19 pts.\n\n**E agora?** O Celtics chega à oitava vitória seguida, a maior sequência do time na temporada, e vai a 20-8. O Jazz cai para 7-22.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Paul George",
+    "Payton Pritchard",
+    "Brice Sensabaugh",
+    "Cam Thomas"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Oitava vitória seguida do Celtics, maior sequência do time na temporada, que vai a 20-8.",
+  "notas": [
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 9.5,
+      "comentario": "35 pts, 11 ast e 7 bolas de três"
+    },
+    {
+      "jogador": "Paul George",
+      "nota": 8,
+      "comentario": "23 pts com 9 de 14"
+    },
+    {
+      "jogador": "Brice Sensabaugh",
+      "nota": 6.5,
+      "comentario": "20 pts com 7 de 10"
+    },
+    {
+      "jogador": "Lauri Markkanen",
+      "nota": 4.5,
+      "comentario": "3 de 11 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910136",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.645Z"
+}

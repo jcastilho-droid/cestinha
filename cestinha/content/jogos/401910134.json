@@ -1,0 +1,52 @@
+{
+  "titulo": "Giannis faz 30 e Heat vira para cima do Clippers",
+  "subtitulo": "Heat 117 a 106 Clippers, em Miami",
+  "corpo": "O Heat começou atrás por dois dígitos, mas virou e venceu o Clippers por 117 a 106, em Miami. O terceiro quarto, de 36 a 23, decidiu o jogo, e a vantagem chegou a 23 pontos.\n\nGiannis Antetokounmpo comandou com duplo-duplo de 30 pts, 14 reb, 6 ast e 13 de 18 nos arremessos, apesar de 4 de 12 nos lances livres. Bam Adebayo fez 18 pts, 10 reb e Pelle Larsson somou 18 pts.\n\nNo Clippers, Keaton Wagler foi o cestinha, com 20 pts, e Darius Garland fez 16 pts, 7 ast.\n\n**E agora?** O Heat vai a 18-9, segue na ponta da divisão Sudeste e fecha a série da temporada contra o Clippers em 2 a 0. O Clippers cai para 5-21.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Heat",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Pelle Larsson",
+    "Keaton Wagler",
+    "Darius Garland"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Heat vai a 18-9 e segue na ponta da divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 9,
+      "comentario": "30 pts e 14 reb, 13 de 18"
+    },
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo de 18 pts e 10 reb"
+    },
+    {
+      "jogador": "Pelle Larsson",
+      "nota": 7.5,
+      "comentario": "18 pts com 6 de 9"
+    },
+    {
+      "jogador": "Keaton Wagler",
+      "nota": 6.5,
+      "comentario": "20 pts na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910134",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.644Z"
+}

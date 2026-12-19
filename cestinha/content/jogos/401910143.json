@@ -1,0 +1,54 @@
+{
+  "titulo": "Sabonis e Achiuwa dominam o garrafão e Kings vencem fora",
+  "subtitulo": "Kings 123 a 112 Pelicans, em Nova Orleans",
+  "corpo": "O Kings venceu o Pelicans por 123 a 112, em Nova Orleans, com domínio claro nos rebotes: 55 a 38. O time venceu três dos quatro quartos e fechou com 34 a 29 no último.\n\nDomantas Sabonis e Precious Achiuwa tiveram duplos-duplos. Sabonis fez 22 pts e Achiuwa somou 21 pts, 11 reb, com 7 de 8 nos arremessos. Zach LaVine foi o cestinha, com 24 pts, e Darius Acuff Jr. teve 20 pts, 11 ast.\n\nNo Pelicans, Michael Porter Jr. fez 24 pts, Jalen Green somou 23 pts e Zion Williamson anotou 20 pts, acertando 12 de 12 lances livres.\n\n**E agora?** O Kings vai a 4-22. O Pelicans cai para 8-21.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Kings",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Domantas Sabonis",
+    "Precious Achiuwa",
+    "Zach LaVine",
+    "Darius Acuff Jr.",
+    "Michael Porter Jr.",
+    "Jalen Green",
+    "Zion Williamson"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Kings chega à quarta vitória na temporada e vai a 4-22.",
+  "notas": [
+    {
+      "jogador": "Precious Achiuwa",
+      "nota": 8.5,
+      "comentario": "21 pts e 11 reb, 7 de 8"
+    },
+    {
+      "jogador": "Domantas Sabonis",
+      "nota": 8.5,
+      "comentario": "22 pts e duplo-duplo dominando o garrafão"
+    },
+    {
+      "jogador": "Zach LaVine",
+      "nota": 7.5,
+      "comentario": "24 pts com 5 bolas de três"
+    },
+    {
+      "jogador": "Michael Porter Jr.",
+      "nota": 5.5,
+      "comentario": "24 pts, mas 4 de 14 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910143",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.649Z"
+}

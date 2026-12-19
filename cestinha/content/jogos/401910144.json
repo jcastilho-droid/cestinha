@@ -1,0 +1,53 @@
+{
+  "titulo": "Powell decide e Bulls acabam com a sequência do Spurs",
+  "subtitulo": "Bulls 111 a 107 Spurs, em San Antonio",
+  "corpo": "Jogo de 22 trocas de liderança em San Antonio, e quem saiu sorrindo foi o Bulls: 111 a 107, encerrando a sequência de seis vitórias do Spurs. O último quarto, de 36 a 26, virou o jogo.\n\nNorman Powell foi o cestinha, com 24 pts, incluindo os seis últimos pontos do Bulls. Josh Giddey teve triplo-duplo de 13 pts, 10 reb, 10 ast e Tre Jones somou 15 pts.\n\nNo Spurs, Victor Wembanyama fez 28 pts, 13 reb, 3 ast e 5 tocos, e Dylan Harper anotou 25 pts. Stephon Castle teve duplo-duplo de 15 pts, 10 ast.\n\n**E agora?** O Bulls vai a 12-15 e empata a série da temporada em 1 a 1. O Spurs cai para 23-6.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Bulls",
+    "Spurs"
+  ],
+  "jogadores": [
+    "Norman Powell",
+    "Josh Giddey",
+    "Tre Jones",
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "Stephon Castle"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Bulls encerra a sequência de seis vitórias do Spurs, que cai para 23-6.",
+  "notas": [
+    {
+      "jogador": "Norman Powell",
+      "nota": 8.5,
+      "comentario": "24 pts e os seis pontos finais"
+    },
+    {
+      "jogador": "Josh Giddey",
+      "nota": 8.5,
+      "comentario": "Triplo-duplo de 13 pts, 10 reb, 10 ast"
+    },
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 8,
+      "comentario": "28 pts, 13 reb e 5 tocos"
+    },
+    {
+      "jogador": "Dylan Harper",
+      "nota": 6.5,
+      "comentario": "25 pts, mas 10 de 23"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910144",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.650Z"
+}

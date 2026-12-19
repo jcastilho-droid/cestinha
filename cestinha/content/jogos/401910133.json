@@ -1,0 +1,53 @@
+{
+  "titulo": "Hornets acertam 23 bolas de três e derrubam o Thunder",
+  "subtitulo": "Hornets 121 a 109 Thunder, em Charlotte",
+  "corpo": "Chuá atrás de chuá. O Hornets bateu o Thunder por 121 a 109, em Charlotte, com 23 bolas de três, a melhor marca do time na temporada. O jogo teve 13 trocas de liderança, mas o terceiro quarto (38 a 29) abriu a vantagem dos donos da casa.\n\nGrayson Allen foi o cestinha, com 28 pts, 1 reb, 4 ast e 5 de 11 de fora. Saindo do banco, Ryan Kalkbrenner teve duplo-duplo de 16 pts, 13 reb. Tidjane Salaun não errou: 4 de 4, todas de três.\n\nNo Thunder, sem Alex Caruso, Jared McCain fez 23 pts e Shai Gilgeous-Alexander ficou em 20 pts, acertando só 5 de 21.\n\n**E agora?** O Hornets chega à quarta vitória seguida e vai a 9-17. O Thunder cai para 14-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Hornets",
+    "Thunder"
+  ],
+  "jogadores": [
+    "Grayson Allen",
+    "Ryan Kalkbrenner",
+    "Tidjane Salaun",
+    "Jared McCain",
+    "Shai Gilgeous-Alexander",
+    "Alex Caruso"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Quarta vitória seguida do Hornets, que chega a 9-17; o Thunder cai para 14-13.",
+  "notas": [
+    {
+      "jogador": "Grayson Allen",
+      "nota": 8.5,
+      "comentario": "28 pts e 5 bolas de três"
+    },
+    {
+      "jogador": "Ryan Kalkbrenner",
+      "nota": 8,
+      "comentario": "Duplo-duplo do banco, 7 de 8 no arremesso"
+    },
+    {
+      "jogador": "Tidjane Salaun",
+      "nota": 7.5,
+      "comentario": "4 de 4 de três em 18 minutos"
+    },
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 5,
+      "comentario": "20 pts, mas 5 de 21 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910133",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.643Z"
+}

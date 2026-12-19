@@ -1,0 +1,52 @@
+{
+  "titulo": "Rockets atropelam o Grizzlies de ponta a ponta em Memphis",
+  "subtitulo": "Rockets 131 a 104 Grizzlies, em Memphis",
+  "corpo": "Não teve jogo em Memphis. O Rockets dominou desde o começo e venceu o Grizzlies por 131 a 104, sem nunca ficar atrás no placar. A vantagem chegou a 32 pontos, e o Rockets fez 68 pontos no garrafão.\n\nAlperen Sengun foi o cestinha, com 25 pts, 5 reb, 7 ast. Marcus Smart somou 22 pts, com 4 de 7 de três, e Amen Thompson e Kevin Durant fizeram 16 pts cada.\n\nNo Grizzlies, Cam Spencer fez 25 pts, acertando 11 de 11 lances livres. O time cometeu 21 erros e deu só 14 assistências.\n\n**E agora?** O Rockets vai a 21-7. O Grizzlies cai para 19-10.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Alperen Sengun",
+    "Marcus Smart",
+    "Amen Thompson",
+    "Kevin Durant",
+    "Cam Spencer"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Rockets vai a 21-7 e o Grizzlies cai para 19-10.",
+  "notas": [
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 8.5,
+      "comentario": "25 pts e 7 ast, 10 de 17"
+    },
+    {
+      "jogador": "Marcus Smart",
+      "nota": 8,
+      "comentario": "22 pts com 4 bolas de três"
+    },
+    {
+      "jogador": "Tari Eason",
+      "nota": 7.5,
+      "comentario": "15 pts, 7 reb e 3 tocos"
+    },
+    {
+      "jogador": "Cam Spencer",
+      "nota": 7,
+      "comentario": "25 pts, 11 de 11 nos lances livres"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910140",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.648Z"
+}

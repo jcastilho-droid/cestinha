@@ -1,0 +1,31 @@
+{
+  "titulo": "Doncic chega embalado à altitude de Denver",
+  "subtitulo": "Lakers x Nuggets, 23h00",
+  "corpo": "Se for para ver um jogo só neste sábado, fica com Lakers x Nuggets. O Lakers chega com 21-6, segundo lugar no Oeste e três vitórias seguidas. Luka Doncic vive fase absurda, com média de 36.1 pts por jogo. Do outro lado, o Nuggets está em oitavo, com 14-11, e precisa reagir: vem de derrota e venceu só 4 dos últimos 10 jogos. Jamal Murray, com 25.9 pts por jogo, é quem carrega o time. Os dois chegam sem desfalques, então é força máxima dos dois lados.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Jamal Murray"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910148",
+  "motivos": [
+    "Boa fase",
+    "Duelo de estrelas"
+  ],
+  "ficar_de_olho": "O duelo de cestinhas entre Luka Doncic e Jamal Murray.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-19"
+  },
+  "escrito_em": "2026-12-19T10:07:11.666Z"
+}

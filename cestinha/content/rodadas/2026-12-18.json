@@ -1,0 +1,61 @@
+{
+  "titulo": "Suggs faz 45, Bulls derrubam o Spurs e Lakers seguem voando",
+  "subtitulo": "Os 12 jogos da sexta-feira, 18 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Sexta de 12 jogos, com o Spurs vendo sua sequência de vitórias cair em casa, o Lakers de novo embalado por Doncic e Reaves e um Jalen Suggs histórico.\n\n- **Bulls 111 a 107 Spurs**: Norman Powell (24 pts) fez os seis pontos finais e encerrou a sequência de seis vitórias do Spurs, apesar de 28 pts, 13 reb de Wembanyama.\n- **Lakers 131 a 116 Timberwolves**: Luka Doncic (42 pts, 7 reb, 11 ast) e Austin Reaves (35 pts) somaram 77 de novo.\n- **Magic 101 a 97 Nets**: Jalen Suggs fez 45 pts, recorde da carreira, e decidiu no fim.\n- **Celtics 144 a 129 Jazz**: Tatum fez 35 pts, 11 ast, o time acertou 28 bolas de três e chegou a oito vitórias seguidas.\n- **Rockets 131 a 104 Grizzlies**: atropelo de ponta a ponta, com Alperen Sengun (25 pts) no comando.\n- **Wizards 108 a 105 Knicks**: Brunson errou dois lances livres no fim e o Wizards segurou.\n- **Raptors 115 a 112 Warriors**: Quickley fez 30 pts e RJ Barrett deu a virada a 51 segundos do fim. Gui Santos anotou 12 pts pelo Warriors.\n- **Heat 117 a 106 Clippers**: Giannis com 30 pts, 14 reb na virada do Heat.\n- **Hornets 121 a 109 Thunder**: 23 bolas de três e quarta vitória seguida do Hornets.\n- **Pistons 118 a 109 Cavaliers**: Ausar Thompson (18 pts, 13 reb) e fim de jejum de três derrotas.\n- **Suns 119 a 113 Bucks**: Devin Booker fez 34 pts e o Suns venceu a terceira seguida.\n- **Kings 123 a 112 Pelicans**: duplos-duplos de Sabonis e Achiuwa no garrafão.\n\n**Destaque da noite:** Jalen Suggs, com 45 pts, 7 reb, 7 ast e 17 de 28 nos arremessos, a melhor noite da carreira.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Bulls",
+    "Spurs",
+    "Lakers",
+    "Timberwolves",
+    "Magic",
+    "Nets",
+    "Celtics",
+    "Jazz",
+    "Rockets",
+    "Grizzlies",
+    "Wizards",
+    "Knicks",
+    "Raptors",
+    "Warriors",
+    "Heat",
+    "Clippers",
+    "Hornets",
+    "Thunder",
+    "Pistons",
+    "Cavaliers",
+    "Suns",
+    "Bucks",
+    "Kings",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Norman Powell",
+    "Victor Wembanyama",
+    "Luka Doncic",
+    "Austin Reaves",
+    "Jalen Suggs",
+    "Jayson Tatum",
+    "Alperen Sengun",
+    "Jalen Brunson",
+    "Immanuel Quickley",
+    "RJ Barrett",
+    "Gui Santos",
+    "Giannis Antetokounmpo",
+    "Ausar Thompson",
+    "Devin Booker",
+    "Domantas Sabonis",
+    "Precious Achiuwa"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.667Z"
+}

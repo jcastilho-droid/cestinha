@@ -1,0 +1,53 @@
+{
+  "titulo": "Brunson erra lances livres e Wizards seguram o Knicks",
+  "subtitulo": "Wizards 108 a 105 Knicks, em Washington",
+  "corpo": "O Wizards liderou do começo ao fim e bateu o Knicks por 108 a 105, em Washington. O primeiro quarto de 35 a 26 abriu a vantagem, e o Knicks nunca conseguiu passar à frente.\n\nNo fim, Jalen Brunson errou dois lances livres a 9,5 segundos do fim. Ainda acertou uma bola de três para 105 a 106, mas Kyshawn George fechou o jogo na linha.\n\nGeorge, AJ Dybantsa e Alex Sarr fizeram 18 pts cada. Trae Young teve duplo-duplo de 13 pts, 10 ast, mesmo com 2 de 13 nos arremessos.\n\nNo Knicks, Brunson anotou 28 pts e Karl-Anthony Towns fez 23 pts, 15 reb.\n\n**E agora?** O Wizards vai a 10-18 e vence o Knicks pela segunda vez na temporada. O Knicks cai para 15-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Wizards",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Kyshawn George",
+    "AJ Dybantsa",
+    "Alex Sarr",
+    "Trae Young",
+    "Jalen Brunson",
+    "Karl-Anthony Towns"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Wizards vence o Knicks pela segunda vez na temporada e vai a 10-18.",
+  "notas": [
+    {
+      "jogador": "Kyshawn George",
+      "nota": 8,
+      "comentario": "18 pts, 6 ast, 3 tocos e lances livres finais"
+    },
+    {
+      "jogador": "Alex Sarr",
+      "nota": 7.5,
+      "comentario": "18 pts com 3 de 5 de três"
+    },
+    {
+      "jogador": "Karl-Anthony Towns",
+      "nota": 7.5,
+      "comentario": "23 pts e 15 reb na derrota"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 6,
+      "comentario": "28 pts, mas errou os dois lances decisivos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910135",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.645Z"
+}

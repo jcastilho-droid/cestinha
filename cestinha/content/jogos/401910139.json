@@ -1,0 +1,54 @@
+{
+  "titulo": "Quickley faz 30 e Raptors encerram jejum contra o Warriors",
+  "subtitulo": "Raptors 115 a 112 Warriors, em Toronto",
+  "corpo": "Jogo pegado até o fim em Toronto, com 12 trocas de liderança. O Raptors venceu o Warriors por 115 a 112 e quebrou uma sequência de três derrotas.\n\nGary Payton II colocou o Warriors na frente por 112 a 111 a 1min05 do fim, mas RJ Barrett respondeu com a bandeja da virada a 51 segundos. Immanuel Quickley fechou na linha de lance livre.\n\nQuickley foi o cestinha, com 30 pts, 1 reb, 6 ast, sua melhor marca na temporada. Barrett somou 19 pts, 8 reb, 6 ast e Collin Murray-Boyles acertou 10 de 10 lances livres.\n\nNo Warriors, sem Draymond Green, Stephen Curry fez 19 pts, 7 reb, 7 ast. O brasileiro Gui Santos contribuiu com 12 pts.\n\n**E agora?** O Raptors vai a 11-16. O Warriors cai para 14-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Raptors",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Immanuel Quickley",
+    "RJ Barrett",
+    "Collin Murray-Boyles",
+    "Gary Payton II",
+    "Stephen Curry",
+    "Gui Santos",
+    "Draymond Green"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Raptors quebra uma sequência de três derrotas e vai a 11-16.",
+  "notas": [
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 8.5,
+      "comentario": "30 pts, recorde dele na temporada"
+    },
+    {
+      "jogador": "RJ Barrett",
+      "nota": 7.5,
+      "comentario": "Bandeja da virada no fim"
+    },
+    {
+      "jogador": "Collin Murray-Boyles",
+      "nota": 7.5,
+      "comentario": "10 de 10 nos lances livres e 3 tocos"
+    },
+    {
+      "jogador": "Stephen Curry",
+      "nota": 6.5,
+      "comentario": "19 pts, 7 reb, 7 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910139",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.647Z"
+}

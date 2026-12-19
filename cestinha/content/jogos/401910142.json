@@ -1,0 +1,52 @@
+{
+  "titulo": "Doncic e Reaves somam 77 de novo e Lakers batem o Wolves",
+  "subtitulo": "Lakers 131 a 116 Timberwolves, em Minneapolis",
+  "corpo": "Papo reto: essa dupla tá maluca. Luka Doncic e Austin Reaves somaram 77 pontos de novo, e o Lakers venceu o Timberwolves por 131 a 116, em Minneapolis, pela segunda vez seguida.\n\nDoncic teve duplo-duplo de 42 pts, 7 reb, 11 ast e decidiu o fim com duas bolas de três nos últimos três minutos. Reaves fez 35 pts, 7 reb, 8 ast. O Lakers acertou 19 bolas de três e abriu a vantagem no segundo e no último quarto.\n\nNo Wolves, LaMelo Ball foi o cestinha, com 28 pts, 8 ast. Jaden McDaniels fez 24 pts e Jonathan Kuminga somou 20 pts.\n\n**E agora?** O Lakers vai a 21-6. O Wolves perde a segunda seguida e cai para 20-9.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "LaMelo Ball",
+    "Jaden McDaniels",
+    "Jonathan Kuminga"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Lakers vence o Wolves pela segunda vez seguida e vai a 21-6.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 9.5,
+      "comentario": "42 pts e 11 ast, decisivo no fim"
+    },
+    {
+      "jogador": "Austin Reaves",
+      "nota": 9,
+      "comentario": "35 pts com 6 bolas de três"
+    },
+    {
+      "jogador": "LaMelo Ball",
+      "nota": 7,
+      "comentario": "28 pts e 8 ast na derrota"
+    },
+    {
+      "jogador": "Jaden McDaniels",
+      "nota": 7,
+      "comentario": "24 pts com 11 de 20"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910142",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.649Z"
+}

@@ -1,0 +1,51 @@
+{
+  "titulo": "Suggs faz 45, recorde da carreira, e Magic vence o Nets",
+  "subtitulo": "Magic 101 a 97 Nets, no Brooklyn",
+  "corpo": "Foi brabo. Jalen Suggs fez 45 pts, sua melhor marca na carreira, e o Magic venceu o Nets por 101 a 97, no Brooklyn.\n\nSuggs anotou a cesta que colocou o Magic na frente a 50 segundos do fim e ainda acertou quatro lances livres nos últimos 30 segundos. Terminou com 45 pts, 7 reb, 7 ast e 17 de 28 nos arremessos. Goga Bitadze teve duplo-duplo de 11 pts, 12 reb.\n\nO Nets ganhou nos rebotes (51 a 45), mas acertou só 33 de 90 arremessos. Julius Randle fez 24 pts, 9 reb e Mikel Brown Jr. somou 20 pts.\n\n**E agora?** O Magic vai a 14-12 e vence o Nets pela segunda vez na temporada. O Nets cai para 9-18.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Magic",
+    "Nets"
+  ],
+  "jogadores": [
+    "Jalen Suggs",
+    "Goga Bitadze",
+    "Julius Randle",
+    "Mikel Brown Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Suggs bate o recorde da carreira e o Magic vai a 14-12.",
+  "notas": [
+    {
+      "jogador": "Jalen Suggs",
+      "nota": 10,
+      "comentario": "45 pts, recorde da carreira, e decidiu o fim"
+    },
+    {
+      "jogador": "Goga Bitadze",
+      "nota": 7,
+      "comentario": "11 pts e 12 reb, 4 de 5"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 6.5,
+      "comentario": "24 pts e 9 reb na derrota"
+    },
+    {
+      "jogador": "Jordan Poole",
+      "nota": 3.5,
+      "comentario": "3 de 12 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910137",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.646Z"
+}

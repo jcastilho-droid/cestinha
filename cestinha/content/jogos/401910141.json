@@ -1,0 +1,53 @@
+{
+  "titulo": "Booker faz 34 e Suns vencem a terceira seguida",
+  "subtitulo": "Suns 119 a 113 Bucks, em Milwaukee",
+  "corpo": "O Suns venceu o Bucks por 119 a 113, em Milwaukee, e chegou à terceira vitória seguida, mesmo com a saída de Dillon Brooks no começo do jogo. O segundo quarto, de 36 a 21, abriu uma vantagem que chegou a 19 pontos.\n\nDevin Booker foi o cestinha, com 34 pts, 7 reb, 6 ast e 6 de 9 de três. Miles Bridges somou 26 pts e Khaman Maluach teve duplo-duplo de 14 pts, 12 reb, sem errar um arremesso (7 de 7).\n\nO Bucks, sem Tyler Herro, reagiu no último quarto (36 a 30), mas não deu. Kel'el Ware fez 27 pts, 8 reb e Ryan Rollins somou 19 pts, 7 ast.\n\n**E agora?** O Suns vai a 13-14. O Bucks cai para 5-24.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Suns",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "Miles Bridges",
+    "Khaman Maluach",
+    "Kel'el Ware",
+    "Ryan Rollins",
+    "Tyler Herro"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Terceira vitória seguida do Suns, que vai a 13-14.",
+  "notas": [
+    {
+      "jogador": "Devin Booker",
+      "nota": 8.5,
+      "comentario": "34 pts e 6 bolas de três"
+    },
+    {
+      "jogador": "Miles Bridges",
+      "nota": 8,
+      "comentario": "26 pts, 9 de 9 nos lances livres"
+    },
+    {
+      "jogador": "Khaman Maluach",
+      "nota": 8,
+      "comentario": "Duplo-duplo perfeito: 7 de 7"
+    },
+    {
+      "jogador": "Kel'el Ware",
+      "nota": 7,
+      "comentario": "27 pts e 8 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910141",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.649Z"
+}

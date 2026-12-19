@@ -1,0 +1,54 @@
+{
+  "titulo": "Pistons batem o Cavaliers e encerram sequência de derrotas",
+  "subtitulo": "Pistons 118 a 109 Cavaliers, em Detroit",
+  "corpo": "O Pistons venceu o Cavaliers por 118 a 109, em Detroit, e quebrou uma sequência de três derrotas. O time de casa abriu 33 a 26 no primeiro quarto e chegou a ter 15 pontos de vantagem.\n\nMesmo sem Jalen Duren, o garrafão foi do Pistons. Ausar Thompson teve duplo-duplo de 18 pts, 13 reb, 4 ast e John Collins fez 13 pts, 13 reb. Kevin Huerter acertou as três bolas de três que tentou e somou 17 pts.\n\nNo Cavaliers, Donovan Mitchell foi o cestinha, com 26 pts. James Harden fez 13 pts, 7 reb, 7 ast, e Peyton Watson anotou 17 pts.\n\n**E agora?** O Pistons vai a 16-11. O Cavaliers cai para 11-17.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Pistons",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Ausar Thompson",
+    "John Collins",
+    "Kevin Huerter",
+    "Donovan Mitchell",
+    "James Harden",
+    "Peyton Watson",
+    "Jalen Duren"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pistons quebra uma sequência de três derrotas e vai a 16-11.",
+  "notas": [
+    {
+      "jogador": "Ausar Thompson",
+      "nota": 8,
+      "comentario": "18 pts e 13 reb, 6 de 9"
+    },
+    {
+      "jogador": "Kevin Huerter",
+      "nota": 7.5,
+      "comentario": "17 pts, perfeito de três"
+    },
+    {
+      "jogador": "John Collins",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo de 13 pts e 13 reb"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 6.5,
+      "comentario": "26 pts na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910138",
+    "data_rodada": "2026-12-18"
+  },
+  "escrito_em": "2026-12-19T10:07:11.647Z"
+}
