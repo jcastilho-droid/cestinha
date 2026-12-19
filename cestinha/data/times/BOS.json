@@ -111,10 +111,7 @@
       "experiencia": 7,
       "universidade": "Oregon",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "28.3",
@@ -170,7 +167,10 @@
       "experiencia": 6,
       "universidade": "Utah State",
       "pais": "Portugal",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "23.9",
@@ -227,7 +227,7 @@
       "universidade": "Creighton",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1776,5 +1776,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-18T18:57:07.626Z"
+  "atualizado_em": "2026-12-19T02:15:00.446Z"
 }

@@ -52,7 +52,10 @@
       "experiencia": 4,
       "universidade": "Alabama",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "31.7",
@@ -1752,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-18T18:57:09.261Z"
+  "atualizado_em": "2026-12-19T02:15:01.710Z"
 }

@@ -1140,7 +1140,7 @@
     },
     {
       "id": "401910317",
-      "data_utc": "2027-01-12T01:00Z",
+      "data_utc": "2027-01-12T02:30Z",
       "tipo": 2,
       "em_casa": false,
       "adversario": {
@@ -1743,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-18T18:57:10.805Z"
+  "atualizado_em": "2026-12-19T02:15:02.918Z"
 }

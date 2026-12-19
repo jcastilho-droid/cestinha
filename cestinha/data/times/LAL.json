@@ -55,10 +55,7 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "Slovenia",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 22,
         "min": "36.4",
@@ -254,7 +251,10 @@
       "experiencia": 8,
       "universidade": "Washington",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "24.2",
@@ -1183,7 +1183,7 @@
     },
     {
       "id": "401910318",
-      "data_utc": "2027-01-12T03:00Z",
+      "data_utc": "2027-01-12T03:30Z",
       "tipo": 2,
       "em_casa": false,
       "adversario": {
@@ -1786,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-18T18:57:16.691Z"
+  "atualizado_em": "2026-12-19T02:15:08.261Z"
 }

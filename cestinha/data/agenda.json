@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2026-12-18T22:49:49.845Z",
+  "atualizado_em": "2026-12-19T02:14:58.713Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910133",
       "inicio_utc": "2026-12-19T00:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 4,
       "casa": {
         "id": "30",
         "sigla": "CHA",
@@ -14,7 +14,7 @@
         "nome_curto": "Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "cor": "#008ca8",
-        "placar": 0,
+        "placar": 118,
         "campanha": "8-17"
       },
       "visitante": {
@@ -24,7 +24,7 @@
         "nome_curto": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
         "cor": "#007ac1",
-        "placar": 0,
+        "placar": 107,
         "campanha": "14-12"
       },
       "data_rodada": "2026-12-18",
@@ -37,8 +37,8 @@
     {
       "id": "401910135",
       "inicio_utc": "2026-12-19T00:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 4,
       "casa": {
         "id": "27",
         "sigla": "WSH",
@@ -46,7 +46,7 @@
         "nome_curto": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
-        "placar": 0,
+        "placar": 100,
         "campanha": "9-18"
       },
       "visitante": {
@@ -56,7 +56,7 @@
         "nome_curto": "Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
         "cor": "#1d428a",
-        "placar": 0,
+        "placar": 94,
         "campanha": "15-12"
       },
       "data_rodada": "2026-12-18",
@@ -68,8 +68,8 @@
     {
       "id": "401910139",
       "inicio_utc": "2026-12-19T00:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 4,
       "casa": {
         "id": "28",
         "sigla": "TOR",
@@ -77,7 +77,7 @@
         "nome_curto": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "cor": "#d91244",
-        "placar": 0,
+        "placar": 90,
         "campanha": "10-16"
       },
       "visitante": {
@@ -87,7 +87,7 @@
         "nome_curto": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "cor": "#fdb927",
-        "placar": 0,
+        "placar": 97,
         "campanha": "14-12"
       },
       "data_rodada": "2026-12-18",
@@ -98,8 +98,8 @@
     {
       "id": "401910136",
       "inicio_utc": "2026-12-19T00:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 3,
       "casa": {
         "id": "2",
         "sigla": "BOS",
@@ -107,7 +107,7 @@
         "nome_curto": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "cor": "#008348",
-        "placar": 0,
+        "placar": 103,
         "campanha": "19-8"
       },
       "visitante": {
@@ -117,7 +117,7 @@
         "nome_curto": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "cor": "#4e008e",
-        "placar": 0,
+        "placar": 67,
         "campanha": "7-21"
       },
       "data_rodada": "2026-12-18",
@@ -130,8 +130,8 @@
     {
       "id": "401910137",
       "inicio_utc": "2026-12-19T00:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 3,
       "casa": {
         "id": "17",
         "sigla": "BKN",
@@ -139,7 +139,7 @@
         "nome_curto": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "cor": "#000000",
-        "placar": 0,
+        "placar": 70,
         "campanha": "9-17"
       },
       "visitante": {
@@ -149,7 +149,7 @@
         "nome_curto": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
         "cor": "#0150b5",
-        "placar": 0,
+        "placar": 73,
         "campanha": "13-12"
       },
       "data_rodada": "2026-12-18",
@@ -161,8 +161,8 @@
     {
       "id": "401910138",
       "inicio_utc": "2026-12-19T00:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 3,
       "casa": {
         "id": "8",
         "sigla": "DET",
@@ -170,7 +170,7 @@
         "nome_curto": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
         "cor": "#1d428a",
-        "placar": 0,
+        "placar": 75,
         "campanha": "15-11"
       },
       "visitante": {
@@ -180,7 +180,7 @@
         "nome_curto": "Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
         "cor": "#860038",
-        "placar": 0,
+        "placar": 68,
         "campanha": "11-16"
       },
       "data_rodada": "2026-12-18",
@@ -191,8 +191,8 @@
     {
       "id": "401910134",
       "inicio_utc": "2026-12-19T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "14",
         "sigla": "MIA",
@@ -200,7 +200,7 @@
         "nome_curto": "Heat",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
         "cor": "#98002e",
-        "placar": 0,
+        "placar": 58,
         "campanha": "17-9"
       },
       "visitante": {
@@ -210,7 +210,7 @@
         "nome_curto": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
         "cor": "#12173f",
-        "placar": 0,
+        "placar": 53,
         "campanha": "5-20"
       },
       "data_rodada": "2026-12-18",
@@ -222,8 +222,8 @@
     {
       "id": "401910140",
       "inicio_utc": "2026-12-19T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "29",
         "sigla": "MEM",
@@ -231,7 +231,7 @@
         "nome_curto": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "cor": "#5d76a9",
-        "placar": 0,
+        "placar": 49,
         "campanha": "19-9"
       },
       "visitante": {
@@ -241,7 +241,7 @@
         "nome_curto": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "cor": "#ce0e2d",
-        "placar": 0,
+        "placar": 67,
         "campanha": "20-7"
       },
       "data_rodada": "2026-12-18",
@@ -253,8 +253,8 @@
     {
       "id": "401910141",
       "inicio_utc": "2026-12-19T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "15",
         "sigla": "MIL",
@@ -262,7 +262,7 @@
         "nome_curto": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
         "cor": "#00471b",
-        "placar": 0,
+        "placar": 45,
         "campanha": "5-23"
       },
       "visitante": {
@@ -272,7 +272,7 @@
         "nome_curto": "Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
         "cor": "#29127a",
-        "placar": 0,
+        "placar": 60,
         "campanha": "12-14"
       },
       "data_rodada": "2026-12-18",
@@ -287,8 +287,8 @@
     {
       "id": "401910142",
       "inicio_utc": "2026-12-19T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "16",
         "sigla": "MIN",
@@ -296,7 +296,7 @@
         "nome_curto": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "cor": "#266092",
-        "placar": 0,
+        "placar": 60,
         "campanha": "20-8"
       },
       "visitante": {
@@ -306,7 +306,7 @@
         "nome_curto": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "cor": "#552583",
-        "placar": 0,
+        "placar": 66,
         "campanha": "20-6"
       },
       "data_rodada": "2026-12-18",
@@ -319,8 +319,8 @@
     {
       "id": "401910143",
       "inicio_utc": "2026-12-19T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "3",
         "sigla": "NO",
@@ -328,7 +328,7 @@
         "nome_curto": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
         "cor": "#0a2240",
-        "placar": 0,
+        "placar": 57,
         "campanha": "8-20"
       },
       "visitante": {
@@ -338,7 +338,7 @@
         "nome_curto": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
         "cor": "#5a2d81",
-        "placar": 0,
+        "placar": 59,
         "campanha": "3-22"
       },
       "data_rodada": "2026-12-18",
@@ -351,8 +351,8 @@
     {
       "id": "401910144",
       "inicio_utc": "2026-12-19T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "24",
         "sigla": "SA",
@@ -360,7 +360,7 @@
         "nome_curto": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "cor": "#000000",
-        "placar": 0,
+        "placar": 50,
         "campanha": "23-5"
       },
       "visitante": {
@@ -370,7 +370,7 @@
         "nome_curto": "Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
         "cor": "#ce1141",
-        "placar": 0,
+        "placar": 46,
         "campanha": "11-15"
       },
       "data_rodada": "2026-12-18",

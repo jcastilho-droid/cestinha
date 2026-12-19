@@ -201,7 +201,10 @@
       "experiencia": 11,
       "universidade": "Utah",
       "pais": "Austria",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "26.4",
@@ -229,10 +232,7 @@
       "experiencia": 2,
       "universidade": "South Carolina",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "23.5",
@@ -261,7 +261,7 @@
       "universidade": "Ohio State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1755,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-18T18:57:26.838Z"
+  "atualizado_em": "2026-12-19T02:15:16.518Z"
 }

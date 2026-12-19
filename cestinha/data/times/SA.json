@@ -80,7 +80,10 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "30.1",
@@ -1766,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-18T18:57:26.161Z"
+  "atualizado_em": "2026-12-19T02:15:16.012Z"
 }

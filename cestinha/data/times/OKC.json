@@ -80,7 +80,10 @@
       "experiencia": 3,
       "universidade": "UC Santa Barbara",
       "pais": "Belgium",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "29.5",
@@ -484,7 +487,10 @@
       "experiencia": 5,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 11,
         "min": "17.3",
@@ -1777,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-18T18:57:21.825Z"
+  "atualizado_em": "2026-12-19T02:15:12.585Z"
 }

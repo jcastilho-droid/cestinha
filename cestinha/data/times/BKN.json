@@ -199,7 +199,7 @@
       "universidade": "BYU",
       "pais": "Russia",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1784,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-18T18:57:08.558Z"
+  "atualizado_em": "2026-12-19T02:15:01.088Z"
 }

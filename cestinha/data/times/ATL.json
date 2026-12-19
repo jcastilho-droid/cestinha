@@ -171,7 +171,7 @@
       "universidade": "Maryland",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1754,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-18T18:57:06.776Z"
+  "atualizado_em": "2026-12-19T02:14:59.783Z"
 }

@@ -83,7 +83,10 @@
       "experiencia": 11,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 9,
         "min": "32.0",
@@ -198,7 +201,10 @@
       "experiencia": 6,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "17.0",
@@ -1144,7 +1150,7 @@
     },
     {
       "id": "401910318",
-      "data_utc": "2027-01-12T03:00Z",
+      "data_utc": "2027-01-12T03:30Z",
       "tipo": 2,
       "em_casa": true,
       "adversario": {
@@ -1761,5 +1767,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-18T18:57:16.036Z"
+  "atualizado_em": "2026-12-19T02:15:07.530Z"
 }
