@@ -74,7 +74,7 @@
       "numero": "1",
       "posicao": "Ala",
       "posicao_sigla": "F",
-      "idade": 24,
+      "idade": 25,
       "altura_m": "2.03",
       "peso_kg": 99,
       "experiencia": 6,
@@ -1754,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-19T10:04:52.644Z"
+  "atualizado_em": "2026-12-19T18:30:00.352Z"
 }
