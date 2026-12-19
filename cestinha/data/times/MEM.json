@@ -15,16 +15,16 @@
     "sigla": "MEM",
     "posicao": 5,
     "v": 19,
-    "d": 9,
-    "pct": ".679",
+    "d": 10,
+    "pct": ".655",
     "atras": "4",
-    "sequencia": "W3",
-    "casa": "8-6",
+    "sequencia": "L1",
+    "casa": "8-7",
     "fora": "11-3",
-    "ultimos10": "6-4",
-    "pontos_pro": "116.2",
-    "pontos_contra": "108.9",
-    "saldo": "+7.3"
+    "ultimos10": "5-5",
+    "pontos_pro": "115.8",
+    "pontos_contra": "109.7",
+    "saldo": "+6.1"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -454,7 +454,7 @@
       "universidade": "Boston College",
       "pais": "Netherlands",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1068,9 +1068,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 131
+      },
+      "resultado": "D"
     },
     {
       "id": "401910151",
@@ -1817,5 +1820,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-19T02:15:08.879Z"
+  "atualizado_em": "2026-12-19T10:04:57.733Z"
 }

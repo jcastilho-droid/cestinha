@@ -15,16 +15,16 @@
     "sigla": "NO",
     "posicao": 12,
     "v": 8,
-    "d": 20,
-    "pct": ".286",
+    "d": 21,
+    "pct": ".276",
     "atras": "15",
-    "sequencia": "L2",
-    "casa": "4-11",
+    "sequencia": "L3",
+    "casa": "4-12",
     "fora": "4-9",
     "ultimos10": "3-7",
-    "pontos_pro": "114.3",
-    "pontos_contra": "119.8",
-    "saldo": "-5.5"
+    "pontos_pro": "114.2",
+    "pontos_contra": "119.9",
+    "saldo": "-5.7"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -221,7 +221,7 @@
       "universidade": "Nebraska",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1044,9 +1044,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 112,
+        "adversario": 123
+      },
+      "resultado": "D"
     },
     {
       "id": "401910155",
@@ -1793,5 +1796,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-19T02:15:11.207Z"
+  "atualizado_em": "2026-12-19T10:04:59.202Z"
 }

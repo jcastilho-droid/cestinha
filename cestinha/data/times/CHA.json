@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "30",
     "sigla": "CHA",
-    "posicao": 14,
-    "v": 8,
+    "posicao": 13,
+    "v": 9,
     "d": 17,
-    "pct": ".320",
+    "pct": ".346",
     "atras": "10",
-    "sequencia": "W3",
-    "casa": "6-8",
+    "sequencia": "W4",
+    "casa": "7-8",
     "fora": "2-9",
-    "ultimos10": "4-6",
-    "pontos_pro": "103.0",
+    "ultimos10": "5-5",
+    "pontos_pro": "103.7",
     "pontos_contra": "108.5",
-    "saldo": "-5.5"
+    "saldo": "-4.8"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -83,10 +83,7 @@
       "experiencia": 8,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "25.7",
@@ -964,9 +961,12 @@
         "sigla": "OKC",
         "nome_curto": "Thunder"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 121,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401910145",
@@ -1755,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-19T02:15:01.710Z"
+  "atualizado_em": "2026-12-19T10:04:53.822Z"
 }

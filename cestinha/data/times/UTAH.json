@@ -15,16 +15,16 @@
     "sigla": "UTAH",
     "posicao": 13,
     "v": 7,
-    "d": 21,
-    "pct": ".250",
+    "d": 22,
+    "pct": ".241",
     "atras": "16",
-    "sequencia": "L3",
+    "sequencia": "L4",
     "casa": "3-12",
-    "fora": "4-9",
+    "fora": "4-10",
     "ultimos10": "4-6",
-    "pontos_pro": "110.0",
-    "pontos_contra": "116.4",
-    "saldo": "-6.4"
+    "pontos_pro": "110.7",
+    "pontos_contra": "117.4",
+    "saldo": "-6.7"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -1038,9 +1038,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 144
+      },
+      "resultado": "D"
     },
     {
       "id": "401910152",
@@ -1787,5 +1790,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-19T02:15:17.058Z"
+  "atualizado_em": "2026-12-19T10:05:02.677Z"
 }

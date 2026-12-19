@@ -15,16 +15,16 @@
     "sigla": "GS",
     "posicao": 10,
     "v": 14,
-    "d": 12,
-    "pct": ".538",
+    "d": 13,
+    "pct": ".519",
     "atras": "8",
-    "sequencia": "L2",
+    "sequencia": "L3",
     "casa": "10-2",
-    "fora": "4-10",
-    "ultimos10": "6-4",
-    "pontos_pro": "113.2",
-    "pontos_contra": "113.6",
-    "saldo": "-0.4"
+    "fora": "4-11",
+    "ultimos10": "5-5",
+    "pontos_pro": "113.1",
+    "pontos_contra": "113.7",
+    "saldo": "-0.6"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -168,7 +168,7 @@
       "universidade": "USC",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -367,7 +367,7 @@
       "universidade": "Michigan State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -977,9 +977,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 112,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401910157",
@@ -1754,5 +1757,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-19T02:15:05.456Z"
+  "atualizado_em": "2026-12-19T10:04:55.966Z"
 }

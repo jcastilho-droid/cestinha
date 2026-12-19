@@ -14,17 +14,17 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 2,
-    "v": 20,
+    "v": 21,
     "d": 6,
-    "pct": ".769",
-    "atras": "2",
-    "sequencia": "W2",
+    "pct": ".778",
+    "atras": "1",
+    "sequencia": "W3",
     "casa": "9-3",
-    "fora": "11-3",
+    "fora": "12-3",
     "ultimos10": "7-3",
-    "pontos_pro": "117.3",
-    "pontos_contra": "111.9",
-    "saldo": "+5.4"
+    "pontos_pro": "117.8",
+    "pontos_contra": "112.1",
+    "saldo": "+5.7"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -1009,9 +1009,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 131,
+        "adversario": 116
+      },
+      "resultado": "V"
     },
     {
       "id": "401910148",
@@ -1786,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-19T02:15:08.261Z"
+  "atualizado_em": "2026-12-19T10:04:57.345Z"
 }

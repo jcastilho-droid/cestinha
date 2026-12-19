@@ -14,17 +14,17 @@
     "id": "21",
     "sigla": "PHX",
     "posicao": 11,
-    "v": 12,
+    "v": 13,
     "d": 14,
-    "pct": ".462",
-    "atras": "10",
-    "sequencia": "W2",
+    "pct": ".481",
+    "atras": "9",
+    "sequencia": "W3",
     "casa": "7-8",
-    "fora": "5-6",
-    "ultimos10": "3-7",
-    "pontos_pro": "112.9",
+    "fora": "6-6",
+    "ultimos10": "4-6",
+    "pontos_pro": "113.1",
     "pontos_contra": "114.4",
-    "saldo": "-1.5"
+    "saldo": "-1.3"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -171,7 +171,7 @@
       "universidade": "Villanova",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -975,9 +975,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 113
+      },
+      "resultado": "V"
     },
     {
       "id": "401910151",
@@ -1752,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-19T02:15:14.356Z"
+  "atualizado_em": "2026-12-19T10:05:00.913Z"
 }

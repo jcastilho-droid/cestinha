@@ -15,16 +15,16 @@
     "sigla": "MIN",
     "posicao": 4,
     "v": 20,
-    "d": 8,
-    "pct": ".714",
+    "d": 9,
+    "pct": ".690",
     "atras": "3",
-    "sequencia": "L1",
-    "casa": "10-5",
+    "sequencia": "L2",
+    "casa": "10-6",
     "fora": "10-3",
-    "ultimos10": "7-3",
+    "ultimos10": "6-4",
     "pontos_pro": "116.0",
-    "pontos_contra": "107.7",
-    "saldo": "+8.3"
+    "pontos_contra": "108.5",
+    "saldo": "+7.5"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -1003,9 +1003,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 131
+      },
+      "resultado": "D"
     },
     {
       "id": "401910164",
@@ -1752,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-19T02:15:10.610Z"
+  "atualizado_em": "2026-12-19T10:04:58.842Z"
 }

@@ -14,17 +14,17 @@
     "id": "23",
     "sigla": "SAC",
     "posicao": 15,
-    "v": 3,
+    "v": 4,
     "d": 22,
-    "pct": ".120",
-    "atras": "18.5",
-    "sequencia": "L2",
+    "pct": ".154",
+    "atras": "17.5",
+    "sequencia": "W1",
     "casa": "2-13",
-    "fora": "1-9",
+    "fora": "2-9",
     "ultimos10": "2-8",
-    "pontos_pro": "106.1",
-    "pontos_contra": "118.4",
-    "saldo": "-12.3"
+    "pontos_pro": "106.8",
+    "pontos_contra": "118.1",
+    "saldo": "-11.3"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -168,7 +168,7 @@
       "universidade": "Iowa",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -936,9 +936,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 112
+      },
+      "resultado": "V"
     },
     {
       "id": "401910153",
@@ -1727,5 +1730,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-19T02:15:15.442Z"
+  "atualizado_em": "2026-12-19T10:05:01.625Z"
 }

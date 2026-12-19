@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 5,
-    "d": 20,
-    "pct": ".200",
+    "d": 21,
+    "pct": ".192",
     "atras": "16.5",
-    "sequencia": "L5",
+    "sequencia": "L6",
     "casa": "4-7",
-    "fora": "1-13",
+    "fora": "1-14",
     "ultimos10": "1-9",
-    "pontos_pro": "108.4",
-    "pontos_contra": "115.0",
-    "saldo": "-6.6"
+    "pontos_pro": "108.3",
+    "pontos_contra": "115.1",
+    "saldo": "-6.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -171,7 +171,7 @@
       "universidade": "Arizona",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -401,7 +401,7 @@
       "universidade": "Arizona",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -976,9 +976,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 117
+      },
+      "resultado": "D"
     },
     {
       "id": "401910158",
@@ -1767,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-19T02:15:07.530Z"
+  "atualizado_em": "2026-12-19T10:04:57.009Z"
 }

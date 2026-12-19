@@ -15,16 +15,16 @@
     "sigla": "SA",
     "posicao": 1,
     "v": 23,
-    "d": 5,
-    "pct": ".821",
+    "d": 6,
+    "pct": ".793",
     "atras": "-",
-    "sequencia": "W6",
-    "casa": "11-3",
+    "sequencia": "L1",
+    "casa": "11-4",
     "fora": "12-2",
     "ultimos10": "8-2",
-    "pontos_pro": "116.8",
-    "pontos_contra": "106.5",
-    "saldo": "+10.3"
+    "pontos_pro": "116.4",
+    "pontos_contra": "106.6",
+    "saldo": "+9.8"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -80,10 +80,7 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 21,
         "min": "30.1",
@@ -1020,9 +1017,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 111
+      },
+      "resultado": "D"
     },
     {
       "id": "401910155",
@@ -1769,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-19T02:15:16.012Z"
+  "atualizado_em": "2026-12-19T10:05:01.967Z"
 }

@@ -14,17 +14,17 @@
     "id": "2",
     "sigla": "BOS",
     "posicao": 1,
-    "v": 19,
+    "v": 20,
     "d": 8,
-    "pct": ".704",
+    "pct": ".714",
     "atras": "-",
-    "sequencia": "W7",
-    "casa": "9-2",
+    "sequencia": "W8",
+    "casa": "10-2",
     "fora": "10-6",
     "ultimos10": "8-2",
-    "pontos_pro": "112.6",
-    "pontos_contra": "103.2",
-    "saldo": "+9.4"
+    "pontos_pro": "113.7",
+    "pontos_contra": "104.1",
+    "saldo": "+9.6"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -227,7 +227,7 @@
       "universidade": "Creighton",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1013,9 +1013,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 144,
+        "adversario": 129
+      },
+      "resultado": "V"
     },
     {
       "id": "401910156",
@@ -1776,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-19T02:15:00.446Z"
+  "atualizado_em": "2026-12-19T10:04:53.090Z"
 }

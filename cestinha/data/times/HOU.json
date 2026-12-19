@@ -14,17 +14,17 @@
     "id": "10",
     "sigla": "HOU",
     "posicao": 3,
-    "v": 20,
+    "v": 21,
     "d": 7,
-    "pct": ".741",
-    "atras": "2.5",
-    "sequencia": "W1",
+    "pct": ".750",
+    "atras": "1.5",
+    "sequencia": "W2",
     "casa": "14-2",
-    "fora": "6-5",
+    "fora": "7-5",
     "ultimos10": "8-2",
-    "pontos_pro": "118.0",
-    "pontos_contra": "109.7",
-    "saldo": "+8.3"
+    "pontos_pro": "118.5",
+    "pontos_contra": "109.5",
+    "saldo": "+9.0"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -305,7 +305,7 @@
       "universidade": "Pittsburgh",
       "pais": "New Zealand",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -964,9 +964,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 131,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910150",
@@ -1727,5 +1730,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-19T02:15:06.089Z"
+  "atualizado_em": "2026-12-19T10:04:56.307Z"
 }

@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "5",
     "sigla": "CLE",
-    "posicao": 9,
+    "posicao": 11,
     "v": 11,
-    "d": 16,
-    "pct": ".407",
-    "atras": "8",
-    "sequencia": "W1",
+    "d": 17,
+    "pct": ".393",
+    "atras": "9",
+    "sequencia": "L1",
     "casa": "7-8",
-    "fora": "4-8",
+    "fora": "4-9",
     "ultimos10": "2-8",
-    "pontos_pro": "115.4",
+    "pontos_pro": "115.1",
     "pontos_contra": "117.7",
-    "saldo": "-2.3"
+    "saldo": "-2.6"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 4
   },
   "tecnico": "Kenny Atkinson",
   "estatisticas": {
@@ -980,9 +980,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 118
+      },
+      "resultado": "D"
     },
     {
       "id": "401910152",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-19T02:15:02.918Z"
+  "atualizado_em": "2026-12-19T10:04:54.491Z"
 }

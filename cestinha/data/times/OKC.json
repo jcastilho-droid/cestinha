@@ -15,16 +15,16 @@
     "sigla": "OKC",
     "posicao": 9,
     "v": 14,
-    "d": 12,
-    "pct": ".538",
+    "d": 13,
+    "pct": ".519",
     "atras": "8",
-    "sequencia": "W3",
+    "sequencia": "L1",
     "casa": "8-4",
-    "fora": "6-8",
+    "fora": "6-9",
     "ultimos10": "4-6",
-    "pontos_pro": "113.2",
-    "pontos_contra": "110.3",
-    "saldo": "+2.9"
+    "pontos_pro": "113.0",
+    "pontos_contra": "110.7",
+    "saldo": "+2.3"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -230,7 +230,7 @@
       "universidade": "Texas A&M",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1006,9 +1006,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 121
+      },
+      "resultado": "D"
     },
     {
       "id": "401910154",
@@ -1783,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-19T02:15:12.585Z"
+  "atualizado_em": "2026-12-19T10:04:59.829Z"
 }

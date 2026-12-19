@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 23,
-    "pct": ".179",
-    "atras": "14.5",
-    "sequencia": "L5",
-    "casa": "4-10",
+    "d": 24,
+    "pct": ".172",
+    "atras": "15.5",
+    "sequencia": "L6",
+    "casa": "4-11",
     "fora": "1-13",
     "ultimos10": "3-7",
-    "pontos_pro": "110.0",
-    "pontos_contra": "120.7",
-    "saldo": "-10.7"
+    "pontos_pro": "110.1",
+    "pontos_contra": "120.6",
+    "saldo": "-10.5"
   },
   "divisao": {
     "nome": "Central",
@@ -56,7 +56,7 @@
       "universidade": "Kentucky",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -289,7 +289,7 @@
       "universidade": "Tennessee",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -460,7 +460,7 @@
       "universidade": "Michigan",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1037,9 +1037,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401910157",
@@ -1786,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-19T02:15:10.092Z"
+  "atualizado_em": "2026-12-19T10:04:58.501Z"
 }

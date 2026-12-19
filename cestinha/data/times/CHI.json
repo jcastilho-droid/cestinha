@@ -14,17 +14,17 @@
     "id": "4",
     "sigla": "CHI",
     "posicao": 8,
-    "v": 11,
+    "v": 12,
     "d": 15,
-    "pct": ".423",
+    "pct": ".444",
     "atras": "7.5",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "6-9",
-    "fora": "5-6",
+    "fora": "6-6",
     "ultimos10": "7-3",
-    "pontos_pro": "115.1",
-    "pontos_contra": "119.0",
-    "saldo": "-3.9"
+    "pontos_pro": "115.0",
+    "pontos_contra": "118.5",
+    "saldo": "-3.5"
   },
   "divisao": {
     "nome": "Central",
@@ -395,7 +395,7 @@
       "universidade": null,
       "pais": "France",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1022,9 +1022,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910147",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-19T02:15:02.304Z"
+  "atualizado_em": "2026-12-19T10:04:54.159Z"
 }

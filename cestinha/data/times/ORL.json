@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "19",
     "sigla": "ORL",
-    "posicao": 7,
-    "v": 13,
+    "posicao": 6,
+    "v": 14,
     "d": 12,
-    "pct": ".520",
+    "pct": ".538",
     "atras": "5",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "2-8",
-    "fora": "11-4",
-    "ultimos10": "6-4",
-    "pontos_pro": "109.4",
-    "pontos_contra": "109.6",
-    "saldo": "-0.2"
+    "fora": "12-4",
+    "ultimos10": "7-3",
+    "pontos_pro": "109.1",
+    "pontos_contra": "109.1",
+    "saldo": "0.0"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -199,7 +199,7 @@
       "universidade": "Duke",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -960,9 +960,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 101,
+        "adversario": 97
+      },
+      "resultado": "V"
     },
     {
       "id": "401910146",
@@ -1751,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-19T02:15:13.168Z"
+  "atualizado_em": "2026-12-19T10:05:00.169Z"
 }

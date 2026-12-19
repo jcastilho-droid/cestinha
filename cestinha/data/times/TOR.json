@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "28",
     "sigla": "TOR",
-    "posicao": 11,
-    "v": 10,
+    "posicao": 9,
+    "v": 11,
     "d": 16,
-    "pct": ".385",
+    "pct": ".407",
     "atras": "8.5",
-    "sequencia": "L3",
-    "casa": "5-8",
+    "sequencia": "W1",
+    "casa": "6-8",
     "fora": "5-8",
-    "ultimos10": "4-6",
-    "pontos_pro": "111.9",
+    "ultimos10": "5-5",
+    "pontos_pro": "112.0",
     "pontos_contra": "111.7",
-    "saldo": "+0.2"
+    "saldo": "+0.3"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -56,7 +56,7 @@
       "universidade": "Florida State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -261,7 +261,7 @@
       "universidade": "Ohio State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -978,9 +978,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 112
+      },
+      "resultado": "V"
     },
     {
       "id": "401910150",
@@ -1755,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-19T02:15:16.518Z"
+  "atualizado_em": "2026-12-19T10:05:02.332Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "18",
     "sigla": "NY",
-    "posicao": 6,
+    "posicao": 7,
     "v": 15,
-    "d": 12,
-    "pct": ".556",
-    "atras": "4",
-    "sequencia": "W2",
+    "d": 13,
+    "pct": ".536",
+    "atras": "5",
+    "sequencia": "L1",
     "casa": "7-6",
-    "fora": "8-6",
-    "ultimos10": "4-6",
-    "pontos_pro": "109.5",
-    "pontos_contra": "106.5",
-    "saldo": "+3.0"
+    "fora": "8-7",
+    "ultimos10": "3-7",
+    "pontos_pro": "109.4",
+    "pontos_contra": "106.6",
+    "saldo": "+2.8"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -140,7 +140,7 @@
       "universidade": "Wichita State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1002,9 +1002,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 108
+      },
+      "resultado": "D"
     },
     {
       "id": "401910160",
@@ -1765,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-19T02:15:11.911Z"
+  "atualizado_em": "2026-12-19T10:04:59.515Z"
 }

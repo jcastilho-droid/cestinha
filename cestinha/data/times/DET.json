@@ -14,17 +14,17 @@
     "id": "8",
     "sigla": "DET",
     "posicao": 5,
-    "v": 15,
+    "v": 16,
     "d": 11,
-    "pct": ".577",
+    "pct": ".593",
     "atras": "3.5",
-    "sequencia": "L3",
-    "casa": "6-7",
+    "sequencia": "W1",
+    "casa": "7-7",
     "fora": "9-4",
     "ultimos10": "5-5",
-    "pontos_pro": "110.6",
-    "pontos_contra": "106.8",
-    "saldo": "+3.8"
+    "pontos_pro": "110.9",
+    "pontos_contra": "106.9",
+    "saldo": "+4.0"
   },
   "divisao": {
     "nome": "Central",
@@ -1003,9 +1003,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401910156",
@@ -1780,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-19T02:15:04.788Z"
+  "atualizado_em": "2026-12-19T10:04:55.605Z"
 }
