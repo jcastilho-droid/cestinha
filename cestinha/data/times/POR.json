@@ -14,17 +14,17 @@
     "id": "22",
     "sigla": "POR",
     "posicao": 6,
-    "v": 16,
+    "v": 17,
     "d": 11,
-    "pct": ".593",
-    "atras": "6",
-    "sequencia": "W1",
+    "pct": ".607",
+    "atras": "5.5",
+    "sequencia": "W2",
     "casa": "7-6",
-    "fora": "9-5",
+    "fora": "10-5",
     "ultimos10": "5-5",
-    "pontos_pro": "113.6",
-    "pontos_contra": "110.5",
-    "saldo": "+3.1"
+    "pontos_pro": "113.8",
+    "pontos_contra": "110.4",
+    "saldo": "+3.4"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -983,9 +983,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 108
+      },
+      "resultado": "V"
     },
     {
       "id": "401910162",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-20T01:00:14.606Z"
+  "atualizado_em": "2026-12-20T10:05:21.902Z"
 }

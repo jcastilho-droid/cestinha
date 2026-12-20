@@ -14,17 +14,17 @@
     "id": "6",
     "sigla": "DAL",
     "posicao": 7,
-    "v": 15,
+    "v": 16,
     "d": 11,
-    "pct": ".577",
-    "atras": "6.5",
-    "sequencia": "L1",
-    "casa": "9-5",
+    "pct": ".593",
+    "atras": "6",
+    "sequencia": "W1",
+    "casa": "10-5",
     "fora": "6-6",
     "ultimos10": "6-4",
-    "pontos_pro": "113.2",
-    "pontos_contra": "111.8",
-    "saldo": "+1.4"
+    "pontos_pro": "113.7",
+    "pontos_contra": "111.7",
+    "saldo": "+2.0"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -990,9 +990,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 128,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910171",
@@ -1767,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-20T01:00:05.957Z"
+  "atualizado_em": "2026-12-20T10:05:14.724Z"
 }

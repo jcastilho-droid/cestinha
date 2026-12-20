@@ -425,7 +425,10 @@
       "experiencia": 0,
       "universidade": "Purdue",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "14.3",
@@ -1752,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-20T01:00:08.708Z"
+  "atualizado_em": "2026-12-20T10:05:16.517Z"
 }

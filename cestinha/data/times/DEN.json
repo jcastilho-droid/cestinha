@@ -15,16 +15,16 @@
     "sigla": "DEN",
     "posicao": 8,
     "v": 14,
-    "d": 11,
-    "pct": ".560",
-    "atras": "7",
-    "sequencia": "L1",
-    "casa": "5-5",
+    "d": 12,
+    "pct": ".538",
+    "atras": "7.5",
+    "sequencia": "L2",
+    "casa": "5-6",
     "fora": "8-6",
     "ultimos10": "4-6",
-    "pontos_pro": "115.5",
-    "pontos_contra": "116.2",
-    "saldo": "-0.7"
+    "pontos_pro": "115.1",
+    "pontos_contra": "116.1",
+    "saldo": "-1.0"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -984,9 +984,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 114
+      },
+      "resultado": "D"
     },
     {
       "id": "401910168",
@@ -1775,5 +1778,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-20T01:00:06.388Z"
+  "atualizado_em": "2026-12-20T10:05:15.079Z"
 }

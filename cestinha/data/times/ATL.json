@@ -14,17 +14,17 @@
     "id": "1",
     "sigla": "ATL",
     "posicao": 4,
-    "v": 16,
+    "v": 17,
     "d": 10,
-    "pct": ".615",
-    "atras": "3",
-    "sequencia": "W1",
-    "casa": "6-5",
+    "pct": ".630",
+    "atras": "2.5",
+    "sequencia": "W2",
+    "casa": "7-5",
     "fora": "10-5",
     "ultimos10": "6-4",
-    "pontos_pro": "114.4",
-    "pontos_contra": "112.3",
-    "saldo": "+2.1"
+    "pontos_pro": "113.9",
+    "pontos_contra": "111.5",
+    "saldo": "+2.4"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -977,9 +977,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 99,
+        "adversario": 91
+      },
+      "resultado": "V"
     },
     {
       "id": "401910154",
@@ -1754,5 +1757,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-20T01:00:02.397Z"
+  "atualizado_em": "2026-12-20T10:05:12.274Z"
 }

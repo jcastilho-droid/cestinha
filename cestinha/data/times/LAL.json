@@ -14,17 +14,17 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 2,
-    "v": 21,
+    "v": 22,
     "d": 6,
-    "pct": ".778",
-    "atras": "1",
-    "sequencia": "W3",
+    "pct": ".786",
+    "atras": "0.5",
+    "sequencia": "W4",
     "casa": "9-3",
-    "fora": "12-3",
+    "fora": "13-3",
     "ultimos10": "7-3",
-    "pontos_pro": "117.8",
-    "pontos_contra": "112.1",
-    "saldo": "+5.7"
+    "pontos_pro": "117.7",
+    "pontos_contra": "111.9",
+    "saldo": "+5.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -1032,9 +1032,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910167",
@@ -1795,5 +1798,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-20T01:00:09.830Z"
+  "atualizado_em": "2026-12-20T10:05:17.222Z"
 }

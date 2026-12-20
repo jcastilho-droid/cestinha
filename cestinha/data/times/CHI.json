@@ -15,16 +15,16 @@
     "sigla": "CHI",
     "posicao": 8,
     "v": 12,
-    "d": 15,
-    "pct": ".444",
-    "atras": "7.5",
-    "sequencia": "W2",
+    "d": 16,
+    "pct": ".429",
+    "atras": "8",
+    "sequencia": "L1",
     "casa": "6-9",
-    "fora": "6-6",
-    "ultimos10": "7-3",
-    "pontos_pro": "115.0",
-    "pontos_contra": "118.5",
-    "saldo": "-3.5"
+    "fora": "6-7",
+    "ultimos10": "6-4",
+    "pontos_pro": "114.7",
+    "pontos_contra": "118.9",
+    "saldo": "-4.2"
   },
   "divisao": {
     "nome": "Central",
@@ -1027,9 +1027,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 128
+      },
+      "resultado": "D"
     },
     {
       "id": "401910163",
@@ -1790,5 +1793,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-20T01:00:04.792Z"
+  "atualizado_em": "2026-12-20T10:05:13.856Z"
 }

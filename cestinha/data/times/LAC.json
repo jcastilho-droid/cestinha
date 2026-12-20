@@ -161,7 +161,7 @@
     {
       "id": "3064290",
       "nome": "Aaron Gordon",
-      "numero": "32",
+      "numero": null,
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 31,
@@ -171,7 +171,7 @@
       "universidade": "Arizona",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -316,7 +316,10 @@
       "experiencia": 2,
       "universidade": "Penn State",
       "pais": "Switzerland",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 6,
         "min": "13.7",
@@ -419,7 +422,7 @@
     {
       "id": "4431690",
       "nome": "Zeke Nnaji",
-      "numero": "22",
+      "numero": null,
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 25,
@@ -428,10 +431,7 @@
       "experiencia": 7,
       "universidade": "Arizona",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 7,
         "min": "3.6",
@@ -1770,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-20T01:00:09.165Z"
+  "atualizado_em": "2026-12-20T10:05:16.877Z"
 }
