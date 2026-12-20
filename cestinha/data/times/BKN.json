@@ -198,10 +198,7 @@
       "experiencia": 2,
       "universidade": "BYU",
       "pais": "Russia",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "22.3",
@@ -1787,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-19T18:30:01.493Z"
+  "atualizado_em": "2026-12-20T01:00:03.400Z"
 }

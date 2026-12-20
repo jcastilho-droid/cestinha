@@ -168,7 +168,7 @@
       "universidade": "Iowa",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1730,5 +1730,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-19T18:30:13.391Z"
+  "atualizado_em": "2026-12-20T01:00:15.006Z"
 }

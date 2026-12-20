@@ -142,7 +142,10 @@
       "experiencia": 7,
       "universidade": "Maryland",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "25.5",
@@ -395,7 +398,7 @@
       "universidade": null,
       "pais": "France",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -552,21 +555,6 @@
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
-    },
-    {
-      "id": "4593049",
-      "nome": "Orlando Robinson",
-      "numero": "00",
-      "posicao": "Pivô",
-      "posicao_sigla": "C",
-      "idade": 26,
-      "altura_m": "2.08",
-      "peso_kg": 107,
-      "experiencia": 3,
-      "universidade": "Fresno State",
-      "pais": "USA",
-      "lesao": null,
-      "medias": null
     }
   ],
   "jogos": [
@@ -1802,5 +1790,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-19T18:30:02.519Z"
+  "atualizado_em": "2026-12-20T01:00:04.792Z"
 }

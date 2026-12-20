@@ -81,7 +81,7 @@
       "universidade": "UC Santa Barbara",
       "pais": "Belgium",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -230,7 +230,7 @@
       "universidade": "Texas A&M",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1786,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-19T18:30:10.961Z"
+  "atualizado_em": "2026-12-20T01:00:12.773Z"
 }

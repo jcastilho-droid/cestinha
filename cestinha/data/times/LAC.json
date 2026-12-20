@@ -161,7 +161,7 @@
     {
       "id": "3064290",
       "nome": "Aaron Gordon",
-      "numero": null,
+      "numero": "32",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 31,
@@ -419,7 +419,7 @@
     {
       "id": "4431690",
       "nome": "Zeke Nnaji",
-      "numero": null,
+      "numero": "22",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 25,
@@ -1770,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-19T18:30:06.659Z"
+  "atualizado_em": "2026-12-20T01:00:09.165Z"
 }

@@ -99,7 +99,7 @@
     {
       "id": "4066648",
       "nome": "Rui Hachimura",
-      "numero": null,
+      "numero": "8",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 28,
@@ -108,10 +108,7 @@
       "experiencia": 8,
       "universidade": "Gonzaga",
       "pais": "Japan",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 22,
         "min": "29.7",
@@ -214,7 +211,7 @@
     {
       "id": "3936099",
       "nome": "Derrick Jones Jr.",
-      "numero": null,
+      "numero": "24",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 29,
@@ -223,10 +220,7 @@
       "experiencia": 11,
       "universidade": "UNLV",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "27.8",
@@ -332,7 +326,7 @@
     {
       "id": "2991139",
       "nome": "Kris Dunn",
-      "numero": null,
+      "numero": "22",
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 32,
@@ -341,10 +335,7 @@
       "experiencia": 11,
       "universidade": "Providence",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "23.7",
@@ -1784,5 +1775,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-19T18:30:03.951Z"
+  "atualizado_em": "2026-12-20T01:00:06.388Z"
 }

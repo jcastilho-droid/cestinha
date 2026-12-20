@@ -226,10 +226,7 @@
       "experiencia": 9,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "31.5",
@@ -1754,5 +1751,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-19T18:30:11.445Z"
+  "atualizado_em": "2026-12-20T01:00:13.190Z"
 }

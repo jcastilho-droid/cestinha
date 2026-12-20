@@ -447,7 +447,7 @@
     {
       "id": "4684443",
       "nome": "Rafael Castro",
-      "numero": null,
+      "numero": "30",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 23,
@@ -1754,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-19T18:30:00.352Z"
+  "atualizado_em": "2026-12-20T01:00:02.397Z"
 }

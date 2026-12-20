@@ -195,7 +195,10 @@
       "experiencia": 2,
       "universidade": "Texas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "18.8",
@@ -1767,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-19T18:30:15.490Z"
+  "atualizado_em": "2026-12-20T01:00:16.843Z"
 }

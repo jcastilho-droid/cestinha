@@ -55,7 +55,10 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "Slovenia",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "36.4",
@@ -280,7 +283,7 @@
       "universidade": "Washington",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -329,7 +332,7 @@
     {
       "id": "5105817",
       "nome": "Carson Cooper",
-      "numero": null,
+      "numero": "20",
       "posicao": "Pivô",
       "posicao_sigla": "C",
       "idade": 22,
@@ -366,7 +369,10 @@
       "experiencia": 2,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 12,
         "min": "8.9",
@@ -1789,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-19T18:30:07.194Z"
+  "atualizado_em": "2026-12-20T01:00:09.830Z"
 }

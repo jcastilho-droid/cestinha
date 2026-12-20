@@ -139,10 +139,7 @@
       "experiencia": 18,
       "universidade": "UCLA",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 22,
         "min": "28.0",
@@ -366,10 +363,7 @@
       "experiencia": 2,
       "universidade": null,
       "pais": null,
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 11,
         "min": "8.4",
@@ -1752,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-19T18:30:12.897Z"
+  "atualizado_em": "2026-12-20T01:00:14.606Z"
 }

@@ -223,7 +223,10 @@
       "experiencia": 16,
       "universidade": "Tennessee",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 3,
         "min": "20.0",
@@ -1769,5 +1772,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-19T18:30:13.925Z"
+  "atualizado_em": "2026-12-20T01:00:15.487Z"
 }
