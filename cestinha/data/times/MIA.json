@@ -108,10 +108,7 @@
       "experiencia": 6,
       "universidade": "Baylor",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "35.4",
@@ -223,10 +220,7 @@
       "experiencia": 13,
       "universidade": "Kansas",
       "pais": "Canada",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "24.1",
@@ -1743,5 +1737,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-20T10:05:17.972Z"
+  "atualizado_em": "2026-12-20T18:26:01.491Z"
 }

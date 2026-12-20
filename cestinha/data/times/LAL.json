@@ -32,15 +32,15 @@
   },
   "tecnico": "JJ Redick",
   "estatisticas": {
-    "pts": "117.8",
+    "pts": "117.7",
     "reb": "41.5",
     "ast": "24.6",
-    "rb": "10.4",
+    "rb": "10.5",
     "toco": "5.8",
     "err": "15.3",
     "fg_pct": "48.1",
-    "tres_pct": "36.3",
-    "ll_pct": "78.1"
+    "tres_pct": "36.2",
+    "ll_pct": "78.2"
   },
   "elenco": [
     {
@@ -56,7 +56,7 @@
       "universidade": null,
       "pais": "Slovenia",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -88,16 +88,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 21,
+        "jogos": 22,
         "min": "36.3",
-        "pts": "25.8",
+        "pts": "25.9",
         "reb": "4.1",
-        "ast": "5.0",
-        "rb": "1.0",
-        "toco": "0.2",
-        "fg_pct": "48.9",
-        "tres_pct": "37.8",
-        "ll_pct": "90.3",
+        "ast": "5.2",
+        "rb": "1.1",
+        "toco": "0.3",
+        "fg_pct": "48.3",
+        "tres_pct": "37.9",
+        "ll_pct": "89.5",
         "duplos_duplos": 2,
         "triplos_duplos": 0
       }
@@ -116,15 +116,15 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 25,
-        "min": "29.3",
-        "pts": "12.6",
+        "jogos": 26,
+        "min": "29.7",
+        "pts": "13.1",
         "reb": "3.0",
-        "ast": "3.0",
-        "rb": "0.8",
-        "toco": "0.2",
-        "fg_pct": "46.2",
-        "tres_pct": "42.0",
+        "ast": "3.1",
+        "rb": "0.7",
+        "toco": "0.3",
+        "fg_pct": "46.7",
+        "tres_pct": "41.6",
         "ll_pct": "78.4",
         "duplos_duplos": 0,
         "triplos_duplos": 0
@@ -144,17 +144,17 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 26,
-        "min": "31.9",
+        "jogos": 27,
+        "min": "32.0",
         "pts": "12.6",
-        "reb": "11.0",
-        "ast": "2.1",
+        "reb": "11.1",
+        "ast": "2.0",
         "rb": "1.0",
         "toco": "2.2",
-        "fg_pct": "66.0",
+        "fg_pct": "66.5",
         "tres_pct": "50.0",
-        "ll_pct": "54.9",
-        "duplos_duplos": 16,
+        "ll_pct": "54.7",
+        "duplos_duplos": 17,
         "triplos_duplos": 0
       }
     },
@@ -172,16 +172,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 26,
-        "min": "17.4",
-        "pts": "9.9",
+        "jogos": 27,
+        "min": "17.6",
+        "pts": "10.1",
         "reb": "1.9",
-        "ast": "2.2",
+        "ast": "2.3",
         "rb": "0.6",
         "toco": "0.3",
         "fg_pct": "44.5",
-        "tres_pct": "27.0",
-        "ll_pct": "72.7",
+        "tres_pct": "25.8",
+        "ll_pct": "74.3",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -200,16 +200,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 24,
-        "min": "21.8",
-        "pts": "8.4",
-        "reb": "2.6",
-        "ast": "1.4",
+        "jogos": 25,
+        "min": "22.2",
+        "pts": "8.6",
+        "reb": "2.7",
+        "ast": "1.5",
         "rb": "1.0",
         "toco": "0.2",
-        "fg_pct": "51.4",
-        "tres_pct": "43.8",
-        "ll_pct": "76.9",
+        "fg_pct": "52.4",
+        "tres_pct": "45.2",
+        "ll_pct": "77.8",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -228,16 +228,16 @@
       "pais": "Georgia",
       "lesao": null,
       "medias": {
-        "jogos": 27,
+        "jogos": 28,
         "min": "20.7",
-        "pts": "8.2",
-        "reb": "3.9",
+        "pts": "8.1",
+        "reb": "4.0",
         "ast": "1.5",
         "rb": "0.7",
         "toco": "0.5",
-        "fg_pct": "42.7",
-        "tres_pct": "32.3",
-        "ll_pct": "79.4",
+        "fg_pct": "42.1",
+        "tres_pct": "32.0",
+        "ll_pct": "81.6",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -256,16 +256,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 26,
-        "min": "26.1",
-        "pts": "6.7",
-        "reb": "4.4",
-        "ast": "2.1",
-        "rb": "1.2",
+        "jogos": 27,
+        "min": "26.5",
+        "pts": "7.0",
+        "reb": "4.3",
+        "ast": "2.0",
+        "rb": "1.3",
         "toco": "0.5",
-        "fg_pct": "46.5",
-        "tres_pct": "41.3",
-        "ll_pct": "58.6",
+        "fg_pct": "46.4",
+        "tres_pct": "41.2",
+        "ll_pct": "60.6",
         "duplos_duplos": 1,
         "triplos_duplos": 0
       }
@@ -283,7 +283,7 @@
       "universidade": "Washington",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -315,15 +315,15 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 8,
-        "min": "6.0",
-        "pts": "2.6",
-        "reb": "0.8",
+        "jogos": 9,
+        "min": "6.1",
+        "pts": "2.7",
+        "reb": "0.9",
         "ast": "0.1",
         "rb": "0.1",
         "toco": "0.0",
-        "fg_pct": "42.1",
-        "tres_pct": "23.1",
+        "fg_pct": "39.1",
+        "tres_pct": "23.5",
         "ll_pct": "100.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
@@ -370,7 +370,7 @@
       "universidade": "Arkansas",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -430,12 +430,12 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 19,
-        "min": "10.5",
+        "jogos": 20,
+        "min": "10.6",
         "pts": "1.5",
-        "reb": "3.3",
-        "ast": "0.8",
-        "rb": "0.5",
+        "reb": "3.4",
+        "ast": "0.9",
+        "rb": "0.7",
         "toco": "0.3",
         "fg_pct": "73.7",
         "tres_pct": "0.0",
@@ -1798,5 +1798,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-20T10:05:17.222Z"
+  "atualizado_em": "2026-12-20T18:26:00.661Z"
 }
