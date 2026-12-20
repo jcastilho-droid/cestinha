@@ -1,0 +1,52 @@
+{
+  "titulo": "Flagg faz 48 e Mavericks atropelam o Bulls",
+  "subtitulo": "Mavericks 128 a 107 Bulls, em Dallas",
+  "corpo": "Que isso, Cooper Flagg. O Mavericks massacrou o Bulls por 128 a 107 em Dallas, liderando de ponta a ponta e chegando a abrir 27 pontos.\n\nFlagg fez 48 pts, 7 reb, 8 ast, recorde dele na temporada, acertando 18 de 24 arremessos em só 33 minutos. Foi o último jogo dele ainda adolescente. Zaccharie Risacher somou 15 pts e Morez Johnson Jr. teve 14 pts, 9 reb e 3 tocos. O Mavericks fez 78 pontos no garrafão.\n\nNo Bulls, Tre Jones foi o cestinha, com 23 pts, e Matas Buzelis anotou 19 pts. Pouco para quem nunca esteve na frente do placar.\n\n**E agora?** O Mavericks vai a 16-11 e lidera a série da temporada por 1 a 0. O Bulls cai para 12-16.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Mavericks",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Zaccharie Risacher",
+    "Morez Johnson Jr.",
+    "Tre Jones",
+    "Matas Buzelis"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Cooper Flagg faz 48 pts, sua melhor marca na temporada, e o Mavericks chega a 16-11.",
+  "notas": [
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 10,
+      "comentario": "48 pts com 18 de 24 nos arremessos"
+    },
+    {
+      "jogador": "Morez Johnson Jr.",
+      "nota": 7.5,
+      "comentario": "Completo: pontos, rebotes, passes e tocos"
+    },
+    {
+      "jogador": "Zaccharie Risacher",
+      "nota": 7,
+      "comentario": "15 pts com 7 de 10"
+    },
+    {
+      "jogador": "Tre Jones",
+      "nota": 6.5,
+      "comentario": "23 pts em 21 minutos, sem conseguir reagir"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910147",
+    "data_rodada": "2026-12-19"
+  },
+  "escrito_em": "2026-12-20T10:06:32.114Z"
+}

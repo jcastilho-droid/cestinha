@@ -1,0 +1,52 @@
+{
+  "titulo": "Camara brilha na prorrogação e Blazers viram em Charlotte",
+  "subtitulo": "Trail Blazers 119 a 108 Hornets, na prorrogação",
+  "corpo": "O Blazers chegou a perder por 12 no segundo tempo, mas virou e venceu o Hornets por 119 a 108 na prorrogação, encerrando a sequência de quatro vitórias de Charlotte.\n\nJa Morant foi o cestinha, com 31 pts, 3 reb, 7 ast, melhor marca dele na temporada. Toumani Camara fez 23 pts, com sete bolas de três, e oito desses pontos saíram na prorrogação. Foi dele também a bola de três que empatou em 106 a 106 a 3,3 segundos do fim do tempo normal. Deni Avdija quase teve triplo-duplo: 16 pts, 12 reb, 9 ast.\n\nNo Hornets, Coby White fez 30 pts e Naz Reid somou 28 pts, 8 reb, mas o time só marcou 2 pontos no tempo extra.\n\n**E agora?** O Blazers vai a 17-11, segundo na Divisão Noroeste. O Hornets cai para 9-18.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Trail Blazers",
+    "Hornets"
+  ],
+  "jogadores": [
+    "Ja Morant",
+    "Toumani Camara",
+    "Deni Avdija",
+    "Coby White",
+    "Naz Reid"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Blazers chega a duas vitórias seguidas e encerra a sequência de quatro vitórias do Hornets.",
+  "notas": [
+    {
+      "jogador": "Toumani Camara",
+      "nota": 9,
+      "comentario": "Empatou no fim e decidiu a prorrogação"
+    },
+    {
+      "jogador": "Ja Morant",
+      "nota": 8.5,
+      "comentario": "31 pts, melhor marca na temporada"
+    },
+    {
+      "jogador": "Deni Avdija",
+      "nota": 7.5,
+      "comentario": "Quase triplo-duplo, mesmo errando muito"
+    },
+    {
+      "jogador": "Coby White",
+      "nota": 7.5,
+      "comentario": "30 pts, com seis bolas de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910145",
+    "data_rodada": "2026-12-19"
+  },
+  "escrito_em": "2026-12-20T10:06:32.112Z"
+}

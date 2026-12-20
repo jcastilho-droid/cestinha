@@ -1,0 +1,52 @@
+{
+  "titulo": "Sem Doncic, Reaves e Grimes levam o Lakers à vitória em Denver",
+  "subtitulo": "Lakers 114 a 106 Nuggets, em Denver",
+  "corpo": "Mesmo sem Luka Doncic, o Lakers venceu o Nuggets por 114 a 106 em Denver, num jogo de 17 trocas de liderança decidido nos minutos finais.\n\nCom o placar em 105 a 104 para o Nuggets, Ziaire Williams acertou uma bola de três a 1min57 do fim e o Lakers não perdeu mais a frente. Quentin Grimes converteu uma jogada de três pontos a 33 segundos do fim. Austin Reaves foi o cestinha do Lakers, com 27 pts, 8 ast, e Grimes somou 25 pts, 7 ast.\n\nNo Nuggets, Jamal Murray foi o cestinha do jogo, com duplo-duplo de 29 pts, 7 reb, 10 ast. Nikola Jokic ficou em 18 pts, 7 ast.\n\n**E agora?** O Lakers chega a quatro vitórias seguidas e 22-6. O Nuggets cai para 14-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Ziaire Williams",
+    "Quentin Grimes",
+    "Austin Reaves",
+    "Jamal Murray",
+    "Nikola Jokic"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Lakers vence a quarta seguida, mesmo desfalcado, e chega a 22-6.",
+  "notas": [
+    {
+      "jogador": "Austin Reaves",
+      "nota": 8,
+      "comentario": "Assumiu o time e fechou nos lances livres"
+    },
+    {
+      "jogador": "Quentin Grimes",
+      "nota": 8,
+      "comentario": "25 pts e a jogada que decidiu"
+    },
+    {
+      "jogador": "Jamal Murray",
+      "nota": 7.5,
+      "comentario": "Duplo-duplo, mas não bastou"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 6,
+      "comentario": "Noite discreta, só 5 de 12"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910148",
+    "data_rodada": "2026-12-19"
+  },
+  "escrito_em": "2026-12-20T10:06:41.885Z"
+}

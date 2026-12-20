@@ -1,0 +1,52 @@
+{
+  "titulo": "Alexander-Walker segura a reação e Hawks freiam o Magic",
+  "subtitulo": "Hawks 99 a 91 Magic, em Atlanta",
+  "corpo": "O Hawks venceu o Magic por 99 a 91 em Atlanta e acabou com a sequência de seis vitórias seguidas do Magic fora de casa. O segundo quarto, de 39 a 28, construiu a vantagem, e o time segurou a reação do Magic no último período.\n\nNickeil Alexander-Walker foi o cestinha, com 24 pts, 7 reb, 6 ast, e marcou sete pontos na reta final. Corey Kispert somou 15 pts e Kingston Flemings deu 12 pts.\n\nNo Magic, Desmond Bane fez 22 pts, com cinco bolas de três, e Jalen Suggs teve 21 pts, 9 reb. O time acertou só 12 de 44 bolas de três.\n\n**E agora?** O Hawks vai a 17-10, com duas vitórias seguidas, e lidera a série da temporada por 2 a 0. O Magic cai para 14-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Magic"
+  ],
+  "jogadores": [
+    "Nickeil Alexander-Walker",
+    "Corey Kispert",
+    "Kingston Flemings",
+    "Desmond Bane",
+    "Jalen Suggs"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hawks encosta no líder Heat na Divisão Sudeste e encerra a sequência de seis vitórias do Magic fora de casa.",
+  "notas": [
+    {
+      "jogador": "Nickeil Alexander-Walker",
+      "nota": 8,
+      "comentario": "Decidiu a reta final com pontos e passes"
+    },
+    {
+      "jogador": "Corey Kispert",
+      "nota": 7,
+      "comentario": "15 pts e saldo de +9"
+    },
+    {
+      "jogador": "Desmond Bane",
+      "nota": 7,
+      "comentario": "22 pts com cinco bolas de três"
+    },
+    {
+      "jogador": "Jalen Suggs",
+      "nota": 6.5,
+      "comentario": "21 pts e 9 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910146",
+    "data_rodada": "2026-12-19"
+  },
+  "escrito_em": "2026-12-20T10:06:32.113Z"
+}

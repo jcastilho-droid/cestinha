@@ -1,0 +1,35 @@
+{
+  "titulo": "Flagg faz 48, Lakers vencem sem Doncic e Blazers viram na prorrogação",
+  "subtitulo": "Os 4 jogos do sábado, 19 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Sábado de só quatro jogos, mas com noite gigante de Cooper Flagg, o Lakers vencendo em Denver mesmo sem Doncic e uma virada na prorrogação em Charlotte.\n\n- **Mavericks 128 a 107 Bulls**: Cooper Flagg fez 48 pts, 7 reb, 8 ast, recorde dele na temporada, no último jogo ainda adolescente. O Mavericks liderou de ponta a ponta.\n- **Lakers 114 a 106 Nuggets**: sem Doncic, Austin Reaves (27 pts) e Quentin Grimes (25 pts) decidiram no fim. É a quarta vitória seguida do Lakers, que vai a 22-6.\n- **Trail Blazers 119 a 108 Hornets**: o Blazers virou uma desvantagem de 12 pontos e venceu na prorrogação, com Ja Morant (31 pts) e Toumani Camara (23 pts, oito deles no tempo extra).\n- **Hawks 99 a 91 Magic**: Nickeil Alexander-Walker (24 pts) segurou a reação e encerrou a sequência de seis vitórias do Magic fora de casa.\n\n**Destaque da noite:** Cooper Flagg, com 48 pts, 7 reb, 8 ast e 18 de 24 nos arremessos em apenas 33 minutos.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Mavericks",
+    "Bulls",
+    "Lakers",
+    "Nuggets",
+    "Trail Blazers",
+    "Hornets",
+    "Hawks",
+    "Magic"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Austin Reaves",
+    "Quentin Grimes",
+    "Ja Morant",
+    "Toumani Camara",
+    "Nickeil Alexander-Walker"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-19"
+  },
+  "escrito_em": "2026-12-20T10:06:32.154Z"
+}

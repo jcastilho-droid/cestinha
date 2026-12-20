@@ -1,0 +1,31 @@
+{
+  "titulo": "Celtics embalados recebem o Pistons sem Cade",
+  "subtitulo": "Pistons x Celtics, 22h00",
+  "corpo": "Se for para ver um jogo só neste domingo, fica com Pistons x Celtics. O Celtics é o líder do Leste, com 20-8, e chega com oito vitórias seguidas e saldo de +9.6 pontos por jogo. Jayson Tatum carrega o time com médias de 27.4 pts, 7.1 reb, 7.0 ast. O Pistons, quinto no Leste com 16-11, vem de vitória, mas não terá Cade Cunningham, que está fora por lesão. Sem seu principal pontuador, o time precisa de Duncan Robinson para tentar acabar com a sequência do líder.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Pistons",
+    "Celtics"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Cade Cunningham",
+    "Duncan Robinson"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910156",
+  "motivos": [
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Se Jayson Tatum mantém a sequência de vitórias do Celtics diante de um Pistons sem Cade Cunningham.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-20"
+  },
+  "escrito_em": "2026-12-20T10:06:32.153Z"
+}
