@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2026-12-20T06:23:14.769Z",
+  "atualizado_em": "2026-12-20T22:26:02.339Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910149",
       "inicio_utc": "2026-12-20T20:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 4,
       "casa": {
         "id": "17",
         "sigla": "BKN",
@@ -14,7 +14,7 @@
         "nome_curto": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
         "cor": "#000000",
-        "placar": 0,
+        "placar": 102,
         "campanha": "9-18"
       },
       "visitante": {
@@ -24,7 +24,7 @@
         "nome_curto": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
-        "placar": 0,
+        "placar": 100,
         "campanha": "10-18"
       },
       "data_rodada": "2026-12-20",
@@ -37,8 +37,8 @@
     {
       "id": "401910150",
       "inicio_utc": "2026-12-20T20:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 3,
       "casa": {
         "id": "28",
         "sigla": "TOR",
@@ -46,7 +46,7 @@
         "nome_curto": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "cor": "#d91244",
-        "placar": 0,
+        "placar": 82,
         "campanha": "11-16"
       },
       "visitante": {
@@ -56,7 +56,7 @@
         "nome_curto": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "cor": "#ce0e2d",
-        "placar": 0,
+        "placar": 79,
         "campanha": "21-7"
       },
       "data_rodada": "2026-12-20",
@@ -67,8 +67,8 @@
     {
       "id": "401910151",
       "inicio_utc": "2026-12-20T21:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 3,
       "casa": {
         "id": "29",
         "sigla": "MEM",
@@ -76,7 +76,7 @@
         "nome_curto": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "cor": "#5d76a9",
-        "placar": 0,
+        "placar": 52,
         "campanha": "19-10"
       },
       "visitante": {
@@ -86,7 +86,7 @@
         "nome_curto": "Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
         "cor": "#29127a",
-        "placar": 0,
+        "placar": 51,
         "campanha": "13-14"
       },
       "data_rodada": "2026-12-20",
