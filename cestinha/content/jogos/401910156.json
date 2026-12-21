@@ -1,0 +1,52 @@
+{
+  "titulo": "Tatum faz 35 e Celtics seguram o Pistons para a nona vitória seguida",
+  "subtitulo": "Celtics 118 a 115 Pistons, no TD Garden",
+  "corpo": "O Celtics venceu o Pistons por 118 a 115, no TD Garden, e chegou a nove vitórias seguidas. Foi jogão: 16 trocas de liderança e decisão nos segundos finais.\n\nJayson Tatum foi o cestinha, com 35 pts e 9 reb, e fez 14 dos últimos 16 pontos do Celtics, segundo a ESPN. A bola de três dele a 13 segundos do fim deixou 116 a 112. Paul George somou 30 pts, com 6 bolas de três, e Mitchell Robinson teve 12 pts, 11 reb e 5 tocos, sem errar arremesso.\n\nPelo Pistons, Daniss Jenkins fez 23 pts e John Collins teve duplo-duplo de 16 pts, 10 reb.\n\n**E agora?** O Celtics vai a 21-8, na ponta da Divisão Atlântico. O Pistons cai para 16-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Pistons"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Paul George",
+    "Mitchell Robinson",
+    "Daniss Jenkins",
+    "John Collins"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Celtics chega a nove vitórias seguidas e segue líder da Divisão Atlântico, com 21-8.",
+  "notas": [
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 9,
+      "comentario": "35 pts e 14 dos últimos 16 do time"
+    },
+    {
+      "jogador": "Paul George",
+      "nota": 8.5,
+      "comentario": "30 pts com 12 de 18"
+    },
+    {
+      "jogador": "Mitchell Robinson",
+      "nota": 8,
+      "comentario": "12 pts, 11 reb, 5 tocos, 4 de 4"
+    },
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 7.5,
+      "comentario": "23 pts com 8 de 12"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910156",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.049Z"
+}

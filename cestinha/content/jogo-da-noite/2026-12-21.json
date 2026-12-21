@@ -1,0 +1,32 @@
+{
+  "titulo": "Giannis e o Heat embalado recebem o Bulls em Miami",
+  "subtitulo": "Bulls x Heat, 21h30",
+  "corpo": "Se você só puder ver um jogo nesta segunda, fique com Bulls x Heat, às 21h30 de Brasília, em Miami. O Heat vive grande fase: 19-9, terceiro no Leste, 8-2 nos últimos 10 jogos e duas vitórias seguidas. Giannis Antetokounmpo chega com médias de 27,3 pts, 13,0 reb e 5,4 ast por jogo.\n\nDo outro lado, o Bulls (12-16, nono no Leste) vem de 6-4 nos últimos 10 e aposta em Norman Powell, com 20,7 pts por jogo. Só que o time de Chicago chega desfalcado: Caleb Wilson e Jalen Smith estão fora por lesão.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Bulls",
+    "Heat"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Norman Powell",
+    "Caleb Wilson",
+    "Jalen Smith"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "id_jogo": "401910163",
+  "motivos": [
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Giannis Antetokounmpo contra um garrafão do Bulls sem Jalen Smith.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-21"
+  },
+  "escrito_em": "2026-12-21T10:18:32.093Z"
+}

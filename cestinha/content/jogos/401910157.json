@@ -1,0 +1,54 @@
+{
+  "titulo": "Curry e Lendeborg comandam vitória do Warriors em Milwaukee",
+  "subtitulo": "Warriors 116 a 101 Bucks, no Fiserv Forum",
+  "corpo": "O Warriors venceu o Bucks por 116 a 101, em Milwaukee, mesmo sem Draymond Green. O segundo tempo decidiu: 69 a 48 para o time da Califórnia, que tinha ido para o intervalo perdendo por 53 a 47.\n\nStephen Curry foi o cestinha, com 31 pts, 6 ast e 6 bolas de três. Yaxel Lendeborg fez 26 pts, 6 reb, e Charles Bassey teve duplo-duplo de 13 pts, 13 reb. O brasileiro Gui Santos foi titular: 2 pts, 5 reb, 3 ast em 24 minutos.\n\nPelo Bucks, Gary Trent Jr. fez 26 pts e Ryan Rollins, 24 pts.\n\n**E agora?** O Warriors chega a 15-13. O Bucks cai para 5-25.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Warriors",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Stephen Curry",
+    "Yaxel Lendeborg",
+    "Charles Bassey",
+    "Gui Santos",
+    "Draymond Green",
+    "Gary Trent Jr.",
+    "Ryan Rollins"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Warriors chega a 15-13 com a vitória fora de casa, e o Bucks afunda em 5-25.",
+  "notas": [
+    {
+      "jogador": "Stephen Curry",
+      "nota": 9,
+      "comentario": "31 pts e 6 bolas de três"
+    },
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 8.5,
+      "comentario": "26 pts com 10 de 16"
+    },
+    {
+      "jogador": "Charles Bassey",
+      "nota": 7.5,
+      "comentario": "13 pts, 13 reb"
+    },
+    {
+      "jogador": "Gary Trent Jr.",
+      "nota": 7,
+      "comentario": "26 pts e 6 de 10 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910157",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.050Z"
+}

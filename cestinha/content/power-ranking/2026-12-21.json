@@ -1,0 +1,232 @@
+{
+  "titulo": "Celtics tomam o topo do Spurs e Suns fazem a maior subida da semana",
+  "subtitulo": "Power ranking do Cestinha, semana de 21 de dezembro",
+  "corpo": "O Celtics assume o topo com nove vitórias seguidas, e o Spurs cai para o segundo lugar depois de perder em casa para o Bulls. O Suns, com quatro seguidas, faz a maior subida da semana, enquanto o Timberwolves despenca após duas derrotas para o Lakers.",
+  "tipo": "power_ranking",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "BOS",
+    "SA",
+    "LAL",
+    "HOU",
+    "MIA",
+    "MIN",
+    "MEM",
+    "ATL",
+    "DET",
+    "PHI",
+    "POR",
+    "DAL",
+    "OKC",
+    "GS",
+    "ORL",
+    "NY",
+    "PHX",
+    "DEN",
+    "TOR",
+    "IND",
+    "CHI",
+    "CLE",
+    "CHA",
+    "BKN",
+    "WSH",
+    "NO",
+    "UTAH",
+    "LAC",
+    "MIL",
+    "SAC"
+  ],
+  "jogadores": [],
+  "fontes": [
+    "ESPN (classificação e resultados)"
+  ],
+  "alertas": [],
+  "ranking": [
+    {
+      "posicao": 1,
+      "time": "BOS",
+      "tendencia": "sobe",
+      "comentario": "Nove vitórias seguidas, 9-1 nos últimos 10 e saldo de +9.3. Hoje ninguém joga melhor que o Celtics."
+    },
+    {
+      "posicao": 2,
+      "time": "SA",
+      "tendencia": "desce",
+      "comentario": "Perdeu em casa para o Bulls, mas segue com a melhor campanha da liga: 24-6."
+    },
+    {
+      "posicao": 3,
+      "time": "LAL",
+      "tendencia": "sobe",
+      "comentario": "Quatro seguidas, duas delas em Minnesota, e vitória em Denver. 22-6 e pressão no topo do Oeste."
+    },
+    {
+      "posicao": 4,
+      "time": "HOU",
+      "tendencia": "desce",
+      "comentario": "Três derrotas nos últimos cinco, a última com virada sofrida em Toronto. Ainda assim, 21-8."
+    },
+    {
+      "posicao": 5,
+      "time": "MIA",
+      "tendencia": "sobe",
+      "comentario": "8-2 nos últimos 10 e 12 vitórias seguidas em casa. O Heat está voando no Leste."
+    },
+    {
+      "posicao": 6,
+      "time": "MIN",
+      "tendencia": "desce",
+      "comentario": "Duas derrotas seguidas para o Lakers em casa. Semana para esquecer."
+    },
+    {
+      "posicao": 7,
+      "time": "MEM",
+      "tendencia": "desce",
+      "comentario": "Duas derrotas seguidas e 4-6 nos últimos 10. O Grizzlies esfriou."
+    },
+    {
+      "posicao": 8,
+      "time": "ATL",
+      "tendencia": "sobe",
+      "comentario": "Venceu em Portland e Denver e bateu o Magic antes de cair para o Thunder. Quarto no Leste."
+    },
+    {
+      "posicao": 9,
+      "time": "DET",
+      "tendencia": "igual",
+      "comentario": "Quatro derrotas nos últimos cinco jogos, mas brigou até o fim em Boston."
+    },
+    {
+      "posicao": 10,
+      "time": "PHI",
+      "tendencia": "desce",
+      "comentario": "Quatro derrotas seguidas antes de vencer o Mavericks. O saldo negativo preocupa."
+    },
+    {
+      "posicao": 11,
+      "time": "POR",
+      "tendencia": "igual",
+      "comentario": "Duas vitórias seguidas fora de casa, uma delas na prorrogação em Charlotte."
+    },
+    {
+      "posicao": 12,
+      "time": "DAL",
+      "tendencia": "sobe",
+      "comentario": "Quatro vitórias nos últimos cinco, com atropelos sobre Blazers e Bulls."
+    },
+    {
+      "posicao": 13,
+      "time": "OKC",
+      "tendencia": "sobe",
+      "comentario": "Quatro vitórias nos últimos cinco, incluindo Atlanta mesmo com desfalques."
+    },
+    {
+      "posicao": 14,
+      "time": "GS",
+      "tendencia": "desce",
+      "comentario": "Venceu em Milwaukee, mas vinha de três derrotas seguidas. Campanha de 15-13."
+    },
+    {
+      "posicao": 15,
+      "time": "ORL",
+      "tendencia": "desce",
+      "comentario": "Bateu o 76ers duas vezes, mas perdeu para Cavaliers e Hawks. Ainda 7-3 nos últimos 10."
+    },
+    {
+      "posicao": 16,
+      "time": "NY",
+      "tendencia": "desce",
+      "comentario": "Só três vitórias nos últimos 10. O Knicks escorrega para o sexto lugar no Leste."
+    },
+    {
+      "posicao": 17,
+      "time": "PHX",
+      "tendencia": "sobe",
+      "comentario": "Quatro vitórias seguidas e campanha de volta a 14-14. A maior subida da semana."
+    },
+    {
+      "posicao": 18,
+      "time": "DEN",
+      "tendencia": "desce",
+      "comentario": "Duas derrotas seguidas em casa e 4-6 nos últimos 10."
+    },
+    {
+      "posicao": 19,
+      "time": "TOR",
+      "tendencia": "desce",
+      "comentario": "Venceu Warriors e Rockets em casa, mas segue com 12-16."
+    },
+    {
+      "posicao": 20,
+      "time": "IND",
+      "tendencia": "desce",
+      "comentario": "Oscila: 6-4 nos últimos 10, campanha de 12-16."
+    },
+    {
+      "posicao": 21,
+      "time": "CHI",
+      "tendencia": "desce",
+      "comentario": "Venceu em San Antonio, mas levou 21 de diferença em Dallas."
+    },
+    {
+      "posicao": 22,
+      "time": "CLE",
+      "tendencia": "desce",
+      "comentario": "Quebrou um mês sem vencer em casa, mas é 3-7 nos últimos 10."
+    },
+    {
+      "posicao": 23,
+      "time": "CHA",
+      "tendencia": "sobe",
+      "comentario": "Quatro vitórias seguidas antes de cair na prorrogação para o Blazers."
+    },
+    {
+      "posicao": 24,
+      "time": "BKN",
+      "tendencia": "igual",
+      "comentario": "6-4 nos últimos 10 e vitória apertada sobre o Wizards."
+    },
+    {
+      "posicao": 25,
+      "time": "WSH",
+      "tendencia": "desce",
+      "comentario": "Uma vitória nos últimos cinco e saldo de -6.4 por jogo."
+    },
+    {
+      "posicao": 26,
+      "time": "NO",
+      "tendencia": "desce",
+      "comentario": "Quatro derrotas seguidas e 2-8 nos últimos 10."
+    },
+    {
+      "posicao": 27,
+      "time": "UTAH",
+      "tendencia": "desce",
+      "comentario": "Cinco derrotas seguidas. A defesa sofreu 137 do Nuggets e 144 do Celtics."
+    },
+    {
+      "posicao": 28,
+      "time": "LAC",
+      "tendencia": "igual",
+      "comentario": "Sete derrotas seguidas e 1-9 nos últimos 10. Sem sinal de reação."
+    },
+    {
+      "posicao": 29,
+      "time": "MIL",
+      "tendencia": "igual",
+      "comentario": "Sete derrotas seguidas, campanha de 5-25 e o pior saldo do Leste."
+    },
+    {
+      "posicao": 30,
+      "time": "SAC",
+      "tendencia": "igual",
+      "comentario": "Venceu o Timberwolves, mas segue lanterna com 4-23 e saldo de -11.3."
+    }
+  ],
+  "ref": {
+    "tipo": "power",
+    "data": "2026-12-21"
+  },
+  "escrito_em": "2026-12-21T10:18:32.093Z"
+}

@@ -1,0 +1,54 @@
+{
+  "titulo": "Cavaliers seguram o Jazz e voltam a vencer em casa depois de um mês",
+  "subtitulo": "Cavaliers 119 a 115 Jazz, em Cleveland",
+  "corpo": "Enfim, uma alegria em Cleveland. O Cavaliers venceu o Jazz por 119 a 115 e ganhou em casa pela primeira vez em exatamente um mês, segundo a ESPN. Foi jogo pegado, com 12 trocas de liderança.\n\nDonovan Mitchell foi o cestinha, com 28 pts e 7 de 7 nos lances livres. James Harden somou 22 pts e 8 ast, e Evan Mobley acertou a bola de três que colocou o Cavaliers na frente a 2min38 do fim. Peyton Watson fechou a conta com dois lances livres a 3 segundos do fim.\n\nPelo Jazz, Ace Bailey fez 24 pts, Keyonte George teve duplo-duplo com 21 pts e 12 ast, e Lauri Markkanen somou 20 pts, 9 reb.\n\n**E agora?** O Cavaliers vai a 12-17. O Jazz cai para 7-23.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Cavaliers",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Donovan Mitchell",
+    "James Harden",
+    "Evan Mobley",
+    "Peyton Watson",
+    "Ace Bailey",
+    "Keyonte George",
+    "Lauri Markkanen"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Cavaliers quebra um mês sem vencer em casa e chega a 12-17.",
+  "notas": [
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 8,
+      "comentario": "28 pts, 5 de 10 de três"
+    },
+    {
+      "jogador": "James Harden",
+      "nota": 7.5,
+      "comentario": "22 pts, 8 ast sem errar lance livre"
+    },
+    {
+      "jogador": "Ace Bailey",
+      "nota": 8,
+      "comentario": "24 pts com 9 de 13 nos arremessos"
+    },
+    {
+      "jogador": "Keyonte George",
+      "nota": 7.5,
+      "comentario": "21 pts e 12 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910152",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.043Z"
+}

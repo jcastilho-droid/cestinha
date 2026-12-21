@@ -1,0 +1,47 @@
+{
+  "titulo": "Booker faz 35 e Suns emendam a quarta vitória seguida em Memphis",
+  "subtitulo": "Suns 105 a 96 Grizzlies, no FedExForum",
+  "corpo": "O Suns venceu o Grizzlies por 105 a 96, em Memphis, e chegou à quarta vitória seguida. O jogo virou no terceiro quarto, vencido por 34 a 25 pelo time de Phoenix.\n\nDevin Booker comandou essa arrancada: 15 dos seus 35 pts saíram no terceiro período, segundo a ESPN. Ele ainda teve 9 reb, 5 ast e acertou 12 de 14 lances livres. Miles Bridges fez 19 pts e Dejounte Murray, 15 pts.\n\nNo Grizzlies, Cedric Coward fez 31 pts, com 7 bolas de três, mas teve pouca ajuda: o segundo maior pontuador do time foi Isaiah Stewart, com 14 pts.\n\n**E agora?** O Suns chega a 14-14. O Grizzlies, com duas derrotas seguidas, fica em 19-11.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Suns",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "Miles Bridges",
+    "Dejounte Murray",
+    "Cedric Coward",
+    "Isaiah Stewart"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Suns chega à quarta vitória seguida e volta a 50% de aproveitamento, com 14-14.",
+  "notas": [
+    {
+      "jogador": "Devin Booker",
+      "nota": 9,
+      "comentario": "35 pts, 9 reb e terceiro quarto decisivo"
+    },
+    {
+      "jogador": "Dejounte Murray",
+      "nota": 7,
+      "comentario": "15 pts, 5 ast e +20 em quadra"
+    },
+    {
+      "jogador": "Cedric Coward",
+      "nota": 8,
+      "comentario": "31 pts e 7 bolas de três na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910151",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.042Z"
+}

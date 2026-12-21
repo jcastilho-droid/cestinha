@@ -1,0 +1,52 @@
+{
+  "titulo": "Trey Murphy III brilha e Nets seguram o Wizards no Brooklyn",
+  "subtitulo": "Nets 105 a 102 Wizards, no Barclays Center",
+  "corpo": "O Nets venceu o Wizards por 105 a 102, no Barclays Center, num jogo com nove trocas de liderança. A diferença veio da linha de três: 19 de 38 para Brooklyn, 50% de aproveitamento.\n\nTrey Murphy III foi o cestinha do Nets, com 22 pts e 5 de 8 de três, além do roubo de bola que segurou a vitória, segundo a ESPN. Mikel Brown Jr. fez 20 pts, 8 reb, 4 ast, e Julius Randle ficou perto do triplo-duplo: 15 pts, 8 reb, 8 ast.\n\nPelo Wizards, Anthony Davis teve 23 pts, 9 reb e 3 tocos, e Trae Young somou 21 pts e 9 ast. Trae ainda meteu uma bola de três a 53 segundos do fim, que deixou o placar em 102 a 100, mas não deu.\n\n**E agora?** O Nets vai a 10-18. O Wizards cai para 10-19.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nets",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Trey Murphy III",
+    "Mikel Brown Jr.",
+    "Julius Randle",
+    "Anthony Davis",
+    "Trae Young"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nets chega a 10-18 e deixa o Wizards em 10-19, no fundo do Leste.",
+  "notas": [
+    {
+      "jogador": "Trey Murphy III",
+      "nota": 8,
+      "comentario": "22 pts, 5 de 8 de três e roubo decisivo"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 7.5,
+      "comentario": "15 pts, 8 reb, 8 ast"
+    },
+    {
+      "jogador": "Mikel Brown Jr.",
+      "nota": 7.5,
+      "comentario": "20 pts, 8 reb e +14 em quadra"
+    },
+    {
+      "jogador": "Anthony Davis",
+      "nota": 7,
+      "comentario": "23 pts, 9 reb e 3 tocos na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910149",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.037Z"
+}

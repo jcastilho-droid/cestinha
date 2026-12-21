@@ -1,0 +1,55 @@
+{
+  "titulo": "Shai faz 34 e Thunder vence o Hawks em Atlanta",
+  "subtitulo": "Thunder 120 a 110 Hawks, na State Farm Arena",
+  "corpo": "Num duelo de times desfalcados, o Thunder venceu o Hawks por 120 a 110, em Atlanta. O terceiro quarto, de 37 a 31, abriu a vantagem, que chegou a 15 pontos.\n\nShai Gilgeous-Alexander foi o cestinha, com 34 pts, 6 reb, 6 ast e 10 de 10 nos lances livres. Jared McCain teve a melhor marca dele na temporada, com 25 pts e 5 bolas de três. Bennett Stirtz fez 13 pts e acertou a bola de três que matou o jogo a 44 segundos do fim.\n\nPelo Hawks, Onyeka Okongwu fez 28 pts, 10 reb, com 6 bolas de três, e Nickeil Alexander-Walker somou 22 pts. O Thunder jogou sem Alex Caruso e Jaylin Williams; o Hawks, sem Aaron Wiggins.\n\n**E agora?** O Thunder chega a 15-13. O Hawks cai para 17-11.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Thunder",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Jared McCain",
+    "Bennett Stirtz",
+    "Onyeka Okongwu",
+    "Nickeil Alexander-Walker",
+    "Alex Caruso",
+    "Jaylin Williams",
+    "Aaron Wiggins"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Thunder chega a 15-13 e vence fora de casa um Hawks que briga no alto do Leste.",
+  "notas": [
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 9,
+      "comentario": "34 pts e 10 de 10 na linha"
+    },
+    {
+      "jogador": "Jared McCain",
+      "nota": 8.5,
+      "comentario": "25 pts, melhor marca na temporada"
+    },
+    {
+      "jogador": "Bennett Stirtz",
+      "nota": 7,
+      "comentario": "13 pts e a bola de três decisiva"
+    },
+    {
+      "jogador": "Onyeka Okongwu",
+      "nota": 8,
+      "comentario": "28 pts, 10 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910154",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.046Z"
+}

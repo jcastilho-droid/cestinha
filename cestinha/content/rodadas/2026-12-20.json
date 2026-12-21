@@ -1,0 +1,57 @@
+{
+  "titulo": "Celtics chegam a nove seguidas, Raptors viram 16 pontos e Giannis enche a ficha",
+  "subtitulo": "Os 10 jogos do domingo, 20 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Domingo de dez jogos: o Celtics chegou a nove vitórias seguidas no sufoco, o Raptors virou 16 pontos contra o Rockets e Giannis encheu a ficha em Miami.\n\n- **Celtics 118 a 115 Pistons**: Jayson Tatum fez 35 pts, 14 deles nos últimos 16 do time. Nona vitória seguida, e o Celtics vai a 21-8.\n- **Raptors 108 a 106 Rockets**: Collin Murray-Boyles (20 pts, 5 tocos) fez a cesta da virada a 28 segundos do fim.\n- **Heat 119 a 107 Kings**: Giannis Antetokounmpo (33 pts, 10 reb, 6 tocos) e Bam Adebayo (30 pts, 15 reb) garantiram a 12ª vitória seguida do Heat em casa.\n- **Spurs 109 a 96 Pelicans**: Victor Wembanyama fez 27 pts, 12 reb e o Spurs chega a 24-6.\n- **Warriors 116 a 101 Bucks**: Stephen Curry fez 31 pts e Yaxel Lendeborg, 26 pts. O brasileiro Gui Santos foi titular.\n- **Thunder 120 a 110 Hawks**: Shai Gilgeous-Alexander fez 34 pts e Jared McCain, 25 pts, melhor marca dele na temporada.\n- **Suns 105 a 96 Grizzlies**: Devin Booker fez 35 pts e o Suns emendou a quarta vitória seguida.\n- **Cavaliers 119 a 115 Jazz**: Donovan Mitchell fez 28 pts e o Cavaliers voltou a vencer em casa depois de um mês.\n- **Nets 105 a 102 Wizards**: Trey Murphy III fez 22 pts e roubou a bola que segurou a vitória.\n- **Pacers 132 a 124 Clippers**: Pascal Siakam (24 pts) e Andrew Nembhard (21 pts, 10 ast) venceram o tiroteio contra Max Strus (25 pts).\n\n**Destaque da noite:** Giannis Antetokounmpo, com 33 pts, 10 reb, 6 ast e 6 tocos na vitória do Heat.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Celtics",
+    "Pistons",
+    "Raptors",
+    "Rockets",
+    "Heat",
+    "Kings",
+    "Spurs",
+    "Pelicans",
+    "Warriors",
+    "Bucks",
+    "Thunder",
+    "Hawks",
+    "Suns",
+    "Grizzlies",
+    "Cavaliers",
+    "Jazz",
+    "Nets",
+    "Wizards",
+    "Pacers",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Collin Murray-Boyles",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Victor Wembanyama",
+    "Stephen Curry",
+    "Yaxel Lendeborg",
+    "Gui Santos",
+    "Shai Gilgeous-Alexander",
+    "Jared McCain",
+    "Devin Booker",
+    "Donovan Mitchell",
+    "Trey Murphy III",
+    "Pascal Siakam",
+    "Andrew Nembhard",
+    "Max Strus"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.095Z"
+}

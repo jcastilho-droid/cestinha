@@ -1,0 +1,53 @@
+{
+  "titulo": "Giannis faz 33 pts e 6 tocos, e Heat chega a 12 vitórias seguidas em casa",
+  "subtitulo": "Heat 119 a 107 Kings, no Kaseya Center",
+  "corpo": "O Heat venceu o Kings por 119 a 107, em Miami, e chegou à 12ª vitória seguida em casa. O primeiro quarto, de 36 a 23, já encaminhou a noite, e a vantagem chegou a 18 pontos.\n\nGiannis Antetokounmpo foi brabo: 33 pts, 10 reb, 6 ast e 6 tocos. Bam Adebayo também chegou aos 30, com 30 pts e 15 reb. Os dois acertaram juntos 22 lances livres. Nikola Jovic fez 15 pts, com 6 de 8 nos arremessos. O Heat jogou sem Andrew Wiggins, com espasmos nas costas.\n\nPelo Kings, Darius Acuff Jr. fez 25 pts e 13 ast, e Domantas Sabonis teve 20 pts, 15 reb.\n\n**E agora?** O Heat vai a 19-9 e segue na ponta da Divisão Sudeste. O Kings cai para 4-23.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Kings"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Nikola Jovic",
+    "Andrew Wiggins",
+    "Darius Acuff Jr.",
+    "Domantas Sabonis"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Heat chega a 12 vitórias seguidas em casa e segue líder da Divisão Sudeste, com 19-9.",
+  "notas": [
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 9.5,
+      "comentario": "33 pts, 10 reb, 6 ast e 6 tocos"
+    },
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 9,
+      "comentario": "30 pts e 15 reb"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 7.5,
+      "comentario": "25 pts e 13 ast na derrota"
+    },
+    {
+      "jogador": "Domantas Sabonis",
+      "nota": 7,
+      "comentario": "20 pts, 15 reb"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910153",
+    "data_rodada": "2026-12-20"
+  },
+  "escrito_em": "2026-12-21T10:18:32.045Z"
+}
