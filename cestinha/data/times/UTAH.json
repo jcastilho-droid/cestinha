@@ -15,16 +15,16 @@
     "sigla": "UTAH",
     "posicao": 13,
     "v": 7,
-    "d": 22,
-    "pct": ".241",
-    "atras": "16",
-    "sequencia": "L4",
+    "d": 23,
+    "pct": ".233",
+    "atras": "16.5",
+    "sequencia": "L5",
     "casa": "3-12",
-    "fora": "4-10",
+    "fora": "4-11",
     "ultimos10": "4-6",
-    "pontos_pro": "110.7",
+    "pontos_pro": "110.8",
     "pontos_contra": "117.4",
-    "saldo": "-6.7"
+    "saldo": "-6.6"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -1055,9 +1055,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401910178",
@@ -1790,5 +1793,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-20T18:26:08.052Z"
+  "atualizado_em": "2026-12-21T02:09:59.198Z"
 }

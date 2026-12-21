@@ -55,10 +55,7 @@
       "experiencia": 18,
       "universidade": "Davidson",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "27.8",
@@ -171,7 +168,7 @@
       "universidade": "USC",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -229,10 +226,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "Brazil",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "20.3",
@@ -401,7 +395,7 @@
       "universidade": "Michigan State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1146,7 +1140,7 @@
     },
     {
       "id": "401910326",
-      "data_utc": "2027-01-13T04:00Z",
+      "data_utc": "2027-01-13T03:00Z",
       "tipo": 2,
       "em_casa": true,
       "adversario": {
@@ -1763,5 +1757,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-20T18:25:59.101Z"
+  "atualizado_em": "2026-12-21T02:09:47.162Z"
 }

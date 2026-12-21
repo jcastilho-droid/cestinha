@@ -460,7 +460,7 @@
       "universidade": "Arkansas",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1786,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-20T18:26:03.988Z"
+  "atualizado_em": "2026-12-21T02:09:54.370Z"
 }

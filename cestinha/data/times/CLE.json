@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "5",
     "sigla": "CLE",
-    "posicao": 11,
-    "v": 11,
+    "posicao": 10,
+    "v": 12,
     "d": 17,
-    "pct": ".393",
-    "atras": "9",
-    "sequencia": "L1",
-    "casa": "7-8",
+    "pct": ".414",
+    "atras": "8.5",
+    "sequencia": "W1",
+    "casa": "8-8",
     "fora": "4-9",
-    "ultimos10": "2-8",
-    "pontos_pro": "115.1",
-    "pontos_contra": "117.7",
-    "saldo": "-2.6"
+    "ultimos10": "3-7",
+    "pontos_pro": "115.3",
+    "pontos_contra": "117.6",
+    "saldo": "-2.3"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 4
+    "posicao": 3
   },
   "tecnico": "Kenny Atkinson",
   "estatisticas": {
@@ -997,9 +997,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 115
+      },
+      "resultado": "V"
     },
     {
       "id": "401910160",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-20T18:25:57.174Z"
+  "atualizado_em": "2026-12-21T02:09:44.820Z"
 }

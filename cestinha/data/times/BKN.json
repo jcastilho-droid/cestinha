@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "17",
     "sigla": "BKN",
-    "posicao": 13,
-    "v": 9,
+    "posicao": 12,
+    "v": 10,
     "d": 18,
-    "pct": ".333",
-    "atras": "10.5",
-    "sequencia": "L2",
-    "casa": "2-10",
+    "pct": ".357",
+    "atras": "10",
+    "sequencia": "W1",
+    "casa": "3-10",
     "fora": "7-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "110.7",
-    "pontos_contra": "116.1",
-    "saldo": "-5.4"
+    "ultimos10": "6-4",
+    "pontos_pro": "110.5",
+    "pontos_contra": "115.6",
+    "saldo": "-5.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1021,9 +1021,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 102
+      },
+      "resultado": "V"
     },
     {
       "id": "401910162",
@@ -1784,5 +1787,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-20T18:25:55.786Z"
+  "atualizado_em": "2026-12-21T02:09:43.090Z"
 }

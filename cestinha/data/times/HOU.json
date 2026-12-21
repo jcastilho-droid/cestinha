@@ -15,16 +15,16 @@
     "sigla": "HOU",
     "posicao": 3,
     "v": 21,
-    "d": 7,
-    "pct": ".750",
-    "atras": "1.5",
-    "sequencia": "W2",
+    "d": 8,
+    "pct": ".724",
+    "atras": "2",
+    "sequencia": "L1",
     "casa": "14-2",
-    "fora": "7-5",
-    "ultimos10": "8-2",
-    "pontos_pro": "118.5",
-    "pontos_contra": "109.5",
-    "saldo": "+9.0"
+    "fora": "7-6",
+    "ultimos10": "7-3",
+    "pontos_pro": "118.0",
+    "pontos_contra": "109.4",
+    "saldo": "+8.6"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -136,7 +136,10 @@
       "experiencia": 5,
       "universidade": "Auburn",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 28,
         "min": "32.3",
@@ -981,9 +984,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 108
+      },
+      "resultado": "D"
     },
     {
       "id": "401910179",
@@ -1730,5 +1736,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-20T18:25:59.469Z"
+  "atualizado_em": "2026-12-21T02:09:47.857Z"
 }

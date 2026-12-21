@@ -14,17 +14,17 @@
     "id": "14",
     "sigla": "MIA",
     "posicao": 3,
-    "v": 18,
+    "v": 19,
     "d": 9,
-    "pct": ".667",
-    "atras": "1.5",
-    "sequencia": "W1",
-    "casa": "11-3",
+    "pct": ".679",
+    "atras": "1",
+    "sequencia": "W2",
+    "casa": "12-3",
     "fora": "7-6",
     "ultimos10": "8-2",
-    "pontos_pro": "118.4",
-    "pontos_contra": "116.0",
-    "saldo": "+2.4"
+    "pontos_pro": "118.5",
+    "pontos_contra": "115.6",
+    "saldo": "+2.9"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -220,7 +220,10 @@
       "experiencia": 13,
       "universidade": "Kansas",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "24.1",
@@ -974,9 +977,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910163",
@@ -1737,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-20T18:26:01.491Z"
+  "atualizado_em": "2026-12-21T02:09:51.107Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "28",
     "sigla": "TOR",
-    "posicao": 9,
-    "v": 11,
+    "posicao": 8,
+    "v": 12,
     "d": 16,
-    "pct": ".407",
-    "atras": "8.5",
-    "sequencia": "W1",
-    "casa": "6-8",
+    "pct": ".429",
+    "atras": "8",
+    "sequencia": "W2",
+    "casa": "7-8",
     "fora": "5-8",
     "ultimos10": "5-5",
-    "pontos_pro": "112.0",
-    "pontos_contra": "111.7",
-    "saldo": "+0.3"
+    "pontos_pro": "111.9",
+    "pontos_contra": "111.5",
+    "saldo": "+0.4"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -202,7 +202,7 @@
       "universidade": "Utah",
       "pais": "Austria",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -260,10 +260,7 @@
       "experiencia": 3,
       "universidade": "Ohio State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "20.2",
@@ -291,10 +288,7 @@
       "experiencia": 3,
       "universidade": "Houston",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "23.3",
@@ -508,6 +502,21 @@
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
+    },
+    {
+      "id": "4279143",
+      "nome": "Tyreke Key",
+      "numero": "11",
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 28,
+      "altura_m": "1.88",
+      "peso_kg": 94,
+      "experiencia": 2,
+      "universidade": "Tennessee",
+      "pais": "USA",
+      "lesao": null,
+      "medias": null
     },
     {
       "id": "4411057",
@@ -998,9 +1007,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 108,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910169",
@@ -1761,5 +1773,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-20T18:26:07.593Z"
+  "atualizado_em": "2026-12-21T02:09:58.616Z"
 }

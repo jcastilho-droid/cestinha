@@ -15,16 +15,16 @@
     "sigla": "MEM",
     "posicao": 5,
     "v": 19,
-    "d": 10,
-    "pct": ".655",
-    "atras": "4",
-    "sequencia": "L1",
-    "casa": "8-7",
+    "d": 11,
+    "pct": ".633",
+    "atras": "4.5",
+    "sequencia": "L2",
+    "casa": "8-8",
     "fora": "11-3",
-    "ultimos10": "5-5",
-    "pontos_pro": "115.8",
-    "pontos_contra": "109.7",
-    "saldo": "+6.1"
+    "ultimos10": "4-6",
+    "pontos_pro": "115.1",
+    "pontos_contra": "109.5",
+    "saldo": "+5.6"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -1085,9 +1085,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 96,
+        "adversario": 105
+      },
+      "resultado": "D"
     },
     {
       "id": "401910165",
@@ -1820,5 +1823,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-20T18:26:01.058Z"
+  "atualizado_em": "2026-12-21T02:09:50.519Z"
 }

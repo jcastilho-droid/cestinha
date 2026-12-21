@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 12,
+    "posicao": 13,
     "v": 10,
-    "d": 18,
-    "pct": ".357",
-    "atras": "10",
-    "sequencia": "W1",
+    "d": 19,
+    "pct": ".345",
+    "atras": "10.5",
+    "sequencia": "L1",
     "casa": "5-8",
-    "fora": "5-10",
+    "fora": "5-11",
     "ultimos10": "3-7",
-    "pontos_pro": "109.0",
-    "pontos_contra": "115.5",
-    "saldo": "-6.5"
+    "pontos_pro": "108.8",
+    "pontos_contra": "115.2",
+    "saldo": "-6.4"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -52,10 +52,7 @@
       "experiencia": 15,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "34.6",
@@ -196,7 +193,7 @@
       "universidade": "Texas",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1021,9 +1018,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 105
+      },
+      "resultado": "D"
     },
     {
       "id": "401910169",
@@ -1770,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-20T18:26:08.463Z"
+  "atualizado_em": "2026-12-21T02:09:59.859Z"
 }

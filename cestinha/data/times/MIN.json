@@ -226,7 +226,10 @@
       "experiencia": 6,
       "universidade": "VCU",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 28,
         "min": "17.9",
@@ -1755,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-20T18:26:02.374Z"
+  "atualizado_em": "2026-12-21T02:09:52.680Z"
 }

@@ -283,7 +283,7 @@
       "universidade": null,
       "pais": "Georgia",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1154,7 +1154,7 @@
     },
     {
       "id": "401910325",
-      "data_utc": "2027-01-13T03:00Z",
+      "data_utc": "2027-01-13T04:00Z",
       "tipo": 2,
       "em_casa": false,
       "adversario": {
@@ -1757,5 +1757,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-20T18:26:04.438Z"
+  "atualizado_em": "2026-12-21T02:09:54.964Z"
 }
