@@ -15,16 +15,16 @@
     "sigla": "DET",
     "posicao": 5,
     "v": 16,
-    "d": 11,
-    "pct": ".593",
-    "atras": "3.5",
-    "sequencia": "W1",
+    "d": 12,
+    "pct": ".571",
+    "atras": "4.5",
+    "sequencia": "L1",
     "casa": "7-7",
-    "fora": "9-4",
-    "ultimos10": "5-5",
-    "pontos_pro": "110.9",
-    "pontos_contra": "106.9",
-    "saldo": "+4.0"
+    "fora": "9-5",
+    "ultimos10": "4-6",
+    "pontos_pro": "111.0",
+    "pontos_contra": "107.3",
+    "saldo": "+3.7"
   },
   "divisao": {
     "nome": "Central",
@@ -1014,9 +1014,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 118
+      },
+      "resultado": "D"
     },
     {
       "id": "401910170",
@@ -1777,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-21T02:09:46.566Z"
+  "atualizado_em": "2026-12-21T08:57:58.357Z"
 }

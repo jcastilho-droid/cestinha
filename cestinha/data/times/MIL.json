@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 24,
-    "pct": ".172",
-    "atras": "15.5",
-    "sequencia": "L6",
-    "casa": "4-11",
+    "d": 25,
+    "pct": ".167",
+    "atras": "16.5",
+    "sequencia": "L7",
+    "casa": "4-12",
     "fora": "1-13",
     "ultimos10": "3-7",
-    "pontos_pro": "110.1",
-    "pontos_contra": "120.6",
-    "saldo": "-10.5"
+    "pontos_pro": "109.8",
+    "pontos_contra": "120.5",
+    "saldo": "-10.7"
   },
   "divisao": {
     "nome": "Central",
@@ -1054,9 +1054,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 101,
+        "adversario": 116
+      },
+      "resultado": "D"
     },
     {
       "id": "401910166",
@@ -1789,5 +1792,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-21T02:09:52.031Z"
+  "atualizado_em": "2026-12-21T08:58:02.184Z"
 }

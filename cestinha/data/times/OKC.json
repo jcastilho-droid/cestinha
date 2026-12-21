@@ -14,17 +14,17 @@
     "id": "25",
     "sigla": "OKC",
     "posicao": 9,
-    "v": 14,
+    "v": 15,
     "d": 13,
-    "pct": ".519",
+    "pct": ".536",
     "atras": "8",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "8-4",
-    "fora": "6-9",
-    "ultimos10": "4-6",
-    "pontos_pro": "113.0",
+    "fora": "7-9",
+    "ultimos10": "5-5",
+    "pontos_pro": "113.3",
     "pontos_contra": "110.7",
-    "saldo": "+2.3"
+    "saldo": "+2.6"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -1023,9 +1023,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 110
+      },
+      "resultado": "V"
     },
     {
       "id": "401910170",
@@ -1786,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-21T02:09:54.370Z"
+  "atualizado_em": "2026-12-21T08:58:04.033Z"
 }

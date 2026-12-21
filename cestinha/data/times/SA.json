@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 23,
+    "v": 24,
     "d": 6,
-    "pct": ".793",
+    "pct": ".800",
     "atras": "-",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "11-4",
-    "fora": "12-2",
+    "fora": "13-2",
     "ultimos10": "8-2",
-    "pontos_pro": "116.4",
-    "pontos_contra": "106.6",
-    "saldo": "+9.8"
+    "pontos_pro": "116.2",
+    "pontos_contra": "106.3",
+    "saldo": "+9.9"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -223,10 +223,7 @@
       "experiencia": 16,
       "universidade": "Tennessee",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 3,
         "min": "20.0",
@@ -1037,9 +1034,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 96
+      },
+      "resultado": "V"
     },
     {
       "id": "401910166",
@@ -1772,5 +1772,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-21T02:09:58.046Z"
+  "atualizado_em": "2026-12-21T08:58:07.003Z"
 }

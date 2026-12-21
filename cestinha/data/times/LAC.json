@@ -15,15 +15,15 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 5,
-    "d": 21,
-    "pct": ".192",
-    "atras": "16.5",
-    "sequencia": "L6",
-    "casa": "4-7",
+    "d": 22,
+    "pct": ".185",
+    "atras": "17.5",
+    "sequencia": "L7",
+    "casa": "4-8",
     "fora": "1-14",
     "ultimos10": "1-9",
-    "pontos_pro": "108.3",
-    "pontos_contra": "115.1",
+    "pontos_pro": "108.9",
+    "pontos_contra": "115.7",
     "saldo": "-6.8"
   },
   "divisao": {
@@ -198,7 +198,10 @@
       "experiencia": 6,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "16.4",
@@ -416,7 +419,7 @@
     {
       "id": "4431690",
       "nome": "Zeke Nnaji",
-      "numero": null,
+      "numero": "22",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 25,
@@ -959,9 +962,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 124,
+        "adversario": 132
+      },
+      "resultado": "D"
     },
     {
       "id": "401910168",
@@ -1736,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-21T02:09:49.223Z"
+  "atualizado_em": "2026-12-21T08:58:00.204Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "NO",
     "posicao": 12,
     "v": 8,
-    "d": 21,
-    "pct": ".276",
-    "atras": "15",
-    "sequencia": "L3",
-    "casa": "4-12",
+    "d": 22,
+    "pct": ".267",
+    "atras": "16",
+    "sequencia": "L4",
+    "casa": "4-13",
     "fora": "4-9",
-    "ultimos10": "3-7",
-    "pontos_pro": "114.2",
-    "pontos_contra": "119.9",
-    "saldo": "-5.7"
+    "ultimos10": "2-8",
+    "pontos_pro": "113.6",
+    "pontos_contra": "119.5",
+    "saldo": "-5.9"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -1061,9 +1061,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 96,
+        "adversario": 109
+      },
+      "resultado": "D"
     },
     {
       "id": "401910165",
@@ -1796,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-21T02:09:53.232Z"
+  "atualizado_em": "2026-12-21T08:58:03.150Z"
 }

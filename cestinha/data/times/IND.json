@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 11,
-    "v": 11,
+    "posicao": 10,
+    "v": 12,
     "d": 16,
-    "pct": ".407",
+    "pct": ".429",
     "atras": "8.5",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "6-7",
-    "fora": "5-8",
+    "fora": "6-8",
     "ultimos10": "6-4",
-    "pontos_pro": "113.4",
-    "pontos_contra": "113.6",
-    "saldo": "-0.2"
+    "pontos_pro": "114.1",
+    "pontos_contra": "113.9",
+    "saldo": "+0.2"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 2
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -426,7 +426,7 @@
       "universidade": "Purdue",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1017,9 +1017,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 132,
+        "adversario": 124
+      },
+      "resultado": "V"
     },
     {
       "id": "401910167",
@@ -1780,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-21T02:09:48.481Z"
+  "atualizado_em": "2026-12-21T08:57:59.734Z"
 }

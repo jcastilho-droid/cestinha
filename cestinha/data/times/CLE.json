@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "5",
     "sigla": "CLE",
-    "posicao": 10,
+    "posicao": 11,
     "v": 12,
     "d": 17,
     "pct": ".414",
-    "atras": "8.5",
+    "atras": "9",
     "sequencia": "W1",
     "casa": "8-8",
     "fora": "4-9",
@@ -28,7 +28,7 @@
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 4
   },
   "tecnico": "Kenny Atkinson",
   "estatisticas": {
@@ -1749,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-21T02:09:44.820Z"
+  "atualizado_em": "2026-12-21T08:57:56.901Z"
 }

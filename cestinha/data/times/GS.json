@@ -14,17 +14,17 @@
     "id": "9",
     "sigla": "GS",
     "posicao": 10,
-    "v": 14,
+    "v": 15,
     "d": 13,
-    "pct": ".519",
+    "pct": ".536",
     "atras": "8",
-    "sequencia": "L3",
+    "sequencia": "W1",
     "casa": "10-2",
-    "fora": "4-11",
+    "fora": "5-11",
     "ultimos10": "5-5",
-    "pontos_pro": "113.1",
-    "pontos_contra": "113.7",
-    "saldo": "-0.6"
+    "pontos_pro": "113.2",
+    "pontos_contra": "113.2",
+    "saldo": "0.0"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -994,9 +994,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 101
+      },
+      "resultado": "V"
     },
     {
       "id": "401910171",
@@ -1757,5 +1760,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-21T02:09:47.162Z"
+  "atualizado_em": "2026-12-21T08:57:58.869Z"
 }

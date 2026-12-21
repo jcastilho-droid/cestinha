@@ -14,17 +14,17 @@
     "id": "2",
     "sigla": "BOS",
     "posicao": 1,
-    "v": 20,
+    "v": 21,
     "d": 8,
-    "pct": ".714",
+    "pct": ".724",
     "atras": "-",
-    "sequencia": "W8",
-    "casa": "10-2",
+    "sequencia": "W9",
+    "casa": "11-2",
     "fora": "10-6",
-    "ultimos10": "8-2",
-    "pontos_pro": "113.7",
-    "pontos_contra": "104.1",
-    "saldo": "+9.6"
+    "ultimos10": "9-1",
+    "pontos_pro": "113.8",
+    "pontos_contra": "104.5",
+    "saldo": "+9.3"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1027,9 +1027,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 115
+      },
+      "resultado": "V"
     },
     {
       "id": "401910175",
@@ -1776,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-21T02:09:42.431Z"
+  "atualizado_em": "2026-12-21T08:57:55.063Z"
 }
