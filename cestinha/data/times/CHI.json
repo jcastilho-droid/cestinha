@@ -257,10 +257,7 @@
       "experiencia": 8,
       "universidade": "Georgia",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "20.8",
@@ -400,10 +397,7 @@
       "experiencia": 2,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "13.5",
@@ -1796,5 +1790,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-21T19:00:32.618Z"
+  "atualizado_em": "2026-12-22T01:28:07.571Z"
 }

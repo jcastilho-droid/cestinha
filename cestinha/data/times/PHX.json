@@ -84,7 +84,7 @@
       "universidade": "Oregon",
       "pais": "Canada",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -133,7 +133,7 @@
     {
       "id": "3907497",
       "nome": "Dejounte Murray",
-      "numero": "5",
+      "numero": null,
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 30,
@@ -229,10 +229,7 @@
       "experiencia": 6,
       "universidade": "Saint Louis",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "21.1",
@@ -1758,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-21T19:00:52.046Z"
+  "atualizado_em": "2026-12-22T01:28:19.972Z"
 }

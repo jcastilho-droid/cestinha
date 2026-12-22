@@ -310,7 +310,10 @@
       "experiencia": 2,
       "universidade": "Illinois",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "12.3",
@@ -1770,5 +1773,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-21T19:00:58.576Z"
+  "atualizado_em": "2026-12-22T01:28:23.840Z"
 }

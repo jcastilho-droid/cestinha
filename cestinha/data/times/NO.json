@@ -80,10 +80,7 @@
       "experiencia": 8,
       "universidade": "Missouri",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "33.5",
@@ -366,10 +363,7 @@
       "experiencia": 6,
       "universidade": "LSU",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "17.2",
@@ -1799,5 +1793,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-21T19:00:47.026Z"
+  "atualizado_em": "2026-12-22T01:28:16.543Z"
 }

@@ -366,7 +366,10 @@
       "experiencia": 20,
       "universidade": "Florida",
       "pais": "Dominican Republic",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "16.6",
@@ -1760,5 +1763,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-21T19:00:37.689Z"
+  "atualizado_em": "2026-12-22T01:28:10.703Z"
 }
