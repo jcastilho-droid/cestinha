@@ -1,0 +1,53 @@
+{
+  "titulo": "Grizzlies aperta a marcação e afunda o Pelicans",
+  "subtitulo": "Vitória por 102 a 90 em New Orleans",
+  "corpo": "Na base da defesa, o Grizzlies venceu o Pelicans por 102 a 90, em New Orleans. O time de Memphis segurou o adversário em 17 pontos no segundo quarto e 15 no terceiro, e chegou a abrir 19 de vantagem.\n\nCedric Coward foi o cestinha, com 18 pts, 9 reb, 6 ast e quatro bolas de três. Cam Spencer fez 14 pts, 7 ast e roubou três bolas. Isaiah Stewart deu três tocos.\n\nO Pelicans acertou só 37% dos arremessos. Jalen Green e Jeremiah Fears fizeram 16 pts cada, e Fears ainda roubou seis bolas. Já Michael Porter Jr. teve noite para esquecer: 3 de 20 nos arremessos, apesar dos 10 reb.\n\n**E agora?** O Grizzlies vai a 20-11, terceiro na Divisão Sudoeste. O Pelicans, 8-23, perdeu a quinta seguida.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Grizzlies",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Cedric Coward",
+    "Cam Spencer",
+    "Jeremiah Fears",
+    "Michael Porter Jr.",
+    "Isaiah Stewart",
+    "Jalen Green"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Grizzlies chega à 20ª vitória e o Pelicans soma cinco derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Cedric Coward",
+      "nota": 8.5,
+      "comentario": "18 pts, 9 reb, 6 ast"
+    },
+    {
+      "jogador": "Cam Spencer",
+      "nota": 8,
+      "comentario": "14 pts, 7 ast e +18 em quadra"
+    },
+    {
+      "jogador": "Jeremiah Fears",
+      "nota": 7.5,
+      "comentario": "16 pts e 6 roubos na derrota"
+    },
+    {
+      "jogador": "Michael Porter Jr.",
+      "nota": 4.5,
+      "comentario": "3 de 20 nos arremessos, mas 10 reb"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910165",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.338Z"
+}

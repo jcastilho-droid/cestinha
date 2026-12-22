@@ -1,0 +1,53 @@
+{
+  "titulo": "Doncic faz 39 e o Lakers escapa do Pacers por um ponto",
+  "subtitulo": "Vitória por 109 a 108 em Los Angeles, a quinta seguida",
+  "corpo": "Foi no sufoco. O Lakers venceu o Pacers por 109 a 108, em Los Angeles, e chegou à quinta vitória seguida. Luka Doncic fez 39 pts, 6 reb, 7 ast, e Walker Kessler dominou o garrafão com 17 pts, 20 reb, sua melhor marca de rebotes na temporada, além de três tocos.\n\nO Lakers abriu 109 a 103 com 2min42 no relógio e não pontuou mais. O Pacers cortou com Andrew Nembhard, de três, e Kelly Oubre Jr., nos lances livres, para 109 a 108 a 1min38 do fim. E parou aí: ninguém fez mais nenhuma cesta.\n\nAaron Nesmith liderou o Pacers com 23 pts, e Pascal Siakam fez 22 pts.\n\n**E agora?** O Lakers vai a 23-6 e lidera a Divisão do Pacífico com folga. O Pacers cai para 12-17.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Walker Kessler",
+    "Aaron Nesmith",
+    "Pascal Siakam",
+    "Andrew Nembhard",
+    "Kelly Oubre Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Lakers chega a cinco vitórias seguidas e a 23-6, com 7,5 jogos de vantagem na Divisão do Pacífico.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 9,
+      "comentario": "39 pts, 7 ast e +16 em quadra"
+    },
+    {
+      "jogador": "Walker Kessler",
+      "nota": 9,
+      "comentario": "17 pts, 20 reb e 3 tocos"
+    },
+    {
+      "jogador": "Aaron Nesmith",
+      "nota": 7.5,
+      "comentario": "23 pts, 5 ast na derrota"
+    },
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 7,
+      "comentario": "22 pts com 9 de 18"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910167",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.340Z"
+}

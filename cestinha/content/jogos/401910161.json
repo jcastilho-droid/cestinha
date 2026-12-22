@@ -1,0 +1,52 @@
+{
+  "titulo": "Magic atropela o Kings com 30 pontos de Desmond Bane",
+  "subtitulo": "Vitória por 136 a 103 em Orlando",
+  "corpo": "Não teve jogo. O Magic passou por cima do Kings por 136 a 103, em Orlando, e chegou a abrir 37 pontos. A pá de cal veio no terceiro quarto, vencido por 41 a 27.\n\nDesmond Bane fez 30 pts, sua maior marca na temporada, em só 27 minutos, com 7 de 9 nas bolas de três. Jalen Suggs acompanhou com 22 pts, 11 ast e acertou todos os dez lances livres que cobrou. Nikola Vucevic ainda ajudou com 18 pts, 7 reb.\n\nPelo Kings, De'Andre Hunter fez 18 pts errando só um arremesso de quadra, e Darius Acuff Jr. somou 17 pts, 6 ast.\n\n**E agora?** O Magic vai a 15-13 e fecha a série da temporada em 2 a 0. O Kings fica com 4-24, lanterna da Divisão do Pacífico.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Magic",
+    "Kings"
+  ],
+  "jogadores": [
+    "Desmond Bane",
+    "Jalen Suggs",
+    "Nikola Vucevic",
+    "De'Andre Hunter",
+    "Darius Acuff Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Magic chega a 15-13, em terceiro na Divisão Sudeste, e o Kings afunda para 4-24.",
+  "notas": [
+    {
+      "jogador": "Desmond Bane",
+      "nota": 9.5,
+      "comentario": "30 pts e 7 de 9 de três em 27 minutos"
+    },
+    {
+      "jogador": "Jalen Suggs",
+      "nota": 9,
+      "comentario": "22 pts, 11 ast e 10 de 10 no lance livre"
+    },
+    {
+      "jogador": "Nikola Vucevic",
+      "nota": 7.5,
+      "comentario": "18 pts, 7 reb e 7 de 9 nos arremessos"
+    },
+    {
+      "jogador": "De'Andre Hunter",
+      "nota": 7,
+      "comentario": "18 pts com 5 de 6 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910161",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.336Z"
+}

@@ -1,0 +1,52 @@
+{
+  "titulo": "Hornets segura o 76ers com Grayson Allen e Naz Reid",
+  "subtitulo": "Vitória por 107 a 96 em Charlotte",
+  "corpo": "O Hornets venceu o 76ers por 107 a 96, em Charlotte, e chegou a cinco vitórias nos últimos seis jogos. O jogo abriu no terceiro quarto, com parcial de 26 a 16, depois de o time já ter ido para o intervalo na frente.\n\nGrayson Allen foi o cestinha do Hornets, com 22 pts e cinco bolas de três. Naz Reid mandou no garrafão com 17 pts, 16 reb. Nos rebotes, aliás, foi um passeio: 54 a 26.\n\nCoby White (18 pts) resolveu no fim: fez os últimos oito pontos do time e não deixou o 76ers encostar. Do outro lado, Jaylen Brown fez 25 pts e LeBron James, 21 pts, 9 ast.\n\n**E agora?** O Hornets vai a 10-18, e o 76ers cai para 19-10, segundo na Divisão do Atlântico.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Hornets",
+    "76ers"
+  ],
+  "jogadores": [
+    "Grayson Allen",
+    "Naz Reid",
+    "Coby White",
+    "LeBron James",
+    "Jaylen Brown"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hornets chega a cinco vitórias em seis jogos e deixa o 76ers a dois jogos do Celtics no Atlântico.",
+  "notas": [
+    {
+      "jogador": "Grayson Allen",
+      "nota": 8.5,
+      "comentario": "22 pts, 5 de 8 de três e +20 em quadra"
+    },
+    {
+      "jogador": "Naz Reid",
+      "nota": 8,
+      "comentario": "17 pts, 16 reb e 2 tocos"
+    },
+    {
+      "jogador": "Coby White",
+      "nota": 7.5,
+      "comentario": "18 pts e fechou o jogo no fim"
+    },
+    {
+      "jogador": "LeBron James",
+      "nota": 7,
+      "comentario": "21 pts, 9 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910159",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.334Z"
+}

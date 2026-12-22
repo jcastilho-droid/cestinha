@@ -1,0 +1,53 @@
+{
+  "titulo": "Klay chega a 3.000 bolas de três e o Heat sobrevive aos 40 de Powell",
+  "subtitulo": "Vitória por 128 a 122 sobre o Bulls em Miami",
+  "corpo": "Que jogo, e que marca. Klay Thompson chegou à bola de três número 3.000 da carreira, e o Heat segurou o Bulls por 128 a 122, em Miami. O time da casa abriu 18 pontos de vantagem, mas viu Chicago fazer 40 no último quarto.\n\nA 2min07 do fim, Klay acertou de três e empatou em 120 a 120. Davion Mitchell colocou o Heat na frente, e os lances livres fizeram o resto.\n\nGiannis Antetokounmpo (24 pts, 9 reb) e Bam Adebayo (24 pts, 8 reb) dividiram a artilharia do Heat. Klay fez 18 pts e roubou cinco bolas. Norman Powell foi o cestinha do jogo, com 40 pts, e Josh Giddey saiu com triplo-duplo: 14 pts, 10 reb, 14 ast.\n\n**E agora?** O Heat vai a 20-9, com três vitórias seguidas. O Bulls fica com 12-17.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Heat",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Norman Powell",
+    "Klay Thompson",
+    "Josh Giddey",
+    "Bam Adebayo",
+    "Giannis Antetokounmpo",
+    "Davion Mitchell"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Klay Thompson chega às 3.000 bolas de três, e o Heat alcança a 20ª vitória, líder da Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Norman Powell",
+      "nota": 9.5,
+      "comentario": "40 pts e 17 de 19 no lance livre"
+    },
+    {
+      "jogador": "Klay Thompson",
+      "nota": 8.5,
+      "comentario": "18 pts, 5 roubos e a marca histórica"
+    },
+    {
+      "jogador": "Josh Giddey",
+      "nota": 8.5,
+      "comentario": "14 pts, 10 reb, 14 ast na derrota"
+    },
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 8,
+      "comentario": "24 pts, 8 reb"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910163",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.338Z"
+}

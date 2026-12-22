@@ -1,0 +1,57 @@
+{
+  "titulo": "Klay chega a 3.000 bolas de três, Doncic salva o Lakers e Booker faz 40",
+  "subtitulo": "Os 10 jogos da segunda-feira, 21 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Segunda de dez jogos: Klay Thompson chegou a 3.000 bolas de três, Doncic salvou o Lakers por um ponto e Booker venceu um duelaço com LaMelo.\n\n- **Heat 128 a 122 Bulls**: Klay fez 18 pts e a bola de três número 3.000 da carreira. Giannis e Bam Adebayo somaram 24 pts cada; Norman Powell fez 40 pts para o Bulls.\n- **Lakers 109 a 108 Pacers**: Luka Doncic fez 39 pts, Walker Kessler pegou 20 reb e o Lakers chegou a cinco vitórias seguidas.\n- **Suns 119 a 113 Timberwolves**: Devin Booker, 40 pts. LaMelo Ball, 39 pts. Quinta seguida do Suns.\n- **Hornets 107 a 96 76ers**: Grayson Allen fez 22 pts e Naz Reid, 17 pts, 16 reb.\n- **Cavaliers 107 a 100 Knicks**: Sam Merrill meteu oito bolas de três e fez 26 pts.\n- **Spurs 118 a 103 Bucks**: sem Wembanyama, Dylan Harper fez 30 pts e o Spurs foi a 25-6.\n- **Grizzlies 102 a 90 Pelicans**: Cedric Coward (18 pts, 9 reb) liderou a 20ª vitória de Memphis.\n- **Nets 112 a 95 Trail Blazers**: Tyler Bilodeau fez 19 pts, recorde da carreira.\n- **Magic 136 a 103 Kings**: Desmond Bane fez 30 pts em 27 minutos.\n- **Nuggets 126 a 88 Clippers**: Rui Hachimura fez 23 pts contra o ex-time.\n\n**Destaque da noite:** Devin Booker, com 40 pts, 7 ast e 17 de 18 nos lances livres, na vitória fora de casa.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Heat",
+    "Bulls",
+    "Lakers",
+    "Pacers",
+    "Suns",
+    "Timberwolves",
+    "Hornets",
+    "76ers",
+    "Cavaliers",
+    "Knicks",
+    "Spurs",
+    "Bucks",
+    "Grizzlies",
+    "Pelicans",
+    "Nets",
+    "Trail Blazers",
+    "Magic",
+    "Kings",
+    "Nuggets",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Klay Thompson",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo",
+    "Norman Powell",
+    "Luka Doncic",
+    "Walker Kessler",
+    "Devin Booker",
+    "LaMelo Ball",
+    "Grayson Allen",
+    "Naz Reid",
+    "Sam Merrill",
+    "Dylan Harper",
+    "Cedric Coward",
+    "Tyler Bilodeau",
+    "Desmond Bane",
+    "Rui Hachimura"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.342Z"
+}

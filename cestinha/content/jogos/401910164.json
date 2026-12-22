@@ -1,0 +1,52 @@
+{
+  "titulo": "Booker faz 40, vence o duelo com LaMelo e o Suns chega a cinco seguidas",
+  "subtitulo": "Vitória por 119 a 113 sobre o Timberwolves em Minneapolis",
+  "corpo": "Devin Booker de um lado, LaMelo Ball do outro: foi brabo. Booker fez 40 pts, 7 ast, e o Suns venceu o Timberwolves por 119 a 113, em Minneapolis, com reação no fim. É a quinta vitória seguida do time de Phoenix.\n\nBooker nem estava tão calibrado de quadra (10 de 29), mas viveu na linha do lance livre: acertou 17 de 18. Miles Bridges ajudou com 23 pts, e Dejounte Murray, com 18 pts, 5 ast.\n\nLaMelo Ball fez 39 pts, 7 ast, com seis bolas de três. Rudy Gobert pegou 14 reb. O Timberwolves encostou em 115 a 113 a 56 segundos do fim, mas Murray e Booker acertaram os quatro lances livres finais.\n\n**E agora?** O Suns vai a 15-14. O Timberwolves, 20-10, perdeu a terceira seguida, mas ainda lidera a Divisão Noroeste.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Suns",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "LaMelo Ball",
+    "Miles Bridges",
+    "Rudy Gobert",
+    "Dejounte Murray"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Suns emenda cinco vitórias e passa dos 50% de aproveitamento; o Timberwolves perde a terceira seguida.",
+  "notas": [
+    {
+      "jogador": "Devin Booker",
+      "nota": 9.5,
+      "comentario": "40 pts, 7 ast e 17 de 18 no lance livre"
+    },
+    {
+      "jogador": "LaMelo Ball",
+      "nota": 9,
+      "comentario": "39 pts, 7 ast e 6 bolas de três"
+    },
+    {
+      "jogador": "Miles Bridges",
+      "nota": 8,
+      "comentario": "23 pts e +15 em quadra"
+    },
+    {
+      "jogador": "Rudy Gobert",
+      "nota": 7.5,
+      "comentario": "13 pts, 14 reb, 6 ast"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910164",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.338Z"
+}

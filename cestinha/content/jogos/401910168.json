@@ -1,0 +1,52 @@
+{
+  "titulo": "Hachimura castiga o ex-time e o Nuggets atropela o Clippers",
+  "subtitulo": "Vitória por 126 a 88 em Inglewood",
+  "corpo": "Lei do ex em dia. Rui Hachimura fez 23 pts contra seu ex-time, em só 22 minutos, e o Nuggets atropelou o Clippers por 126 a 88, em Inglewood. Denver liderou de ponta a ponta e chegou a abrir 46 pontos.\n\nHachimura acertou quatro bolas de três. Nikola Jokic nem precisou forçar: 13 pts, 8 reb, 12 ast em 29 minutos. Jamal Murray completou com 15 pts, 5 ast. No total, o Nuggets deu 37 assistências.\n\nO Clippers acertou só 30 de 90 arremessos. Aaron Gordon foi o cestinha do time, com 13 pts, 7 reb, e Brook Lopez fez 12 pts, todos em bolas de três.\n\n**E agora?** O Nuggets vai a 15-12, terceiro na Divisão Noroeste. O Clippers, 5-23, perdeu a oitava seguida.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nuggets",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Rui Hachimura",
+    "Nikola Jokic",
+    "Jamal Murray",
+    "Aaron Gordon",
+    "Brook Lopez"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nuggets chega a 15-12, e o Clippers amarga a oitava derrota seguida.",
+  "notas": [
+    {
+      "jogador": "Rui Hachimura",
+      "nota": 8.5,
+      "comentario": "23 pts em 22 minutos contra o ex-time"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8.5,
+      "comentario": "13 pts, 8 reb, 12 ast sem forçar"
+    },
+    {
+      "jogador": "Jamal Murray",
+      "nota": 7.5,
+      "comentario": "15 pts, 5 ast e +33 em quadra"
+    },
+    {
+      "jogador": "Aaron Gordon",
+      "nota": 5.5,
+      "comentario": "13 pts, 7 reb, mas -28 em quadra"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910168",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.340Z"
+}

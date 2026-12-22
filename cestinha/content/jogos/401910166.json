@@ -1,0 +1,52 @@
+{
+  "titulo": "Sem Wembanyama, Harper e Castle resolvem para o Spurs",
+  "subtitulo": "Vitória por 118 a 103 sobre o Bucks em San Antonio",
+  "corpo": "Victor Wembanyama descansou, e a molecada deu conta. O Spurs venceu o Bucks por 118 a 103, em San Antonio, com um último quarto de 40 a 28.\n\nDylan Harper foi o dono da noite: 30 pts, 7 ast. Stephon Castle fez 25 pts, 6 ast, com quatro bolas de três. Carter Bryant também brilhou, com 19 pts, 8 reb e cinco roubos de bola.\n\nO Bucks chegou a incomodar e até venceu o segundo quarto por 28 a 19, mas não segurou o ritmo no fim. Ryan Rollins fez 20 pts, 6 ast, e Brayden Burries, 18 pts.\n\n**E agora?** O Spurs vai a 25-6 e abre três jogos sobre o Rockets na liderança da Divisão Sudoeste. O Bucks fica com 5-26 e chega a oito derrotas seguidas.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Spurs",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Dylan Harper",
+    "Stephon Castle",
+    "Carter Bryant",
+    "Ryan Rollins",
+    "Brayden Burries"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Spurs vence mesmo sem Wembanyama, chega a 25-6 e empurra o Bucks para a oitava derrota seguida.",
+  "notas": [
+    {
+      "jogador": "Dylan Harper",
+      "nota": 9,
+      "comentario": "30 pts, 7 ast e 6 de 6 no lance livre"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 8,
+      "comentario": "25 pts, 6 ast e +17 em quadra"
+    },
+    {
+      "jogador": "Carter Bryant",
+      "nota": 8.5,
+      "comentario": "19 pts, 8 reb e 5 roubos"
+    },
+    {
+      "jogador": "Ryan Rollins",
+      "nota": 7,
+      "comentario": "20 pts, 6 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910166",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.339Z"
+}

@@ -1,0 +1,52 @@
+{
+  "titulo": "Bilodeau e Demin comandam o Nets contra o Blazers",
+  "subtitulo": "Vitória por 112 a 95 no Brooklyn",
+  "corpo": "O Nets venceu o Trail Blazers por 112 a 95, no Brooklyn, e emendou a segunda vitória seguida. O time chegou a abrir 24 pontos e pôde relaxar no último quarto.\n\nOs cestinhas foram dois, com 19 pts cada: Tyler Bilodeau, na maior pontuação da carreira, e Egor Demin. Bilodeau foi cirúrgico: errou só um arremesso de quadra e acertou 4 de 5 de três. Jordan Poole saiu do jogo com 17 pts em 18 minutos.\n\nJá o Blazers brigou com o aro: 10 de 43 nas bolas de três e 13 de 25 nos lances livres. Jrue Holiday fez 14 pts, 6 ast e roubou cinco bolas. Deni Avdija acertou só 5 de 20 e ficou em 12 pts.\n\n**E agora?** O Nets vai a 11-18, e o Blazers cai para 17-12, segundo na Divisão Noroeste.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nets",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Tyler Bilodeau",
+    "Egor Demin",
+    "Jordan Poole",
+    "Jrue Holiday",
+    "Deni Avdija"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nets chega à segunda vitória seguida, e o Blazers perde a chance de encostar no Timberwolves, que também perdeu.",
+  "notas": [
+    {
+      "jogador": "Tyler Bilodeau",
+      "nota": 8.5,
+      "comentario": "19 pts, recorde da carreira, com 5 de 6"
+    },
+    {
+      "jogador": "Egor Demin",
+      "nota": 7.5,
+      "comentario": "19 pts e 2 tocos"
+    },
+    {
+      "jogador": "Jordan Poole",
+      "nota": 7.5,
+      "comentario": "17 pts em apenas 18 minutos"
+    },
+    {
+      "jogador": "Jrue Holiday",
+      "nota": 7,
+      "comentario": "14 pts, 6 ast e 5 roubos na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910162",
+    "data_rodada": "2026-12-21"
+  },
+  "escrito_em": "2026-12-22T10:16:13.337Z"
+}
