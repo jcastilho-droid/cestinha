@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 5,
-    "d": 22,
-    "pct": ".185",
-    "atras": "17.5",
-    "sequencia": "L7",
-    "casa": "4-8",
+    "d": 23,
+    "pct": ".179",
+    "atras": "18.5",
+    "sequencia": "L8",
+    "casa": "4-9",
     "fora": "1-14",
     "ultimos10": "1-9",
-    "pontos_pro": "108.9",
-    "pontos_contra": "115.7",
-    "saldo": "-6.8"
+    "pontos_pro": "108.1",
+    "pontos_contra": "116.1",
+    "saldo": "-8.0"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -976,9 +976,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 88,
+        "adversario": 126
+      },
+      "resultado": "D"
     },
     {
       "id": "401910186",
@@ -1739,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-22T01:28:12.626Z"
+  "atualizado_em": "2026-12-22T08:57:34.272Z"
 }

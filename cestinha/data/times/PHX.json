@@ -14,17 +14,17 @@
     "id": "21",
     "sigla": "PHX",
     "posicao": 11,
-    "v": 14,
+    "v": 15,
     "d": 14,
-    "pct": ".500",
+    "pct": ".517",
     "atras": "9",
-    "sequencia": "W4",
+    "sequencia": "W5",
     "casa": "7-8",
-    "fora": "7-6",
-    "ultimos10": "5-5",
-    "pontos_pro": "112.9",
+    "fora": "8-6",
+    "ultimos10": "6-4",
+    "pontos_pro": "113.1",
     "pontos_contra": "113.7",
-    "saldo": "-0.8"
+    "saldo": "-0.6"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -1006,9 +1006,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 119,
+        "adversario": 113
+      },
+      "resultado": "V"
     },
     {
       "id": "401910183",
@@ -1755,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-22T01:28:19.972Z"
+  "atualizado_em": "2026-12-22T08:57:39.051Z"
 }

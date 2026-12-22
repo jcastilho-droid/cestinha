@@ -13,17 +13,17 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 3,
-    "v": 19,
+    "posicao": 2,
+    "v": 20,
     "d": 9,
-    "pct": ".679",
-    "atras": "1.5",
-    "sequencia": "W2",
-    "casa": "12-3",
+    "pct": ".690",
+    "atras": "1",
+    "sequencia": "W3",
+    "casa": "13-3",
     "fora": "7-6",
     "ultimos10": "8-2",
-    "pontos_pro": "118.5",
-    "pontos_contra": "115.6",
+    "pontos_pro": "118.8",
+    "pontos_contra": "115.9",
     "saldo": "+2.9"
   },
   "divisao": null,
@@ -991,9 +991,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 128,
+        "adversario": 122
+      },
+      "resultado": "V"
     },
     {
       "id": "401910177",
@@ -1740,5 +1743,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-22T01:28:14.456Z"
+  "atualizado_em": "2026-12-22T08:57:35.674Z"
 }

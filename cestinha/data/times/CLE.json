@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "5",
     "sigla": "CLE",
-    "posicao": 11,
-    "v": 12,
+    "posicao": 8,
+    "v": 13,
     "d": 17,
-    "pct": ".414",
-    "atras": "9",
-    "sequencia": "W1",
-    "casa": "8-8",
+    "pct": ".433",
+    "atras": "8.5",
+    "sequencia": "W2",
+    "casa": "9-8",
     "fora": "4-9",
-    "ultimos10": "3-7",
-    "pontos_pro": "115.3",
-    "pontos_contra": "117.6",
-    "saldo": "-2.3"
+    "ultimos10": "4-6",
+    "pontos_pro": "115.0",
+    "pontos_contra": "117.0",
+    "saldo": "-2.0"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 4
+    "posicao": 2
   },
   "tecnico": "Kenny Atkinson",
   "estatisticas": {
@@ -1017,9 +1017,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 100
+      },
+      "resultado": "V"
     },
     {
       "id": "401910174",
@@ -1752,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-22T01:28:08.346Z"
+  "atualizado_em": "2026-12-22T08:57:31.208Z"
 }

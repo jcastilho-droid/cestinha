@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 24,
+    "v": 25,
     "d": 6,
-    "pct": ".800",
+    "pct": ".806",
     "atras": "-",
-    "sequencia": "W1",
-    "casa": "11-4",
+    "sequencia": "W2",
+    "casa": "12-4",
     "fora": "13-2",
     "ultimos10": "8-2",
-    "pontos_pro": "116.2",
-    "pontos_contra": "106.3",
-    "saldo": "+9.9"
+    "pontos_pro": "116.3",
+    "pontos_contra": "106.2",
+    "saldo": "+10.1"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -1057,9 +1057,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 103
+      },
+      "resultado": "V"
     },
     {
       "id": "401910176",
@@ -1778,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-22T01:28:21.723Z"
+  "atualizado_em": "2026-12-22T08:57:40.364Z"
 }

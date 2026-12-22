@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "19",
     "sigla": "ORL",
-    "posicao": 7,
-    "v": 14,
+    "posicao": 6,
+    "v": 15,
     "d": 13,
-    "pct": ".519",
-    "atras": "6",
-    "sequencia": "L1",
-    "casa": "2-8",
+    "pct": ".536",
+    "atras": "5.5",
+    "sequencia": "W1",
+    "casa": "3-8",
     "fora": "12-5",
     "ultimos10": "7-3",
-    "pontos_pro": "108.4",
-    "pontos_contra": "108.7",
-    "saldo": "-0.3"
+    "pontos_pro": "109.4",
+    "pontos_contra": "108.5",
+    "saldo": "+0.9"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -994,9 +994,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 136,
+        "adversario": 103
+      },
+      "resultado": "V"
     },
     {
       "id": "401910173",
@@ -1757,5 +1760,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-22T01:28:18.598Z"
+  "atualizado_em": "2026-12-22T08:57:38.206Z"
 }

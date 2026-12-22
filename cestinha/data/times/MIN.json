@@ -15,16 +15,16 @@
     "sigla": "MIN",
     "posicao": 4,
     "v": 20,
-    "d": 9,
-    "pct": ".690",
-    "atras": "3.5",
-    "sequencia": "L2",
-    "casa": "10-6",
+    "d": 10,
+    "pct": ".667",
+    "atras": "4.5",
+    "sequencia": "L3",
+    "casa": "10-7",
     "fora": "10-3",
     "ultimos10": "6-4",
-    "pontos_pro": "116.0",
-    "pontos_contra": "108.5",
-    "saldo": "+7.5"
+    "pontos_pro": "115.9",
+    "pontos_contra": "108.9",
+    "saldo": "+7.0"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -1020,9 +1020,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401910181",
@@ -1755,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-22T01:28:15.671Z"
+  "atualizado_em": "2026-12-22T08:57:36.521Z"
 }

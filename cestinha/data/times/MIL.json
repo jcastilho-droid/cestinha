@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 25,
-    "pct": ".167",
-    "atras": "16.5",
-    "sequencia": "L7",
+    "d": 26,
+    "pct": ".161",
+    "atras": "17",
+    "sequencia": "L8",
     "casa": "4-12",
-    "fora": "1-13",
-    "ultimos10": "3-7",
-    "pontos_pro": "109.8",
-    "pontos_contra": "120.5",
-    "saldo": "-10.7"
+    "fora": "1-14",
+    "ultimos10": "2-8",
+    "pontos_pro": "109.6",
+    "pontos_contra": "120.4",
+    "saldo": "-10.8"
   },
   "divisao": {
     "nome": "Central",
@@ -1071,9 +1071,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 103,
+        "adversario": 118
+      },
+      "resultado": "D"
     },
     {
       "id": "401910181",
@@ -1792,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-22T01:28:15.038Z"
+  "atualizado_em": "2026-12-22T08:57:36.088Z"
 }

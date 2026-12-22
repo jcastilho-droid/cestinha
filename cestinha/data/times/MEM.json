@@ -14,17 +14,17 @@
     "id": "29",
     "sigla": "MEM",
     "posicao": 5,
-    "v": 19,
+    "v": 20,
     "d": 11,
-    "pct": ".633",
+    "pct": ".645",
     "atras": "5",
-    "sequencia": "L2",
+    "sequencia": "W1",
     "casa": "8-8",
-    "fora": "11-3",
-    "ultimos10": "4-6",
-    "pontos_pro": "115.1",
-    "pontos_contra": "109.5",
-    "saldo": "+5.6"
+    "fora": "12-3",
+    "ultimos10": "5-5",
+    "pontos_pro": "114.7",
+    "pontos_contra": "108.9",
+    "saldo": "+5.8"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -223,7 +223,10 @@
       "experiencia": 3,
       "universidade": "Washington State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 30,
         "min": "25.6",
@@ -1099,9 +1102,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 90
+      },
+      "resultado": "V"
     },
     {
       "id": "401910180",
@@ -1820,5 +1826,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-22T01:28:13.790Z"
+  "atualizado_em": "2026-12-22T08:57:35.242Z"
 }

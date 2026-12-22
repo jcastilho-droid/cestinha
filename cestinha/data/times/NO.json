@@ -15,16 +15,16 @@
     "sigla": "NO",
     "posicao": 12,
     "v": 8,
-    "d": 22,
-    "pct": ".267",
-    "atras": "16",
-    "sequencia": "L4",
-    "casa": "4-13",
+    "d": 23,
+    "pct": ".258",
+    "atras": "17",
+    "sequencia": "L5",
+    "casa": "4-14",
     "fora": "4-9",
     "ultimos10": "2-8",
-    "pontos_pro": "113.6",
-    "pontos_contra": "119.5",
-    "saldo": "-5.9"
+    "pontos_pro": "112.8",
+    "pontos_contra": "119.0",
+    "saldo": "-6.2"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -1072,9 +1072,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 90,
+        "adversario": 102
+      },
+      "resultado": "D"
     },
     {
       "id": "401910182",
@@ -1793,5 +1796,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-22T01:28:16.543Z"
+  "atualizado_em": "2026-12-22T08:57:36.922Z"
 }

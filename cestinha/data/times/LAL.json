@@ -14,17 +14,17 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 2,
-    "v": 22,
+    "v": 23,
     "d": 6,
-    "pct": ".786",
+    "pct": ".793",
     "atras": "1",
-    "sequencia": "W4",
-    "casa": "9-3",
+    "sequencia": "W5",
+    "casa": "10-3",
     "fora": "13-3",
-    "ultimos10": "7-3",
-    "pontos_pro": "117.7",
-    "pontos_contra": "111.9",
-    "saldo": "+5.8"
+    "ultimos10": "8-2",
+    "pontos_pro": "117.4",
+    "pontos_contra": "111.7",
+    "saldo": "+5.7"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -279,10 +279,7 @@
       "experiencia": 8,
       "universidade": "Washington",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "23.6",
@@ -1043,9 +1040,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 108
+      },
+      "resultado": "V"
     },
     {
       "id": "401910184",
@@ -1792,5 +1792,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-22T01:28:13.125Z"
+  "atualizado_em": "2026-12-22T08:57:34.730Z"
 }
