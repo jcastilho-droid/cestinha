@@ -33,7 +33,7 @@
   "tecnico": "J.B. Bickerstaff",
   "estatisticas": {
     "pts": "111.0",
-    "reb": "40.9",
+    "reb": "41.0",
     "ast": "27.7",
     "rb": "9.5",
     "toco": "5.3",
@@ -147,7 +147,7 @@
         "jogos": 17,
         "min": "26.2",
         "pts": "13.6",
-        "reb": "2.4",
+        "reb": "2.5",
         "ast": "2.9",
         "rb": "1.4",
         "toco": "0.2",
@@ -1780,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-22T08:57:32.550Z"
+  "atualizado_em": "2026-12-22T16:49:51.809Z"
 }

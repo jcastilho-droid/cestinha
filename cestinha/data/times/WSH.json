@@ -33,7 +33,7 @@
     "reb": "42.7",
     "ast": "24.4",
     "rb": "7.3",
-    "toco": "6.0",
+    "toco": "5.9",
     "err": "13.5",
     "fg_pct": "45.4",
     "tres_pct": "34.5",
@@ -116,7 +116,7 @@
         "reb": "4.8",
         "ast": "4.3",
         "rb": "1.0",
-        "toco": "1.3",
+        "toco": "1.2",
         "fg_pct": "46.3",
         "tres_pct": "39.3",
         "ll_pct": "78.0",
@@ -1773,5 +1773,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-22T08:57:41.767Z"
+  "atualizado_em": "2026-12-22T16:50:05.437Z"
 }
