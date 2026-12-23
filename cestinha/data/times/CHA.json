@@ -164,7 +164,10 @@
       "experiencia": 5,
       "universidade": "Michigan",
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "29.6",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-22T16:49:48.759Z"
+  "atualizado_em": "2026-12-23T02:24:10.387Z"
 }

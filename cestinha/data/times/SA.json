@@ -52,10 +52,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 28,
         "min": "31.7",
@@ -170,10 +167,7 @@
       "experiencia": 7,
       "universidade": "Florida State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 28,
         "min": "31.4",
@@ -1784,5 +1778,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-22T16:50:03.781Z"
+  "atualizado_em": "2026-12-23T02:24:29.880Z"
 }

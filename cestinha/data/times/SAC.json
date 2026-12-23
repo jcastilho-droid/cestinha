@@ -139,7 +139,10 @@
       "experiencia": 11,
       "universidade": "Gonzaga",
       "pais": "Lithuania",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 27,
         "min": "31.2",
@@ -338,7 +341,10 @@
       "experiencia": 3,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "16.5",
@@ -422,7 +428,10 @@
       "experiencia": 3,
       "universidade": "Bowling Green",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "9.7",
@@ -1736,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-22T16:50:03.218Z"
+  "atualizado_em": "2026-12-23T02:24:29.220Z"
 }

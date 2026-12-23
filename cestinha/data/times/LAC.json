@@ -55,10 +55,7 @@
       "experiencia": 8,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "32.2",
@@ -142,7 +139,10 @@
       "experiencia": 0,
       "universidade": "Illinois",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 28,
         "min": "21.6",
@@ -227,7 +227,7 @@
       "universidade": "Kentucky",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1742,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-22T16:49:54.739Z"
+  "atualizado_em": "2026-12-23T02:24:17.311Z"
 }

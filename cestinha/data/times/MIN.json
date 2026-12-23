@@ -195,7 +195,10 @@
       "experiencia": 3,
       "universidade": "Illinois",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "24.8",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-22T16:49:58.024Z"
+  "atualizado_em": "2026-12-23T02:24:21.798Z"
 }

@@ -137,7 +137,7 @@
       "universidade": "Auburn",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -195,7 +195,10 @@
       "experiencia": 5,
       "universidade": "LSU",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "24.1",
@@ -251,7 +254,10 @@
       "experiencia": 13,
       "universidade": "Oklahoma State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "22.3",
@@ -307,10 +313,7 @@
       "experiencia": 14,
       "universidade": "Pittsburgh",
       "pais": "New Zealand",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 11,
         "min": "13.3",
@@ -1736,5 +1739,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-22T16:49:53.140Z"
+  "atualizado_em": "2026-12-23T02:24:15.952Z"
 }
