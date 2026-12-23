@@ -34,7 +34,7 @@
     "ast": "26.3",
     "rb": "7.5",
     "toco": "5.0",
-    "err": "15.2",
+    "err": "15.3",
     "fg_pct": "46.6",
     "tres_pct": "36.8",
     "ll_pct": "83.4"
@@ -1829,5 +1829,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-23T10:05:02.181Z"
+  "atualizado_em": "2026-12-23T17:21:20.510Z"
 }

@@ -226,10 +226,7 @@
       "experiencia": 6,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 28,
         "min": "25.8",
@@ -1793,5 +1790,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-23T10:04:55.435Z"
+  "atualizado_em": "2026-12-23T17:21:13.673Z"
 }

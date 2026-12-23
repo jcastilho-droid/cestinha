@@ -37,7 +37,7 @@
     "ast": "24.4",
     "rb": "7.5",
     "toco": "3.8",
-    "err": "15.4",
+    "err": "15.5",
     "fg_pct": "44.7",
     "tres_pct": "34.0",
     "ll_pct": "76.2"
@@ -318,7 +318,7 @@
         "jogos": 11,
         "min": "13.2",
         "pts": "4.6",
-        "reb": "0.8",
+        "reb": "0.7",
         "ast": "1.5",
         "rb": "0.5",
         "toco": "0.1",
@@ -1745,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-23T10:05:08.392Z"
+  "atualizado_em": "2026-12-23T17:21:26.752Z"
 }

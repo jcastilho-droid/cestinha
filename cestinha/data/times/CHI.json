@@ -341,7 +341,10 @@
       "experiencia": 7,
       "universidade": "Florida State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "20.1",
@@ -1796,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-23T10:04:56.486Z"
+  "atualizado_em": "2026-12-23T17:21:14.847Z"
 }
