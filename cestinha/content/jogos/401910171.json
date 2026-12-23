@@ -1,0 +1,52 @@
+{
+  "titulo": "Flagg comanda o Mavericks e supera noite quente de Podziemski e Gui Santos",
+  "subtitulo": "Dallas vence o Warriors, sem Curry, por 128 a 118",
+  "corpo": "Um dia depois de completar 20 anos, Cooper Flagg ganhou o presente em quadra: 29 pts, 8 reb, 7 ast na vitória do Mavericks por 128 a 118 sobre o Warriors, em San Francisco.\n\nO Warriors, sem Stephen Curry, até resistiu no primeiro quarto. Mas Dallas ficou na frente durante todo o segundo tempo e chegou a abrir 17 pontos. Max Christie fez 22 pts, com seis bolas de três, e Zaccharie Risacher somou 20 pts.\n\nDo outro lado, Brandin Podziemski foi brabo: 29 pts, 11 ast e sete bolas de três. O brasileiro Gui Santos também apareceu bem, com 18 pts, 3 reb, 3 ast em 27 minutos e quatro bolas de três.\n\n**E agora?** O Mavericks vai a 17-11 e abre 2 a 0 na série da temporada. O Warriors cai para 15-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Mavericks",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Max Christie",
+    "Zaccharie Risacher",
+    "Brandin Podziemski",
+    "Gui Santos"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Mavericks chega a 17-11 com a segunda vitória seguida, e o Warriors cai para 15-14.",
+  "notas": [
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 9,
+      "comentario": "29 pts, 8 reb, 7 ast um dia após o aniversário"
+    },
+    {
+      "jogador": "Brandin Podziemski",
+      "nota": 8.5,
+      "comentario": "29 pts, 11 ast e sete bolas de três"
+    },
+    {
+      "jogador": "Max Christie",
+      "nota": 8,
+      "comentario": "22 pts com seis bolas de três"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 7.5,
+      "comentario": "18 pts, com 4 de 6 nas bolas de três"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910171",
+    "data_rodada": "2026-12-22"
+  },
+  "escrito_em": "2026-12-23T10:06:28.902Z"
+}

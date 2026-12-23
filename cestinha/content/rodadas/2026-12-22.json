@@ -1,0 +1,36 @@
+{
+  "titulo": "Flagg brilha, Pistons chove de três e Quickley faz 40 na derrota",
+  "subtitulo": "Os 3 jogos da terça-feira, 22 de dezembro",
+  "corpo": "E aí, aqui é o Cestinha. Terça curtinha, com três jogos, mas teve Flagg comandando Dallas, brasileiro com a mão quente e uma noite de 40 pontos que não valeu vitória.\n\n- **Mavericks 128 a 118 Warriors**: Cooper Flagg fez 29 pts, 8 reb, 7 ast um dia depois de completar 20 anos. Sem Curry, o Warriors teve 29 pts, 11 ast de Brandin Podziemski e 18 pts do brasileiro Gui Santos.\n- **Pistons 127 a 117 Thunder**: Detroit meteu 20 bolas de três fora de casa. Duncan Robinson fez 22 pts e Daniss Jenkins, 21 pts. Shai Gilgeous-Alexander respondeu com 31 pts.\n- **Wizards 109 a 102 Raptors**: virada no último quarto, com 23 pts de AJ Dybantsa e 23 pts de Kyshawn George.\n\n**Destaque da noite:** Immanuel Quickley, com 40 pts, 6 ast e 16 de 16 nos lances livres. O Raptors perdeu, mas a atuação foi de respeito.",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Mavericks",
+    "Warriors",
+    "Pistons",
+    "Thunder",
+    "Wizards",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Brandin Podziemski",
+    "Gui Santos",
+    "Duncan Robinson",
+    "Daniss Jenkins",
+    "Shai Gilgeous-Alexander",
+    "AJ Dybantsa",
+    "Kyshawn George",
+    "Immanuel Quickley"
+  ],
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-22"
+  },
+  "escrito_em": "2026-12-23T10:06:25.687Z"
+}

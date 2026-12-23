@@ -1,0 +1,52 @@
+{
+  "titulo": "Pistons mete 20 bolas de três e derruba o Thunder em Oklahoma City",
+  "subtitulo": "Vitória por 127 a 117 em duelo de times desfalcados",
+  "corpo": "Choveu bola de três em Oklahoma City. O Pistons acertou 20 de 42 do perímetro e venceu o Thunder por 127 a 117, em um duelo de times desfalcados.\n\nDuncan Robinson foi o cestinha de Detroit, com 22 pts, 5 reb, e Daniss Jenkins fez 21 pts, 6 ast. Os dois acertaram cinco bolas de três cada. Ausar Thompson comandou a criação: 12 pts, 13 ast. No total, o Pistons deu 36 assistências.\n\nShai Gilgeous-Alexander fez 31 pts, mas precisou de 27 arremessos. Isaiah Hartenstein ajudou com 19 pts, 12 reb.\n\nDetroit abriu 16 pontos no terceiro quarto e viu o Thunder encostar em dois no último. Não deixou virar, e Robinson matou o jogo de três a 1min03 do fim.\n\n**E agora?** O Pistons vai a 17-12 e lidera a Divisão Central. O Thunder fica com 15-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Pistons",
+    "Thunder"
+  ],
+  "jogadores": [
+    "Duncan Robinson",
+    "Daniss Jenkins",
+    "Ausar Thompson",
+    "Shai Gilgeous-Alexander",
+    "Isaiah Hartenstein"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Pistons segue na ponta da Divisão Central, e o Thunder fica só uma vitória acima dos 50%.",
+  "notas": [
+    {
+      "jogador": "Duncan Robinson",
+      "nota": 8.5,
+      "comentario": "22 pts e a bola de três que fechou a conta"
+    },
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 8.5,
+      "comentario": "21 pts, 6 ast e cinco bolas de três"
+    },
+    {
+      "jogador": "Ausar Thompson",
+      "nota": 8,
+      "comentario": "12 pts, 13 ast organizando o time"
+    },
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 7,
+      "comentario": "31 pts, mas só 10 de 27 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910170",
+    "data_rodada": "2026-12-22"
+  },
+  "escrito_em": "2026-12-23T10:06:25.665Z"
+}

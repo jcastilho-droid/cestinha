@@ -1,0 +1,52 @@
+{
+  "titulo": "Wizards vira no último quarto e estraga a noite de 40 pontos de Quickley",
+  "subtitulo": "Vitória por 109 a 102 sobre o Raptors em Washington",
+  "corpo": "Immanuel Quickley fez de tudo, mas quem comemorou foi o Wizards: 109 a 102 sobre o Raptors, em Washington. O time da casa abriu 16 pontos ainda no primeiro quarto, deixou a vantagem escapar e chegou a perder por 7 no começo do último período. Aí reagiu e venceu a parcial final por 31 a 19.\n\nAJ Dybantsa (23 pts, 6 reb, 5 ast) e Kyshawn George (23 pts, 5 reb, 3 ast) puxaram o ataque. Anthony Davis dominou os rebotes, com 15 pts, 16 reb, e Trae Young distribuiu o jogo: 12 pts, 11 ast.\n\nQuickley terminou com 40 pts, 6 ast e 16 de 16 nos lances livres. Faltou ajuda: o Raptors acertou só 37% dos arremessos.\n\n**E agora?** O Wizards vai a 11-19 e lidera a série da temporada por 2 a 1. O Raptors cai para 12-17.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Wizards",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Immanuel Quickley",
+    "AJ Dybantsa",
+    "Kyshawn George",
+    "Anthony Davis",
+    "Trae Young"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Wizards chega a 11-19 e encosta no Raptors, que agora tem 12-17.",
+  "notas": [
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 9,
+      "comentario": "40 pts e perfeito nos lances livres, mesmo na derrota"
+    },
+    {
+      "jogador": "AJ Dybantsa",
+      "nota": 8.5,
+      "comentario": "23 pts em só 15 arremessos"
+    },
+    {
+      "jogador": "Anthony Davis",
+      "nota": 8.5,
+      "comentario": "15 pts, 16 reb e três tocos"
+    },
+    {
+      "jogador": "RJ Barrett",
+      "nota": 4,
+      "comentario": "Acertou só 4 de 16 arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910169",
+    "data_rodada": "2026-12-22"
+  },
+  "escrito_em": "2026-12-23T10:06:25.664Z"
+}

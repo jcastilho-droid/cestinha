@@ -1,0 +1,31 @@
+{
+  "titulo": "Celtics tenta a décima seguida contra o Trail Blazers de Avdija",
+  "subtitulo": "Trail Blazers x Celtics, 21h30",
+  "corpo": "Se você só puder ver um jogo nesta quarta, fique com Trail Blazers x Celtics, às 21h30 de Brasília, em Boston. O Celtics é o líder do Leste, com 21-8, e vem de nove vitórias seguidas. Jayson Tatum puxa a fila, com médias de 27,7 pts, 7,2 reb e 6,9 ast por jogo.\n\nO Trail Blazers (17-12, sétimo no Oeste) chega em fase pior, com 4-6 nos últimos 10 e sem Damian Lillard, fora por lesão. A esperança é Deni Avdija, que faz de tudo: 23,3 pts, 7,4 reb e 6,3 ast por jogo.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Trail Blazers",
+    "Celtics"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Damian Lillard",
+    "Deni Avdija"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "id_jogo": "401910175",
+  "motivos": [
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Jayson Tatum e Deni Avdija, dois alas que pontuam, pegam rebote e criam para os companheiros.",
+  "alertas": [],
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-23"
+  },
+  "escrito_em": "2026-12-23T10:06:25.686Z"
+}
