@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 14,
-    "v": 10,
+    "posicao": 13,
+    "v": 11,
     "d": 19,
-    "pct": ".345",
-    "atras": "11",
-    "sequencia": "L1",
-    "casa": "5-8",
+    "pct": ".367",
+    "atras": "10.5",
+    "sequencia": "W1",
+    "casa": "6-8",
     "fora": "5-11",
-    "ultimos10": "3-7",
+    "ultimos10": "4-6",
     "pontos_pro": "108.8",
-    "pontos_contra": "115.2",
-    "saldo": "-6.4"
+    "pontos_contra": "114.7",
+    "saldo": "-5.9"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -1032,9 +1032,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 102
+      },
+      "resultado": "V"
     },
     {
       "id": "401910174",
@@ -1767,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-23T02:24:31.731Z"
+  "atualizado_em": "2026-12-23T10:05:10.906Z"
 }

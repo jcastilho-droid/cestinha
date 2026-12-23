@@ -15,16 +15,16 @@
     "sigla": "GS",
     "posicao": 10,
     "v": 15,
-    "d": 13,
-    "pct": ".536",
-    "atras": "8.5",
-    "sequencia": "W1",
-    "casa": "10-2",
+    "d": 14,
+    "pct": ".517",
+    "atras": "9",
+    "sequencia": "L1",
+    "casa": "10-3",
     "fora": "5-11",
     "ultimos10": "5-5",
-    "pontos_pro": "113.2",
-    "pontos_contra": "113.2",
-    "saldo": "0.0"
+    "pontos_pro": "113.4",
+    "pontos_contra": "113.7",
+    "saldo": "-0.3"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -1017,9 +1017,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 128
+      },
+      "resultado": "D"
     },
     {
       "id": "401910186",
@@ -1766,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-23T02:24:15.177Z"
+  "atualizado_em": "2026-12-23T10:04:58.998Z"
 }

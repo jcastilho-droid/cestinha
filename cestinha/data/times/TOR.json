@@ -15,16 +15,16 @@
     "sigla": "TOR",
     "posicao": 9,
     "v": 12,
-    "d": 16,
-    "pct": ".429",
-    "atras": "8.5",
-    "sequencia": "W2",
+    "d": 17,
+    "pct": ".414",
+    "atras": "9",
+    "sequencia": "L1",
     "casa": "7-8",
-    "fora": "5-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "111.9",
-    "pontos_contra": "111.5",
-    "saldo": "+0.4"
+    "fora": "5-9",
+    "ultimos10": "4-6",
+    "pontos_pro": "111.6",
+    "pontos_contra": "111.4",
+    "saldo": "+0.2"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1024,9 +1024,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 109
+      },
+      "resultado": "D"
     },
     {
       "id": "401910180",
@@ -1773,5 +1776,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-23T02:24:30.441Z"
+  "atualizado_em": "2026-12-23T10:05:09.408Z"
 }

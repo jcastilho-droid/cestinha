@@ -14,17 +14,17 @@
     "id": "6",
     "sigla": "DAL",
     "posicao": 6,
-    "v": 16,
+    "v": 17,
     "d": 11,
-    "pct": ".593",
-    "atras": "7",
-    "sequencia": "W1",
+    "pct": ".607",
+    "atras": "6.5",
+    "sequencia": "W2",
     "casa": "10-5",
-    "fora": "6-6",
+    "fora": "7-6",
     "ultimos10": "6-4",
-    "pontos_pro": "113.7",
-    "pontos_contra": "111.7",
-    "saldo": "+2.0"
+    "pontos_pro": "114.3",
+    "pontos_contra": "111.9",
+    "saldo": "+2.4"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -1004,9 +1004,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 128,
+        "adversario": 118
+      },
+      "resultado": "V"
     },
     {
       "id": "401910185",
@@ -1767,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-23T02:24:12.816Z"
+  "atualizado_em": "2026-12-23T10:04:57.464Z"
 }

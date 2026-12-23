@@ -1,12 +1,12 @@
 {
   "data_rodada": "2026-12-22",
-  "coletado_em": "2026-12-23T02:24:06.528Z",
+  "coletado_em": "2026-12-23T10:04:52.178Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910169",
       "inicio_utc": "2026-12-23T00:00Z",
-      "status": "em_andamento",
+      "status": "final",
       "periodo": 4,
       "casa": {
         "id": "27",
@@ -15,8 +15,8 @@
         "nome_curto": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
-        "placar": 94,
-        "campanha": "10-19"
+        "placar": 109,
+        "campanha": "11-19"
       },
       "visitante": {
         "id": "28",
@@ -25,15 +25,15 @@
         "nome_curto": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "cor": "#d91244",
-        "placar": 91,
-        "campanha": "12-16"
+        "placar": 102,
+        "campanha": "12-17"
       }
     },
     {
       "id": "401910170",
       "inicio_utc": "2026-12-23T01:00Z",
-      "status": "em_andamento",
-      "periodo": 2,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "25",
         "sigla": "OKC",
@@ -41,8 +41,8 @@
         "nome_curto": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
         "cor": "#007ac1",
-        "placar": 60,
-        "campanha": "15-13"
+        "placar": 117,
+        "campanha": "15-14"
       },
       "visitante": {
         "id": "8",
@@ -51,15 +51,15 @@
         "nome_curto": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
         "cor": "#1d428a",
-        "placar": 69,
-        "campanha": "16-12"
+        "placar": 127,
+        "campanha": "17-12"
       }
     },
     {
       "id": "401910171",
       "inicio_utc": "2026-12-23T03:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "9",
         "sigla": "GS",
@@ -67,8 +67,8 @@
         "nome_curto": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "cor": "#fdb927",
-        "placar": 0,
-        "campanha": "15-13"
+        "placar": 118,
+        "campanha": "15-14"
       },
       "visitante": {
         "id": "6",
@@ -77,8 +77,8 @@
         "nome_curto": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
         "cor": "#0064b1",
-        "placar": 0,
-        "campanha": "16-11"
+        "placar": 128,
+        "campanha": "17-11"
       }
     }
   ]

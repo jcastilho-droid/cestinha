@@ -14,17 +14,17 @@
     "id": "8",
     "sigla": "DET",
     "posicao": 5,
-    "v": 16,
+    "v": 17,
     "d": 12,
-    "pct": ".571",
-    "atras": "4.5",
-    "sequencia": "L1",
+    "pct": ".586",
+    "atras": "4",
+    "sequencia": "W1",
     "casa": "7-7",
-    "fora": "9-5",
-    "ultimos10": "4-6",
-    "pontos_pro": "111.0",
-    "pontos_contra": "107.3",
-    "saldo": "+3.7"
+    "fora": "10-5",
+    "ultimos10": "5-5",
+    "pontos_pro": "111.6",
+    "pontos_contra": "107.6",
+    "saldo": "+4.0"
   },
   "divisao": {
     "nome": "Central",
@@ -1031,9 +1031,12 @@
         "sigla": "OKC",
         "nome_curto": "Thunder"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 127,
+        "adversario": 117
+      },
+      "resultado": "V"
     },
     {
       "id": "401910172",
@@ -1780,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-23T02:24:14.367Z"
+  "atualizado_em": "2026-12-23T10:04:58.557Z"
 }
