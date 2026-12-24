@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 26,
-    "pct": ".161",
-    "atras": "17",
-    "sequencia": "L8",
-    "casa": "4-12",
+    "d": 27,
+    "pct": ".156",
+    "atras": "18",
+    "sequencia": "L9",
+    "casa": "4-13",
     "fora": "1-14",
-    "ultimos10": "2-8",
-    "pontos_pro": "109.6",
-    "pontos_contra": "120.4",
-    "saldo": "-10.8"
+    "ultimos10": "1-9",
+    "pontos_pro": "109.2",
+    "pontos_contra": "119.9",
+    "saldo": "-10.7"
   },
   "divisao": {
     "nome": "Central",
@@ -1101,9 +1101,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 96,
+        "adversario": 104
+      },
+      "resultado": "D"
     },
     {
       "id": "401910199",
@@ -1808,5 +1811,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-24T03:17:59.222Z"
+  "atualizado_em": "2026-12-24T10:05:01.117Z"
 }

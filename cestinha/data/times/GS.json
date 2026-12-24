@@ -15,16 +15,16 @@
     "sigla": "GS",
     "posicao": 10,
     "v": 15,
-    "d": 14,
-    "pct": ".517",
-    "atras": "9.5",
-    "sequencia": "L1",
+    "d": 15,
+    "pct": ".500",
+    "atras": "10",
+    "sequencia": "L2",
     "casa": "10-3",
-    "fora": "5-11",
-    "ultimos10": "5-5",
-    "pontos_pro": "113.4",
+    "fora": "5-12",
+    "ultimos10": "4-6",
+    "pontos_pro": "113.2",
     "pontos_contra": "113.7",
-    "saldo": "-0.3"
+    "saldo": "-0.5"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -1025,9 +1025,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 114
+      },
+      "resultado": "D"
     },
     {
       "id": "401909101",
@@ -1760,5 +1763,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-24T03:17:54.684Z"
+  "atualizado_em": "2026-12-24T10:04:57.718Z"
 }

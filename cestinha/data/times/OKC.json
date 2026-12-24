@@ -14,17 +14,17 @@
     "id": "25",
     "sigla": "OKC",
     "posicao": 9,
-    "v": 15,
+    "v": 16,
     "d": 14,
-    "pct": ".517",
-    "atras": "9.5",
-    "sequencia": "L1",
+    "pct": ".533",
+    "atras": "9",
+    "sequencia": "W1",
     "casa": "8-5",
-    "fora": "7-9",
-    "ultimos10": "5-5",
-    "pontos_pro": "113.4",
-    "pontos_contra": "111.3",
-    "saldo": "+2.1"
+    "fora": "8-9",
+    "ultimos10": "6-4",
+    "pontos_pro": "113.2",
+    "pontos_contra": "110.8",
+    "saldo": "+2.4"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -1057,9 +1057,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 108,
+        "adversario": 98
+      },
+      "resultado": "V"
     },
     {
       "id": "401909100",
@@ -1792,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-24T03:18:01.924Z"
+  "atualizado_em": "2026-12-24T10:05:03.067Z"
 }

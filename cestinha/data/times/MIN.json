@@ -14,16 +14,16 @@
     "id": "16",
     "sigla": "MIN",
     "posicao": 4,
-    "v": 20,
+    "v": 21,
     "d": 10,
-    "pct": ".667",
-    "atras": "5",
-    "sequencia": "L3",
+    "pct": ".677",
+    "atras": "4.5",
+    "sequencia": "W1",
     "casa": "10-7",
-    "fora": "10-3",
+    "fora": "11-3",
     "ultimos10": "6-4",
-    "pontos_pro": "115.9",
-    "pontos_contra": "108.9",
+    "pontos_pro": "115.5",
+    "pontos_contra": "108.5",
     "saldo": "+7.0"
   },
   "divisao": null,
@@ -1037,9 +1037,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 96
+      },
+      "resultado": "V"
     },
     {
       "id": "401909100",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-24T03:17:59.878Z"
+  "atualizado_em": "2026-12-24T10:05:01.636Z"
 }

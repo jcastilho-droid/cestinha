@@ -14,17 +14,17 @@
     "id": "12",
     "sigla": "LAC",
     "posicao": 14,
-    "v": 5,
+    "v": 6,
     "d": 23,
-    "pct": ".179",
-    "atras": "19",
-    "sequencia": "L8",
-    "casa": "4-9",
+    "pct": ".207",
+    "atras": "18.5",
+    "sequencia": "W1",
+    "casa": "5-9",
     "fora": "1-14",
-    "ultimos10": "1-9",
-    "pontos_pro": "108.1",
-    "pontos_contra": "116.1",
-    "saldo": "-8.0"
+    "ultimos10": "2-8",
+    "pontos_pro": "108.3",
+    "pontos_contra": "115.8",
+    "saldo": "-7.5"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -993,9 +993,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401910194",
@@ -1742,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-24T03:17:56.603Z"
+  "atualizado_em": "2026-12-24T10:04:59.155Z"
 }

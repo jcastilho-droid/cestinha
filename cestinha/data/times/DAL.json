@@ -14,13 +14,13 @@
     "id": "6",
     "sigla": "DAL",
     "posicao": 6,
-    "v": 17,
+    "v": 18,
     "d": 11,
-    "pct": ".607",
-    "atras": "7",
-    "sequencia": "W2",
+    "pct": ".621",
+    "atras": "6.5",
+    "sequencia": "W3",
     "casa": "10-5",
-    "fora": "7-6",
+    "fora": "8-6",
     "ultimos10": "6-4",
     "pontos_pro": "114.3",
     "pontos_contra": "111.9",
@@ -1027,9 +1027,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 111
+      },
+      "resultado": "V"
     },
     {
       "id": "401910193",
@@ -1776,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-24T03:17:52.816Z"
+  "atualizado_em": "2026-12-24T10:04:56.253Z"
 }

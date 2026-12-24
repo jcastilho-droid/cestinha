@@ -14,17 +14,17 @@
     "id": "29",
     "sigla": "MEM",
     "posicao": 5,
-    "v": 20,
+    "v": 21,
     "d": 11,
-    "pct": ".645",
-    "atras": "5.5",
-    "sequencia": "W1",
-    "casa": "8-8",
+    "pct": ".656",
+    "atras": "5",
+    "sequencia": "W2",
+    "casa": "9-8",
     "fora": "12-3",
-    "ultimos10": "5-5",
-    "pontos_pro": "114.7",
-    "pontos_contra": "108.9",
-    "saldo": "+5.8"
+    "ultimos10": "6-4",
+    "pontos_pro": "115.5",
+    "pontos_contra": "108.8",
+    "saldo": "+6.7"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -1116,9 +1116,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 141,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910194",
@@ -1823,5 +1826,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-24T03:17:57.979Z"
+  "atualizado_em": "2026-12-24T10:05:00.149Z"
 }

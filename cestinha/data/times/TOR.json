@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "28",
     "sigla": "TOR",
-    "posicao": 10,
+    "posicao": 11,
     "v": 12,
-    "d": 17,
-    "pct": ".414",
-    "atras": "9",
-    "sequencia": "L1",
+    "d": 18,
+    "pct": ".400",
+    "atras": "10",
+    "sequencia": "L2",
     "casa": "7-8",
-    "fora": "5-9",
+    "fora": "5-10",
     "ultimos10": "4-6",
-    "pontos_pro": "111.6",
-    "pontos_contra": "111.4",
-    "saldo": "+0.2"
+    "pontos_pro": "111.3",
+    "pontos_contra": "112.4",
+    "saldo": "-1.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1044,9 +1044,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 141
+      },
+      "resultado": "D"
     },
     {
       "id": "401910191",
@@ -1779,5 +1782,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-24T03:18:07.498Z"
+  "atualizado_em": "2026-12-24T10:05:06.592Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "LAL",
     "posicao": 2,
     "v": 23,
-    "d": 6,
-    "pct": ".793",
-    "atras": "1.5",
-    "sequencia": "W5",
-    "casa": "10-3",
+    "d": 7,
+    "pct": ".767",
+    "atras": "2",
+    "sequencia": "L1",
+    "casa": "10-4",
     "fora": "13-3",
-    "ultimos10": "8-2",
-    "pontos_pro": "117.4",
-    "pontos_contra": "111.7",
-    "saldo": "+5.7"
+    "ultimos10": "7-3",
+    "pontos_pro": "117.1",
+    "pontos_contra": "112.4",
+    "saldo": "+4.7"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -55,7 +55,10 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "Slovenia",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "36.4",
@@ -1054,9 +1057,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 110,
+        "adversario": 132
+      },
+      "resultado": "D"
     },
     {
       "id": "401909099",
@@ -1789,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-24T03:17:57.157Z"
+  "atualizado_em": "2026-12-24T10:04:59.628Z"
 }

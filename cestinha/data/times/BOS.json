@@ -14,17 +14,17 @@
     "id": "2",
     "sigla": "BOS",
     "posicao": 1,
-    "v": 21,
+    "v": 22,
     "d": 8,
-    "pct": ".724",
+    "pct": ".733",
     "atras": "-",
-    "sequencia": "W9",
-    "casa": "11-2",
+    "sequencia": "W10",
+    "casa": "12-2",
     "fora": "10-6",
-    "ultimos10": "9-1",
-    "pontos_pro": "113.8",
+    "ultimos10": "10-0",
+    "pontos_pro": "113.6",
     "pontos_contra": "104.5",
-    "saldo": "+9.3"
+    "saldo": "+9.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1044,9 +1044,12 @@
         "sigla": "POR",
         "nome_curto": "Trail Blazers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401909098",
@@ -1779,5 +1782,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-24T03:17:48.632Z"
+  "atualizado_em": "2026-12-24T10:04:53.792Z"
 }

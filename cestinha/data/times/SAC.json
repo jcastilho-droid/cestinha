@@ -15,16 +15,16 @@
     "sigla": "SAC",
     "posicao": 15,
     "v": 4,
-    "d": 24,
-    "pct": ".143",
-    "atras": "20",
-    "sequencia": "L2",
-    "casa": "2-13",
+    "d": 25,
+    "pct": ".138",
+    "atras": "20.5",
+    "sequencia": "L3",
+    "casa": "2-14",
     "fora": "2-11",
     "ultimos10": "2-8",
-    "pontos_pro": "106.6",
-    "pontos_contra": "118.8",
-    "saldo": "-12.2"
+    "pontos_pro": "106.8",
+    "pontos_contra": "118.7",
+    "saldo": "-11.9"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -990,9 +990,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 117
+      },
+      "resultado": "D"
     },
     {
       "id": "401910200",
@@ -1739,5 +1742,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-24T03:18:05.682Z"
+  "atualizado_em": "2026-12-24T10:05:05.524Z"
 }

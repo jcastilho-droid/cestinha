@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 11,
-    "v": 12,
+    "posicao": 10,
+    "v": 13,
     "d": 17,
-    "pct": ".414",
+    "pct": ".433",
     "atras": "9",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "6-7",
-    "fora": "6-9",
-    "ultimos10": "6-4",
-    "pontos_pro": "113.9",
-    "pontos_contra": "113.8",
-    "saldo": "+0.1"
+    "fora": "7-9",
+    "ultimos10": "7-3",
+    "pontos_pro": "113.8",
+    "pontos_contra": "112.7",
+    "saldo": "+1.1"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 4
+    "posicao": 3
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -1064,9 +1064,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 82
+      },
+      "resultado": "V"
     },
     {
       "id": "401910189",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-24T03:17:55.982Z"
+  "atualizado_em": "2026-12-24T10:04:58.680Z"
 }
