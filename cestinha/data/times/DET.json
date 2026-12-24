@@ -15,16 +15,16 @@
     "sigla": "DET",
     "posicao": 5,
     "v": 17,
-    "d": 12,
-    "pct": ".586",
-    "atras": "4",
-    "sequencia": "W1",
+    "d": 13,
+    "pct": ".567",
+    "atras": "4.5",
+    "sequencia": "L1",
     "casa": "7-7",
-    "fora": "10-5",
-    "ultimos10": "5-5",
-    "pontos_pro": "111.6",
-    "pontos_contra": "107.6",
-    "saldo": "+4.0"
+    "fora": "10-6",
+    "ultimos10": "4-6",
+    "pontos_pro": "111.3",
+    "pontos_contra": "108.3",
+    "saldo": "+3.0"
   },
   "divisao": {
     "nome": "Central",
@@ -1048,9 +1048,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401910192",
@@ -1783,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-23T17:21:17.112Z"
+  "atualizado_em": "2026-12-24T03:17:54.187Z"
 }

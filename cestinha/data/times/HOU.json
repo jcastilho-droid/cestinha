@@ -14,17 +14,17 @@
     "id": "10",
     "sigla": "HOU",
     "posicao": 3,
-    "v": 21,
+    "v": 22,
     "d": 8,
-    "pct": ".724",
+    "pct": ".733",
     "atras": "3",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "14-2",
-    "fora": "7-6",
+    "fora": "8-6",
     "ultimos10": "7-3",
-    "pontos_pro": "118.0",
-    "pontos_contra": "109.4",
-    "saldo": "+8.6"
+    "pontos_pro": "118.2",
+    "pontos_contra": "109.0",
+    "saldo": "+9.2"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -195,10 +195,7 @@
       "experiencia": 5,
       "universidade": "LSU",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 29,
         "min": "24.1",
@@ -254,10 +251,7 @@
       "experiencia": 13,
       "universidade": "Oklahoma State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "22.3",
@@ -1004,9 +998,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 124,
+        "adversario": 97
+      },
+      "resultado": "V"
     },
     {
       "id": "401910195",
@@ -1739,5 +1736,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-23T17:21:18.363Z"
+  "atualizado_em": "2026-12-24T03:17:55.480Z"
 }

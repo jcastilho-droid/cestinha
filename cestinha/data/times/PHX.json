@@ -17,7 +17,7 @@
     "v": 15,
     "d": 14,
     "pct": ".517",
-    "atras": "9",
+    "atras": "9.5",
     "sequencia": "W5",
     "casa": "7-8",
     "fora": "8-6",
@@ -114,10 +114,7 @@
       "experiencia": 8,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 29,
         "min": "29.8",
@@ -1761,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-23T17:21:25.603Z"
+  "atualizado_em": "2026-12-24T03:18:04.245Z"
 }

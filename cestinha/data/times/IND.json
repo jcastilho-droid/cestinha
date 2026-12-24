@@ -28,7 +28,7 @@
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 4
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -198,10 +198,7 @@
       "experiencia": 11,
       "universidade": null,
       "pais": "Bosnia & Herzegovina",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "25.9",
@@ -288,10 +285,7 @@
       "experiencia": 12,
       "universidade": "Arizona",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "15.1",
@@ -432,7 +426,7 @@
       "universidade": "Purdue",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -549,10 +543,7 @@
       "experiencia": 3,
       "universidade": "Kansas",
       "pais": "Australia",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 2,
         "min": "8.5",
@@ -1808,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-23T17:21:18.868Z"
+  "atualizado_em": "2026-12-24T03:17:55.982Z"
 }

@@ -317,7 +317,7 @@
       "universidade": "Tennessee",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1808,5 +1808,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-23T17:21:21.751Z"
+  "atualizado_em": "2026-12-24T03:17:59.222Z"
 }

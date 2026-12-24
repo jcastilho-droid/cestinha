@@ -13,17 +13,17 @@
   "classificacao": {
     "id": "17",
     "sigla": "BKN",
-    "posicao": 12,
+    "posicao": 13,
     "v": 11,
-    "d": 18,
-    "pct": ".379",
-    "atras": "10",
-    "sequencia": "W2",
-    "casa": "4-10",
+    "d": 19,
+    "pct": ".367",
+    "atras": "10.5",
+    "sequencia": "L1",
+    "casa": "4-11",
     "fora": "7-8",
     "ultimos10": "6-4",
-    "pontos_pro": "110.5",
-    "pontos_contra": "114.9",
+    "pontos_pro": "109.8",
+    "pontos_contra": "114.2",
     "saldo": "-4.4"
   },
   "divisao": {
@@ -1055,9 +1055,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 90,
+        "adversario": 94
+      },
+      "resultado": "D"
     },
     {
       "id": "401910190",
@@ -1790,5 +1793,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-23T17:21:13.673Z"
+  "atualizado_em": "2026-12-24T03:17:49.439Z"
 }

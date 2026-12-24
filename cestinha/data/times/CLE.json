@@ -14,17 +14,17 @@
     "id": "5",
     "sigla": "CLE",
     "posicao": 8,
-    "v": 13,
+    "v": 14,
     "d": 17,
-    "pct": ".433",
-    "atras": "8.5",
-    "sequencia": "W2",
+    "pct": ".452",
+    "atras": "8",
+    "sequencia": "W3",
     "casa": "9-8",
-    "fora": "4-9",
-    "ultimos10": "4-6",
-    "pontos_pro": "115.0",
-    "pontos_contra": "117.0",
-    "saldo": "-2.0"
+    "fora": "5-9",
+    "ultimos10": "5-5",
+    "pontos_pro": "115.3",
+    "pontos_contra": "116.8",
+    "saldo": "-1.5"
   },
   "divisao": {
     "nome": "Central",
@@ -195,10 +195,7 @@
       "experiencia": 5,
       "universidade": "UCLA",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "27.2",
@@ -339,7 +336,7 @@
       "universidade": "California",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1037,9 +1034,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 125,
+        "adversario": 112
+      },
+      "resultado": "V"
     },
     {
       "id": "401910196",
@@ -1758,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-23T17:21:15.414Z"
+  "atualizado_em": "2026-12-24T03:17:51.997Z"
 }

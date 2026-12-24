@@ -17,7 +17,7 @@
     "v": 20,
     "d": 11,
     "pct": ".645",
-    "atras": "5",
+    "atras": "5.5",
     "sequencia": "W1",
     "casa": "8-8",
     "fora": "12-3",
@@ -83,10 +83,7 @@
       "experiencia": 2,
       "universidade": "Washington State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 30,
         "min": "29.7",
@@ -226,10 +223,7 @@
       "experiencia": 3,
       "universidade": "Washington State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 31,
         "min": "25.1",
@@ -1829,5 +1823,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-23T17:21:20.510Z"
+  "atualizado_em": "2026-12-24T03:17:57.979Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 10,
-    "v": 12,
+    "posicao": 9,
+    "v": 13,
     "d": 17,
-    "pct": ".414",
-    "atras": "9",
-    "sequencia": "L2",
+    "pct": ".433",
+    "atras": "8.5",
+    "sequencia": "W1",
     "casa": "6-9",
-    "fora": "6-8",
+    "fora": "7-8",
     "ultimos10": "5-5",
-    "pontos_pro": "114.9",
-    "pontos_contra": "119.2",
-    "saldo": "-4.3"
+    "pontos_pro": "115.9",
+    "pontos_contra": "118.9",
+    "saldo": "-3.0"
   },
   "divisao": {
     "nome": "Central",
@@ -342,7 +342,7 @@
       "universidade": "Florida State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -373,7 +373,7 @@
       "universidade": null,
       "pais": "France",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1064,9 +1064,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 143,
+        "adversario": 110
+      },
+      "resultado": "V"
     },
     {
       "id": "401910192",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-23T17:21:14.847Z"
+  "atualizado_em": "2026-12-24T03:17:51.420Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "PHI",
     "posicao": 3,
     "v": 19,
-    "d": 10,
-    "pct": ".655",
-    "atras": "2",
-    "sequencia": "L1",
-    "casa": "11-5",
+    "d": 11,
+    "pct": ".633",
+    "atras": "2.5",
+    "sequencia": "L2",
+    "casa": "11-6",
     "fora": "8-5",
-    "ultimos10": "4-6",
-    "pontos_pro": "110.7",
-    "pontos_contra": "112.0",
-    "saldo": "-1.3"
+    "ultimos10": "3-7",
+    "pontos_pro": "110.3",
+    "pontos_contra": "112.4",
+    "saldo": "-2.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -425,10 +425,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 5,
         "min": "7.6",
@@ -1023,9 +1020,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 97,
+        "adversario": 124
+      },
+      "resultado": "D"
     },
     {
       "id": "401909099",
@@ -1758,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-23T17:21:25.089Z"
+  "atualizado_em": "2026-12-24T03:18:03.386Z"
 }

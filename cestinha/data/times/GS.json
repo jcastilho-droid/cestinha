@@ -17,7 +17,7 @@
     "v": 15,
     "d": 14,
     "pct": ".517",
-    "atras": "9",
+    "atras": "9.5",
     "sequencia": "L1",
     "casa": "10-3",
     "fora": "5-11",
@@ -55,10 +55,7 @@
       "experiencia": 18,
       "universidade": "Davidson",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 16,
         "min": "28.0",
@@ -369,10 +366,7 @@
       "experiencia": 20,
       "universidade": "Florida",
       "pais": "Dominican Republic",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "16.6",
@@ -400,10 +394,7 @@
       "experiencia": 15,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 21,
         "min": "25.9",
@@ -1769,5 +1760,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-23T17:21:17.739Z"
+  "atualizado_em": "2026-12-24T03:17:54.684Z"
 }

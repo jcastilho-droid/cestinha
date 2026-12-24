@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "30",
     "sigla": "CHA",
-    "posicao": 14,
-    "v": 10,
+    "posicao": 12,
+    "v": 11,
     "d": 18,
-    "pct": ".357",
-    "atras": "10.5",
-    "sequencia": "W1",
+    "pct": ".379",
+    "atras": "10",
+    "sequencia": "W2",
     "casa": "8-9",
-    "fora": "2-9",
+    "fora": "3-9",
     "ultimos10": "6-4",
-    "pontos_pro": "103.9",
-    "pontos_contra": "108.5",
-    "saldo": "-4.6"
+    "pontos_pro": "104.8",
+    "pontos_contra": "108.7",
+    "saldo": "-3.9"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -80,7 +80,10 @@
       "experiencia": 8,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "26.2",
@@ -136,7 +139,10 @@
       "experiencia": 9,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "29.0",
@@ -1012,9 +1018,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 114
+      },
+      "resultado": "V"
     },
     {
       "id": "401910188",
@@ -1761,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-23T17:21:14.277Z"
+  "atualizado_em": "2026-12-24T03:17:50.293Z"
 }

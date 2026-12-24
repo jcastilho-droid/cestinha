@@ -14,17 +14,17 @@
     "id": "1",
     "sigla": "ATL",
     "posicao": 4,
-    "v": 17,
+    "v": 18,
     "d": 11,
-    "pct": ".607",
-    "atras": "3.5",
-    "sequencia": "L1",
-    "casa": "7-6",
+    "pct": ".621",
+    "atras": "3",
+    "sequencia": "W1",
+    "casa": "8-6",
     "fora": "10-5",
     "ultimos10": "5-5",
-    "pontos_pro": "113.7",
-    "pontos_contra": "111.8",
-    "saldo": "+1.9"
+    "pontos_pro": "114.2",
+    "pontos_contra": "111.4",
+    "saldo": "+2.8"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -1011,9 +1011,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 102
+      },
+      "resultado": "V"
     },
     {
       "id": "401910188",
@@ -1760,5 +1763,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-23T17:21:12.435Z"
+  "atualizado_em": "2026-12-24T03:17:47.989Z"
 }

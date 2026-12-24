@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 13,
+    "posicao": 14,
     "v": 11,
-    "d": 19,
-    "pct": ".367",
-    "atras": "10.5",
-    "sequencia": "W1",
-    "casa": "6-8",
+    "d": 20,
+    "pct": ".355",
+    "atras": "11",
+    "sequencia": "L1",
+    "casa": "6-9",
     "fora": "5-11",
     "ultimos10": "4-6",
-    "pontos_pro": "108.8",
-    "pontos_contra": "114.7",
-    "saldo": "-5.9"
+    "pontos_pro": "108.9",
+    "pontos_contra": "115.1",
+    "saldo": "-6.2"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -52,7 +52,10 @@
       "experiencia": 15,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "34.6",
@@ -1049,9 +1052,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 112,
+        "adversario": 125
+      },
+      "resultado": "D"
     },
     {
       "id": "401910187",
@@ -1770,5 +1776,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-23T17:21:28.946Z"
+  "atualizado_em": "2026-12-24T03:18:08.864Z"
 }

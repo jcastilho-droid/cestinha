@@ -167,10 +167,7 @@
       "experiencia": 6,
       "universidade": "Utah State",
       "pais": "Portugal",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "23.4",
@@ -1782,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-23T17:21:13.101Z"
+  "atualizado_em": "2026-12-24T03:17:48.632Z"
 }

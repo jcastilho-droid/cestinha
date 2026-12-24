@@ -17,7 +17,7 @@
     "v": 17,
     "d": 12,
     "pct": ".586",
-    "atras": "7",
+    "atras": "7.5",
     "sequencia": "L1",
     "casa": "7-6",
     "fora": "10-6",
@@ -112,7 +112,7 @@
       "universidade": "Murray State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -282,10 +282,7 @@
       "experiencia": 9,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "16.3",
@@ -1758,5 +1755,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-23T17:21:26.244Z"
+  "atualizado_em": "2026-12-24T03:18:05.017Z"
 }

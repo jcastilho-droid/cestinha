@@ -17,7 +17,7 @@
     "v": 17,
     "d": 11,
     "pct": ".607",
-    "atras": "6.5",
+    "atras": "7",
     "sequencia": "W2",
     "casa": "10-5",
     "fora": "7-6",
@@ -170,7 +170,10 @@
       "experiencia": 7,
       "universidade": "Xavier",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 25,
         "min": "22.6",
@@ -453,7 +456,10 @@
       "experiencia": 0,
       "universidade": "Virginia Tech",
       "pais": "England",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 8,
         "min": "4.5",
@@ -1770,5 +1776,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-23T17:21:15.921Z"
+  "atualizado_em": "2026-12-24T03:17:52.816Z"
 }

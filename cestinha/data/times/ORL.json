@@ -15,16 +15,16 @@
     "sigla": "ORL",
     "posicao": 6,
     "v": 15,
-    "d": 13,
-    "pct": ".536",
-    "atras": "5.5",
-    "sequencia": "W1",
-    "casa": "3-8",
+    "d": 14,
+    "pct": ".517",
+    "atras": "6",
+    "sequencia": "L1",
+    "casa": "3-9",
     "fora": "12-5",
-    "ultimos10": "7-3",
-    "pontos_pro": "109.4",
-    "pontos_contra": "108.5",
-    "saldo": "+0.9"
+    "ultimos10": "6-4",
+    "pontos_pro": "109.6",
+    "pontos_contra": "109.2",
+    "saldo": "+0.4"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -369,7 +369,10 @@
       "experiencia": 2,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "14.6",
@@ -1011,9 +1014,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401910191",
@@ -1760,5 +1766,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-23T17:21:24.609Z"
+  "atualizado_em": "2026-12-24T03:18:02.603Z"
 }

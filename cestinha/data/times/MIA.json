@@ -15,16 +15,16 @@
     "sigla": "MIA",
     "posicao": 2,
     "v": 20,
-    "d": 9,
-    "pct": ".690",
-    "atras": "1",
-    "sequencia": "W3",
-    "casa": "13-3",
+    "d": 10,
+    "pct": ".667",
+    "atras": "1.5",
+    "sequencia": "L1",
+    "casa": "13-4",
     "fora": "7-6",
-    "ultimos10": "8-2",
-    "pontos_pro": "118.8",
-    "pontos_contra": "115.9",
-    "saldo": "+2.9"
+    "ultimos10": "7-3",
+    "pontos_pro": "118.5",
+    "pontos_contra": "116.8",
+    "saldo": "+1.7"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -1008,9 +1008,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 110,
+        "adversario": 143
+      },
+      "resultado": "D"
     },
     {
       "id": "401909098",
@@ -1743,5 +1746,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-23T17:21:21.135Z"
+  "atualizado_em": "2026-12-24T03:17:58.613Z"
 }

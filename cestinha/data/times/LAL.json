@@ -17,7 +17,7 @@
     "v": 23,
     "d": 6,
     "pct": ".793",
-    "atras": "1",
+    "atras": "1.5",
     "sequencia": "W5",
     "casa": "10-3",
     "fora": "13-3",
@@ -363,10 +363,7 @@
       "experiencia": 2,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 12,
         "min": "8.9",
@@ -1792,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-23T17:21:19.922Z"
+  "atualizado_em": "2026-12-24T03:17:57.157Z"
 }

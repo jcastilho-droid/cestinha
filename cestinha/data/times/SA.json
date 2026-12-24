@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 25,
+    "v": 26,
     "d": 6,
-    "pct": ".806",
+    "pct": ".813",
     "atras": "-",
-    "sequencia": "W2",
+    "sequencia": "W3",
     "casa": "12-4",
-    "fora": "13-2",
-    "ultimos10": "8-2",
-    "pontos_pro": "116.3",
-    "pontos_contra": "106.2",
-    "saldo": "+10.1"
+    "fora": "14-2",
+    "ultimos10": "9-1",
+    "pontos_pro": "115.6",
+    "pontos_contra": "105.7",
+    "saldo": "+9.9"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -1071,9 +1071,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 94,
+        "adversario": 90
+      },
+      "resultado": "V"
     },
     {
       "id": "401909097",
@@ -1778,5 +1781,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-23T17:21:27.357Z"
+  "atualizado_em": "2026-12-24T03:18:06.530Z"
 }
