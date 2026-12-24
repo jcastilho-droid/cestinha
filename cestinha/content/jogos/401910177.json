@@ -1,0 +1,46 @@
+{
+  "titulo": "Hield sai do banco quente e Bulls acaba com festa do Heat em Miami",
+  "subtitulo": "Bulls 143 a 110 Heat, em Miami",
+  "corpo": "O Heat tinha 13 vitórias seguidas em casa. Tinha. O Bulls foi a Miami, fez 143 a 110 e abriu até 36 pontos de vantagem, com um último quarto de 44 a 27.\n\nO nome da noite saiu do banco: Buddy Hield fez 25 pts em apenas 20 minutos, com 7 de 11 nas bolas de três. Tre Jones contribuiu com 15 pts, 6 ast, e Leonard Miller somou 14 pts, 7 reb. Foi trabalho coletivo: 39 assistências e 21 bolas de três do Bulls.\n\nGiannis Antetokounmpo foi o cestinha do jogo, com 28 pts, 9 reb e 12 de 18 nos arremessos, mas ficou sozinho nessa.\n\n**E agora?** O Bulls vai a 13-17. O Heat, com 20-10, ainda lidera a Divisão Sudeste.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Bulls",
+    "Heat"
+  ],
+  "jogadores": [
+    "Buddy Hield",
+    "Giannis Antetokounmpo",
+    "Tre Jones",
+    "Leonard Miller"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Bulls encerra uma sequência de 13 vitórias do Heat em casa.",
+  "notas": [
+    {
+      "jogador": "Buddy Hield",
+      "nota": 9,
+      "comentario": "25 pts em 20 minutos, sete bolas de três"
+    },
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 8,
+      "comentario": "28 pts com 12 de 18 na derrota"
+    },
+    {
+      "jogador": "Tre Jones",
+      "nota": 8,
+      "comentario": "15 pts, 6 ast e muito controle"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910177",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.354Z"
+}

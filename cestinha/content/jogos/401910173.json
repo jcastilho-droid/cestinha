@@ -1,0 +1,47 @@
+{
+  "titulo": "Brandon Miller mete 35 e Hornets vence o Magic fora",
+  "subtitulo": "Hornets 129 a 114 Magic, em Orlando",
+  "corpo": "Brandon Miller estava com a mão quente. Com 35 pts dele, o Hornets bateu o Magic por 129 a 114, em Orlando. A vantagem era de cinco pontos no intervalo, e o terceiro quarto de 39 a 30 encaminhou a vitória.\n\nMiller acertou 13 de 21 arremessos. Naz Reid somou 23 pts, 9 reb, 4 ast, com seis bolas de três, e Grant Williams saiu com 20 pts. No total, o Hornets converteu 18 de 36 do perímetro. Metade das bolas de três caiu, que isso!\n\nPelo Magic, Desmond Bane fez 28 pts e Jalen Suggs ficou perto do duplo-duplo, com 15 pts, 7 reb, 9 ast.\n\n**E agora?** O Hornets emenda a segunda vitória seguida e vai a 11-18. O Magic cai para 15-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Hornets",
+    "Magic"
+  ],
+  "jogadores": [
+    "Brandon Miller",
+    "Naz Reid",
+    "Desmond Bane",
+    "Grant Williams",
+    "Jalen Suggs"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hornets vence a segunda seguida e deixa o Magic com 15-14.",
+  "notas": [
+    {
+      "jogador": "Brandon Miller",
+      "nota": 9.5,
+      "comentario": "35 pts com 13 de 21 nos arremessos"
+    },
+    {
+      "jogador": "Naz Reid",
+      "nota": 8.5,
+      "comentario": "23 pts, 9 reb e seis bolas de três"
+    },
+    {
+      "jogador": "Desmond Bane",
+      "nota": 7.5,
+      "comentario": "28 pts na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910173",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.352Z"
+}

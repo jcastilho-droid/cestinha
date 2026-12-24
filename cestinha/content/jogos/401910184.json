@@ -1,0 +1,46 @@
+{
+  "titulo": "Jamal Murray pega fogo com 39 e Nuggets atropela o Lakers",
+  "subtitulo": "Nuggets 132 a 110 Lakers, em Los Angeles",
+  "corpo": "Jamal Murray estava impossível. Foram 39 pts, 7 reb, 7 ast em 30 minutos, com 12 de 16 nos arremessos e oito bolas de três. Resultado: Nuggets 132 a 110 sobre o Lakers, em Los Angeles.\n\nO primeiro quarto foi um tiroteio, 41 a 37. Depois, o Nuggets apertou, fez 36 a 24 no terceiro período e abriu até 32 pontos. Nikola Jokic nem precisou pontuar muito: 14 pts, 6 reb, 10 ast. O time todo acertou 22 bolas de três.\n\nPelo Lakers, Luka Doncic fez 24 pts, 8 ast, e Austin Reaves somou 18 pts, com 7 de 17.\n\n**E agora?** O Nuggets vai a 16-12, em segundo na Divisão Noroeste. O Lakers, com 23-7, segue líder da Divisão do Pacífico.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Nuggets",
+    "Lakers"
+  ],
+  "jogadores": [
+    "Jamal Murray",
+    "Nikola Jokic",
+    "Luka Doncic",
+    "Austin Reaves"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Nuggets vai a 16-12 com goleada sobre o líder da Divisão do Pacífico.",
+  "notas": [
+    {
+      "jogador": "Jamal Murray",
+      "nota": 10,
+      "comentario": "39 pts com 12 de 16 e oito de três"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8,
+      "comentario": "14 pts, 10 ast sem forçar"
+    },
+    {
+      "jogador": "Luka Doncic",
+      "nota": 7,
+      "comentario": "24 pts, 8 ast em 24 minutos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910184",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.357Z"
+}

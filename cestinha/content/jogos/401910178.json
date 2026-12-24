@@ -1,0 +1,53 @@
+{
+  "titulo": "Markkanen e George comandam zebra do Jazz no Madison Square Garden",
+  "subtitulo": "Jazz 127 a 114 Knicks, em Nova York",
+  "corpo": "Zebra no Garden. O Jazz, que vinha de cinco derrotas seguidas, foi a Nova York e venceu o Knicks por 127 a 114, com vantagem que chegou a 17 pontos.\n\nLauri Markkanen fez 30 pts, com sete bolas de três. Ace Bailey somou 22 pts, acertando 9 de 13. E Keyonte George viveu uma noite curiosa: errou 10 das 11 tentativas de três, mas distribuiu o jogo como poucos e terminou com 17 pts, 6 reb, 17 ast.\n\nO Knicks teve Jalen Brunson com 29 pts, 7 ast, Mikal Bridges com 27 pts e Karl-Anthony Towns com 22 pts, 15 reb. Não bastou.\n\n**E agora?** O Jazz respira, com 8-23. O Knicks perde a terceira seguida e cai para 15-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Jazz",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Lauri Markkanen",
+    "Keyonte George",
+    "Ace Bailey",
+    "Jalen Brunson",
+    "Mikal Bridges",
+    "Karl-Anthony Towns"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Jazz encerra uma série de cinco derrotas e o Knicks perde a terceira seguida.",
+  "notas": [
+    {
+      "jogador": "Lauri Markkanen",
+      "nota": 9,
+      "comentario": "30 pts e sete bolas de três"
+    },
+    {
+      "jogador": "Keyonte George",
+      "nota": 8.5,
+      "comentario": "17 ast compensam a mira ruim"
+    },
+    {
+      "jogador": "Ace Bailey",
+      "nota": 8.5,
+      "comentario": "22 pts com 9 de 13"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 7.5,
+      "comentario": "29 pts, 7 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910178",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.355Z"
+}

@@ -1,0 +1,47 @@
+{
+  "titulo": "Aday Mara bate recorde pessoal e Thunder vence o Pelicans",
+  "subtitulo": "Thunder 108 a 98 Pelicans, em Nova Orleans",
+  "corpo": "Aday Mara saiu do banco para ter a melhor noite da carreira. Foram 25 pts, 7 reb, 7 ast e 3 tocos, com 11 de 15 nos arremessos, na vitória do Thunder por 108 a 98 sobre o Pelicans, em Nova Orleans.\n\nO Pelicans, sem Zion Williamson, chegou a encostar em 99 a 96 no fim. Aí o Thunder fez nove pontos seguidos, e Mara participou dos dois últimos lances: um passe para a enterrada de Isaiah Hartenstein e uma enterrada dele mesmo.\n\nJared McCain somou 22 pts e Shai Gilgeous-Alexander, 20 pts. Jeremiah Fears liderou o Pelicans, com 24 pts, 6 ast.\n\n**E agora?** O Thunder vai a 16-14. O Pelicans perde a sexta seguida e tem 8-24.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Thunder",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Aday Mara",
+    "Jared McCain",
+    "Jeremiah Fears",
+    "Isaiah Hartenstein",
+    "Shai Gilgeous-Alexander"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Thunder se recupera e vai a 16-14; o Pelicans perde a sexta seguida.",
+  "notas": [
+    {
+      "jogador": "Aday Mara",
+      "nota": 9.5,
+      "comentario": "25 pts, recorde pessoal, saindo do banco"
+    },
+    {
+      "jogador": "Jared McCain",
+      "nota": 8,
+      "comentario": "22 pts e quatro bolas de três"
+    },
+    {
+      "jogador": "Jeremiah Fears",
+      "nota": 8,
+      "comentario": "24 pts com 9 de 13 na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910182",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.356Z"
+}

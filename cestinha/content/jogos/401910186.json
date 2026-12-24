@@ -1,0 +1,53 @@
+{
+  "titulo": "Clippers resiste à reação de Curry e vence o Warriors",
+  "subtitulo": "Clippers 114 a 109 Warriors, em Inglewood",
+  "corpo": "O Clippers chegou a abrir 23 pontos e quase deixou escapar. O Warriors fez 37 a 25 no último quarto e cortou a diferença para dois com 27 segundos no relógio, mas o time da casa converteu os lances livres e fechou em 114 a 109, em Inglewood.\n\nAaron Gordon, em seu segundo jogo pelo Clippers, liderou a equipe com 19 pts, 5 ast. Max Strus teve 18 pts, 12 reb, e Brook Lopez somou 18 pts, com cinco bolas de três.\n\nStephen Curry foi o cestinha, com 32 pts, 10 reb. Brandin Podziemski fez 24 pts. O brasileiro Gui Santos foi titular e teve noite discreta no ataque: 2 pts, 2 ast e 2 tocos em 23 minutos.\n\n**E agora?** O Clippers vai a 6-23. O Warriors perde a segunda seguida e tem 15-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Clippers",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Stephen Curry",
+    "Max Strus",
+    "Brook Lopez",
+    "Gui Santos",
+    "Aaron Gordon",
+    "Brandin Podziemski"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Clippers conquista só a sexta vitória e deixa o Warriors com 15-15.",
+  "notas": [
+    {
+      "jogador": "Stephen Curry",
+      "nota": 8.5,
+      "comentario": "32 pts, 10 reb na derrota"
+    },
+    {
+      "jogador": "Max Strus",
+      "nota": 8.5,
+      "comentario": "18 pts, 12 reb"
+    },
+    {
+      "jogador": "Brook Lopez",
+      "nota": 8,
+      "comentario": "18 pts com 5 de 7 de três"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 5.5,
+      "comentario": "2 pts, mas ajudou com 2 tocos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910186",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.357Z"
+}

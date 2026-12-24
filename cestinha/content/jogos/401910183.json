@@ -1,0 +1,51 @@
+{
+  "titulo": "Pacers sai de 19 atrás para golear o Suns em Phoenix",
+  "subtitulo": "Pacers 111 a 82 Suns, em Phoenix",
+  "corpo": "O Suns abriu 35 a 20 no primeiro quarto e chegou a ter 19 pontos de frente. Terminou perdendo por 29. Que virada: o Pacers venceu por 111 a 82, em Phoenix, e acabou com uma sequência de cinco vitórias do rival.\n\nDepois do primeiro quarto, só deu Pacers: 91 a 47. Obi Toppin fez 25 pts, com cinco bolas de três. Aaron Nesmith quase não errou, com 7 de 8 nos arremessos e 24 pts. Pascal Siakam completou com 20 pts, 8 reb.\n\nDevin Booker foi o cestinha do jogo, com 26 pts, mas acertou 7 de 20. Nenhum outro titular ou reserva do Suns passou de 11 pts.\n\n**E agora?** O Pacers vai a 13-17. O Suns fica com 15-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Pacers",
+    "Suns"
+  ],
+  "jogadores": [
+    "Aaron Nesmith",
+    "Obi Toppin",
+    "Pascal Siakam",
+    "Devin Booker"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pacers encerra uma sequência de cinco vitórias do Suns.",
+  "notas": [
+    {
+      "jogador": "Aaron Nesmith",
+      "nota": 9,
+      "comentario": "24 pts com 7 de 8"
+    },
+    {
+      "jogador": "Obi Toppin",
+      "nota": 9,
+      "comentario": "25 pts em 23 minutos"
+    },
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 8,
+      "comentario": "20 pts, 8 reb"
+    },
+    {
+      "jogador": "Devin Booker",
+      "nota": 6.5,
+      "comentario": "26 pts, mas 7 de 20"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910183",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.357Z"
+}

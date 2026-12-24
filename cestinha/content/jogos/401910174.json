@@ -1,0 +1,48 @@
+{
+  "titulo": "Harden comanda e Cavaliers engata a terceira seguida",
+  "subtitulo": "Cavaliers 125 a 112 Wizards, em Washington",
+  "corpo": "James Harden regeu a orquestra em Washington: 26 pts, 11 ast e cinco bolas de três na vitória do Cavaliers por 125 a 112 sobre o Wizards. O time visitante abriu 40 a 25 no primeiro quarto, viu o rival encostar e resolveu no último período.\n\nDonovan Mitchell fez 21 pts, 6 ast e 4 roubos de bola. No garrafão, Jarrett Allen errou só um arremesso em nove tentativas e fechou com 19 pts, 11 reb. Evan Mobley também teve duplo-duplo, com 14 pts, 10 reb.\n\nPelo Wizards, Kyshawn George anotou 26 pts. Trae Young somou 19 pts, 6 ast, mas acertou apenas 5 de 16 arremessos.\n\n**E agora?** É a terceira vitória seguida do Cavaliers, que vai a 14-17. O Wizards fica com 11-20.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Cavaliers",
+    "Wizards"
+  ],
+  "jogadores": [
+    "James Harden",
+    "Jarrett Allen",
+    "Kyshawn George",
+    "Donovan Mitchell",
+    "Evan Mobley",
+    "Trae Young"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Cavaliers chega a três vitórias seguidas e melhora para 14-17.",
+  "notas": [
+    {
+      "jogador": "James Harden",
+      "nota": 9,
+      "comentario": "26 pts, 11 ast e comando do ataque"
+    },
+    {
+      "jogador": "Jarrett Allen",
+      "nota": 8.5,
+      "comentario": "19 pts, 11 reb e 8 de 9"
+    },
+    {
+      "jogador": "Kyshawn George",
+      "nota": 7.5,
+      "comentario": "26 pts na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910174",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.353Z"
+}

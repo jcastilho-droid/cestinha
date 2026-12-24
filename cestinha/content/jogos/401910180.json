@@ -1,0 +1,53 @@
+{
+  "titulo": "Grizzlies não erra quase nada e amassa o Raptors",
+  "subtitulo": "Grizzlies 141 a 104 Raptors, em Memphis",
+  "corpo": "Tá maluco! O Grizzlies acertou 64% dos arremessos, meteu 22 bolas de três e atropelou o Raptors por 141 a 104, em Memphis. Liderou do começo ao fim e chegou a abrir 42 pontos.\n\nCedric Coward foi o cestinha, com 24 pts e cinco bolas de três. Cam Spencer fez 21 pts, 11 ast, e Scotty Pippen Jr. somou 20 pts, com 4 roubos de bola. Jerami Grant foi perfeito: 6 de 6 nos arremessos, 5 de 5 de três e 19 pts.\n\nO Raptors teve Nate Bittle com 20 pts e seis bolas de três. Immanuel Quickley, que vinha de 40 pontos na véspera, ficou em 12 pts.\n\n**E agora?** O Grizzlies vai a 21-11 na Divisão Sudoeste. O Raptors perde a segunda seguida e tem 12-18.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Grizzlies",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Cam Spencer",
+    "Jerami Grant",
+    "Cedric Coward",
+    "Nate Bittle",
+    "Scotty Pippen Jr.",
+    "Immanuel Quickley"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Grizzlies chega a 21-11 e fecha a série da temporada em 2 a 0.",
+  "notas": [
+    {
+      "jogador": "Cam Spencer",
+      "nota": 9,
+      "comentario": "21 pts, 11 ast e 3 roubos"
+    },
+    {
+      "jogador": "Jerami Grant",
+      "nota": 9,
+      "comentario": "Não errou nada: 6 de 6"
+    },
+    {
+      "jogador": "Cedric Coward",
+      "nota": 8.5,
+      "comentario": "24 pts em 25 minutos"
+    },
+    {
+      "jogador": "Nate Bittle",
+      "nota": 7.5,
+      "comentario": "20 pts, com 6 de 7 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910180",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.356Z"
+}

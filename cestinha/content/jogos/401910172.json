@@ -1,0 +1,45 @@
+{
+  "titulo": "Dort faz 27 e Hawks atropela o Pistons em Atlanta",
+  "subtitulo": "Hawks 129 a 102 Pistons, em Atlanta",
+  "corpo": "O Hawks nem deixou o Pistons sentir o gosto da liderança. Ficou na frente a noite toda, abriu até 30 pontos e venceu por 129 a 102, em Atlanta. O jogo escapou de vez entre o segundo e o terceiro quartos: 69 a 48 para os donos da casa.\n\nLuguentz Dort fez 27 pts, 9 reb, 4 ast, seu recorde de pontos na temporada, sem errar nenhum dos 9 lances livres. Onyeka Okongwu ajudou com 21 pts, 5 reb. O time acertou 59% dos arremessos, sua melhor marca na temporada.\n\nDo outro lado, faltou mira: o Pistons converteu só 11 de 47 bolas de três. Isaiah Joe foi o cestinha da equipe, com 17 pts.\n\n**E agora?** O Hawks vai a 18-11, em segundo na Divisão Sudeste. O Pistons, com 17-13, segue na ponta da Central.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Pistons"
+  ],
+  "jogadores": [
+    "Luguentz Dort",
+    "Onyeka Okongwu",
+    "Isaiah Joe"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hawks chega a 18-11 e encosta no Heat, líder da Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Luguentz Dort",
+      "nota": 9,
+      "comentario": "27 pts com 7 de 11 nos arremessos"
+    },
+    {
+      "jogador": "Onyeka Okongwu",
+      "nota": 8.5,
+      "comentario": "21 pts e três bolas de três"
+    },
+    {
+      "jogador": "Isaiah Joe",
+      "nota": 6,
+      "comentario": "17 pts, mas 2 de 8 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910172",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.352Z"
+}

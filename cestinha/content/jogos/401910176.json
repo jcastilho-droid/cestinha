@@ -1,0 +1,45 @@
+{
+  "titulo": "Wembanyama faz 25 e 16, e Spurs escapa do Nets",
+  "subtitulo": "Spurs 94 a 90 Nets, no Brooklyn",
+  "corpo": "O Spurs fez só 9 pontos no primeiro quarto. Nove! Chegou a perder por 15 no Brooklyn, mas acordou com um segundo período de 35 a 15 e venceu o Nets por 94 a 90.\n\nVictor Wembanyama compensou a noite ruim de mira (7 de 19) com volume: 25 pts, 16 reb e 10 lances livres certos. Dylan Harper fez 21 pts, 8 reb e apareceu no fim, com uma cesta e dois lances livres no último minuto e meio.\n\nPelo Nets, Julius Randle teve 19 pts, 14 reb, 5 ast. O problema foi o perímetro: 13 de 52 nas bolas de três.\n\n**E agora?** O Spurs vence a terceira seguida, vai a 26-6 e lidera a Divisão Sudoeste. O Nets fica com 11-19.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Nets"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Dylan Harper",
+    "Julius Randle"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Spurs chega a 26-6 e segue na ponta da Divisão Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 8.5,
+      "comentario": "25 pts e 16 reb, mesmo com 7 de 19"
+    },
+    {
+      "jogador": "Dylan Harper",
+      "nota": 8.5,
+      "comentario": "21 pts e sangue frio no fim"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 7.5,
+      "comentario": "19 pts, 14 reb na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910176",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.354Z"
+}

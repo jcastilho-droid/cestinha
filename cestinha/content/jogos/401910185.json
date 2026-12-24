@@ -1,0 +1,46 @@
+{
+  "titulo": "Flagg faz 39 pontos e 15 assistências, e Mavericks segura o Kings",
+  "subtitulo": "Mavericks 117 a 111 Kings, em Sacramento",
+  "corpo": "Cooper Flagg foi brabo demais. Fez 39 pts, 7 reb, 15 ast, sua melhor marca de assistências na carreira, e levou o Mavericks à vitória por 117 a 111 sobre o Kings, em Sacramento. Só de lance livre foram 19 pontos.\n\nO jogo teve 14 trocas de liderança. No último minuto, com o Kings a três pontos, Flagg achou Caleb Martin para a bola de três que abriu 115 a 109. Martin terminou com 26 pts, 6 reb.\n\nO Kings vendeu caro: Darius Acuff Jr. somou 28 pts, 11 ast, e Zach LaVine fez 25 pts.\n\n**E agora?** O Mavericks vence a terceira seguida e vai a 18-11. O Kings perde a terceira em sequência e tem 4-25.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Mavericks",
+    "Kings"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Caleb Martin",
+    "Darius Acuff Jr.",
+    "Zach LaVine"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Mavericks chega a três vitórias seguidas, com recorde pessoal de Flagg em assistências.",
+  "notas": [
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 10,
+      "comentario": "39 pts e 15 ast, recorde pessoal"
+    },
+    {
+      "jogador": "Caleb Martin",
+      "nota": 8.5,
+      "comentario": "26 pts e a bola de três decisiva"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 8,
+      "comentario": "28 pts, 11 ast na derrota"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910185",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.357Z"
+}

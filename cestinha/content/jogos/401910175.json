@@ -1,0 +1,53 @@
+{
+  "titulo": "Celtics sofre, vira na prorrogação e chega a 10 vitórias seguidas",
+  "subtitulo": "Celtics 107 a 104 Trail Blazers, em Boston (1 prorrogação)",
+  "corpo": "Foi no sufoco, mas a sequência está viva. O Celtics perdia por 11 no intervalo, reagiu no segundo tempo e venceu o Trail Blazers por 107 a 104, na prorrogação, em Boston. É a décima vitória seguida.\n\nE olha que a mira não ajudou: o time acertou só 35% dos arremessos. Jayson Tatum terminou com 26 pts, cinco deles na prorrogação. Neemias Queta foi um gigante, com 17 pts, 16 reb. Na reta final, Derrick White acertou seis lances livres no último minuto e segurou a vantagem.\n\nDeni Avdija quase fez triplo-duplo pelo Trail Blazers: 27 pts, 12 reb, 9 ast. Toumani Camara somou 25 pts, com seis bolas de três. Ja Morant, com fratura no nariz, não jogou.\n\n**E agora?** O Celtics lidera a Divisão do Atlântico, com 22-8. O Trail Blazers tem 17-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Celtics",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Deni Avdija",
+    "Neemias Queta",
+    "Jayson Tatum",
+    "Derrick White",
+    "Toumani Camara",
+    "Ja Morant"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Celtics chega a 10 vitórias seguidas e lidera a Divisão do Atlântico.",
+  "notas": [
+    {
+      "jogador": "Deni Avdija",
+      "nota": 9,
+      "comentario": "27 pts, 12 reb, 9 ast na derrota"
+    },
+    {
+      "jogador": "Neemias Queta",
+      "nota": 8.5,
+      "comentario": "17 pts, 16 reb em 27 minutos"
+    },
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 7.5,
+      "comentario": "26 pts, mas 9 de 27 nos arremessos"
+    },
+    {
+      "jogador": "Derrick White",
+      "nota": 7.5,
+      "comentario": "Seis lances livres certos no fim da prorrogação"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910175",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.354Z"
+}

@@ -1,0 +1,47 @@
+{
+  "titulo": "Gobert domina o garrafão e Timberwolves volta a vencer",
+  "subtitulo": "Timberwolves 104 a 96 Bucks, em Milwaukee",
+  "corpo": "Rudy Gobert foi do céu ao inferno na mesma noite. Fez 23 pts, 18 reb, com 9 de 10 nos arremessos, mas acertou só 5 de 18 lances livres. Deu para o gasto: o Timberwolves bateu o Bucks por 104 a 96, em Milwaukee, e encerrou uma série de três derrotas.\n\nO terceiro quarto, de 35 a 24, decidiu. Jonathan Kuminga também fez 23 pts, com 8 reb, e LaMelo Ball distribuiu 8 ast. No garrafão, o Timberwolves anotou 66 pontos.\n\nPelo Bucks, Kel'el Ware brilhou com 19 pts, 19 reb. Kyle Kuzma fez 23 pts.\n\n**E agora?** O Timberwolves lidera a Divisão Noroeste, com 21-10. O Bucks chega à nona derrota seguida e está com 5-27.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Timberwolves",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Rudy Gobert",
+    "Kel'el Ware",
+    "Jonathan Kuminga",
+    "LaMelo Ball",
+    "Kyle Kuzma"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Timberwolves encerra três derrotas seguidas e o Bucks chega a nove.",
+  "notas": [
+    {
+      "jogador": "Rudy Gobert",
+      "nota": 8.5,
+      "comentario": "23 pts, 18 reb, apesar dos lances livres"
+    },
+    {
+      "jogador": "Kel'el Ware",
+      "nota": 8.5,
+      "comentario": "19 pts, 19 reb na derrota"
+    },
+    {
+      "jogador": "Jonathan Kuminga",
+      "nota": 8,
+      "comentario": "23 pts, 8 reb"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910181",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.356Z"
+}

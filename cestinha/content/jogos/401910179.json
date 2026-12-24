@@ -1,0 +1,48 @@
+{
+  "titulo": "Sengun e Durant passeiam na Filadélfia em vitória do Rockets",
+  "subtitulo": "Rockets 124 a 97 76ers, na Filadélfia",
+  "corpo": "Passeio na Filadélfia. O Rockets dominou o 76ers do segundo quarto em diante e venceu por 124 a 97, com vantagem que bateu em 32 pontos.\n\nAlperen Sengun fez de tudo um pouco: 27 pts, 11 reb, 7 ast. Kevin Durant veio logo atrás, com 26 pts, 6 reb, e Amen Thompson anotou 20 pts, acertando 8 de 12. Marcus Smart ainda somou 16 pts, com quatro bolas de três. O Rockets converteu 17 de 33 do perímetro.\n\nNo 76ers, as estrelas não se acharam. Jaylen Brown teve 20 pts, 6 ast, com 6 de 17 nos arremessos, e Tyrese Maxey ficou em 17 pts, com 6 de 18.\n\n**E agora?** O Rockets vai a 22-8, em segundo na Divisão Sudoeste. O 76ers perde a segunda seguida e tem 19-11.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Rockets",
+    "76ers"
+  ],
+  "jogadores": [
+    "Alperen Sengun",
+    "Kevin Durant",
+    "Tyrese Maxey",
+    "Amen Thompson",
+    "Marcus Smart",
+    "Jaylen Brown"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Rockets chega a 22-8 e segue na cola do Spurs na Divisão Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 9,
+      "comentario": "27 pts, 11 reb, 7 ast"
+    },
+    {
+      "jogador": "Kevin Durant",
+      "nota": 8.5,
+      "comentario": "26 pts em 30 minutos"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 5,
+      "comentario": "6 de 18, zerado nas bolas de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910179",
+    "data_rodada": "2026-12-23"
+  },
+  "escrito_em": "2026-12-24T10:07:13.355Z"
+}
