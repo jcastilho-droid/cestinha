@@ -56,7 +56,7 @@
       "universidade": null,
       "pais": "Slovenia",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1795,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-24T18:46:18.916Z"
+  "atualizado_em": "2026-12-25T06:05:11.072Z"
 }

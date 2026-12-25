@@ -55,7 +55,10 @@
       "experiencia": 18,
       "universidade": "Davidson",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "28.2",
@@ -366,7 +369,10 @@
       "experiencia": 15,
       "universidade": "Michigan State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "26.1",
@@ -1763,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-24T18:46:17.163Z"
+  "atualizado_em": "2026-12-25T06:05:08.548Z"
 }

@@ -229,10 +229,7 @@
       "experiencia": 10,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "21.5",
@@ -422,7 +419,7 @@
     {
       "id": "4432185",
       "nome": "Micah Peavy",
-      "numero": null,
+      "numero": "16",
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 25,
@@ -1795,5 +1792,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-24T18:46:22.288Z"
+  "atualizado_em": "2026-12-25T06:05:15.318Z"
 }

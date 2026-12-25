@@ -537,7 +537,7 @@
       "idade": 23,
       "altura_m": "2.16",
       "peso_kg": 106,
-      "experiencia": null,
+      "experiencia": 2,
       "universidade": "Utah",
       "pais": "USA",
       "lesao": {
@@ -1826,5 +1826,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-24T18:46:19.443Z"
+  "atualizado_em": "2026-12-25T06:05:11.676Z"
 }

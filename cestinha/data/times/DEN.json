@@ -248,7 +248,10 @@
       "experiencia": 18,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "20.7",
@@ -447,7 +450,10 @@
       "experiencia": 3,
       "universidade": "Stanford",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 13,
         "min": "16.6",
@@ -1784,5 +1790,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-24T18:46:16.299Z"
+  "atualizado_em": "2026-12-25T06:05:07.151Z"
 }

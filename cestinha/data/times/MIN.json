@@ -167,7 +167,10 @@
       "experiencia": 6,
       "universidade": null,
       "pais": "Democratic Republic of Congo",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 30,
         "min": "32.3",
@@ -196,7 +199,7 @@
       "universidade": "Illinois",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -226,7 +229,10 @@
       "experiencia": 6,
       "universidade": "VCU",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "17.7",
@@ -394,7 +400,7 @@
       "idade": 24,
       "altura_m": "2.08",
       "peso_kg": 107,
-      "experiencia": null,
+      "experiencia": 2,
       "universidade": "Auburn",
       "pais": "USA",
       "lesao": null,
@@ -481,7 +487,10 @@
       "experiencia": 9,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": null
     },
     {
@@ -1758,5 +1767,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-24T18:46:20.886Z"
+  "atualizado_em": "2026-12-25T06:05:13.526Z"
 }
