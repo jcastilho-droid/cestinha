@@ -1,0 +1,32 @@
+{
+  "titulo": "Celtics x Heat: a liderança do Leste em jogo no Natal",
+  "subtitulo": "Heat x Celtics, 16h30",
+  "corpo": "Se você só puder ver um jogo neste Natal, fique com Heat x Celtics, às 16h30 de Brasília, em Boston. É o líder contra o vice-líder do Leste, com rivalidade clássica no pacote.\n\nO Celtics (22-8) está voando: são 10 vitórias seguidas, com Jayson Tatum na casa de 27,7 pts, 7,1 reb e 6,8 ast por jogo. O Heat (20-10) perdeu a última, mas venceu 7 dos últimos 10 e tem Giannis Antetokounmpo, com médias de 27,4 pts, 12,6 reb e 5,3 ast. Papo reto: dá para ver depois do almoço, sem perder o sono.",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "times": [
+    "Heat",
+    "Celtics"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Jayson Tatum"
+  ],
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "id_jogo": "401909098",
+  "motivos": [
+    "Briga na tabela",
+    "Duelo de estrelas",
+    "Rivalidade"
+  ],
+  "ficar_de_olho": "Giannis Antetokounmpo e Jayson Tatum, separados por décimos na média de pontos.",
+  "alertas": [],
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-25"
+  },
+  "escrito_em": "2026-12-25T10:13:58.367Z"
+}
