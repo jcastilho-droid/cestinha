@@ -1088,9 +1088,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 93,
+        "adversario": 91
+      },
+      "resultado": "V"
     },
     {
       "id": "401910202",
@@ -1781,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-25T13:51:30.044Z"
+  "atualizado_em": "2026-12-25T19:51:47.213Z"
 }

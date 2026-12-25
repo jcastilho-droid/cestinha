@@ -171,7 +171,7 @@
       "universidade": "Michigan",
       "pais": "France",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1770,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-25T13:51:19.749Z"
+  "atualizado_em": "2026-12-25T19:51:34.545Z"
 }

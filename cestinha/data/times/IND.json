@@ -426,7 +426,7 @@
       "universidade": "Purdue",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1802,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-25T13:51:23.268Z"
+  "atualizado_em": "2026-12-25T19:51:39.743Z"
 }

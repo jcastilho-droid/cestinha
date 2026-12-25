@@ -257,10 +257,7 @@
       "experiencia": 13,
       "universidade": "Missouri",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 13,
         "min": "9.6",
@@ -1053,9 +1050,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 91,
+        "adversario": 93
+      },
+      "resultado": "D"
     },
     {
       "id": "401910198",
@@ -1774,5 +1774,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-25T13:51:26.998Z"
+  "atualizado_em": "2026-12-25T19:51:43.799Z"
 }
