@@ -1,6 +1,6 @@
 {
   "data_rodada": "2026-12-25",
-  "coletado_em": "2026-12-26T05:56:42.481Z",
+  "coletado_em": "2026-12-26T10:05:11.178Z",
   "fonte": "ESPN",
   "jogos": [
     {
@@ -110,7 +110,7 @@
     {
       "id": "401909101",
       "inicio_utc": "2026-12-26T03:30Z",
-      "status": "em_andamento",
+      "status": "final",
       "periodo": 4,
       "casa": {
         "id": "9",
@@ -119,8 +119,8 @@
         "nome_curto": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "cor": "#fdb927",
-        "placar": 98,
-        "campanha": "15-15"
+        "placar": 108,
+        "campanha": "15-16"
       },
       "visitante": {
         "id": "7",
@@ -129,8 +129,8 @@
         "nome_curto": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "cor": "#0e2240",
-        "placar": 110,
-        "campanha": "16-12"
+        "placar": 116,
+        "campanha": "17-12"
       }
     }
   ]

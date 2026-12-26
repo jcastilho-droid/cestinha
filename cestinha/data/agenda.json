@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T05:56:43.098Z",
+  "atualizado_em": "2026-12-26T10:05:11.577Z",
   "fonte": "ESPN",
   "jogos": [
     {
@@ -521,7 +521,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "cor": "#0e2240",
         "placar": 0,
-        "campanha": "16-12"
+        "campanha": "17-12"
       },
       "visitante": {
         "id": "11",
@@ -552,7 +552,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "cor": "#fdb927",
         "placar": 0,
-        "campanha": "15-15"
+        "campanha": "15-16"
       },
       "visitante": {
         "id": "16",
@@ -719,7 +719,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "cor": "#fdb927",
         "placar": 0,
-        "campanha": "15-15"
+        "campanha": "15-16"
       },
       "data_rodada": "2026-12-28",
       "tv_eua": [
@@ -743,7 +743,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "cor": "#0e2240",
         "placar": 0,
-        "campanha": "16-12"
+        "campanha": "17-12"
       },
       "visitante": {
         "id": "16",
@@ -1214,7 +1214,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "cor": "#fdb927",
         "placar": 0,
-        "campanha": "15-15"
+        "campanha": "15-16"
       },
       "visitante": {
         "id": "10",
@@ -1379,7 +1379,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "cor": "#0e2240",
         "placar": 0,
-        "campanha": "16-12"
+        "campanha": "17-12"
       },
       "data_rodada": "2026-12-31",
       "tv_eua": [
