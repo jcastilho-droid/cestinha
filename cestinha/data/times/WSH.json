@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "27",
     "sigla": "WSH",
-    "posicao": 14,
-    "v": 11,
+    "posicao": 13,
+    "v": 12,
     "d": 20,
-    "pct": ".355",
-    "atras": "12",
-    "sequencia": "L1",
-    "casa": "6-9",
+    "pct": ".375",
+    "atras": "11.5",
+    "sequencia": "W1",
+    "casa": "7-9",
     "fora": "5-11",
-    "ultimos10": "4-6",
-    "pontos_pro": "108.9",
-    "pontos_contra": "115.1",
-    "saldo": "-6.2"
+    "ultimos10": "5-5",
+    "pontos_pro": "109.3",
+    "pontos_contra": "115.0",
+    "saldo": "-5.7"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -53,7 +53,7 @@
       "universidade": "Kentucky",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -84,7 +84,7 @@
       "universidade": "Miami",
       "pais": "Switzerland",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1072,9 +1072,12 @@
         "sigla": "POR",
         "nome_curto": "Trail Blazers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 113
+      },
+      "resultado": "V"
     },
     {
       "id": "401910196",
@@ -1779,5 +1782,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-26T13:12:04.603Z"
+  "atualizado_em": "2026-12-26T21:53:27.144Z"
 }

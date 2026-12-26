@@ -137,7 +137,7 @@
       "universidade": "Auburn",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1762,5 +1762,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-26T13:11:54.427Z"
+  "atualizado_em": "2026-12-26T21:53:14.776Z"
 }

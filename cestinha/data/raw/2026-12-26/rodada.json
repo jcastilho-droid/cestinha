@@ -1,13 +1,13 @@
 {
   "data_rodada": "2026-12-26",
-  "coletado_em": "2026-12-26T05:56:42.690Z",
+  "coletado_em": "2026-12-26T21:53:06.973Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910187",
       "inicio_utc": "2026-12-26T18:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "27",
         "sigla": "WSH",
@@ -15,8 +15,8 @@
         "nome_curto": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
-        "placar": 0,
-        "campanha": "11-20"
+        "placar": 123,
+        "campanha": "12-20"
       },
       "visitante": {
         "id": "22",
@@ -25,15 +25,15 @@
         "nome_curto": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
         "cor": "#e03a3e",
-        "placar": 0,
-        "campanha": "17-13"
+        "placar": 113,
+        "campanha": "17-14"
       }
     },
     {
       "id": "401910188",
       "inicio_utc": "2026-12-26T20:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 3,
       "casa": {
         "id": "1",
         "sigla": "ATL",
@@ -41,7 +41,7 @@
         "nome_curto": "Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
         "cor": "#c8102e",
-        "placar": 0,
+        "placar": 68,
         "campanha": "18-11"
       },
       "visitante": {
@@ -51,7 +51,7 @@
         "nome_curto": "Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
         "cor": "#008ca8",
-        "placar": 0,
+        "placar": 65,
         "campanha": "11-18"
       }
     },

@@ -15,16 +15,16 @@
     "sigla": "POR",
     "posicao": 8,
     "v": 17,
-    "d": 13,
-    "pct": ".567",
-    "atras": "8.5",
-    "sequencia": "L2",
+    "d": 14,
+    "pct": ".548",
+    "atras": "9",
+    "sequencia": "L3",
     "casa": "7-6",
-    "fora": "10-7",
+    "fora": "10-8",
     "ultimos10": "3-7",
     "pontos_pro": "112.9",
-    "pontos_contra": "110.4",
-    "saldo": "+2.5"
+    "pontos_contra": "110.8",
+    "saldo": "+2.1"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -268,6 +268,34 @@
       }
     },
     {
+      "id": "4277843",
+      "nome": "Gary Trent Jr.",
+      "numero": "2",
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 27,
+      "altura_m": "1.96",
+      "peso_kg": 93,
+      "experiencia": 9,
+      "universidade": "Duke",
+      "pais": "USA",
+      "lesao": null,
+      "medias": {
+        "jogos": 14,
+        "min": "14.4",
+        "pts": "7.4",
+        "reb": "0.8",
+        "ast": "0.6",
+        "rb": "0.8",
+        "toco": "0.0",
+        "fg_pct": "38.9",
+        "tres_pct": "38.6",
+        "ll_pct": "75.0",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
       "id": "4066211",
       "nome": "Robert Williams III",
       "numero": "35",
@@ -441,7 +469,7 @@
     {
       "id": "4593043",
       "nome": "John Tonje",
-      "numero": "2",
+      "numero": "4",
       "posicao": "Ala",
       "posicao_sigla": "F",
       "idade": 25,
@@ -1034,9 +1062,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 123
+      },
+      "resultado": "D"
     },
     {
       "id": "401910201",
@@ -1755,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-26T13:12:01.961Z"
+  "atualizado_em": "2026-12-26T21:53:23.730Z"
 }

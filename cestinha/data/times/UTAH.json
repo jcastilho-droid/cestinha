@@ -80,10 +80,7 @@
       "experiencia": 10,
       "universidade": "Arizona",
       "pais": "Finland",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 15,
         "min": "30.8",
@@ -283,7 +280,7 @@
       "universidade": null,
       "pais": "Bosnia & Herzegovina",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1802,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-26T13:12:04.055Z"
+  "atualizado_em": "2026-12-26T21:53:26.437Z"
 }

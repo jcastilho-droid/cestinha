@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T13:12:04.854Z",
+  "atualizado_em": "2026-12-26T21:53:27.394Z",
   "fonte": "ESPN",
   "classificacao": {
     "Leste": [
@@ -196,9 +196,25 @@
         "saldo": "-3.9"
       },
       {
+        "id": "27",
+        "sigla": "WSH",
+        "posicao": 13,
+        "v": 12,
+        "d": 20,
+        "pct": ".375",
+        "atras": "11.5",
+        "sequencia": "W1",
+        "casa": "7-9",
+        "fora": "5-11",
+        "ultimos10": "5-5",
+        "pontos_pro": "109.3",
+        "pontos_contra": "115.0",
+        "saldo": "-5.7"
+      },
+      {
         "id": "17",
         "sigla": "BKN",
-        "posicao": 13,
+        "posicao": 14,
         "v": 11,
         "d": 19,
         "pct": ".367",
@@ -210,22 +226,6 @@
         "pontos_pro": "109.8",
         "pontos_contra": "114.2",
         "saldo": "-4.4"
-      },
-      {
-        "id": "27",
-        "sigla": "WSH",
-        "posicao": 14,
-        "v": 11,
-        "d": 20,
-        "pct": ".355",
-        "atras": "12",
-        "sequencia": "L1",
-        "casa": "6-9",
-        "fora": "5-11",
-        "ultimos10": "4-6",
-        "pontos_pro": "108.9",
-        "pontos_contra": "115.1",
-        "saldo": "-6.2"
       },
       {
         "id": "15",
@@ -362,16 +362,16 @@
         "sigla": "POR",
         "posicao": 8,
         "v": 17,
-        "d": 13,
-        "pct": ".567",
-        "atras": "8.5",
-        "sequencia": "L2",
+        "d": 14,
+        "pct": ".548",
+        "atras": "9",
+        "sequencia": "L3",
         "casa": "7-6",
-        "fora": "10-7",
+        "fora": "10-8",
         "ultimos10": "3-7",
         "pontos_pro": "112.9",
-        "pontos_contra": "110.4",
-        "saldo": "+2.5"
+        "pontos_contra": "110.8",
+        "saldo": "+2.1"
       },
       {
         "id": "25",
