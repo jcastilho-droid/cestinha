@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Celtics atropela o Heat por 46 e chega a 11 vitórias seguidas",
+  "subtitulo": "Celtics 131 a 85 Heat, em Boston",
+  "importancia": 4,
+  "corpo": "Era para ser o duelo dos dois melhores do Leste. Virou passeio: Celtics 131 a 85 Heat, com a vantagem batendo em 50 pontos no último quarto.\n\nJayson Tatum comandou com 30 pts, 4 reb, 9 ast em 30 minutos. Derrick White fez 20 pts, 6 reb, Payton Pritchard saiu com 19 pts, 6 ast, e Neemias Queta anotou 15 pts, 9 reb, 3 tocos, errando só um arremesso. O time inteiro acertou 21 bolas de três.\n\nDo outro lado, Giannis Antetokounmpo foi o único a passar de 10 pontos: 21 pts, 7 reb. O Heat acertou só 34% dos arremessos. Papo reto: não teve jogo.\n\n**E agora?** O Celtics vai a 23-8, com 11 vitórias seguidas. O Heat perdeu a segunda em sequência e está com 20-11.",
+  "times": [
+    "Celtics",
+    "Heat"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Derrick White",
+    "Payton Pritchard",
+    "Neemias Queta",
+    "Giannis Antetokounmpo"
+  ],
+  "por_que_importa": "O Celtics estica a sequência para 11 vitórias e abre três jogos sobre o Heat.",
+  "notas": [
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 9.5,
+      "comentario": "30 pontos e nove assistências em meia hora"
+    },
+    {
+      "jogador": "Neemias Queta",
+      "nota": 8.5,
+      "comentario": "Acertou 6 de 7 e deu três tocos"
+    },
+    {
+      "jogador": "Derrick White",
+      "nota": 8.5,
+      "comentario": "20 pontos em apenas 23 minutos"
+    },
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 6,
+      "comentario": "21 pontos, mas ficou sozinho no ataque"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909098",
+    "data_rodada": "2026-12-25"
+  },
+  "escrito_em": "2026-12-26T10:06:25.420Z"
+}

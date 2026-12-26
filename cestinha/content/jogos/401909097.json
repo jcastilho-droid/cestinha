@@ -1,0 +1,46 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Wembanyama faz 41 no Garden e Spurs escapa do Knicks por dois",
+  "subtitulo": "Spurs 93 a 91 Knicks, em Nova York",
+  "importancia": 4,
+  "corpo": "Natal no Madison Square Garden e o presente foi para o visitante: Spurs 93 a 91 Knicks, com sufoco no fim.\n\nVictor Wembanyama foi brabo: 41 pts, 13 reb, com 19 lances livres certos em 22 tentados. Devin Vassell ajudou com 15 pts, 7 reb. O Spurs chegou a abrir 16 pontos, mas acertou só 34% dos arremessos e deixou o Knicks sonhar.\n\nJalen Brunson puxou a reação com 32 pts, 7 reb, 5 ast. Josh Hart, com 17 pts, 10 reb, ainda meteu uma bola de três a 1,3 segundo do fim, só que os lances livres de Wembanyama e Vassell já tinham garantido a gordura necessária.\n\n**E agora?** O Spurs vai a 27-6, com quatro vitórias seguidas. O Knicks cai para 15-16 e soma quatro derrotas em sequência.",
+  "times": [
+    "Spurs",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Devin Vassell",
+    "Jalen Brunson",
+    "Josh Hart"
+  ],
+  "por_que_importa": "O Spurs chega a 27-6, e o Knicks passa a ter mais derrotas do que vitórias.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9.5,
+      "comentario": "41 pontos e 19 lances livres certos"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 8.5,
+      "comentario": "32 pontos e reação até o último minuto"
+    },
+    {
+      "jogador": "Josh Hart",
+      "nota": 8,
+      "comentario": "Duplo-duplo e a última bola de três do jogo"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909097",
+    "data_rodada": "2026-12-25"
+  },
+  "escrito_em": "2026-12-26T10:06:25.418Z"
+}

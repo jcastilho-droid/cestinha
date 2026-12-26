@@ -1,0 +1,48 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Shai e McCain somam 69 pontos e Thunder vence o Timberwolves fora",
+  "subtitulo": "Thunder 114 a 107 Timberwolves, em Minneapolis",
+  "importancia": 3,
+  "corpo": "Jogo bom em Minneapolis: a liderança trocou de mãos 16 vezes até o Thunder se impor no último quarto e fechar em 114 a 107.\n\nShai Gilgeous-Alexander fez de tudo: 38 pts, 4 reb, 7 ast, 3 rb, 3 tocos, com 15 de 23 nos arremessos. Ao lado dele, Jared McCain teve seu melhor jogo na temporada em pontos: 31 pts, 5 reb. Aday Mara completou com 13 pts, 10 reb.\n\nO Timberwolves teve 22 pts de Jaden McDaniels e 21 pts, 6 reb, 4 ast de LaMelo Ball, que ainda acertou de três para manter a esperança. A resposta veio de Isaiah Hartenstein, também de três, a 53 segundos do fim. Que isso, pivô!\n\n**E agora?** O Thunder vai a 17-14. O Timberwolves, com 21-11, segue líder da Divisão Noroeste.",
+  "times": [
+    "Thunder",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Jared McCain",
+    "Aday Mara",
+    "Jaden McDaniels",
+    "LaMelo Ball",
+    "Isaiah Hartenstein"
+  ],
+  "por_que_importa": "O Thunder vence a segunda seguida e fica a 3,5 jogos do líder da divisão.",
+  "notas": [
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 9.5,
+      "comentario": "38 pontos, três roubos e três tocos"
+    },
+    {
+      "jogador": "Jared McCain",
+      "nota": 9,
+      "comentario": "31 pontos, seu máximo na temporada"
+    },
+    {
+      "jogador": "Jaden McDaniels",
+      "nota": 7.5,
+      "comentario": "22 pontos, o cestinha do Timberwolves"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909100",
+    "data_rodada": "2026-12-25"
+  },
+  "escrito_em": "2026-12-26T10:06:25.421Z"
+}

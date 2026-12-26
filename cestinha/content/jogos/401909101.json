@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Jokic faz triplo-duplo e Nuggets vence o Warriors; Gui Santos marca 17",
+  "subtitulo": "Nuggets 116 a 108 Warriors, em San Francisco",
+  "importancia": 4,
+  "corpo": "Para fechar o Natal, o Nuggets virou no terceiro quarto, com 37 pontos na parcial, e bateu o Warriors por 116 a 108 em San Francisco.\n\nNikola Jokic fez o de sempre, que para qualquer outro seria absurdo: 22 pts, 14 reb, 14 ast, o 205º triplo-duplo dele em temporada regular. Jamal Murray foi o cestinha com 27 pts, 3 reb, 7 ast.\n\nO brasileiro Gui Santos jogou bem: 17 pts, 6 reb, 3 ast, segundo maior pontuador do Warriors, atrás dos 23 pts de Stephen Curry. O time encostou em seis pontos na reta final, mas Murray e Jokic responderam na hora.\n\n**E agora?** O Nuggets chega a três vitórias seguidas e vai a 17-12. O Warriors perdeu a terceira em sequência e está com 15-16.",
+  "times": [
+    "Nuggets",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Nikola Jokic",
+    "Jamal Murray",
+    "Gui Santos",
+    "Stephen Curry"
+  ],
+  "por_que_importa": "O Nuggets emenda a terceira vitória e fica a 2,5 jogos do líder da Divisão Noroeste.",
+  "notas": [
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 9.5,
+      "comentario": "Triplo-duplo com 14 rebotes e 14 assistências"
+    },
+    {
+      "jogador": "Jamal Murray",
+      "nota": 8.5,
+      "comentario": "27 pontos e cestas na hora do aperto"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 8,
+      "comentario": "17 pontos com 7 de 12 nos arremessos"
+    },
+    {
+      "jogador": "Stephen Curry",
+      "nota": 7,
+      "comentario": "23 pontos em 30 minutos, sem vitória"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909101",
+    "data_rodada": "2026-12-25"
+  },
+  "escrito_em": "2026-12-26T10:06:25.422Z"
+}

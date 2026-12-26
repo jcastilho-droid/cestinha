@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "LeBron volta a Los Angeles, faz duplo-duplo e 76ers vira sobre o Lakers",
+  "subtitulo": "76ers 126 a 104 Lakers, em Los Angeles",
+  "importancia": 4,
+  "corpo": "LeBron James voltou a Los Angeles com a camisa do 76ers e estragou o Natal da antiga casa: 126 a 104, de virada.\n\nO Lakers voou no primeiro quarto, com 39 pontos, e chegou a abrir 15. Depois, só deu Filadélfia, que fechou o último período com 31 pontos contra 16. A correria decidiu: 32 pontos de contra-ataque para o 76ers, 6 para o Lakers.\n\nTyrese Maxey foi o cestinha com 29 pts, 4 reb, 4 ast. LeBron, em seu 21º jogo de Natal, recorde da liga, somou 24 pts, 12 reb, 6 ast, e VJ Edgecombe fez 21 pts, 6 reb. No Lakers, Austin Reaves anotou 25 pts, 7 reb, 6 ast.\n\n**E agora?** O 76ers vai a 20-11. O Lakers perdeu a segunda seguida, mas lidera a Divisão do Pacífico com 23-8.",
+  "times": [
+    "76ers",
+    "Lakers"
+  ],
+  "jogadores": [
+    "LeBron James",
+    "Tyrese Maxey",
+    "VJ Edgecombe",
+    "Austin Reaves"
+  ],
+  "por_que_importa": "O 76ers encerra a sequência de duas derrotas no reencontro de LeBron com o Lakers.",
+  "notas": [
+    {
+      "jogador": "LeBron James",
+      "nota": 9,
+      "comentario": "Duplo-duplo na volta a Los Angeles"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 9,
+      "comentario": "29 pontos, o cestinha da partida"
+    },
+    {
+      "jogador": "VJ Edgecombe",
+      "nota": 8.5,
+      "comentario": "21 pontos com 8 de 12 nos arremessos"
+    },
+    {
+      "jogador": "Austin Reaves",
+      "nota": 7.5,
+      "comentario": "25 pontos, mas acertou só 7 de 18"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401909099",
+    "data_rodada": "2026-12-25"
+  },
+  "escrito_em": "2026-12-26T10:06:25.420Z"
+}

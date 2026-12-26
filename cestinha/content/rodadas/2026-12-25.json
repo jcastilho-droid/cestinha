@@ -1,0 +1,40 @@
+{
+  "titulo": "Wembanyama faz 41 no Natal, e LeBron vence na volta a Los Angeles",
+  "subtitulo": "Os 5 jogos da sexta-feira, 25 de dezembro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "corpo": "E aí, aqui é o Cestinha. Natal com cinco jogos, show de Victor Wembanyama no Garden e LeBron James estragando a festa do Lakers.\n\n- **Spurs 93 a 91 Knicks**: Wembanyama fez 41 pts, 13 reb e segurou a reação de Jalen Brunson, que terminou com 32 pts.\n- **76ers 126 a 104 Lakers**: LeBron voltou a Los Angeles com 24 pts, 12 reb, 6 ast. Tyrese Maxey foi o cestinha, com 29 pts.\n- **Celtics 131 a 85 Heat**: atropelo e 11ª vitória seguida de Boston, com 30 pts, 9 ast de Jayson Tatum.\n- **Nuggets 116 a 108 Warriors**: triplo-duplo de Nikola Jokic, com 22 pts, 14 reb, 14 ast. O brasileiro Gui Santos fez 17 pts, 6 reb.\n- **Thunder 114 a 107 Timberwolves**: Shai Gilgeous-Alexander meteu 38 pts, e Jared McCain, 31 pts.\n\n**Destaque da noite:** Victor Wembanyama, com 41 pts, 13 reb e 19 lances livres certos em um jogo decidido por dois pontos.",
+  "times": [
+    "Spurs",
+    "Knicks",
+    "76ers",
+    "Lakers",
+    "Celtics",
+    "Heat",
+    "Nuggets",
+    "Warriors",
+    "Thunder",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "LeBron James",
+    "Jalen Brunson",
+    "Tyrese Maxey",
+    "Jayson Tatum",
+    "Nikola Jokic",
+    "Gui Santos",
+    "Shai Gilgeous-Alexander",
+    "Jared McCain"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-25"
+  },
+  "escrito_em": "2026-12-26T10:06:25.445Z"
+}

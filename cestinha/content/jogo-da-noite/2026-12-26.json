@@ -1,0 +1,34 @@
+{
+  "titulo": "Cooper Flagg embalado encara Devin Booker em Dallas",
+  "subtitulo": "Suns x Mavericks, 22h00",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "corpo": "Se você só puder ver um jogo hoje, vá de Suns x Mavericks, às 22h00 de Brasília, em Dallas. O motivo principal tem nome: Cooper Flagg, com médias de 27,1 pts, 6,9 reb e 7,9 ast.\n\nO Mavericks (18-11) é o sexto do Oeste e vem de três vitórias seguidas, mesmo com desfalques: Kyrie Irving e P.J. Washington estão fora. Do outro lado, Devin Booker carrega 26,5 pts por jogo em um Suns (15-15) que é o 11º do Oeste e não terá Dillon Brooks. Duelo de cestinhas em horário camarada para um sábado.",
+  "times": [
+    "Suns",
+    "Mavericks"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Kyrie Irving",
+    "P.J. Washington",
+    "Devin Booker",
+    "Dillon Brooks"
+  ],
+  "id_jogo": "401910193",
+  "motivos": [
+    "Duelo de estrelas",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Cooper Flagg contra Devin Booker, dois caras acima dos 26 pontos de média.",
+  "alertas": [],
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-26"
+  },
+  "escrito_em": "2026-12-26T10:06:25.444Z"
+}
