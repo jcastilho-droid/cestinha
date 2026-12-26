@@ -14,17 +14,17 @@
     "id": "25",
     "sigla": "OKC",
     "posicao": 9,
-    "v": 16,
+    "v": 17,
     "d": 14,
-    "pct": ".533",
+    "pct": ".548",
     "atras": "9",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "8-5",
-    "fora": "8-9",
+    "fora": "9-9",
     "ultimos10": "6-4",
-    "pontos_pro": "113.2",
-    "pontos_contra": "110.8",
-    "saldo": "+2.4"
+    "pontos_pro": "113.3",
+    "pontos_contra": "110.7",
+    "saldo": "+2.6"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -1071,9 +1071,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910195",
@@ -1792,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-25T19:51:44.318Z"
+  "atualizado_em": "2026-12-26T05:56:56.952Z"
 }

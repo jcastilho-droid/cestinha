@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "20",
     "sigla": "PHI",
-    "posicao": 3,
-    "v": 19,
+    "posicao": 2,
+    "v": 20,
     "d": 11,
-    "pct": ".633",
+    "pct": ".645",
     "atras": "3",
-    "sequencia": "L2",
+    "sequencia": "W1",
     "casa": "11-6",
-    "fora": "8-5",
-    "ultimos10": "3-7",
-    "pontos_pro": "110.3",
-    "pontos_contra": "112.4",
-    "saldo": "-2.1"
+    "fora": "9-5",
+    "ultimos10": "4-6",
+    "pontos_pro": "110.8",
+    "pontos_contra": "112.1",
+    "saldo": "-1.3"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -142,10 +142,7 @@
       "experiencia": 24,
       "universidade": null,
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 23,
         "min": "32.9",
@@ -369,10 +366,7 @@
       "experiencia": 3,
       "universidade": "UCLA",
       "pais": "Nigeria",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 22,
         "min": "14.5",
@@ -1040,9 +1034,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 126,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910205",
@@ -1761,5 +1758,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-25T19:51:45.267Z"
+  "atualizado_em": "2026-12-26T05:56:58.237Z"
 }

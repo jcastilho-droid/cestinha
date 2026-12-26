@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 2,
+    "posicao": 3,
     "v": 20,
-    "d": 10,
-    "pct": ".667",
-    "atras": "2",
-    "sequencia": "L1",
+    "d": 11,
+    "pct": ".645",
+    "atras": "3",
+    "sequencia": "L2",
     "casa": "13-4",
-    "fora": "7-6",
-    "ultimos10": "7-3",
-    "pontos_pro": "118.5",
-    "pontos_contra": "116.8",
-    "saldo": "+1.7"
+    "fora": "7-7",
+    "ultimos10": "6-4",
+    "pontos_pro": "117.4",
+    "pontos_contra": "117.2",
+    "saldo": "+0.2"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -1025,9 +1025,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 85,
+        "adversario": 131
+      },
+      "resultado": "D"
     },
     {
       "id": "401910197",
@@ -1746,5 +1749,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-25T19:51:41.637Z"
+  "atualizado_em": "2026-12-26T05:56:53.594Z"
 }

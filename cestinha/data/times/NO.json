@@ -17,7 +17,7 @@
     "v": 8,
     "d": 24,
     "pct": ".250",
-    "atras": "18",
+    "atras": "18.5",
     "sequencia": "L6",
     "casa": "4-15",
     "fora": "4-9",
@@ -52,10 +52,7 @@
       "experiencia": 7,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 28,
         "min": "33.6",
@@ -1802,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-25T19:51:43.239Z"
+  "atualizado_em": "2026-12-26T05:56:55.715Z"
 }

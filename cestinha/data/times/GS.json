@@ -17,7 +17,7 @@
     "v": 15,
     "d": 15,
     "pct": ".500",
-    "atras": "10",
+    "atras": "10.5",
     "sequencia": "L2",
     "casa": "10-3",
     "fora": "5-12",
@@ -55,10 +55,7 @@
       "experiencia": 18,
       "universidade": "Davidson",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 17,
         "min": "28.2",
@@ -1769,5 +1766,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-25T19:51:38.853Z"
+  "atualizado_em": "2026-12-26T05:56:49.459Z"
 }

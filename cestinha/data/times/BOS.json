@@ -14,17 +14,17 @@
     "id": "2",
     "sigla": "BOS",
     "posicao": 1,
-    "v": 22,
+    "v": 23,
     "d": 8,
-    "pct": ".733",
+    "pct": ".742",
     "atras": "-",
-    "sequencia": "W10",
-    "casa": "12-2",
+    "sequencia": "W11",
+    "casa": "13-2",
     "fora": "10-6",
     "ultimos10": "10-0",
-    "pontos_pro": "113.6",
-    "pontos_contra": "104.5",
-    "saldo": "+9.1"
+    "pontos_pro": "114.2",
+    "pontos_contra": "103.9",
+    "saldo": "+10.3"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1061,9 +1061,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 131,
+        "adversario": 85
+      },
+      "resultado": "V"
     },
     {
       "id": "401910208",
@@ -1782,5 +1785,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-25T19:51:33.642Z"
+  "atualizado_em": "2026-12-26T05:56:44.820Z"
 }

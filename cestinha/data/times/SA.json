@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 26,
+    "v": 27,
     "d": 6,
-    "pct": ".813",
+    "pct": ".818",
     "atras": "-",
-    "sequencia": "W3",
+    "sequencia": "W4",
     "casa": "12-4",
-    "fora": "14-2",
+    "fora": "15-2",
     "ultimos10": "9-1",
-    "pontos_pro": "115.6",
-    "pontos_contra": "105.7",
-    "saldo": "+9.9"
+    "pontos_pro": "114.9",
+    "pontos_contra": "105.2",
+    "saldo": "+9.7"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -1784,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-25T19:51:47.213Z"
+  "atualizado_em": "2026-12-26T05:57:00.635Z"
 }

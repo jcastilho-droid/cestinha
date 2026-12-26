@@ -17,7 +17,7 @@
     "v": 11,
     "d": 18,
     "pct": ".379",
-    "atras": "10.5",
+    "atras": "11",
     "sequencia": "W2",
     "casa": "8-9",
     "fora": "3-9",
@@ -81,7 +81,7 @@
       "universidade": "North Carolina",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -171,7 +171,7 @@
       "universidade": "Michigan",
       "pais": "France",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1770,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-25T19:51:34.545Z"
+  "atualizado_em": "2026-12-26T05:56:46.008Z"
 }

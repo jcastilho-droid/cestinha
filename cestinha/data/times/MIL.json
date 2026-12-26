@@ -17,7 +17,7 @@
     "v": 5,
     "d": 27,
     "pct": ".156",
-    "atras": "18",
+    "atras": "18.5",
     "sequencia": "L9",
     "casa": "4-13",
     "fora": "1-14",
@@ -273,34 +273,6 @@
         "tres_pct": "32.1",
         "ll_pct": "88.2",
         "duplos_duplos": 2,
-        "triplos_duplos": 0
-      }
-    },
-    {
-      "id": "4277843",
-      "nome": "Gary Trent Jr.",
-      "numero": "5",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 27,
-      "altura_m": "1.96",
-      "peso_kg": 93,
-      "experiencia": 9,
-      "universidade": "Duke",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 14,
-        "min": "14.4",
-        "pts": "7.4",
-        "reb": "0.8",
-        "ast": "0.6",
-        "rb": "0.8",
-        "toco": "0.0",
-        "fg_pct": "38.9",
-        "tres_pct": "38.6",
-        "ll_pct": "75.0",
-        "duplos_duplos": 0,
         "triplos_duplos": 0
       }
     },
@@ -1811,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-25T19:51:42.127Z"
+  "atualizado_em": "2026-12-26T05:56:54.245Z"
 }

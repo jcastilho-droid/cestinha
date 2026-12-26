@@ -17,7 +17,7 @@
     "v": 6,
     "d": 23,
     "pct": ".207",
-    "atras": "18.5",
+    "atras": "19",
     "sequencia": "W1",
     "casa": "5-9",
     "fora": "1-14",
@@ -56,7 +56,7 @@
       "universidade": "Vanderbilt",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -142,10 +142,7 @@
       "experiencia": 0,
       "universidade": "Illinois",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 28,
         "min": "21.6",
@@ -230,7 +227,7 @@
       "universidade": "Kentucky",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1748,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-25T19:51:40.207Z"
+  "atualizado_em": "2026-12-26T05:56:51.515Z"
 }
