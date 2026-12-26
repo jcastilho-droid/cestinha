@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T05:57:03.367Z",
+  "atualizado_em": "2026-12-26T13:12:04.854Z",
   "fonte": "ESPN",
   "classificacao": {
     "Leste": [
@@ -345,17 +345,17 @@
         "id": "7",
         "sigla": "DEN",
         "posicao": 7,
-        "v": 16,
+        "v": 17,
         "d": 12,
-        "pct": ".571",
-        "atras": "8.5",
-        "sequencia": "W2",
+        "pct": ".586",
+        "atras": "8",
+        "sequencia": "W3",
         "casa": "5-6",
-        "fora": "10-6",
-        "ultimos10": "5-5",
+        "fora": "11-6",
+        "ultimos10": "6-4",
         "pontos_pro": "116.1",
-        "pontos_contra": "114.9",
-        "saldo": "+1.2"
+        "pontos_contra": "114.6",
+        "saldo": "+1.5"
       },
       {
         "id": "22",
@@ -390,25 +390,9 @@
         "saldo": "+2.6"
       },
       {
-        "id": "9",
-        "sigla": "GS",
-        "posicao": 10,
-        "v": 15,
-        "d": 15,
-        "pct": ".500",
-        "atras": "10.5",
-        "sequencia": "L2",
-        "casa": "10-3",
-        "fora": "5-12",
-        "ultimos10": "4-6",
-        "pontos_pro": "113.2",
-        "pontos_contra": "113.7",
-        "saldo": "-0.5"
-      },
-      {
         "id": "21",
         "sigla": "PHX",
-        "posicao": 11,
+        "posicao": 10,
         "v": 15,
         "d": 15,
         "pct": ".500",
@@ -420,6 +404,22 @@
         "pontos_pro": "112.0",
         "pontos_contra": "113.6",
         "saldo": "-1.6"
+      },
+      {
+        "id": "9",
+        "sigla": "GS",
+        "posicao": 11,
+        "v": 15,
+        "d": 16,
+        "pct": ".484",
+        "atras": "11",
+        "sequencia": "L3",
+        "casa": "10-4",
+        "fora": "5-12",
+        "ultimos10": "4-6",
+        "pontos_pro": "113.1",
+        "pontos_contra": "113.8",
+        "saldo": "-0.7"
       },
       {
         "id": "26",
