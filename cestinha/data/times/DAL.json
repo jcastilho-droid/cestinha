@@ -14,17 +14,17 @@
     "id": "6",
     "sigla": "DAL",
     "posicao": 6,
-    "v": 18,
+    "v": 19,
     "d": 11,
-    "pct": ".621",
-    "atras": "7",
-    "sequencia": "W3",
-    "casa": "10-5",
+    "pct": ".633",
+    "atras": "6.5",
+    "sequencia": "W4",
+    "casa": "11-5",
     "fora": "8-6",
-    "ultimos10": "6-4",
-    "pontos_pro": "114.3",
-    "pontos_contra": "111.9",
-    "saldo": "+2.4"
+    "ultimos10": "7-3",
+    "pontos_pro": "114.4",
+    "pontos_contra": "111.8",
+    "saldo": "+2.6"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -170,10 +170,7 @@
       "experiencia": 7,
       "universidade": "Xavier",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "22.6",
@@ -515,10 +512,7 @@
       "experiencia": 0,
       "universidade": null,
       "pais": "Bosnia & Herzegovina",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": null
     },
     {
@@ -1044,9 +1038,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401910214",
@@ -1779,5 +1776,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-26T21:53:12.438Z"
+  "atualizado_em": "2026-12-27T08:52:08.214Z"
 }

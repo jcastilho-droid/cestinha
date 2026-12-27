@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "9",
     "sigla": "GS",
-    "posicao": 11,
+    "posicao": 10,
     "v": 15,
     "d": 16,
     "pct": ".484",
@@ -28,7 +28,7 @@
   },
   "divisao": {
     "nome": "Pacífico",
-    "posicao": 3
+    "posicao": 2
   },
   "tecnico": "Steve Kerr",
   "estatisticas": {
@@ -55,7 +55,10 @@
       "experiencia": 18,
       "universidade": "Davidson",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 18,
         "min": "28.3",
@@ -1766,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-26T21:53:14.234Z"
+  "atualizado_em": "2026-12-27T08:52:09.706Z"
 }

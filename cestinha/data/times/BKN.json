@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "17",
     "sigla": "BKN",
-    "posicao": 14,
-    "v": 11,
+    "posicao": 13,
+    "v": 12,
     "d": 19,
-    "pct": ".367",
-    "atras": "11.5",
-    "sequencia": "L1",
-    "casa": "4-11",
+    "pct": ".387",
+    "atras": "11",
+    "sequencia": "W1",
+    "casa": "5-11",
     "fora": "7-8",
     "ultimos10": "6-4",
-    "pontos_pro": "109.8",
-    "pontos_contra": "114.2",
-    "saldo": "-4.4"
+    "pontos_pro": "109.9",
+    "pontos_contra": "114.0",
+    "saldo": "-4.1"
   },
   "divisao": {
     "nome": "Atlântico",
-    "posicao": 5
+    "posicao": 4
   },
   "tecnico": "Jordi Fernandez",
   "estatisticas": {
@@ -1072,9 +1072,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 110
+      },
+      "resultado": "V"
     },
     {
       "id": "401910198",
@@ -1793,5 +1796,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-26T21:53:09.938Z"
+  "atualizado_em": "2026-12-27T08:52:06.827Z"
 }

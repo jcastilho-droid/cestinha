@@ -55,10 +55,7 @@
       "experiencia": 8,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "31.6",
@@ -117,7 +114,10 @@
       "experiencia": 10,
       "universidade": "Utah",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "27.9",
@@ -201,7 +201,10 @@
       "experiencia": 3,
       "universidade": "Indiana",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 32,
         "min": "23.2",
@@ -288,10 +291,7 @@
       "experiencia": 0,
       "universidade": "Tennessee",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "19.0",
@@ -347,7 +347,10 @@
       "experiencia": 5,
       "universidade": null,
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "17.6",
@@ -1783,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-26T21:53:18.708Z"
+  "atualizado_em": "2026-12-27T08:52:12.212Z"
 }

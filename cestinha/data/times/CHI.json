@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 9,
+    "posicao": 10,
     "v": 13,
-    "d": 17,
-    "pct": ".433",
-    "atras": "9.5",
-    "sequencia": "W1",
-    "casa": "6-9",
+    "d": 18,
+    "pct": ".419",
+    "atras": "10",
+    "sequencia": "L1",
+    "casa": "6-10",
     "fora": "7-8",
     "ultimos10": "5-5",
-    "pontos_pro": "115.9",
-    "pontos_contra": "118.9",
-    "saldo": "-3.0"
+    "pontos_pro": "115.5",
+    "pontos_contra": "118.7",
+    "saldo": "-3.2"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 4
   },
   "tecnico": "Tiago Splitter",
   "estatisticas": {
@@ -83,10 +83,7 @@
       "experiencia": 0,
       "universidade": "North Carolina",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 10,
         "min": "30.8",
@@ -370,7 +367,7 @@
       "universidade": "Florida State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -428,10 +425,7 @@
       "experiencia": 2,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "13.6",
@@ -1081,9 +1075,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 106,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401910211",
@@ -1802,5 +1799,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-26T21:53:11.121Z"
+  "atualizado_em": "2026-12-27T08:52:07.528Z"
 }

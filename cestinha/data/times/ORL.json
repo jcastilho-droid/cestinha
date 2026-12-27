@@ -14,17 +14,17 @@
     "id": "19",
     "sigla": "ORL",
     "posicao": 6,
-    "v": 15,
+    "v": 16,
     "d": 14,
-    "pct": ".517",
-    "atras": "7",
-    "sequencia": "L1",
-    "casa": "3-9",
+    "pct": ".533",
+    "atras": "6.5",
+    "sequencia": "W1",
+    "casa": "4-9",
     "fora": "12-5",
     "ultimos10": "6-4",
-    "pontos_pro": "109.6",
-    "pontos_contra": "109.2",
-    "saldo": "+0.4"
+    "pontos_pro": "109.1",
+    "pontos_contra": "108.4",
+    "saldo": "+0.7"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -254,7 +254,10 @@
       "experiencia": 7,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 10,
         "min": "18.3",
@@ -370,7 +373,7 @@
       "universidade": "Michigan State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1031,9 +1034,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 94,
+        "adversario": 84
+      },
+      "resultado": "V"
     },
     {
       "id": "401910199",
@@ -1766,5 +1772,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-26T21:53:21.913Z"
+  "atualizado_em": "2026-12-27T08:52:14.653Z"
 }

@@ -310,7 +310,10 @@
       "experiencia": 0,
       "universidade": "Baylor",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 11,
         "min": "6.5",
@@ -1798,5 +1801,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-26T21:53:16.629Z"
+  "atualizado_em": "2026-12-27T08:52:11.221Z"
 }

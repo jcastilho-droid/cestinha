@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "29",
     "sigla": "MEM",
-    "posicao": 5,
-    "v": 21,
+    "posicao": 4,
+    "v": 22,
     "d": 11,
-    "pct": ".656",
-    "atras": "5.5",
-    "sequencia": "W2",
+    "pct": ".667",
+    "atras": "5",
+    "sequencia": "W3",
     "casa": "9-8",
-    "fora": "12-3",
-    "ultimos10": "6-4",
-    "pontos_pro": "115.5",
-    "pontos_contra": "108.8",
-    "saldo": "+6.7"
+    "fora": "13-3",
+    "ultimos10": "7-3",
+    "pontos_pro": "115.7",
+    "pontos_contra": "108.5",
+    "saldo": "+7.2"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -1133,9 +1133,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 122,
+        "adversario": 100
+      },
+      "resultado": "V"
     },
     {
       "id": "401910206",
@@ -1826,5 +1829,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-26T21:53:17.210Z"
+  "atualizado_em": "2026-12-27T08:52:11.552Z"
 }

@@ -52,7 +52,10 @@
       "experiencia": 9,
       "universidade": "Kentucky",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 30,
         "min": "34.5",
@@ -229,7 +232,10 @@
       "experiencia": 10,
       "universidade": "Texas A&M",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "21.9",
@@ -285,7 +291,10 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "27.4",
@@ -1795,5 +1804,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-26T21:53:21.352Z"
+  "atualizado_em": "2026-12-27T08:52:14.324Z"
 }

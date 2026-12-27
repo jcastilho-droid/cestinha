@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "16",
     "sigla": "MIN",
-    "posicao": 4,
+    "posicao": 5,
     "v": 21,
     "d": 11,
     "pct": ".656",
@@ -199,7 +199,7 @@
       "universidade": "Illinois",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -229,7 +229,10 @@
       "experiencia": 9,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 1,
         "min": "24.0",
@@ -258,7 +261,7 @@
       "universidade": "VCU",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -404,7 +407,7 @@
       "universidade": "UCLA",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1783,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-26T21:53:19.294Z"
+  "atualizado_em": "2026-12-27T08:52:12.539Z"
 }

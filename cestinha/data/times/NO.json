@@ -15,16 +15,16 @@
     "sigla": "NO",
     "posicao": 13,
     "v": 8,
-    "d": 24,
-    "pct": ".250",
-    "atras": "18.5",
-    "sequencia": "L6",
+    "d": 25,
+    "pct": ".242",
+    "atras": "19",
+    "sequencia": "L7",
     "casa": "4-15",
-    "fora": "4-9",
+    "fora": "4-10",
     "ultimos10": "1-9",
     "pontos_pro": "112.3",
-    "pontos_contra": "118.6",
-    "saldo": "-6.3"
+    "pontos_contra": "118.5",
+    "saldo": "-6.2"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -1100,9 +1100,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 110,
+        "adversario": 113
+      },
+      "resultado": "D"
     },
     {
       "id": "401910207",
@@ -1793,5 +1796,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-26T21:53:20.208Z"
+  "atualizado_em": "2026-12-27T08:52:13.634Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "21",
     "sigla": "PHX",
-    "posicao": 10,
+    "posicao": 11,
     "v": 15,
-    "d": 15,
-    "pct": ".500",
-    "atras": "10.5",
-    "sequencia": "L1",
+    "d": 16,
+    "pct": ".484",
+    "atras": "11",
+    "sequencia": "L2",
     "casa": "7-9",
-    "fora": "8-6",
-    "ultimos10": "6-4",
-    "pontos_pro": "112.0",
-    "pontos_contra": "113.6",
-    "saldo": "-1.6"
+    "fora": "8-7",
+    "ultimos10": "5-5",
+    "pontos_pro": "111.9",
+    "pontos_contra": "113.7",
+    "saldo": "-1.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -170,10 +170,7 @@
       "experiencia": 4,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "25.6",
@@ -1040,9 +1037,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 117
+      },
+      "resultado": "D"
     },
     {
       "id": "401910209",
@@ -1761,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-26T21:53:23.075Z"
+  "atualizado_em": "2026-12-27T08:52:15.317Z"
 }

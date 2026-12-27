@@ -15,16 +15,16 @@
     "sigla": "ATL",
     "posicao": 4,
     "v": 18,
-    "d": 11,
-    "pct": ".621",
-    "atras": "4",
-    "sequencia": "W1",
-    "casa": "8-6",
+    "d": 12,
+    "pct": ".600",
+    "atras": "4.5",
+    "sequencia": "L1",
+    "casa": "8-7",
     "fora": "10-5",
     "ultimos10": "5-5",
-    "pontos_pro": "114.2",
+    "pontos_pro": "114.0",
     "pontos_contra": "111.4",
-    "saldo": "+2.8"
+    "saldo": "+2.6"
   },
   "divisao": null,
   "tecnico": "Quin Snyder",
@@ -1028,9 +1028,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 111
+      },
+      "resultado": "D"
     },
     {
       "id": "401910202",
@@ -1763,5 +1766,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-26T21:53:08.674Z"
+  "atualizado_em": "2026-12-27T08:52:06.175Z"
 }

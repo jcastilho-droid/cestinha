@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 10,
-    "v": 13,
+    "posicao": 9,
+    "v": 14,
     "d": 17,
-    "pct": ".433",
-    "atras": "9.5",
-    "sequencia": "W1",
+    "pct": ".452",
+    "atras": "9",
+    "sequencia": "W2",
     "casa": "6-7",
-    "fora": "7-9",
+    "fora": "8-9",
     "ultimos10": "7-3",
-    "pontos_pro": "113.8",
+    "pontos_pro": "113.9",
     "pontos_contra": "112.7",
-    "saldo": "+1.1"
+    "saldo": "+1.2"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 2
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -1078,9 +1078,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 114
+      },
+      "resultado": "V"
     },
     {
       "id": "401910203",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-26T21:53:15.341Z"
+  "atualizado_em": "2026-12-27T08:52:10.541Z"
 }
