@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Naz Reid faz 31, decide no fim e Hornets vence o Hawks em Atlanta",
+  "subtitulo": "Hornets 111 a 107 Hawks, em Atlanta",
+  "importancia": 3,
+  "corpo": "Foi brabo. Em um jogo com 21 trocas de liderança, o Hornets venceu o Hawks por 111 a 107 em Atlanta, e o dono da reta final foi Naz Reid.\n\nO Hawks vencia por 107 a 106 quando Reid acertou um arremesso no garrafão e virou o placar. Depois, ele ainda converteu três lances livres para matar o jogo. Terminou com 31 pts, 10 reb, 3 ast, sua maior pontuação na temporada. Dennis Schroder ajudou com 20 pts, 5 ast.\n\nNo Hawks, Onyeka Okongwu fez 29 pts, 8 reb e Dyson Daniels somou 22 pts, 14 reb. O que pesou foi a bola de três: 17 certas do Hornets contra 10 dos donos da casa.\n\n**E agora?** O Hornets venceu sete dos últimos oito jogos e está com 12-18. O Hawks cai para 18-12.",
+  "times": [
+    "Hornets",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Naz Reid",
+    "Onyeka Okongwu",
+    "Dyson Daniels",
+    "Dennis Schroder"
+  ],
+  "por_que_importa": "O Hornets vence a terceira seguida, e o Hawks fica a 1,5 jogo do líder da Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Naz Reid",
+      "nota": 9.5,
+      "comentario": "31 pontos e os últimos cinco do Hornets"
+    },
+    {
+      "jogador": "Onyeka Okongwu",
+      "nota": 8.5,
+      "comentario": "29 pontos com 11 de 16 nos arremessos"
+    },
+    {
+      "jogador": "Dyson Daniels",
+      "nota": 8.5,
+      "comentario": "22 pontos, 14 rebotes e três roubos"
+    },
+    {
+      "jogador": "Dennis Schroder",
+      "nota": 8,
+      "comentario": "20 pontos e cinco assistências"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910188",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.144Z"
+}

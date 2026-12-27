@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Magic busca 13 pontos de desvantagem e vira contra o Raptors",
+  "subtitulo": "Magic 94 a 84 Raptors, em Orlando",
+  "importancia": 2,
+  "corpo": "Não foi um jogo bonito, mas teve virada. O Magic chegou a perder por 13, foi para o intervalo dez pontos atrás e venceu o Raptors por 94 a 84, em Orlando.\n\nA chave foi o terceiro quarto: 28 a 13 para os donos da casa. Desmond Bane foi o cestinha, com 29 pts, 2 reb, 6 ast, e ainda meteu a bola de três que abriu nove pontos no fim. Anthony Black contribuiu com 18 pts, 7 reb, 6 ast, e Tristan da Silva fez 17 pts.\n\nNo Raptors, RJ Barrett jogou muito: 28 pts, 9 reb, 5 ast. O problema foi de longe, com 4 bolas de três em 31 tentativas. Tá maluco.\n\n**E agora?** O Magic vai a 16-14. O Raptors perdeu a terceira seguida e está com 12-19.",
+  "times": [
+    "Magic",
+    "Raptors"
+  ],
+  "jogadores": [
+    "Desmond Bane",
+    "Anthony Black",
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Tristan da Silva"
+  ],
+  "por_que_importa": "O Magic fica a 3,5 jogos do líder da Divisão Sudeste, e o Raptors chega a três derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Desmond Bane",
+      "nota": 9,
+      "comentario": "29 pontos e saldo de +21 em quadra"
+    },
+    {
+      "jogador": "Anthony Black",
+      "nota": 8,
+      "comentario": "18 pontos, sete rebotes e seis assistências"
+    },
+    {
+      "jogador": "RJ Barrett",
+      "nota": 8,
+      "comentario": "28 pontos e nove rebotes na derrota"
+    },
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 5.5,
+      "comentario": "17 pontos, mas 0 de 9 de três"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910191",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.146Z"
+}

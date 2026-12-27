@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Trio jovem comanda, e Wizards supera 35 pontos de Ja Morant",
+  "subtitulo": "Wizards 123 a 113 Trail Blazers, em Washington",
+  "importancia": 2,
+  "corpo": "O Wizards abriu 36 a 22 no primeiro quarto e administrou a vantagem até fechar em 123 a 113 sobre o Trail Blazers, em Washington.\n\nO ataque foi bem dividido. AJ Dybantsa fez 25 pts, 3 reb, 5 ast e acertou 15 dos 16 lances livres. Alex Sarr somou 24 pts, 10 reb e quatro tocos, e Will Riley também marcou 24 pts, com 9 reb.\n\nDo outro lado, Ja Morant tentou resolver: 35 pts, 8 reb, 9 ast, a um passo do triplo-duplo. Só que o Blazers acertou apenas 10 de 39 bolas de três. Aí fica complicado. O time ainda encostou em sete pontos no fim, mas Trae Young e Dybantsa fecharam a conta.\n\n**E agora?** O Wizards vai a 12-20. O Blazers perdeu a terceira seguida e está com 17-14.",
+  "times": [
+    "Wizards",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "AJ Dybantsa",
+    "Alex Sarr",
+    "Will Riley",
+    "Ja Morant",
+    "Trae Young"
+  ],
+  "por_que_importa": "O Blazers chega a três derrotas seguidas e fica a 3,5 jogos do líder da Divisão Noroeste.",
+  "notas": [
+    {
+      "jogador": "AJ Dybantsa",
+      "nota": 8.5,
+      "comentario": "25 pontos e 15 de 16 nos lances livres"
+    },
+    {
+      "jogador": "Alex Sarr",
+      "nota": 9,
+      "comentario": "Duplo-duplo com quatro roubos e quatro tocos"
+    },
+    {
+      "jogador": "Will Riley",
+      "nota": 8.5,
+      "comentario": "24 pontos e quatro bolas de três em cinco"
+    },
+    {
+      "jogador": "Ja Morant",
+      "nota": 8.5,
+      "comentario": "35 pontos e quase triplo-duplo, sem vitória"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910187",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.143Z"
+}

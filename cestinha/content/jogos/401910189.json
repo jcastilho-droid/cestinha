@@ -1,0 +1,53 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Pacers abre 20, toma susto no fim, mas segura o Jazz",
+  "subtitulo": "Pacers 118 a 114 Jazz, em Salt Lake City",
+  "importancia": 2,
+  "corpo": "O Pacers liderou o jogo inteiro, chegou a abrir 20 pontos e mesmo assim precisou suar para vencer o Jazz por 118 a 114, em Salt Lake City.\n\nDepois de um primeiro quarto de apenas 17 pontos, o Jazz foi reagindo aos poucos e encostou em 115 a 114 no último minuto. Só que não virou: Kelly Oubre Jr. e Andrew Nembhard definiram nos lances livres.\n\nPascal Siakam foi o cestinha, com 20 pts, 5 reb, 8 ast. Oubre fez 18 pts, 8 reb, Aaron Nesmith também marcou 18 pts e Ivica Zubac cuidou do garrafão com 14 pts, 14 reb. No Jazz, Lauri Markkanen liderou com 19 pts, 8 reb.\n\n**E agora?** O Pacers chega a duas vitórias seguidas e vai a 14-17. O Jazz está com 8-24.",
+  "times": [
+    "Pacers",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Pascal Siakam",
+    "Aaron Nesmith",
+    "Kelly Oubre Jr.",
+    "Lauri Markkanen",
+    "Ivica Zubac",
+    "Andrew Nembhard"
+  ],
+  "por_que_importa": "O Pacers iguala a campanha do Cavaliers e fica a 3,5 jogos do líder da Divisão Central.",
+  "notas": [
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 8.5,
+      "comentario": "20 pontos e oito assistências"
+    },
+    {
+      "jogador": "Aaron Nesmith",
+      "nota": 8,
+      "comentario": "18 pontos e quatro bolas de três em cinco"
+    },
+    {
+      "jogador": "Kelly Oubre Jr.",
+      "nota": 8,
+      "comentario": "Bola de três e lances livres na hora do aperto"
+    },
+    {
+      "jogador": "Lauri Markkanen",
+      "nota": 7,
+      "comentario": "19 pontos e oito rebotes na derrota"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910189",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.145Z"
+}

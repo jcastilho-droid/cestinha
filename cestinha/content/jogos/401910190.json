@@ -1,0 +1,51 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Randle faz 33, e Nets afunda o Pelicans na sétima derrota seguida",
+  "subtitulo": "Nets 113 a 110 Pelicans, no Brooklyn",
+  "importancia": 2,
+  "corpo": "O Nets ganhou no detalhe: 113 a 110 sobre o Pelicans, no Brooklyn, com o jogo aberto até os segundos finais.\n\nJulius Randle foi o cestinha, com 33 pts, 9 reb, 3 ast, e acertou os dois lances livres que fecharam o placar, a 8 segundos do fim. Trey Murphy III fez 27 pts, e Mikel Brown Jr. somou 23 pts, 6 reb, 4 ast, com duas cestas importantes nos últimos três minutos.\n\nPelo Pelicans, Zion Williamson marcou 29 pts. O time dominou o garrafão, com 54 pontos contra 20, mas acertou só 5 bolas de três, enquanto o Nets meteu 16. Papo reto: essa conta não fecha.\n\n**E agora?** O Nets vai a 12-19. O Pelicans perdeu a sétima seguida e está com 8-25.",
+  "times": [
+    "Nets",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Julius Randle",
+    "Trey Murphy III",
+    "Mikel Brown Jr.",
+    "Zion Williamson"
+  ],
+  "por_que_importa": "O Nets fecha a série da temporada contra o Pelicans em 3 a 0.",
+  "notas": [
+    {
+      "jogador": "Julius Randle",
+      "nota": 9,
+      "comentario": "33 pontos e lances livres decisivos"
+    },
+    {
+      "jogador": "Trey Murphy III",
+      "nota": 8.5,
+      "comentario": "27 pontos com 8 de 12 nos arremessos"
+    },
+    {
+      "jogador": "Mikel Brown Jr.",
+      "nota": 8.5,
+      "comentario": "Cinco bolas de três e frieza no fim"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 7.5,
+      "comentario": "29 pontos, mas sem a vitória"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910190",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.145Z"
+}

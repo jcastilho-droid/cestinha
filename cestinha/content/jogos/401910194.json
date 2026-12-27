@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Grizzlies atropela o Clippers com 23 pontos de Hendricks",
+  "subtitulo": "Grizzlies 122 a 100 Clippers, em Inglewood",
+  "importancia": 2,
+  "corpo": "O Grizzlies resolveu cedo. Fez 68 a 47 no primeiro tempo, chegou a abrir 27 pontos e venceu o Clippers por 122 a 100, em Inglewood.\n\nTaylor Hendricks saiu do banco e fez a maior pontuação da carreira: 23 pts em apenas 19 minutos, com 10 de 15 nos arremessos. Cam Spencer foi o maestro, com 20 pts, 4 reb, 11 ast, e Scotty Pippen Jr. marcou 18 pts.\n\nO Clippers foi bastante à linha do lance livre, com 31 certos em 41, mas acertou só 39% dos arremessos de quadra. Brandon Ingram liderou o time com 19 pts, e Baba Miller fez 10 pts, 10 reb.\n\n**E agora?** O Grizzlies chega a três vitórias seguidas e vai a 22-11. O Clippers segue em crise, com 6-24.",
+  "times": [
+    "Grizzlies",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Taylor Hendricks",
+    "Cam Spencer",
+    "Scotty Pippen Jr.",
+    "Brandon Ingram",
+    "Baba Miller"
+  ],
+  "por_que_importa": "O Grizzlies emenda a terceira vitória e fica a cinco jogos do líder da Divisão Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Taylor Hendricks",
+      "nota": 9,
+      "comentario": "Recorde pessoal: 23 pontos em 19 minutos"
+    },
+    {
+      "jogador": "Cam Spencer",
+      "nota": 9,
+      "comentario": "20 pontos e 11 assistências"
+    },
+    {
+      "jogador": "Scotty Pippen Jr.",
+      "nota": 8,
+      "comentario": "18 pontos em 23 minutos"
+    },
+    {
+      "jogador": "Brandon Ingram",
+      "nota": 6,
+      "comentario": "19 pontos, com saldo de -17"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910194",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.148Z"
+}

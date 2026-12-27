@@ -1,0 +1,45 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Cooper Flagg faz 41 pontos e 15 assistências na virada do Mavericks",
+  "subtitulo": "Mavericks 117 a 109 Suns, em Dallas",
+  "importancia": 3,
+  "corpo": "Que isso, Cooper Flagg! O craque do Mavericks fez 41 pts, 7 reb, 15 ast e liderou a virada por 117 a 109 sobre o Suns, em Dallas.\n\nO Suns chegou a abrir 14 pontos no terceiro quarto e ainda vencia por 109 a 106 a pouco mais de dois minutos do fim. Aí veio a sequência de 11 a 0 que decidiu tudo. Flagg participou de todos os pontos: deu três assistências e converteu quatro lances livres.\n\nSanti Aldama ajudou com 18 pts. Do outro lado, Devin Booker fez 31 pts, 5 reb, 4 ast, mas o Suns marcou só 20 pontos no último quarto, contra 33 do Mavericks.\n\n**E agora?** O Mavericks chega a quatro vitórias seguidas e vai a 19-11. O Suns perdeu a segunda em sequência e está com 15-16.",
+  "times": [
+    "Mavericks",
+    "Suns"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Santi Aldama",
+    "Devin Booker"
+  ],
+  "por_que_importa": "O Mavericks emenda a quarta vitória seguida e abre 2 a 0 na série da temporada contra o Suns.",
+  "notas": [
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 10,
+      "comentario": "41 pontos, 15 assistências e reta final perfeita"
+    },
+    {
+      "jogador": "Santi Aldama",
+      "nota": 8,
+      "comentario": "18 pontos com 6 de 8 nos arremessos"
+    },
+    {
+      "jogador": "Devin Booker",
+      "nota": 8,
+      "comentario": "31 pontos, mas faltou companhia no fim"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910193",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.147Z"
+}

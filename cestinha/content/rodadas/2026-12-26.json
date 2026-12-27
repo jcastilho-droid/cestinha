@@ -1,0 +1,47 @@
+{
+  "titulo": "Flagg faz 41 com 15 assistências, e Naz Reid decide para o Hornets",
+  "subtitulo": "Os 8 jogos do sábado, 26 de dezembro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "corpo": "E aí, aqui é o Cestinha. O sábado pós-Natal teve oito jogos, Cooper Flagg em modo videogame e muita partida decidida no finzinho.\n\n- **Mavericks 117 a 109 Suns**: Flagg fez 41 pts, 7 reb, 15 ast e comandou uma sequência de 11 a 0 para fechar o jogo. Quarta vitória seguida de Dallas.\n- **Hornets 111 a 107 Hawks**: 21 trocas de liderança e Naz Reid decisivo, com 31 pts, 10 reb.\n- **Pistons 115 a 106 Bulls**: Isaiah Joe acertou sete bolas de três e terminou com 28 pts.\n- **Grizzlies 122 a 100 Clippers**: passeio com 23 pts de Taylor Hendricks, recorde da carreira, e 20 pts, 11 ast de Cam Spencer.\n- **Magic 94 a 84 Raptors**: virada depois de estar 13 atrás, com 29 pts de Desmond Bane.\n- **Nets 113 a 110 Pelicans**: Julius Randle fez 33 pts, e o Pelicans perdeu a sétima seguida.\n- **Wizards 123 a 113 Trail Blazers**: AJ Dybantsa marcou 25 pts e superou a noite de Ja Morant, que fez 35 pts, 8 reb, 9 ast.\n- **Pacers 118 a 114 Jazz**: o Pacers abriu 20, tomou susto e se salvou com 20 pts, 8 ast de Pascal Siakam.\n\n**Destaque da noite:** Cooper Flagg, com 41 pts, 15 ast e participação em todos os últimos 11 pontos do Mavericks.",
+  "times": [
+    "Mavericks",
+    "Suns",
+    "Hornets",
+    "Hawks",
+    "Pistons",
+    "Bulls",
+    "Grizzlies",
+    "Clippers",
+    "Magic",
+    "Raptors",
+    "Nets",
+    "Pelicans",
+    "Wizards",
+    "Trail Blazers",
+    "Pacers",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Naz Reid",
+    "Isaiah Joe",
+    "Taylor Hendricks",
+    "Cam Spencer",
+    "Desmond Bane",
+    "Julius Randle",
+    "AJ Dybantsa",
+    "Ja Morant",
+    "Pascal Siakam"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.177Z"
+}

@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Isaiah Joe mete sete bolas de três, e Pistons vence o Bulls",
+  "subtitulo": "Pistons 115 a 106 Bulls, em Chicago",
+  "importancia": 3,
+  "corpo": "Chuá atrás de chuá. Isaiah Joe acertou sete bolas de três, fez 28 pts, sua maior marca na temporada, e comandou a vitória do Pistons por 115 a 106 sobre o Bulls, em Chicago.\n\nO jogo estava empatado em 103 a 103 a menos de quatro minutos do fim. Ronald Holland II desempatou, Joe acertou de três na sequência e o Pistons não olhou mais para trás. Holland terminou com 16 pts, 8 reb, e Daniss Jenkins distribuiu 13 ast.\n\nPelo Bulls, Norman Powell fez 21 pts e Nic Claxton somou 18 pts, 15 reb sem errar arremesso de quadra. Já no lance livre foi um sofrimento: 19 certos em 34 tentativas.\n\n**E agora?** O Pistons vai a 18-13. O Bulls cai para 13-18.",
+  "times": [
+    "Pistons",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Isaiah Joe",
+    "Daniss Jenkins",
+    "Ronald Holland II",
+    "Nic Claxton",
+    "Norman Powell"
+  ],
+  "por_que_importa": "O Pistons se mantém na liderança da Divisão Central, agora com quatro jogos de vantagem.",
+  "notas": [
+    {
+      "jogador": "Isaiah Joe",
+      "nota": 9,
+      "comentario": "28 pontos e sete bolas de três"
+    },
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 8,
+      "comentario": "13 assistências e saldo de +20"
+    },
+    {
+      "jogador": "Ronald Holland II",
+      "nota": 8,
+      "comentario": "7 de 8 nos arremessos e cesta do desempate"
+    },
+    {
+      "jogador": "Nic Claxton",
+      "nota": 8.5,
+      "comentario": "18 pontos e 15 rebotes, 7 de 7 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910192",
+    "data_rodada": "2026-12-26"
+  },
+  "escrito_em": "2026-12-27T10:14:58.147Z"
+}
