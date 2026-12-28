@@ -335,7 +335,10 @@
       "experiencia": 5,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 14,
         "min": "16.4",
@@ -422,7 +425,10 @@
       "experiencia": 4,
       "universidade": "Iowa",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "20.1",
@@ -1829,5 +1835,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-27T16:13:41.502Z"
+  "atualizado_em": "2026-12-28T01:09:05.482Z"
 }

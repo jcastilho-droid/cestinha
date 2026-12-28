@@ -254,10 +254,7 @@
       "experiencia": 7,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 11,
         "min": "17.1",
@@ -345,7 +342,7 @@
       "universidade": "Michigan State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1772,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-27T16:13:44.591Z"
+  "atualizado_em": "2026-12-28T01:09:08.712Z"
 }

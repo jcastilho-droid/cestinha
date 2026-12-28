@@ -55,7 +55,10 @@
       "experiencia": 11,
       "universidade": "New Mexico State",
       "pais": "Cameroon",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 30,
         "min": "31.5",
@@ -114,7 +117,10 @@
       "experiencia": 7,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 28,
         "min": "29.0",
@@ -453,7 +459,10 @@
       "experiencia": 3,
       "universidade": "Kansas",
       "pais": "Australia",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 4,
         "min": "9.5",
@@ -1802,5 +1811,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-27T16:13:40.243Z"
+  "atualizado_em": "2026-12-28T01:09:03.995Z"
 }

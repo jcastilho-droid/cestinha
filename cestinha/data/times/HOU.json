@@ -15,16 +15,16 @@
     "sigla": "HOU",
     "posicao": 3,
     "v": 22,
-    "d": 8,
-    "pct": ".733",
-    "atras": "3.5",
-    "sequencia": "W1",
-    "casa": "14-2",
+    "d": 9,
+    "pct": ".710",
+    "atras": "4",
+    "sequencia": "L1",
+    "casa": "14-3",
     "fora": "8-6",
-    "ultimos10": "7-3",
-    "pontos_pro": "118.2",
-    "pontos_contra": "109.0",
-    "saldo": "+9.2"
+    "ultimos10": "6-4",
+    "pontos_pro": "117.7",
+    "pontos_contra": "109.4",
+    "saldo": "+8.3"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -136,10 +136,7 @@
       "experiencia": 5,
       "universidade": "Auburn",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 29,
         "min": "31.6",
@@ -1041,9 +1038,12 @@
         "sigla": "OKC",
         "nome_curto": "Thunder"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401910219",
@@ -1762,5 +1762,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-27T16:13:39.818Z"
+  "atualizado_em": "2026-12-28T01:09:03.504Z"
 }

@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T16:13:48.134Z",
+  "atualizado_em": "2026-12-28T01:09:13.335Z",
   "fonte": "ESPN",
   "classificacao": {
     "Leste": [
@@ -282,16 +282,16 @@
         "sigla": "HOU",
         "posicao": 3,
         "v": 22,
-        "d": 8,
-        "pct": ".733",
-        "atras": "3.5",
-        "sequencia": "W1",
-        "casa": "14-2",
+        "d": 9,
+        "pct": ".710",
+        "atras": "4",
+        "sequencia": "L1",
+        "casa": "14-3",
         "fora": "8-6",
-        "ultimos10": "7-3",
-        "pontos_pro": "118.2",
-        "pontos_contra": "109.0",
-        "saldo": "+9.2"
+        "ultimos10": "6-4",
+        "pontos_pro": "117.7",
+        "pontos_contra": "109.4",
+        "saldo": "+8.3"
       },
       {
         "id": "29",
@@ -358,9 +358,25 @@
         "saldo": "+1.5"
       },
       {
+        "id": "25",
+        "sigla": "OKC",
+        "posicao": 8,
+        "v": 18,
+        "d": 14,
+        "pct": ".563",
+        "atras": "8.5",
+        "sequencia": "W3",
+        "casa": "8-5",
+        "fora": "10-9",
+        "ultimos10": "7-3",
+        "pontos_pro": "113.4",
+        "pontos_contra": "110.4",
+        "saldo": "+3.0"
+      },
+      {
         "id": "22",
         "sigla": "POR",
-        "posicao": 8,
+        "posicao": 9,
         "v": 17,
         "d": 14,
         "pct": ".548",
@@ -372,22 +388,6 @@
         "pontos_pro": "112.9",
         "pontos_contra": "110.8",
         "saldo": "+2.1"
-      },
-      {
-        "id": "25",
-        "sigla": "OKC",
-        "posicao": 9,
-        "v": 17,
-        "d": 14,
-        "pct": ".548",
-        "atras": "9",
-        "sequencia": "W2",
-        "casa": "8-5",
-        "fora": "9-9",
-        "ultimos10": "6-4",
-        "pontos_pro": "113.3",
-        "pontos_contra": "110.7",
-        "saldo": "+2.6"
       },
       {
         "id": "9",

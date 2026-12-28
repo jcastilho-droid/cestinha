@@ -52,10 +52,7 @@
       "experiencia": 15,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "34.6",
@@ -84,7 +81,7 @@
       "universidade": "Miami",
       "pais": "Switzerland",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -285,7 +282,10 @@
       "experiencia": 2,
       "universidade": "Illinois",
       "pais": "Canada",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "14.2",
@@ -1782,5 +1782,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-27T16:13:47.877Z"
+  "atualizado_em": "2026-12-28T01:09:13.084Z"
 }

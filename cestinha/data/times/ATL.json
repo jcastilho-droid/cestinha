@@ -257,7 +257,10 @@
       "experiencia": 6,
       "universidade": "Gonzaga",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 23,
         "min": "17.0",
@@ -1766,5 +1769,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2026-12-27T16:13:35.604Z"
+  "atualizado_em": "2026-12-28T01:08:58.216Z"
 }

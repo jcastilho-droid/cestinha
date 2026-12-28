@@ -280,7 +280,7 @@
       "universidade": null,
       "pais": "Bosnia & Herzegovina",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -453,7 +453,10 @@
       "experiencia": 9,
       "universidade": "Georgia Tech",
       "pais": "Nigeria",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 31,
         "min": "16.2",
@@ -1802,5 +1805,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-27T16:13:47.447Z"
+  "atualizado_em": "2026-12-28T01:09:12.636Z"
 }
