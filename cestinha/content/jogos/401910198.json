@@ -1,0 +1,51 @@
+{
+  "titulo": "Knicks bate o Nets pela 16ª vez seguida e encerra má fase",
+  "subtitulo": "Knicks 115 a 106 Nets, em Nova York",
+  "corpo": "Nada como um velho freguês para curar a ressaca. O Knicks venceu o Nets por 115 a 106 no Madison Square Garden, a 16ª vitória seguida sobre o rival da cidade, e encerrou uma sequência de quatro derrotas.\n\nO Nets até foi para o intervalo quatro pontos na frente. Depois, o Knicks assumiu o controle, abriu até 21 e administrou a reação no fim.\n\nJalen Brunson fez 27 pts, 3 reb, 7 ast. Mikal Bridges também marcou 27 pts, mesmo com 3 de 13 nas bolas de três. Karl-Anthony Towns somou 24 pts, 13 reb e acertou todos os oito lances livres. Pelo Nets, Julius Randle teve 23 pts, 7 reb.\n\n**E agora?** O Knicks volta aos 50% de aproveitamento, com 16-16. O Nets cai para 12-20.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Knicks",
+    "Nets"
+  ],
+  "jogadores": [
+    "Jalen Brunson",
+    "Karl-Anthony Towns",
+    "Mikal Bridges",
+    "Julius Randle"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Knicks encerra a série de quatro derrotas e iguala a campanha em 16-16.",
+  "notas": [
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 8.5,
+      "comentario": "27 pts, 7 ast e +20 em quadra"
+    },
+    {
+      "jogador": "Karl-Anthony Towns",
+      "nota": 8.5,
+      "comentario": "24 pts e 13 reb, com 7 de 10"
+    },
+    {
+      "jogador": "Mikal Bridges",
+      "nota": 7.5,
+      "comentario": "27 pts, mas 3 de 13 de três"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 6.5,
+      "comentario": "23 pts, com 9 de 21 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910198",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.347Z"
+}

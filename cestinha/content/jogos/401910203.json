@@ -1,0 +1,52 @@
+{
+  "titulo": "Murray marca 38, e Nuggets vence a quarta seguida",
+  "subtitulo": "Nuggets 125 a 102 Pacers, em Denver",
+  "corpo": "Jamal Murray acordou quente. O armador fez 38 pts, 4 reb, 3 ast na vitória do Nuggets sobre o Pacers por 125 a 102, em Denver.\n\nO Nuggets abriu 38 a 23 no primeiro quarto e não ficou atrás no placar em momento algum. A vantagem chegou a 25 pontos. Nikola Jokic distribuiu o jogo como sempre: 24 pts, 7 reb, 12 ast em 30 minutos. Julian Strawther ajudou com 18 pts.\n\nO Pacers até arremessou bem, com 49% de acerto, mas entregou a bola 21 vezes, contra só nove erros do rival. Jay Huff foi seu cestinha, com 21 pts. Ivica Zubac teve 13 pts, 11 reb.\n\n**E agora?** O Nuggets chega à quarta vitória seguida e vai a 18-12. O Pacers cai para 14-18.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nuggets",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Jamal Murray",
+    "Nikola Jokic",
+    "Julian Strawther",
+    "Jay Huff",
+    "Ivica Zubac"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Nuggets chega a quatro vitórias seguidas e é o segundo da divisão Noroeste, com 18-12.",
+  "notas": [
+    {
+      "jogador": "Jamal Murray",
+      "nota": 9.5,
+      "comentario": "38 pts, com 14 de 25 nos arremessos"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 9,
+      "comentario": "24 pts e 12 ast em 30 minutos"
+    },
+    {
+      "jogador": "Julian Strawther",
+      "nota": 7.5,
+      "comentario": "18 pts e 7 de 7 na linha"
+    },
+    {
+      "jogador": "Jay Huff",
+      "nota": 7.5,
+      "comentario": "21 pts em 23 minutos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910203",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.350Z"
+}

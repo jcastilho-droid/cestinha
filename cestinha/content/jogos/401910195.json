@@ -1,0 +1,52 @@
+{
+  "titulo": "McCain faz 29, e Thunder desfalcado derruba o Rockets",
+  "subtitulo": "Thunder 119 a 102 Rockets, em Houston",
+  "corpo": "O Thunder chegou a Houston cheio de desfalques e saiu com um 119 a 102 sobre o Rockets. O jogo virou no terceiro quarto: 32 a 19 para os visitantes, que perdiam por quatro no intervalo. A conta das bolas de três explica muito: 18 de 36 do Thunder contra 5 de 26 do Rockets.\n\nJared McCain comandou com 29 pts, 5 reb, 5 ast. Nikola Topic fez 20 pts, recorde da carreira, sem errar nenhuma das cinco tentativas de três. Bennett Stirtz somou 19 pts, 8 ast.\n\nDo lado do Rockets, Alperen Sengun foi um monstro: 36 pts, 18 reb, 4 ast. Faltou companhia, com Kevin Durant em 18 pts.\n\n**E agora?** O Thunder emenda a terceira vitória seguida e vai a 18-14. O Rockets cai para 22-9.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Thunder",
+    "Rockets"
+  ],
+  "jogadores": [
+    "Jared McCain",
+    "Alperen Sengun",
+    "Nikola Topic",
+    "Bennett Stirtz",
+    "Kevin Durant"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Thunder chega a três vitórias seguidas e empata a série da temporada com o Rockets em 1 a 1.",
+  "notas": [
+    {
+      "jogador": "Jared McCain",
+      "nota": 9,
+      "comentario": "29 pts e cinco bolas de três"
+    },
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 9,
+      "comentario": "36 pts e 18 reb na derrota"
+    },
+    {
+      "jogador": "Nikola Topic",
+      "nota": 8.5,
+      "comentario": "20 pts, com 5 de 5 nas bolas de três"
+    },
+    {
+      "jogador": "Bennett Stirtz",
+      "nota": 8,
+      "comentario": "19 pts e 8 ast"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910195",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.345Z"
+}

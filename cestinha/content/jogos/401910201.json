@@ -1,0 +1,52 @@
+{
+  "titulo": "Pistons abre 32, leva sufoco e vence o Trail Blazers",
+  "subtitulo": "Pistons 104 a 97 Trail Blazers, em Detroit",
+  "corpo": "Parecia passeio e virou teste para o coração. O Pistons abriu 32 pontos de vantagem, viu o Trail Blazers fazer 32 a 17 no último quarto, mas segurou a vitória por 104 a 97, em Detroit.\n\nO jogo foi construído cedo: 34 a 14 no primeiro quarto e 25 pontos de frente no intervalo. Kevin Huerter fez 19 pts, 6 reb, 4 ast. Paul Reed teve 15 pts, 11 reb e 3 tocos, e Ronald Holland II marcou 15 pts em 17 minutos.\n\nO Trail Blazers cometeu 24 erros de ataque. Toumani Camara puxou a reação e foi o cestinha, com 24 pts, 11 reb e seis bolas de três. Ja Morant ficou em 12 pts, 6 ast.\n\n**E agora?** O Pistons vai a 19-13. O Trail Blazers perde a quarta seguida e tem 17-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Pistons",
+    "Trail Blazers"
+  ],
+  "jogadores": [
+    "Paul Reed",
+    "Kevin Huerter",
+    "Toumani Camara",
+    "Ja Morant",
+    "Ronald Holland II"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Pistons lidera a divisão Central com 19-13, e o Trail Blazers perde a quarta seguida.",
+  "notas": [
+    {
+      "jogador": "Paul Reed",
+      "nota": 8.5,
+      "comentario": "15 pts, 11 reb e 3 tocos"
+    },
+    {
+      "jogador": "Kevin Huerter",
+      "nota": 8,
+      "comentario": "19 pts, com 7 de 11 nos arremessos"
+    },
+    {
+      "jogador": "Toumani Camara",
+      "nota": 8,
+      "comentario": "24 pts e 11 reb na reação"
+    },
+    {
+      "jogador": "Ja Morant",
+      "nota": 5.5,
+      "comentario": "12 pts em 39 minutos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910201",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.349Z"
+}

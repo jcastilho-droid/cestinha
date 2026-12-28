@@ -1,0 +1,51 @@
+{
+  "titulo": "Maxey faz 39, e 76ers escapa de susto contra o Clippers",
+  "subtitulo": "76ers 119 a 117 Clippers, em Inglewood",
+  "corpo": "Sem LeBron James, o 76ers precisou de uma noite gigante de Tyrese Maxey para bater o Clippers por 119 a 117, em Inglewood. O armador fez 39 pts, 5 reb, 8 ast, com sete bolas de três. São suas melhores marcas da temporada em pontos e em bolas de longe.\n\nO jogo teve 12 trocas de liderança. Na reta final, VJ Edgecombe acertou de três, e Joel Embiid converteu quatro lances livres no último minuto. A bola de Brook Lopez a dois segundos do fim só diminuiu o prejuízo.\n\nEmbiid terminou com 16 pts, 10 reb. Lopez liderou o Clippers, com 21 pts, 9 reb e seis bolas de três.\n\n**E agora?** O 76ers vai a 21-11, com duas vitórias seguidas. O Clippers fica com 6-25.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "76ers",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Tyrese Maxey",
+    "Brook Lopez",
+    "VJ Edgecombe",
+    "Joel Embiid"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O 76ers vence a segunda seguida, vai a 21-11 e segue em segundo na divisão do Atlântico.",
+  "notas": [
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 9.5,
+      "comentario": "39 pts, 8 ast e sete bolas de três"
+    },
+    {
+      "jogador": "Brook Lopez",
+      "nota": 8,
+      "comentario": "21 pts e seis bolas de três"
+    },
+    {
+      "jogador": "VJ Edgecombe",
+      "nota": 7.5,
+      "comentario": "16 pts, com 6 de 11 nos arremessos"
+    },
+    {
+      "jogador": "Joel Embiid",
+      "nota": 7,
+      "comentario": "Duplo-duplo e frieza na linha no fim"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910205",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.351Z"
+}

@@ -1,0 +1,52 @@
+{
+  "titulo": "Sem Wembanyama, Spurs atropela o Hawks com 26 de Harper",
+  "subtitulo": "Spurs 132 a 96 Hawks, em San Antonio",
+  "corpo": "Victor Wembanyama ficou fora por causa de uma entorse no tornozelo, e o Spurs mostrou que tem elenco: 132 a 96 sobre o Hawks, em San Antonio.\n\nO time da casa já vencia por 24 no intervalo e chegou a abrir 38. Foram 22 bolas de três convertidas, contra nove do Hawks, que acertou só 34% dos arremessos no jogo.\n\nDylan Harper foi o cestinha, com 26 pts, 4 reb, 8 ast. Stephon Castle fez 24 pts, e Carter Bryant contribuiu com 21 pts em 25 minutos. Pelo Hawks, o maior pontuador foi Jalen Wilson, com 16 pts, dez deles em lances livres.\n\n**E agora?** O Spurs chega a cinco vitórias seguidas e à campanha de 28-6. O Hawks perde a segunda em sequência e cai para 18-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Hawks"
+  ],
+  "jogadores": [
+    "Dylan Harper",
+    "Stephon Castle",
+    "Carter Bryant",
+    "Kingston Flemings",
+    "Jalen Wilson"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Spurs vence a quinta seguida e vai a 28-6, mesmo sem Victor Wembanyama.",
+  "notas": [
+    {
+      "jogador": "Dylan Harper",
+      "nota": 9,
+      "comentario": "26 pts e 8 ast em 28 minutos"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 8.5,
+      "comentario": "24 pts e 9 lances livres convertidos"
+    },
+    {
+      "jogador": "Carter Bryant",
+      "nota": 8.5,
+      "comentario": "21 pts e quatro bolas de três"
+    },
+    {
+      "jogador": "Kingston Flemings",
+      "nota": 4.5,
+      "comentario": "5 de 14 e -36 em quadra"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910202",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.350Z"
+}

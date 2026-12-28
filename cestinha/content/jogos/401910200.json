@@ -1,0 +1,53 @@
+{
+  "titulo": "Jazz leva susto, mas segura o Kings no fim em Sacramento",
+  "subtitulo": "Jazz 122 a 117 Kings, em Sacramento",
+  "corpo": "O Jazz abriu 19 pontos, deixou o Kings virar no fim e ainda assim saiu de Sacramento com a vitória: 122 a 117.\n\nO Kings chegou a liderar por 115 a 114 com 1min41 no relógio. Ace Bailey respondeu com a cesta da virada, Keyonte George ampliou, e Cam Thomas acertou quatro lances livres nos segundos finais.\n\nGeorge terminou com 21 pts, 14 ast. Lauri Markkanen fez 25 pts, com seis bolas de três, e Bailey somou 19 pts, 6 reb.\n\nO Kings perdeu, mas teve o cestinha: Darius Acuff Jr., com 37 pts, 5 ast. Domantas Sabonis foi perfeito nos arremessos, 10 de 10, para 25 pts, 12 reb, 7 ast.\n\n**E agora?** O Jazz vai a 9-24. O Kings perde a quarta seguida e segue com a pior campanha da NBA, 4-26.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Jazz",
+    "Kings"
+  ],
+  "jogadores": [
+    "Domantas Sabonis",
+    "Darius Acuff Jr.",
+    "Keyonte George",
+    "Lauri Markkanen",
+    "Ace Bailey",
+    "Cam Thomas"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Kings perde a quarta seguida e segue com a pior campanha da NBA, 4-26.",
+  "notas": [
+    {
+      "jogador": "Domantas Sabonis",
+      "nota": 9,
+      "comentario": "25 pts, 12 reb e 10 de 10 nos arremessos"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 8.5,
+      "comentario": "37 pts, cestinha do jogo"
+    },
+    {
+      "jogador": "Keyonte George",
+      "nota": 8,
+      "comentario": "21 pts, 14 ast e cesta importante no fim"
+    },
+    {
+      "jogador": "Lauri Markkanen",
+      "nota": 8,
+      "comentario": "25 pts e seis bolas de três"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910200",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.349Z"
+}

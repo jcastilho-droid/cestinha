@@ -1,0 +1,52 @@
+{
+  "titulo": "Hornets busca 22 pontos de desvantagem e vence o Heat em Miami",
+  "subtitulo": "Hornets 129 a 123 Heat, em Miami",
+  "corpo": "Tá maluco, Hornets! O time de Charlotte perdia por 22 pontos em Miami, virou e venceu o Heat por 129 a 123. O terceiro quarto foi o ponto da virada: 38 a 19 para os visitantes.\n\nBrandon Miller liderou com 33 pts, 5 reb, 4 ast e não errou nenhum dos nove lances livres. Grayson Allen fez 24 pts, e Grant Williams ajudou com 19 pts. O Hornets ainda acertou 19 bolas de três.\n\nO Heat teve Giannis Antetokounmpo com 27 pts, 10 reb, 5 ast e Bam Adebayo com 26 pts, 10 reb, 6 ast. Na linha, porém, Giannis acertou só 4 de 10.\n\n**E agora?** O Hornets engata a quarta vitória seguida e vai a 13-18. O Heat perde a terceira em sequência e fica com 20-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hornets",
+    "Heat"
+  ],
+  "jogadores": [
+    "Brandon Miller",
+    "Grayson Allen",
+    "Bam Adebayo",
+    "Giannis Antetokounmpo",
+    "Grant Williams"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Hornets chega a quatro vitórias seguidas, e o Heat perde a terceira em sequência.",
+  "notas": [
+    {
+      "jogador": "Brandon Miller",
+      "nota": 9,
+      "comentario": "33 pts e 9 de 9 na linha"
+    },
+    {
+      "jogador": "Grayson Allen",
+      "nota": 8,
+      "comentario": "24 pts e quatro bolas de três"
+    },
+    {
+      "jogador": "Bam Adebayo",
+      "nota": 8,
+      "comentario": "26 pts, 10 reb e 6 ast"
+    },
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 7.5,
+      "comentario": "27 pts, mas 4 de 10 na linha"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910197",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.347Z"
+}

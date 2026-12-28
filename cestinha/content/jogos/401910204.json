@@ -1,0 +1,52 @@
+{
+  "titulo": "Lendeborg decide na linha, e Warriors vence por um; Curry preocupa",
+  "subtitulo": "Warriors 105 a 104 Timberwolves, em San Francisco",
+  "corpo": "Que final em San Francisco! O Warriors chegou a abrir 20 pontos, levou a virada e venceu o Timberwolves por 105 a 104.\n\nYaxel Lendeborg foi o dono do fim: acertou a bola de três que deixou o jogo em 104 a 103 e, com 25 segundos no relógio, converteu os dois lances livres da vitória. Terminou com 28 pts, 11 reb, 4 ast.\n\nO brasileiro Gui Santos teve duplo-duplo, com 14 pts, 10 reb e quatro bolas de três, uma delas na reação final. Stephen Curry fez 23 pts, 8 reb, mas machucou o joelho e passará por ressonância magnética.\n\nPelo Timberwolves, Jaden McDaniels marcou 22 pts, e Rudy Gobert teve 17 pts, 14 reb.\n\n**E agora?** O Warriors vai a 16-16. O Timberwolves perde a segunda seguida e tem 21-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Warriors",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Yaxel Lendeborg",
+    "Gui Santos",
+    "Rudy Gobert",
+    "Stephen Curry",
+    "Jaden McDaniels"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Warriors volta aos 50% de aproveitamento, mas espera o exame no joelho de Stephen Curry.",
+  "notas": [
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 9.5,
+      "comentario": "28 pts, 11 reb e os lances livres da vitória"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 8,
+      "comentario": "Duplo-duplo brasileiro, com quatro bolas de três"
+    },
+    {
+      "jogador": "Rudy Gobert",
+      "nota": 8,
+      "comentario": "17 pts e 14 reb, com 6 de 8"
+    },
+    {
+      "jogador": "Stephen Curry",
+      "nota": 7.5,
+      "comentario": "23 pts e cinco bolas de três"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910204",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.350Z"
+}

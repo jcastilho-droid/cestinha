@@ -1,0 +1,61 @@
+{
+  "titulo": "Reaves faz 40 doente, e Lendeborg decide para o Warriors",
+  "subtitulo": "Os 12 jogos do domingo, 27 de dezembro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "corpo": "E aí, aqui é o Cestinha. O domingo teve 12 jogos, Austin Reaves com 40 pontos, virada de 22 e vitória por um ponto com brasileiro em quadra.\n\n- **Warriors 105 a 104 Timberwolves**: Yaxel Lendeborg decidiu na linha e fez 28 pts, 11 reb. Gui Santos teve 14 pts, 10 reb. Stephen Curry fará ressonância no joelho.\n- **Lakers 110 a 98 Grizzlies**: sem Luka Doncic, Reaves resolveu com 40 pts, 9 ast.\n- **Hornets 129 a 123 Heat**: Brandon Miller fez 33 pts na virada depois de 22 de desvantagem.\n- **Thunder 119 a 102 Rockets**: Jared McCain marcou 29 pts e superou os 36 pts, 18 reb de Alperen Sengun.\n- **76ers 119 a 117 Clippers**: Tyrese Maxey salvou a noite com 39 pts, 8 ast.\n- **Spurs 132 a 96 Hawks**: sem Victor Wembanyama, Dylan Harper comandou o passeio com 26 pts, 8 ast.\n- **Nuggets 125 a 102 Pacers**: 38 pts de Jamal Murray na quarta vitória seguida.\n- **Cavaliers 123 a 104 Wizards**: Donovan Mitchell fez 34 pts, e o time também venceu a quarta seguida.\n- **Knicks 115 a 106 Nets**: 27 pts de Jalen Brunson e de Mikal Bridges na 16ª vitória seguida sobre o rival.\n- **Pistons 104 a 97 Trail Blazers**: Detroit abriu 32 e quase deixou escapar.\n- **Magic 113 a 92 Bucks**: Kevin Porter Jr. fez 27 pts contra o ex-time, que perdeu a décima seguida.\n- **Jazz 122 a 117 Kings**: Keyonte George deu 14 ast, e Darius Acuff Jr. fez 37 pts em vão.\n\n**Destaque da noite:** Austin Reaves, com 40 pts, 3 reb, 9 ast e 14 de 22 nos arremessos, mesmo passando mal antes do jogo.",
+  "times": [
+    "Warriors",
+    "Timberwolves",
+    "Lakers",
+    "Grizzlies",
+    "Hornets",
+    "Heat",
+    "Thunder",
+    "Rockets",
+    "76ers",
+    "Clippers",
+    "Spurs",
+    "Hawks",
+    "Nuggets",
+    "Pacers",
+    "Cavaliers",
+    "Wizards",
+    "Knicks",
+    "Nets",
+    "Pistons",
+    "Trail Blazers",
+    "Magic",
+    "Bucks",
+    "Jazz",
+    "Kings"
+  ],
+  "jogadores": [
+    "Austin Reaves",
+    "Yaxel Lendeborg",
+    "Gui Santos",
+    "Stephen Curry",
+    "Brandon Miller",
+    "Jared McCain",
+    "Alperen Sengun",
+    "Tyrese Maxey",
+    "Dylan Harper",
+    "Jamal Murray",
+    "Donovan Mitchell",
+    "Jalen Brunson",
+    "Mikal Bridges",
+    "Kevin Porter Jr.",
+    "Keyonte George",
+    "Darius Acuff Jr."
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.369Z"
+}

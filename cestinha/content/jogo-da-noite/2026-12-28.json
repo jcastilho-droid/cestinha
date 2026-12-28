@@ -1,0 +1,31 @@
+{
+  "titulo": "Cavaliers embalado tenta parar o Celtics de 11 vitórias seguidas",
+  "subtitulo": "Cavaliers x Celtics, 22h00",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "corpo": "Se você só puder ver um jogo hoje, vá de Cavaliers x Celtics, às 22h00 de Brasília. O Celtics lidera o Leste com 23-8, ganhou 11 seguidas e tem saldo de +10,3 pontos por jogo. Tá difícil achar defeito.\n\nDo outro lado, o Cavaliers (15-17) ainda corre atrás na tabela, em oitavo no Leste, mas chega no melhor momento: são 4 vitórias seguidas.\n\nE tem duelo de estrelas. Jayson Tatum carrega médias de 27,8 pts, 7,0 reb e 6,9 ast, enquanto Donovan Mitchell responde com 25,0 pts e 5,2 ast por jogo. Uma das duas sequências acaba hoje.",
+  "times": [
+    "Cavaliers",
+    "Celtics"
+  ],
+  "jogadores": [
+    "Jayson Tatum",
+    "Donovan Mitchell"
+  ],
+  "id_jogo": "401910208",
+  "motivos": [
+    "Boa fase",
+    "Duelo de estrelas"
+  ],
+  "ficar_de_olho": "Donovan Mitchell contra Jayson Tatum: quem mantém viva a sequência do seu time?",
+  "alertas": [],
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-28"
+  },
+  "escrito_em": "2026-12-28T10:15:33.367Z"
+}

@@ -1,0 +1,52 @@
+{
+  "titulo": "Mitchell e Harden embalam a quarta vitória seguida do Cavaliers",
+  "subtitulo": "Cavaliers 123 a 104 Wizards, em Cleveland",
+  "corpo": "O Wizards segurou o jogo até o intervalo, perdendo por apenas um ponto. Aí veio o terceiro quarto: 39 a 20 para o Cavaliers, que fechou em 123 a 104, em Cleveland.\n\nDonovan Mitchell foi o cestinha, com 34 pts, 4 reb, 5 ast e cinco bolas de três. James Harden fez 29 pts, 5 reb, 7 ast e acertou os nove lances livres que cobrou. No garrafão, Jarrett Allen garantiu o duplo-duplo: 16 pts, 10 reb.\n\nPelo Wizards, Trae Young teve 24 pts, 13 ast, e Anthony Davis somou 22 pts, 10 reb. Só que 21 erros de ataque cobraram a conta.\n\n**E agora?** São quatro vitórias seguidas, a maior sequência do Cavaliers na temporada. A campanha vai a 15-17, enquanto o Wizards cai para 12-21.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Cavaliers",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Donovan Mitchell",
+    "James Harden",
+    "Jarrett Allen",
+    "Trae Young",
+    "Anthony Davis"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Cavaliers chega a quatro vitórias seguidas, sua melhor sequência na temporada, e fecha a série contra o Wizards em 3 a 0.",
+  "notas": [
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 9,
+      "comentario": "34 pts, com 14 de 24 nos arremessos"
+    },
+    {
+      "jogador": "James Harden",
+      "nota": 9,
+      "comentario": "29 pts, 7 ast e 9 de 9 na linha"
+    },
+    {
+      "jogador": "Jarrett Allen",
+      "nota": 8,
+      "comentario": "Duplo-duplo e +28 em quadra"
+    },
+    {
+      "jogador": "Trae Young",
+      "nota": 7.5,
+      "comentario": "24 pts e 13 ast na derrota"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910196",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.347Z"
+}

@@ -1,0 +1,51 @@
+{
+  "titulo": "Reaves joga doente, faz 40 e comanda o Lakers sem Doncic",
+  "subtitulo": "Lakers 110 a 98 Grizzlies, em Los Angeles",
+  "corpo": "Austin Reaves passou mal antes do jogo, foi para a quadra mesmo assim e marcou 40 pts, 3 reb, 9 ast. Com ele inspirado, o Lakers superou mais uma ausência de Luka Doncic e bateu o Grizzlies por 110 a 98, em Los Angeles.\n\nO Grizzlies foi para o intervalo oito pontos na frente. Aí veio o terceiro quarto: 36 a 16 para o Lakers. Reaves acertou 14 de 22 arremessos, e Quentin Grimes ajudou com 23 pts, 5 ast.\n\nO Grizzlies parou em 9 de 35 nas bolas de três. Cedric Coward liderou o time com 16 pts, e Zach Edey teve 12 pts, 11 reb.\n\n**E agora?** O Lakers encerra a sequência de duas derrotas e vai a 24-8. O Grizzlies cai para 22-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Grizzlies"
+  ],
+  "jogadores": [
+    "Austin Reaves",
+    "Quentin Grimes",
+    "Zach Edey",
+    "Cedric Coward"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "por_que_importa": "O Lakers encerra a sequência de duas derrotas e abre distância do Grizzlies na parte de cima do Oeste.",
+  "notas": [
+    {
+      "jogador": "Austin Reaves",
+      "nota": 10,
+      "comentario": "40 pts e 9 ast, mesmo doente"
+    },
+    {
+      "jogador": "Quentin Grimes",
+      "nota": 8,
+      "comentario": "23 pts e 5 ast"
+    },
+    {
+      "jogador": "Zach Edey",
+      "nota": 7,
+      "comentario": "12 pts, 11 reb e 3 tocos"
+    },
+    {
+      "jogador": "Cedric Coward",
+      "nota": 5.5,
+      "comentario": "16 pts, com 5 de 16 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910206",
+    "data_rodada": "2026-12-27"
+  },
+  "escrito_em": "2026-12-28T10:15:33.351Z"
+}
