@@ -15,16 +15,16 @@
     "sigla": "POR",
     "posicao": 9,
     "v": 17,
-    "d": 14,
-    "pct": ".548",
-    "atras": "9",
-    "sequencia": "L3",
+    "d": 15,
+    "pct": ".531",
+    "atras": "10",
+    "sequencia": "L4",
     "casa": "7-6",
-    "fora": "10-8",
-    "ultimos10": "3-7",
-    "pontos_pro": "112.9",
-    "pontos_contra": "110.8",
-    "saldo": "+2.1"
+    "fora": "10-9",
+    "ultimos10": "2-8",
+    "pontos_pro": "112.4",
+    "pontos_contra": "110.6",
+    "saldo": "+1.8"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -223,7 +223,10 @@
       "experiencia": 3,
       "universidade": "UConn",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 31,
         "min": "27.4",
@@ -1082,9 +1085,12 @@
         "sigla": "DET",
         "nome_curto": "Pistons"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 97,
+        "adversario": 104
+      },
+      "resultado": "D"
     },
     {
       "id": "401910217",
@@ -1789,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-28T01:09:10.707Z"
+  "atualizado_em": "2026-12-28T08:10:20.450Z"
 }

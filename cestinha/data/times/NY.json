@@ -14,17 +14,17 @@
     "id": "18",
     "sigla": "NY",
     "posicao": 7,
-    "v": 15,
+    "v": 16,
     "d": 16,
-    "pct": ".484",
-    "atras": "8",
-    "sequencia": "L4",
-    "casa": "7-8",
+    "pct": ".500",
+    "atras": "7.5",
+    "sequencia": "W1",
+    "casa": "8-8",
     "fora": "8-8",
-    "ultimos10": "3-7",
-    "pontos_pro": "108.6",
+    "ultimos10": "4-6",
+    "pontos_pro": "108.8",
     "pontos_contra": "106.8",
-    "saldo": "+1.8"
+    "saldo": "+2.0"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1064,9 +1064,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 106
+      },
+      "resultado": "V"
     },
     {
       "id": "401910224",
@@ -1771,5 +1774,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-28T01:09:07.680Z"
+  "atualizado_em": "2026-12-28T08:10:17.036Z"
 }

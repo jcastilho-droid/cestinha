@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 27,
-    "pct": ".156",
-    "atras": "18.5",
-    "sequencia": "L9",
+    "d": 28,
+    "pct": ".152",
+    "atras": "19",
+    "sequencia": "L10",
     "casa": "4-13",
-    "fora": "1-14",
-    "ultimos10": "1-9",
-    "pontos_pro": "109.2",
-    "pontos_contra": "119.9",
-    "saldo": "-10.7"
+    "fora": "1-15",
+    "ultimos10": "0-10",
+    "pontos_pro": "108.7",
+    "pontos_contra": "119.7",
+    "saldo": "-11.0"
   },
   "divisao": {
     "nome": "Central",
@@ -1087,9 +1087,12 @@
         "sigla": "ORL",
         "nome_curto": "Magic"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 92,
+        "adversario": 113
+      },
+      "resultado": "D"
     },
     {
       "id": "401910216",
@@ -1780,5 +1783,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-28T01:09:06.295Z"
+  "atualizado_em": "2026-12-28T08:10:14.941Z"
 }

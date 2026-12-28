@@ -14,17 +14,17 @@
     "id": "19",
     "sigla": "ORL",
     "posicao": 6,
-    "v": 16,
+    "v": 17,
     "d": 14,
-    "pct": ".533",
-    "atras": "6.5",
-    "sequencia": "W1",
-    "casa": "4-9",
+    "pct": ".548",
+    "atras": "6",
+    "sequencia": "W2",
+    "casa": "5-9",
     "fora": "12-5",
     "ultimos10": "6-4",
-    "pontos_pro": "109.1",
-    "pontos_contra": "108.4",
-    "saldo": "+0.7"
+    "pontos_pro": "109.2",
+    "pontos_contra": "107.9",
+    "saldo": "+1.3"
   },
   "divisao": null,
   "tecnico": "Sean Sweeney",
@@ -1048,9 +1048,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 92
+      },
+      "resultado": "V"
     },
     {
       "id": "401910212",
@@ -1769,5 +1772,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/orl",
-  "atualizado_em": "2026-12-28T01:09:08.712Z"
+  "atualizado_em": "2026-12-28T08:10:18.502Z"
 }

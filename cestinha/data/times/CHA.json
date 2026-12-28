@@ -14,17 +14,17 @@
     "id": "30",
     "sigla": "CHA",
     "posicao": 11,
-    "v": 12,
+    "v": 13,
     "d": 18,
-    "pct": ".400",
-    "atras": "10.5",
-    "sequencia": "W3",
+    "pct": ".419",
+    "atras": "10",
+    "sequencia": "W4",
     "casa": "8-9",
-    "fora": "4-9",
-    "ultimos10": "7-3",
-    "pontos_pro": "105.0",
-    "pontos_contra": "108.6",
-    "saldo": "-3.6"
+    "fora": "5-9",
+    "ultimos10": "8-2",
+    "pontos_pro": "105.8",
+    "pontos_contra": "109.1",
+    "saldo": "-3.3"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -1052,9 +1052,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 123
+      },
+      "resultado": "V"
     },
     {
       "id": "401910212",
@@ -1773,5 +1776,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-28T01:08:59.693Z"
+  "atualizado_em": "2026-12-28T08:10:05.548Z"
 }

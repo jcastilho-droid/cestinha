@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 6,
-    "d": 24,
-    "pct": ".200",
-    "atras": "19.5",
-    "sequencia": "L1",
-    "casa": "5-10",
+    "d": 25,
+    "pct": ".194",
+    "atras": "20.5",
+    "sequencia": "L2",
+    "casa": "5-11",
     "fora": "1-14",
     "ultimos10": "1-9",
-    "pontos_pro": "108.1",
-    "pontos_contra": "116.0",
-    "saldo": "-7.9"
+    "pontos_pro": "108.4",
+    "pontos_contra": "116.1",
+    "saldo": "-7.7"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -1033,9 +1033,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 119
+      },
+      "resultado": "D"
     },
     {
       "id": "401910213",
@@ -1754,5 +1757,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-28T01:09:04.535Z"
+  "atualizado_em": "2026-12-28T08:10:11.949Z"
 }

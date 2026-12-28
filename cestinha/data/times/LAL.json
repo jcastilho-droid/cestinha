@@ -14,17 +14,17 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 2,
-    "v": 23,
+    "v": 24,
     "d": 8,
-    "pct": ".742",
+    "pct": ".750",
     "atras": "3",
-    "sequencia": "L2",
-    "casa": "10-5",
+    "sequencia": "W1",
+    "casa": "11-5",
     "fora": "13-3",
     "ultimos10": "7-3",
-    "pontos_pro": "116.7",
-    "pontos_contra": "112.8",
-    "saldo": "+3.9"
+    "pontos_pro": "116.5",
+    "pontos_contra": "112.4",
+    "saldo": "+4.1"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -86,10 +86,7 @@
       "experiencia": 6,
       "universidade": "Oklahoma",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "35.9",
@@ -1097,9 +1094,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 110,
+        "adversario": 98
+      },
+      "resultado": "V"
     },
     {
       "id": "401910219",
@@ -1804,5 +1804,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-28T01:09:05.023Z"
+  "atualizado_em": "2026-12-28T08:10:12.950Z"
 }

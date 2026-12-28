@@ -14,17 +14,17 @@
     "id": "5",
     "sigla": "CLE",
     "posicao": 8,
-    "v": 14,
+    "v": 15,
     "d": 17,
-    "pct": ".452",
-    "atras": "9",
-    "sequencia": "W3",
-    "casa": "9-8",
+    "pct": ".469",
+    "atras": "8.5",
+    "sequencia": "W4",
+    "casa": "10-8",
     "fora": "5-9",
     "ultimos10": "5-5",
-    "pontos_pro": "115.3",
-    "pontos_contra": "116.8",
-    "saldo": "-1.5"
+    "pontos_pro": "115.6",
+    "pontos_contra": "116.4",
+    "saldo": "-0.8"
   },
   "divisao": {
     "nome": "Central",
@@ -1051,9 +1051,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910208",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cle",
-  "atualizado_em": "2026-12-28T01:09:00.819Z"
+  "atualizado_em": "2026-12-28T08:10:07.331Z"
 }

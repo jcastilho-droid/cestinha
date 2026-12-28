@@ -15,20 +15,20 @@
     "sigla": "IND",
     "posicao": 9,
     "v": 14,
-    "d": 17,
-    "pct": ".452",
-    "atras": "9",
-    "sequencia": "W2",
+    "d": 18,
+    "pct": ".438",
+    "atras": "9.5",
+    "sequencia": "L1",
     "casa": "6-7",
-    "fora": "8-9",
-    "ultimos10": "7-3",
-    "pontos_pro": "113.9",
-    "pontos_contra": "112.7",
-    "saldo": "+1.2"
+    "fora": "8-10",
+    "ultimos10": "6-4",
+    "pontos_pro": "113.5",
+    "pontos_contra": "113.1",
+    "saldo": "+0.4"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 2
+    "posicao": 3
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -1104,9 +1104,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 125
+      },
+      "resultado": "D"
     },
     {
       "id": "401910213",
@@ -1811,5 +1814,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-28T01:09:03.995Z"
+  "atualizado_em": "2026-12-28T08:10:11.264Z"
 }

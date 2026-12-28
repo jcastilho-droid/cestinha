@@ -15,16 +15,16 @@
     "sigla": "MIA",
     "posicao": 3,
     "v": 20,
-    "d": 11,
-    "pct": ".645",
-    "atras": "3",
-    "sequencia": "L2",
-    "casa": "13-4",
+    "d": 12,
+    "pct": ".625",
+    "atras": "3.5",
+    "sequencia": "L3",
+    "casa": "13-5",
     "fora": "7-7",
     "ultimos10": "6-4",
-    "pontos_pro": "117.4",
-    "pontos_contra": "117.2",
-    "saldo": "+0.2"
+    "pontos_pro": "117.6",
+    "pontos_contra": "117.6",
+    "saldo": "0.0"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -1042,9 +1042,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401910214",
@@ -1749,5 +1752,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-28T01:09:05.900Z"
+  "atualizado_em": "2026-12-28T08:10:14.297Z"
 }

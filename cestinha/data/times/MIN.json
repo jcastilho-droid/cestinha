@@ -15,16 +15,16 @@
     "sigla": "MIN",
     "posicao": 5,
     "v": 21,
-    "d": 11,
-    "pct": ".656",
-    "atras": "5.5",
-    "sequencia": "L1",
+    "d": 12,
+    "pct": ".636",
+    "atras": "6.5",
+    "sequencia": "L2",
     "casa": "10-8",
-    "fora": "11-3",
-    "ultimos10": "5-5",
-    "pontos_pro": "115.3",
-    "pontos_contra": "108.6",
-    "saldo": "+6.7"
+    "fora": "11-4",
+    "ultimos10": "4-6",
+    "pontos_pro": "114.9",
+    "pontos_contra": "108.5",
+    "saldo": "+6.4"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -167,7 +167,10 @@
       "experiencia": 6,
       "universidade": null,
       "pais": "Democratic Republic of Congo",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 30,
         "min": "32.2",
@@ -1090,9 +1093,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 105
+      },
+      "resultado": "D"
     },
     {
       "id": "401910210",
@@ -1783,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-28T01:09:06.792Z"
+  "atualizado_em": "2026-12-28T08:10:15.624Z"
 }

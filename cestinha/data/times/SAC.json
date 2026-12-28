@@ -15,16 +15,16 @@
     "sigla": "SAC",
     "posicao": 15,
     "v": 4,
-    "d": 25,
-    "pct": ".138",
-    "atras": "21",
-    "sequencia": "L3",
-    "casa": "2-14",
+    "d": 26,
+    "pct": ".133",
+    "atras": "22",
+    "sequencia": "L4",
+    "casa": "2-15",
     "fora": "2-11",
     "ultimos10": "2-8",
-    "pontos_pro": "106.8",
-    "pontos_contra": "118.7",
-    "saldo": "-11.9"
+    "pontos_pro": "107.1",
+    "pontos_contra": "118.8",
+    "saldo": "-11.7"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -1007,9 +1007,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 122
+      },
+      "resultado": "D"
     },
     {
       "id": "401910218",
@@ -1742,5 +1745,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-28T01:09:11.268Z"
+  "atualizado_em": "2026-12-28T08:10:21.323Z"
 }
