@@ -29,15 +29,15 @@
   "divisao": null,
   "tecnico": "Chris Finch",
   "estatisticas": {
-    "pts": "115.3",
-    "reb": "46.1",
+    "pts": "114.9",
+    "reb": "46.3",
     "ast": "25.8",
     "rb": "8.1",
     "toco": "5.1",
-    "err": "14.9",
+    "err": "15.0",
     "fg_pct": "47.9",
-    "tres_pct": "38.4",
-    "ll_pct": "67.8"
+    "tres_pct": "38.3",
+    "ll_pct": "67.7"
   },
   "elenco": [
     {
@@ -85,16 +85,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 25,
-        "min": "29.6",
-        "pts": "19.2",
+        "jogos": 26,
+        "min": "29.7",
+        "pts": "19.0",
         "reb": "4.4",
         "ast": "6.4",
-        "rb": "1.4",
+        "rb": "1.3",
         "toco": "0.2",
-        "fg_pct": "42.1",
-        "tres_pct": "37.2",
-        "ll_pct": "80.8",
+        "fg_pct": "41.9",
+        "tres_pct": "37.1",
+        "ll_pct": "81.1",
         "duplos_duplos": 1,
         "triplos_duplos": 0
       }
@@ -113,16 +113,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 32,
+        "jogos": 33,
         "min": "33.2",
-        "pts": "18.0",
+        "pts": "17.7",
         "reb": "4.2",
-        "ast": "3.6",
+        "ast": "3.7",
         "rb": "1.2",
-        "toco": "0.4",
-        "fg_pct": "50.7",
-        "tres_pct": "42.1",
-        "ll_pct": "84.8",
+        "toco": "0.5",
+        "fg_pct": "49.9",
+        "tres_pct": "41.2",
+        "ll_pct": "83.8",
         "duplos_duplos": 3,
         "triplos_duplos": 0
       }
@@ -141,15 +141,15 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 31,
+        "jogos": 32,
         "min": "34.3",
-        "pts": "17.2",
-        "reb": "6.5",
-        "ast": "3.7",
-        "rb": "1.4",
-        "toco": "0.9",
-        "fg_pct": "52.3",
-        "tres_pct": "36.4",
+        "pts": "17.3",
+        "reb": "6.4",
+        "ast": "3.8",
+        "rb": "1.3",
+        "toco": "0.8",
+        "fg_pct": "52.4",
+        "tres_pct": "36.6",
         "ll_pct": "83.3",
         "duplos_duplos": 4,
         "triplos_duplos": 0
@@ -172,16 +172,16 @@
         "tipo": null
       },
       "medias": {
-        "jogos": 30,
-        "min": "32.2",
-        "pts": "14.4",
-        "reb": "5.6",
+        "jogos": 31,
+        "min": "31.7",
+        "pts": "14.3",
+        "reb": "5.5",
         "ast": "2.6",
-        "rb": "0.9",
+        "rb": "1.0",
         "toco": "0.6",
-        "fg_pct": "45.5",
-        "tres_pct": "39.7",
-        "ll_pct": "62.9",
+        "fg_pct": "45.4",
+        "tres_pct": "38.5",
+        "ll_pct": "63.3",
         "duplos_duplos": 1,
         "triplos_duplos": 0
       }
@@ -230,7 +230,7 @@
       "universidade": "Villanova",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -261,7 +261,7 @@
       "universidade": "VCU",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -293,17 +293,17 @@
       "pais": "France",
       "lesao": null,
       "medias": {
-        "jogos": 30,
-        "min": "30.8",
-        "pts": "9.5",
-        "reb": "10.5",
-        "ast": "2.3",
+        "jogos": 31,
+        "min": "31.0",
+        "pts": "9.7",
+        "reb": "10.6",
+        "ast": "2.2",
         "rb": "0.6",
         "toco": "1.0",
-        "fg_pct": "53.0",
+        "fg_pct": "53.9",
         "tres_pct": "0.0",
-        "ll_pct": "44.3",
-        "duplos_duplos": 10,
+        "ll_pct": "44.9",
+        "duplos_duplos": 11,
         "triplos_duplos": 0
       }
     },
@@ -321,15 +321,15 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 32,
-        "min": "20.9",
-        "pts": "7.5",
-        "reb": "4.8",
+        "jogos": 33,
+        "min": "21.0",
+        "pts": "7.4",
+        "reb": "4.9",
         "ast": "1.3",
         "rb": "0.4",
         "toco": "0.4",
-        "fg_pct": "46.1",
-        "tres_pct": "36.8",
+        "fg_pct": "45.9",
+        "tres_pct": "36.4",
         "ll_pct": "68.1",
         "duplos_duplos": 1,
         "triplos_duplos": 0
@@ -380,16 +380,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 17,
-        "min": "11.8",
-        "pts": "5.3",
+        "jogos": 18,
+        "min": "12.1",
+        "pts": "5.2",
         "reb": "1.4",
-        "ast": "1.6",
+        "ast": "1.8",
         "rb": "0.4",
         "toco": "0.1",
-        "fg_pct": "57.7",
-        "tres_pct": "42.9",
-        "ll_pct": "77.1",
+        "fg_pct": "56.1",
+        "tres_pct": "37.5",
+        "ll_pct": "75.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -407,7 +407,7 @@
       "universidade": "UCLA",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -439,14 +439,14 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 8,
-        "min": "6.4",
-        "pts": "1.4",
-        "reb": "2.3",
-        "ast": "0.3",
+        "jogos": 9,
+        "min": "7.1",
+        "pts": "1.7",
+        "reb": "2.1",
+        "ast": "0.2",
         "rb": "0.1",
         "toco": "0.3",
-        "fg_pct": "50.0",
+        "fg_pct": "53.8",
         "tres_pct": "0.0",
         "ll_pct": "50.0",
         "duplos_duplos": 0,
@@ -467,16 +467,16 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 9,
-        "min": "3.0",
-        "pts": "0.4",
-        "reb": "0.2",
-        "ast": "0.2",
+        "jogos": 10,
+        "min": "4.5",
+        "pts": "1.1",
+        "reb": "0.7",
+        "ast": "0.4",
         "rb": "0.0",
-        "toco": "0.0",
-        "fg_pct": "16.7",
-        "tres_pct": "0.0",
-        "ll_pct": "0.0",
+        "toco": "0.2",
+        "fg_pct": "25.0",
+        "tres_pct": "9.1",
+        "ll_pct": "100.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -495,15 +495,15 @@
       "pais": "USA",
       "lesao": null,
       "medias": {
-        "jogos": 14,
-        "min": "5.1",
-        "pts": "0.1",
-        "reb": "0.4",
+        "jogos": 15,
+        "min": "5.9",
+        "pts": "0.9",
+        "reb": "0.6",
         "ast": "0.1",
         "rb": "0.1",
         "toco": "0.1",
-        "fg_pct": "9.1",
-        "tres_pct": "0.0",
+        "fg_pct": "29.4",
+        "tres_pct": "33.3",
         "ll_pct": "0.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
@@ -1789,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-28T08:10:15.624Z"
+  "atualizado_em": "2026-12-28T19:04:53.111Z"
 }
