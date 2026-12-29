@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "21",
     "sigla": "PHX",
-    "posicao": 11,
-    "v": 15,
+    "posicao": 10,
+    "v": 16,
     "d": 16,
-    "pct": ".484",
-    "atras": "11.5",
-    "sequencia": "L2",
-    "casa": "7-9",
+    "pct": ".500",
+    "atras": "11",
+    "sequencia": "W1",
+    "casa": "8-9",
     "fora": "8-7",
-    "ultimos10": "5-5",
+    "ultimos10": "6-4",
     "pontos_pro": "111.9",
-    "pontos_contra": "113.7",
-    "saldo": "-1.8"
+    "pontos_contra": "113.5",
+    "saldo": "-1.6"
   },
   "divisao": {
     "nome": "Pacífico",
-    "posicao": 3
+    "posicao": 2
   },
   "tecnico": "Jordan Ott",
   "estatisticas": {
@@ -1054,9 +1054,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 110,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910223",
@@ -1761,5 +1764,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-29T02:26:05.539Z"
+  "atualizado_em": "2026-12-29T10:05:09.642Z"
 }

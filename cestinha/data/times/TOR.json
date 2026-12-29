@@ -14,17 +14,17 @@
     "id": "28",
     "sigla": "TOR",
     "posicao": 12,
-    "v": 12,
+    "v": 13,
     "d": 19,
-    "pct": ".387",
+    "pct": ".406",
     "atras": "11",
-    "sequencia": "L3",
-    "casa": "7-8",
+    "sequencia": "W1",
+    "casa": "8-8",
     "fora": "5-11",
     "ultimos10": "4-6",
-    "pontos_pro": "110.4",
-    "pontos_contra": "111.8",
-    "saldo": "-1.4"
+    "pontos_pro": "110.3",
+    "pontos_contra": "111.3",
+    "saldo": "-1.0"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1085,9 +1085,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 108,
+        "adversario": 95
+      },
+      "resultado": "V"
     },
     {
       "id": "401910221",
@@ -1792,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-29T02:26:07.675Z"
+  "atualizado_em": "2026-12-29T10:05:11.784Z"
 }

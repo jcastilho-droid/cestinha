@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "16",
     "sigla": "MIN",
-    "posicao": 5,
-    "v": 21,
+    "posicao": 4,
+    "v": 22,
     "d": 12,
-    "pct": ".636",
-    "atras": "6.5",
-    "sequencia": "L2",
+    "pct": ".647",
+    "atras": "6",
+    "sequencia": "W1",
     "casa": "10-8",
-    "fora": "11-4",
+    "fora": "12-4",
     "ultimos10": "4-6",
     "pontos_pro": "114.9",
-    "pontos_contra": "108.5",
-    "saldo": "+6.4"
+    "pontos_contra": "108.3",
+    "saldo": "+6.6"
   },
   "divisao": null,
   "tecnico": "Chris Finch",
@@ -1107,9 +1107,12 @@
         "sigla": "DEN",
         "nome_curto": "Nuggets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 101
+      },
+      "resultado": "V"
     },
     {
       "id": "401910230",
@@ -1786,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-29T02:26:01.805Z"
+  "atualizado_em": "2026-12-29T10:05:06.325Z"
 }

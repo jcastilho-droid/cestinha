@@ -14,17 +14,17 @@
     "id": "2",
     "sigla": "BOS",
     "posicao": 1,
-    "v": 23,
+    "v": 24,
     "d": 8,
-    "pct": ".742",
+    "pct": ".750",
     "atras": "-",
-    "sequencia": "W11",
-    "casa": "13-2",
+    "sequencia": "W12",
+    "casa": "14-2",
     "fora": "10-6",
     "ultimos10": "10-0",
-    "pontos_pro": "114.2",
-    "pontos_contra": "103.9",
-    "saldo": "+10.3"
+    "pontos_pro": "114.8",
+    "pontos_contra": "104.4",
+    "saldo": "+10.4"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1075,9 +1075,12 @@
         "sigla": "CLE",
         "nome_curto": "Cavaliers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 134,
+        "adversario": 120
+      },
+      "resultado": "V"
     },
     {
       "id": "401910222",
@@ -1782,5 +1785,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-29T02:25:49.386Z"
+  "atualizado_em": "2026-12-29T10:04:56.913Z"
 }

@@ -13,22 +13,22 @@
   "classificacao": {
     "id": "9",
     "sigla": "GS",
-    "posicao": 10,
+    "posicao": 11,
     "v": 16,
-    "d": 16,
-    "pct": ".500",
-    "atras": "11",
-    "sequencia": "W1",
+    "d": 17,
+    "pct": ".485",
+    "atras": "11.5",
+    "sequencia": "L1",
     "casa": "11-4",
-    "fora": "5-12",
-    "ultimos10": "4-6",
-    "pontos_pro": "112.8",
-    "pontos_contra": "113.5",
-    "saldo": "-0.7"
+    "fora": "5-13",
+    "ultimos10": "3-7",
+    "pontos_pro": "112.6",
+    "pontos_contra": "113.4",
+    "saldo": "-0.8"
   },
   "divisao": {
     "nome": "Pacífico",
-    "posicao": 2
+    "posicao": 3
   },
   "tecnico": "Steve Kerr",
   "estatisticas": {
@@ -313,7 +313,10 @@
       "experiencia": 2,
       "universidade": "Florida",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "17.7",
@@ -1085,9 +1088,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 110
+      },
+      "resultado": "D"
     },
     {
       "id": "401910225",
@@ -1778,5 +1784,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-29T02:25:57.315Z"
+  "atualizado_em": "2026-12-29T10:05:01.850Z"
 }
