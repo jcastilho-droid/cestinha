@@ -454,7 +454,7 @@
       "universidade": "Virginia Tech",
       "pais": "England",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1776,5 +1776,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-28T19:04:47.343Z"
+  "atualizado_em": "2026-12-29T02:25:55.768Z"
 }

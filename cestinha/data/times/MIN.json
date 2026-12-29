@@ -168,7 +168,7 @@
       "universidade": null,
       "pais": "Democratic Republic of Congo",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -229,10 +229,7 @@
       "experiencia": 9,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 1,
         "min": "24.0",
@@ -261,7 +258,7 @@
       "universidade": "VCU",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -407,7 +404,7 @@
       "universidade": "UCLA",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1789,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/min",
-  "atualizado_em": "2026-12-28T19:04:53.111Z"
+  "atualizado_em": "2026-12-29T02:26:01.805Z"
 }

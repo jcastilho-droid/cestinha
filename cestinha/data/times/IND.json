@@ -117,10 +117,7 @@
       "experiencia": 7,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 28,
         "min": "29.0",
@@ -347,7 +344,10 @@
       "experiencia": 4,
       "universidade": "Houston",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "15.8",
@@ -459,10 +459,7 @@
       "experiencia": 3,
       "universidade": "Kansas",
       "pais": "Australia",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 4,
         "min": "9.5",
@@ -1814,5 +1811,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-28T19:04:50.001Z"
+  "atualizado_em": "2026-12-29T02:25:58.344Z"
 }

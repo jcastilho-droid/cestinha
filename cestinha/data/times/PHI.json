@@ -111,7 +111,10 @@
       "experiencia": 11,
       "universidade": "Kansas",
       "pais": "Cameroon",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 22,
         "min": "31.8",
@@ -1761,5 +1764,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-28T19:04:55.612Z"
+  "atualizado_em": "2026-12-29T02:26:05.070Z"
 }

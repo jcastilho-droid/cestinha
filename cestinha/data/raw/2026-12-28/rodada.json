@@ -1,13 +1,13 @@
 {
   "data_rodada": "2026-12-28",
-  "coletado_em": "2026-12-28T08:10:01.377Z",
+  "coletado_em": "2026-12-29T02:25:47.702Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910207",
       "inicio_utc": "2026-12-29T00:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 3,
       "casa": {
         "id": "28",
         "sigla": "TOR",
@@ -15,7 +15,7 @@
         "nome_curto": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "cor": "#d91244",
-        "placar": 0,
+        "placar": 82,
         "campanha": "12-19"
       },
       "visitante": {
@@ -25,15 +25,15 @@
         "nome_curto": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
         "cor": "#0a2240",
-        "placar": 0,
+        "placar": 69,
         "campanha": "8-25"
       }
     },
     {
       "id": "401910208",
       "inicio_utc": "2026-12-29T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 2,
       "casa": {
         "id": "2",
         "sigla": "BOS",
@@ -41,7 +41,7 @@
         "nome_curto": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "cor": "#008348",
-        "placar": 0,
+        "placar": 60,
         "campanha": "23-8"
       },
       "visitante": {
@@ -51,15 +51,15 @@
         "nome_curto": "Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
         "cor": "#860038",
-        "placar": 0,
+        "placar": 56,
         "campanha": "15-17"
       }
     },
     {
       "id": "401910209",
       "inicio_utc": "2026-12-29T02:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "em_andamento",
+      "periodo": 1,
       "casa": {
         "id": "21",
         "sigla": "PHX",
@@ -67,7 +67,7 @@
         "nome_curto": "Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
         "cor": "#29127a",
-        "placar": 0,
+        "placar": 19,
         "campanha": "15-16"
       },
       "visitante": {
@@ -77,7 +77,7 @@
         "nome_curto": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
         "cor": "#fdb927",
-        "placar": 0,
+        "placar": 10,
         "campanha": "16-16"
       }
     },

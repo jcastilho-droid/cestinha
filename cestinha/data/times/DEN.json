@@ -109,7 +109,7 @@
       "universidade": "Gonzaga",
       "pais": "Japan",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -235,37 +235,6 @@
         "fg_pct": "52.6",
         "tres_pct": "43.8",
         "ll_pct": "62.7",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
-      "id": "3978",
-      "nome": "DeMar DeRozan",
-      "numero": "10",
-      "posicao": "Armador",
-      "posicao_sigla": "G",
-      "idade": 37,
-      "altura_m": "1.98",
-      "peso_kg": 100,
-      "experiencia": 18,
-      "universidade": "USC",
-      "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
-      "medias": {
-        "jogos": 26,
-        "min": "20.7",
-        "pts": "9.8",
-        "reb": "2.3",
-        "ast": "2.2",
-        "rb": "0.7",
-        "toco": "0.2",
-        "fg_pct": "41.0",
-        "tres_pct": "14.8",
-        "ll_pct": "86.5",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -1799,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-28T19:04:47.769Z"
+  "atualizado_em": "2026-12-29T02:25:56.298Z"
 }
