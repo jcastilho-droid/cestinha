@@ -41,34 +41,6 @@
   },
   "elenco": [
     {
-      "id": "6583",
-      "nome": "Anthony Davis",
-      "numero": "23",
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 33,
-      "altura_m": "2.08",
-      "peso_kg": 115,
-      "experiencia": 15,
-      "universidade": "Kentucky",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 27,
-        "min": "34.5",
-        "pts": "24.2",
-        "reb": "11.3",
-        "ast": "2.4",
-        "rb": "1.1",
-        "toco": "1.6",
-        "fg_pct": "52.7",
-        "tres_pct": "33.3",
-        "ll_pct": "82.9",
-        "duplos_duplos": 19,
-        "triplos_duplos": 0
-      }
-    },
-    {
       "id": "5174563",
       "nome": "Kyshawn George",
       "numero": "18",
@@ -330,6 +302,37 @@
       }
     },
     {
+      "id": "6589",
+      "nome": "Draymond Green",
+      "numero": null,
+      "posicao": "Ala-pivô",
+      "posicao_sigla": "PF",
+      "idade": 36,
+      "altura_m": "1.98",
+      "peso_kg": 104,
+      "experiencia": 15,
+      "universidade": "Michigan State",
+      "pais": "USA",
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
+      "medias": {
+        "jogos": 24,
+        "min": "25.8",
+        "pts": "4.3",
+        "reb": "4.5",
+        "ast": "5.7",
+        "rb": "0.9",
+        "toco": "0.7",
+        "fg_pct": "38.8",
+        "tres_pct": "28.0",
+        "ll_pct": "57.1",
+        "duplos_duplos": 0,
+        "triplos_duplos": 0
+      }
+    },
+    {
       "id": "5106708",
       "nome": "John Ukomadu",
       "numero": "14",
@@ -496,6 +499,42 @@
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
+    },
+    {
+      "id": "4432171",
+      "nome": "Moses Moody",
+      "numero": null,
+      "posicao": "Armador",
+      "posicao_sigla": "G",
+      "idade": 24,
+      "altura_m": "1.96",
+      "peso_kg": 96,
+      "experiencia": 6,
+      "universidade": "Arkansas",
+      "pais": "USA",
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
+      "medias": null
+    },
+    {
+      "id": "3102531",
+      "nome": "Kristaps Porzingis",
+      "numero": null,
+      "posicao": "Pivô",
+      "posicao_sigla": "C",
+      "idade": 31,
+      "altura_m": "2.18",
+      "peso_kg": 109,
+      "experiencia": 12,
+      "universidade": null,
+      "pais": "Latvia",
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
+      "medias": null
     },
     {
       "id": "4997537",
@@ -1785,5 +1824,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-29T10:05:13.024Z"
+  "atualizado_em": "2026-12-29T18:52:24.684Z"
 }

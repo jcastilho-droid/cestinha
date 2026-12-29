@@ -83,7 +83,10 @@
       "experiencia": 11,
       "universidade": "California",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 21,
         "min": "32.3",
@@ -1764,5 +1767,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-29T10:05:08.957Z"
+  "atualizado_em": "2026-12-29T18:52:21.461Z"
 }

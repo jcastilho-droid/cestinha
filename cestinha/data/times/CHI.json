@@ -453,7 +453,10 @@
       "experiencia": 10,
       "universidade": "Gonzaga",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 19,
         "min": "11.6",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-29T10:04:58.528Z"
+  "atualizado_em": "2026-12-29T18:52:13.167Z"
 }
