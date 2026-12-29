@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Booker faz 32, e Suns escapa de reação absurda do Warriors",
+  "subtitulo": "Suns 110 a 107 Warriors, em Phoenix",
+  "importancia": 4,
+  "corpo": "Que sufoco. O Suns abriu 23 pontos, ainda vencia por 12 a menos de três minutos do fim e quase entregou tudo. No fim, 110 a 107 sobre um Warriors sem Stephen Curry.\n\nO culpado pelo susto foi Brandon Williams: 34 pts, 5 reb, 5 ast em apenas 22 minutos. Ele acertou duas bolas de três em sequência, a segunda com assistência do brasileiro Gui Santos, e cobrou os lances livres que deixaram o placar em 108 a 107, a 18 segundos do fim.\n\nAí Devin Booker foi para a linha, acertou os dois e fechou a conta. Ele terminou com 32 pts, 1 reb, 4 ast. Dejounte Murray ajudou com 23 pts, 6 ast, e Miles Bridges fez 21 pts, 8 reb.\n\n**E agora?** O Suns chega a 16-16 e fica à frente do Warriors, com 16-17, na Divisão do Pacífico.",
+  "times": [
+    "Suns",
+    "Warriors"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "Brandon Williams",
+    "Gui Santos",
+    "Dejounte Murray",
+    "Miles Bridges"
+  ],
+  "por_que_importa": "O Suns volta a 50% de aproveitamento e fica meio jogo à frente do Warriors na divisão.",
+  "notas": [
+    {
+      "jogador": "Brandon Williams",
+      "nota": 9.5,
+      "comentario": "34 pts em 22 minutos, quase virou sozinho"
+    },
+    {
+      "jogador": "Devin Booker",
+      "nota": 9,
+      "comentario": "32 pts e frieza na linha no fim"
+    },
+    {
+      "jogador": "Dejounte Murray",
+      "nota": 8.5,
+      "comentario": "23 pts, 6 ast e 3 roubos"
+    },
+    {
+      "jogador": "Yaxel Lendeborg",
+      "nota": 5.5,
+      "comentario": "16 pts, mas 7 de 20 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910209",
+    "data_rodada": "2026-12-28"
+  },
+  "escrito_em": "2026-12-29T10:06:31.576Z"
+}

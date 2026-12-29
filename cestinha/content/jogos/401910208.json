@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Pritchard acerta sete de três, e Celtics chega a 12 vitórias seguidas",
+  "subtitulo": "Celtics 134 a 120 Cavaliers, em Boston",
+  "importancia": 4,
+  "corpo": "Tá chovendo em Boston. O Celtics acertou 21 bolas de três, bateu o Cavaliers por 134 a 120 e chegou a 12 vitórias seguidas, a maior sequência da NBA no momento.\n\nO nome da noite foi Payton Pritchard: 28 pts, 3 reb, 5 ast, com 7 de 12 do perímetro. Jayson Tatum não teve a mão calibrada (6 de 17), mas somou 22 pts, 4 reb, 7 ast. Paul George fez de tudo um pouco, com 20 pts, 8 reb, 6 ast e 5 roubos.\n\nO Cavaliers venceu o terceiro quarto por 37 a 35 e continuou vivo, só que levou 39 a 27 no último. James Harden e Donovan Mitchell fizeram 24 pts cada, e Mitchell acertou apenas 7 de 19.\n\n**E agora?** O Celtics vai a 24-8 e lidera a Divisão do Atlântico. O Cavaliers fica com 15-18.",
+  "times": [
+    "Celtics",
+    "Cavaliers"
+  ],
+  "jogadores": [
+    "Payton Pritchard",
+    "Jayson Tatum",
+    "Paul George",
+    "James Harden",
+    "Donovan Mitchell"
+  ],
+  "por_que_importa": "O Celtics chega a 12 vitórias seguidas e abre três jogos sobre o 76ers na divisão.",
+  "notas": [
+    {
+      "jogador": "Payton Pritchard",
+      "nota": 9,
+      "comentario": "28 pts e sete bolas de três"
+    },
+    {
+      "jogador": "Paul George",
+      "nota": 8.5,
+      "comentario": "20 pts, 8 reb, 6 ast e 5 roubos"
+    },
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 7.5,
+      "comentario": "Mão fria, mas 22 pts e 7 ast"
+    },
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 6,
+      "comentario": "24 pts com 7 de 19 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910208",
+    "data_rodada": "2026-12-28"
+  },
+  "escrito_em": "2026-12-29T10:06:16.909Z"
+}

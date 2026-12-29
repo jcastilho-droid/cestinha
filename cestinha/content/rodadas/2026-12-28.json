@@ -1,0 +1,38 @@
+{
+  "titulo": "Celtics emenda a 12ª seguida, e Suns sobrevive ao Warriors",
+  "subtitulo": "Os 4 jogos da segunda-feira, 28 de dezembro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "corpo": "E aí, aqui é o Cestinha. A segunda teve só 4 jogos, mas entregou: Celtics imparável, chuva de três em Boston e um Suns que quase jogou fora 23 pontos de vantagem.\n\n- **Celtics 134 a 120 Cavaliers**: Payton Pritchard acertou sete bolas de três e fez 28 pts na 12ª vitória seguida do time.\n- **Suns 110 a 107 Warriors**: Devin Booker marcou 32 pts e fechou o jogo na linha. Sem Stephen Curry, o Warriors de Gui Santos encostou em 108 a 107 no fim.\n- **Timberwolves 113 a 101 Nuggets**: Rudy Gobert dominou com 17 pts, 20 reb, e Jaden McDaniels fez 25 pts. Os 32 pts de Nikola Jokic não bastaram.\n- **Raptors 108 a 95 Pelicans**: RJ Barrett fez 27 pts, e Immanuel Quickley somou 23 pts, 10 ast. O Pelicans perdeu a oitava seguida.\n\n**Destaque da noite:** Brandon Williams, do Warriors, com 34 pts, 5 reb, 5 ast em apenas 22 minutos. Perdeu o jogo, mas ganhou o respeito.",
+  "times": [
+    "Celtics",
+    "Cavaliers",
+    "Suns",
+    "Warriors",
+    "Timberwolves",
+    "Nuggets",
+    "Raptors",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Payton Pritchard",
+    "Devin Booker",
+    "Gui Santos",
+    "Rudy Gobert",
+    "Jaden McDaniels",
+    "Nikola Jokic",
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Brandon Williams"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-28"
+  },
+  "escrito_em": "2026-12-29T10:06:31.578Z"
+}

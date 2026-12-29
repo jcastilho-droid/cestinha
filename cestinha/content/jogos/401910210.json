@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Gobert pega 20 rebotes, e Timberwolves derruba o Nuggets em Denver",
+  "subtitulo": "Timberwolves 113 a 101 Nuggets, em Denver",
+  "importancia": 3,
+  "corpo": "O Timberwolves chegou desfalcado a Denver e resolveu cedo: fez 68 a 49 no primeiro tempo, abriu até 25 pontos e venceu o Nuggets por 113 a 101.\n\nRudy Gobert foi um aspirador: 17 pts, 20 reb, 6 ast. O time inteiro ganhou a briga nos rebotes por 56 a 37, o que compensou os 23 erros. O cestinha de Minnesota foi Jaden McDaniels, com 25 pts, 4 reb, 4 ast. Ayo Dosunmu somou 16 pts, 9 reb e 3 tocos.\n\nNikola Jokic foi quem mais pontuou no jogo, com 32 pts, 7 reb, 2 ast, mas a companhia não ajudou. Jamal Murray deu 9 ast e acertou só 7 de 21, e o Nuggets parou em 39% nos arremessos.\n\n**E agora?** O Timberwolves vai a 22-12 e lidera a Divisão Noroeste. O Nuggets, segundo, tem 18-13.",
+  "times": [
+    "Timberwolves",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Rudy Gobert",
+    "Jaden McDaniels",
+    "Ayo Dosunmu",
+    "Nikola Jokic",
+    "Jamal Murray"
+  ],
+  "por_que_importa": "O Timberwolves abre 2,5 jogos sobre o Nuggets na liderança da Divisão Noroeste.",
+  "notas": [
+    {
+      "jogador": "Rudy Gobert",
+      "nota": 9.5,
+      "comentario": "17 pts, 20 reb e 6 ast"
+    },
+    {
+      "jogador": "Jaden McDaniels",
+      "nota": 8.5,
+      "comentario": "25 pts com 12 de 21 nos arremessos"
+    },
+    {
+      "jogador": "Nikola Jokic",
+      "nota": 8,
+      "comentario": "32 pts, mas só 2 ast"
+    },
+    {
+      "jogador": "Jamal Murray",
+      "nota": 5.5,
+      "comentario": "7 de 21 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910210",
+    "data_rodada": "2026-12-28"
+  },
+  "escrito_em": "2026-12-29T10:06:16.910Z"
+}

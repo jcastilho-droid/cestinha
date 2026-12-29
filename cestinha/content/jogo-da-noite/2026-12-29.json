@@ -1,0 +1,33 @@
+{
+  "titulo": "Giannis e Flagg se encontram em Dallas",
+  "subtitulo": "Heat x Mavericks, 22h00",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "corpo": "Se você só puder ver um jogo hoje, vá de Heat x Mavericks, às 22h00 de Brasília. É duelo de estrelas: Giannis Antetokounmpo tem médias de 27,2 pts, 12,3 reb e 5,1 ast, e Cooper Flagg responde com 27,6 pts, 6,9 reb e 8,2 ast por jogo.\n\nO Mavericks (19-11) vem embalado, com 4 vitórias seguidas, mas não terá Kyrie Irving e P.J. Washington, fora por lesão.\n\nJá o Heat (20-12) é o terceiro do Leste, só que perdeu as últimas três e precisa estancar a sangria. Um time voando, outro querendo reagir: tem tudo para ser bom.",
+  "times": [
+    "Heat",
+    "Mavericks"
+  ],
+  "jogadores": [
+    "Giannis Antetokounmpo",
+    "Cooper Flagg",
+    "Kyrie Irving",
+    "P.J. Washington"
+  ],
+  "id_jogo": "401910214",
+  "motivos": [
+    "Duelo de estrelas",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Cooper Flagg na criação, com 8,2 ast por jogo, contra a força de Giannis Antetokounmpo perto da cesta.",
+  "alertas": [],
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-29"
+  },
+  "escrito_em": "2026-12-29T10:06:16.932Z"
+}

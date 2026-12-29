@@ -1,0 +1,53 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Quickley explode no terceiro quarto, e Raptors afunda o Pelicans",
+  "subtitulo": "Raptors 108 a 95 Pelicans, em Toronto",
+  "importancia": 2,
+  "corpo": "O Pelicans segurou a onda até o intervalo. Aí veio o terceiro quarto, o Raptors fez 31 a 17 e a conversa acabou: 108 a 95, em Toronto, com vantagem que chegou a 23 pontos.\n\nImmanuel Quickley marcou 15 dos seus pontos naquele período e fechou com 23 pts, 4 reb, 10 ast. O cestinha foi RJ Barrett, com 27 pts, 4 reb, 5 ast. No garrafão, Jakob Poeltl quase não errou: acertou 10 de 11 arremessos e somou 20 pts, 9 reb. Collin Murray-Boyles completou o serviço com 14 pts, 13 reb.\n\nDo outro lado, Saddiq Bey liderou com 16 pts, e Zion Williamson ficou em 12 pts, com só 6 arremessos tentados. O time ainda cometeu 21 erros.\n\n**E agora?** O Raptors vai a 13-19. O Pelicans cai para 8-26, com oito derrotas seguidas.",
+  "times": [
+    "Raptors",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Jakob Poeltl",
+    "Collin Murray-Boyles",
+    "Saddiq Bey",
+    "Zion Williamson"
+  ],
+  "por_que_importa": "O Pelicans chega a oito derrotas seguidas e perdeu 11 dos últimos 12 jogos.",
+  "notas": [
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 9,
+      "comentario": "23 pts, 10 ast e dono do terceiro quarto"
+    },
+    {
+      "jogador": "Jakob Poeltl",
+      "nota": 8.5,
+      "comentario": "10 de 11 nos arremessos"
+    },
+    {
+      "jogador": "RJ Barrett",
+      "nota": 8.5,
+      "comentario": "Cestinha do jogo, com 27 pts"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 5,
+      "comentario": "12 pts e pouca participação no ataque"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910207",
+    "data_rodada": "2026-12-28"
+  },
+  "escrito_em": "2026-12-29T10:06:16.907Z"
+}
