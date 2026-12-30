@@ -13,7 +13,7 @@
   "classificacao": {
     "id": "28",
     "sigla": "TOR",
-    "posicao": 12,
+    "posicao": 11,
     "v": 13,
     "d": 19,
     "pct": ".406",
@@ -145,7 +145,10 @@
       "experiencia": 7,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "32.1",
@@ -369,7 +372,10 @@
       "experiencia": 0,
       "universidade": "Oregon",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 9,
         "min": "9.8",
@@ -1795,5 +1801,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-29T18:52:23.761Z"
+  "atualizado_em": "2026-12-30T07:56:16.757Z"
 }

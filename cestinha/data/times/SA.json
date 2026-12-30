@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 28,
+    "v": 29,
     "d": 6,
-    "pct": ".824",
+    "pct": ".829",
     "atras": "-",
-    "sequencia": "W5",
+    "sequencia": "W6",
     "casa": "13-4",
-    "fora": "15-2",
+    "fora": "16-2",
     "ultimos10": "9-1",
-    "pontos_pro": "115.4",
+    "pontos_pro": "115.6",
     "pontos_contra": "104.9",
-    "saldo": "+10.5"
+    "saldo": "+10.7"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -52,10 +52,7 @@
       "experiencia": 4,
       "universidade": null,
       "pais": "France",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 30,
         "min": "31.9",
@@ -397,10 +394,7 @@
       "experiencia": 8,
       "universidade": "USC",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "11.1",
@@ -1128,9 +1122,12 @@
         "sigla": "MEM",
         "nome_curto": "Grizzlies"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910226",
@@ -1793,5 +1790,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-29T18:52:23.301Z"
+  "atualizado_em": "2026-12-30T07:56:16.199Z"
 }

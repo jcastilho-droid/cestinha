@@ -14,17 +14,17 @@
     "id": "25",
     "sigla": "OKC",
     "posicao": 8,
-    "v": 18,
+    "v": 19,
     "d": 14,
-    "pct": ".563",
+    "pct": ".576",
     "atras": "9",
-    "sequencia": "W3",
-    "casa": "8-5",
+    "sequencia": "W4",
+    "casa": "9-5",
     "fora": "10-9",
-    "ultimos10": "7-3",
-    "pontos_pro": "113.4",
-    "pontos_contra": "110.4",
-    "saldo": "+3.0"
+    "ultimos10": "8-2",
+    "pontos_pro": "113.5",
+    "pontos_contra": "110.2",
+    "saldo": "+3.3"
   },
   "divisao": null,
   "tecnico": "Mark Daigneault",
@@ -1105,9 +1105,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910233",
@@ -1798,5 +1801,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-29T18:52:20.583Z"
+  "atualizado_em": "2026-12-30T07:56:12.884Z"
 }

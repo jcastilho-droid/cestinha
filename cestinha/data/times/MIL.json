@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 28,
-    "pct": ".152",
-    "atras": "19.5",
-    "sequencia": "L10",
+    "d": 29,
+    "pct": ".147",
+    "atras": "20",
+    "sequencia": "L11",
     "casa": "4-13",
-    "fora": "1-15",
+    "fora": "1-16",
     "ultimos10": "0-10",
-    "pontos_pro": "108.7",
-    "pontos_contra": "119.7",
-    "saldo": "-11.0"
+    "pontos_pro": "108.5",
+    "pontos_contra": "119.6",
+    "saldo": "-11.1"
   },
   "divisao": {
     "nome": "Central",
@@ -115,7 +115,7 @@
       "universidade": "Utah",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -146,7 +146,7 @@
       "universidade": "Toledo",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1104,9 +1104,12 @@
         "sigla": "OKC",
         "nome_curto": "Thunder"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 116
+      },
+      "resultado": "D"
     },
     {
       "id": "401910227",
@@ -1783,5 +1786,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-29T18:52:18.706Z"
+  "atualizado_em": "2026-12-30T07:56:10.669Z"
 }

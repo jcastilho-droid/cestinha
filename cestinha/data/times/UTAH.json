@@ -17,7 +17,7 @@
     "v": 9,
     "d": 24,
     "pct": ".273",
-    "atras": "18.5",
+    "atras": "19",
     "sequencia": "W1",
     "casa": "3-13",
     "fora": "6-11",
@@ -280,7 +280,7 @@
       "universidade": null,
       "pais": "Bosnia & Herzegovina",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -453,10 +453,7 @@
       "experiencia": 9,
       "universidade": "Georgia Tech",
       "pais": "Nigeria",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 32,
         "min": "16.0",
@@ -501,32 +498,19 @@
       }
     },
     {
-      "id": "4683736",
-      "nome": "Kobe Bufkin",
-      "numero": "0",
+      "id": "4590360",
+      "nome": "Chucky Hepburn",
+      "numero": null,
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 23,
-      "altura_m": "1.93",
+      "altura_m": "1.83",
       "peso_kg": 88,
-      "experiencia": 4,
-      "universidade": "Michigan",
+      "experiencia": 2,
+      "universidade": "Louisville",
       "pais": "USA",
       "lesao": null,
-      "medias": {
-        "jogos": 1,
-        "min": "1.0",
-        "pts": "0.0",
-        "reb": "0.0",
-        "ast": "0.0",
-        "rb": "0.0",
-        "toco": "0.0",
-        "fg_pct": "0.0",
-        "tres_pct": "0.0",
-        "ll_pct": "0.0",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
+      "medias": null
     },
     {
       "id": "4433618",
@@ -1808,5 +1792,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-29T18:52:24.232Z"
+  "atualizado_em": "2026-12-30T07:56:17.327Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 6,
-    "d": 25,
-    "pct": ".194",
-    "atras": "20.5",
-    "sequencia": "L2",
+    "d": 26,
+    "pct": ".188",
+    "atras": "21.5",
+    "sequencia": "L3",
     "casa": "5-11",
-    "fora": "1-14",
+    "fora": "1-15",
     "ultimos10": "1-9",
-    "pontos_pro": "108.4",
-    "pontos_contra": "116.1",
-    "saldo": "-7.7"
+    "pontos_pro": "108.7",
+    "pontos_contra": "116.3",
+    "saldo": "-7.6"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -56,7 +56,7 @@
       "universidade": "Vanderbilt",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -226,10 +226,7 @@
       "experiencia": 6,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 26,
         "min": "16.1",
@@ -341,10 +338,7 @@
       "experiencia": 0,
       "universidade": "Cincinnati",
       "pais": "Spain",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "12.4",
@@ -1047,9 +1041,12 @@
         "sigla": "IND",
         "nome_curto": "Pacers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 120
+      },
+      "resultado": "D"
     },
     {
       "id": "401910228",
@@ -1754,5 +1751,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-29T18:52:16.895Z"
+  "atualizado_em": "2026-12-30T07:56:08.491Z"
 }

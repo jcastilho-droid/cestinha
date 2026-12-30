@@ -14,17 +14,17 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 2,
-    "v": 24,
+    "v": 25,
     "d": 8,
-    "pct": ".750",
+    "pct": ".758",
     "atras": "3",
-    "sequencia": "W1",
-    "casa": "11-5",
+    "sequencia": "W2",
+    "casa": "12-5",
     "fora": "13-3",
     "ultimos10": "7-3",
-    "pontos_pro": "116.5",
+    "pontos_pro": "116.9",
     "pontos_contra": "112.4",
-    "saldo": "+4.1"
+    "saldo": "+4.5"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -55,10 +55,7 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "Slovenia",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 25,
         "min": "35.9",
@@ -311,7 +308,7 @@
       "universidade": "Baylor",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1111,9 +1108,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 131,
+        "adversario": 113
+      },
+      "resultado": "V"
     },
     {
       "id": "401910232",
@@ -1804,5 +1804,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-29T18:52:17.310Z"
+  "atualizado_em": "2026-12-30T07:56:09.004Z"
 }

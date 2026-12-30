@@ -15,16 +15,16 @@
     "sigla": "HOU",
     "posicao": 3,
     "v": 22,
-    "d": 9,
-    "pct": ".710",
-    "atras": "4.5",
-    "sequencia": "L1",
+    "d": 10,
+    "pct": ".688",
+    "atras": "5.5",
+    "sequencia": "L2",
     "casa": "14-3",
-    "fora": "8-6",
-    "ultimos10": "6-4",
-    "pontos_pro": "117.7",
-    "pontos_contra": "109.4",
-    "saldo": "+8.3"
+    "fora": "8-7",
+    "ultimos10": "5-5",
+    "pontos_pro": "117.6",
+    "pontos_contra": "110.0",
+    "saldo": "+7.6"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -192,7 +192,10 @@
       "experiencia": 5,
       "universidade": "LSU",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 31,
         "min": "24.3",
@@ -1055,9 +1058,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 131
+      },
+      "resultado": "D"
     },
     {
       "id": "401910225",
@@ -1762,5 +1768,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-29T18:52:15.920Z"
+  "atualizado_em": "2026-12-30T07:56:07.445Z"
 }

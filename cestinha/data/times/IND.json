@@ -14,21 +14,21 @@
     "id": "11",
     "sigla": "IND",
     "posicao": 9,
-    "v": 14,
+    "v": 15,
     "d": 18,
-    "pct": ".438",
-    "atras": "10",
-    "sequencia": "L1",
-    "casa": "6-7",
+    "pct": ".455",
+    "atras": "9.5",
+    "sequencia": "W1",
+    "casa": "7-7",
     "fora": "8-10",
     "ultimos10": "6-4",
-    "pontos_pro": "113.5",
-    "pontos_contra": "113.1",
+    "pontos_pro": "113.7",
+    "pontos_contra": "113.3",
     "saldo": "+0.4"
   },
   "divisao": {
     "nome": "Central",
-    "posicao": 3
+    "posicao": 2
   },
   "tecnico": "Rick Carlisle",
   "estatisticas": {
@@ -55,10 +55,7 @@
       "experiencia": 11,
       "universidade": "New Mexico State",
       "pais": "Cameroon",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 30,
         "min": "31.5",
@@ -344,10 +341,7 @@
       "experiencia": 4,
       "universidade": "Houston",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 24,
         "min": "15.8",
@@ -1118,9 +1112,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 118
+      },
+      "resultado": "V"
     },
     {
       "id": "401910229",
@@ -1811,5 +1808,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2026-12-29T18:52:16.430Z"
+  "atualizado_em": "2026-12-30T07:56:07.977Z"
 }

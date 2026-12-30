@@ -14,17 +14,17 @@
     "id": "22",
     "sigla": "POR",
     "posicao": 9,
-    "v": 17,
+    "v": 18,
     "d": 15,
-    "pct": ".531",
+    "pct": ".545",
     "atras": "10",
-    "sequencia": "L4",
-    "casa": "7-6",
+    "sequencia": "W1",
+    "casa": "8-6",
     "fora": "10-9",
-    "ultimos10": "2-8",
-    "pontos_pro": "112.4",
-    "pontos_contra": "110.6",
-    "saldo": "+1.8"
+    "ultimos10": "3-7",
+    "pontos_pro": "113.0",
+    "pontos_contra": "110.8",
+    "saldo": "+2.2"
   },
   "divisao": null,
   "tecnico": "Micah Nori",
@@ -80,10 +80,7 @@
       "experiencia": 15,
       "universidade": "Weber State",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 18,
         "min": "29.9",
@@ -223,10 +220,7 @@
       "experiencia": 3,
       "universidade": "UConn",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 32,
         "min": "27.1",
@@ -1099,9 +1093,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 132,
+        "adversario": 118
+      },
+      "resultado": "V"
     },
     {
       "id": "401910250",
@@ -1792,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2026-12-29T18:52:22.421Z"
+  "atualizado_em": "2026-12-30T07:56:15.162Z"
 }

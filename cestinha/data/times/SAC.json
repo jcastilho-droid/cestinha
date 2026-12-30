@@ -15,16 +15,16 @@
     "sigla": "SAC",
     "posicao": 15,
     "v": 4,
-    "d": 26,
-    "pct": ".133",
-    "atras": "22",
-    "sequencia": "L4",
-    "casa": "2-15",
+    "d": 27,
+    "pct": ".129",
+    "atras": "23",
+    "sequencia": "L5",
+    "casa": "2-16",
     "fora": "2-11",
     "ultimos10": "2-8",
-    "pontos_pro": "107.1",
-    "pontos_contra": "118.8",
-    "saldo": "-11.7"
+    "pontos_pro": "106.4",
+    "pontos_contra": "119.1",
+    "saldo": "-12.7"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -310,7 +310,10 @@
       "experiencia": 7,
       "universidade": "UC Santa Barbara",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 13,
         "min": "12.5",
@@ -1024,9 +1027,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 85,
+        "adversario": 128
+      },
+      "resultado": "D"
     },
     {
       "id": "401910231",
@@ -1745,5 +1751,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-29T18:52:22.866Z"
+  "atualizado_em": "2026-12-30T07:56:15.689Z"
 }

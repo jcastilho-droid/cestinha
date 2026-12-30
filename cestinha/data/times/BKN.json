@@ -15,16 +15,16 @@
     "sigla": "BKN",
     "posicao": 13,
     "v": 12,
-    "d": 20,
-    "pct": ".375",
-    "atras": "12",
-    "sequencia": "L1",
+    "d": 21,
+    "pct": ".364",
+    "atras": "12.5",
+    "sequencia": "L2",
     "casa": "5-11",
-    "fora": "7-9",
-    "ultimos10": "5-5",
-    "pontos_pro": "109.8",
-    "pontos_contra": "114.1",
-    "saldo": "-4.3"
+    "fora": "7-10",
+    "ultimos10": "4-6",
+    "pontos_pro": "110.1",
+    "pontos_contra": "114.6",
+    "saldo": "-4.5"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1106,9 +1106,12 @@
         "sigla": "POR",
         "nome_curto": "Trail Blazers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 118,
+        "adversario": 132
+      },
+      "resultado": "D"
     },
     {
       "id": "401910231",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-29T18:52:12.067Z"
+  "atualizado_em": "2026-12-30T07:56:02.635Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "4",
     "sigla": "CHI",
-    "posicao": 10,
+    "posicao": 12,
     "v": 13,
-    "d": 18,
-    "pct": ".419",
-    "atras": "10.5",
-    "sequencia": "L1",
+    "d": 19,
+    "pct": ".406",
+    "atras": "11",
+    "sequencia": "L2",
     "casa": "6-10",
-    "fora": "7-8",
+    "fora": "7-9",
     "ultimos10": "5-5",
-    "pontos_pro": "115.5",
-    "pontos_contra": "118.7",
-    "saldo": "-3.2"
+    "pontos_pro": "115.4",
+    "pontos_contra": "118.5",
+    "saldo": "-3.1"
   },
   "divisao": {
     "nome": "Central",
@@ -254,10 +254,7 @@
       "experiencia": 8,
       "universidade": "Georgia",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 21,
         "min": "22.0",
@@ -453,10 +450,7 @@
       "experiencia": 10,
       "universidade": "Gonzaga",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 19,
         "min": "11.6",
@@ -524,34 +518,6 @@
         "fg_pct": "85.7",
         "tres_pct": "0.0",
         "ll_pct": "33.3",
-        "duplos_duplos": 0,
-        "triplos_duplos": 0
-      }
-    },
-    {
-      "id": "4397689",
-      "nome": "Drew Peterson",
-      "numero": "13",
-      "posicao": "Ala",
-      "posicao_sigla": "F",
-      "idade": 27,
-      "altura_m": "2.03",
-      "peso_kg": 93,
-      "experiencia": 4,
-      "universidade": "USC",
-      "pais": "USA",
-      "lesao": null,
-      "medias": {
-        "jogos": 2,
-        "min": "6.0",
-        "pts": "2.0",
-        "reb": "2.5",
-        "ast": "1.5",
-        "rb": "1.0",
-        "toco": "0.0",
-        "fg_pct": "40.0",
-        "tres_pct": "0.0",
-        "ll_pct": "0.0",
         "duplos_duplos": 0,
         "triplos_duplos": 0
       }
@@ -1095,9 +1061,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 112
+      },
+      "resultado": "D"
     },
     {
       "id": "401910222",
@@ -1802,5 +1771,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-29T18:52:13.167Z"
+  "atualizado_em": "2026-12-30T07:56:03.782Z"
 }

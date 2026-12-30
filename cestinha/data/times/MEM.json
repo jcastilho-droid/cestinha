@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "29",
     "sigla": "MEM",
-    "posicao": 5,
+    "posicao": 6,
     "v": 22,
-    "d": 12,
-    "pct": ".647",
-    "atras": "6",
-    "sequencia": "L1",
-    "casa": "9-8",
+    "d": 13,
+    "pct": ".629",
+    "atras": "7",
+    "sequencia": "L2",
+    "casa": "9-9",
     "fora": "13-4",
     "ultimos10": "6-4",
-    "pontos_pro": "115.2",
-    "pontos_contra": "108.5",
-    "saldo": "+6.7"
+    "pontos_pro": "114.9",
+    "pontos_contra": "108.9",
+    "saldo": "+6.0"
   },
   "divisao": null,
   "tecnico": "Tuomas Iisalo",
@@ -423,7 +423,7 @@
       "universidade": "Iowa",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1170,9 +1170,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 123
+      },
+      "resultado": "D"
     },
     {
       "id": "401910253",
@@ -1835,5 +1838,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mem",
-  "atualizado_em": "2026-12-29T18:52:17.756Z"
+  "atualizado_em": "2026-12-30T07:56:09.643Z"
 }

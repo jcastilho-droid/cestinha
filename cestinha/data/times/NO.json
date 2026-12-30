@@ -17,7 +17,7 @@
     "v": 8,
     "d": 26,
     "pct": ".235",
-    "atras": "20",
+    "atras": "20.5",
     "sequencia": "L8",
     "casa": "4-15",
     "fora": "4-11",
@@ -136,7 +136,10 @@
       "experiencia": 6,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 34,
         "min": "28.4",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-29T18:52:19.634Z"
+  "atualizado_em": "2026-12-30T07:56:11.775Z"
 }

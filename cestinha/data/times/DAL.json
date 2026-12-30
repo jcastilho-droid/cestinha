@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "6",
     "sigla": "DAL",
-    "posicao": 6,
-    "v": 19,
+    "posicao": 5,
+    "v": 20,
     "d": 11,
-    "pct": ".633",
+    "pct": ".645",
     "atras": "7",
-    "sequencia": "W4",
-    "casa": "11-5",
+    "sequencia": "W5",
+    "casa": "12-5",
     "fora": "8-6",
-    "ultimos10": "7-3",
-    "pontos_pro": "114.4",
-    "pontos_contra": "111.8",
-    "saldo": "+2.6"
+    "ultimos10": "8-2",
+    "pontos_pro": "114.5",
+    "pontos_contra": "111.4",
+    "saldo": "+3.1"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -1055,9 +1055,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 99
+      },
+      "resultado": "V"
     },
     {
       "id": "401910239",
@@ -1776,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-29T18:52:14.086Z"
+  "atualizado_em": "2026-12-30T07:56:05.095Z"
 }
