@@ -1,0 +1,51 @@
+{
+  "titulo": "Hawks segura reação maluca do Bulls e vence por um ponto",
+  "subtitulo": "Hawks 112 a 111 Bulls, em Atlanta",
+  "corpo": "Que final foi esse? O Hawks venceu o Bulls por 112 a 111, em Atlanta, depois de ver Norman Powell marcar 10 pontos nos últimos 23 segundos.\n\nQuem salvou a noite foi Nickeil Alexander-Walker: 28 pts, 3 reb, 3 ast, sendo 17 pontos só no último quarto. Ele acertou quatro lances livres seguidos nos 12 segundos finais, e foram eles que seguraram a vitória. A bola de três de Powell, a 2,8 segundos do fim, só diminuiu o prejuízo.\n\nDyson Daniels fez de tudo um pouco: 18 pts, 15 reb, 7 ast e 5 roubos de bola. No Bulls, Josh Giddey saiu com um triplo-duplo de 15 pts, 11 reb, 12 ast, mas o time cometeu 21 erros.\n\n**E agora?** O Hawks vai a 19-13 e fica a meio jogo do Heat, líder da Divisão Sudeste. O Bulls cai para 13-19.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Hawks",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Nickeil Alexander-Walker",
+    "Dyson Daniels",
+    "Norman Powell",
+    "Josh Giddey"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hawks encosta no Heat e fica a meio jogo da liderança da Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Dyson Daniels",
+      "nota": 9,
+      "comentario": "15 rebotes e 5 roubos de bola: apareceu em tudo"
+    },
+    {
+      "jogador": "Nickeil Alexander-Walker",
+      "nota": 8.5,
+      "comentario": "Mira irregular, mas decidiu no último quarto"
+    },
+    {
+      "jogador": "Josh Giddey",
+      "nota": 8,
+      "comentario": "Triplo-duplo que merecia sorte melhor"
+    },
+    {
+      "jogador": "Norman Powell",
+      "nota": 7.5,
+      "comentario": "Quase buscou o jogo sozinho no fim"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910211",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.867Z"
+}

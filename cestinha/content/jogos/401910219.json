@@ -1,0 +1,53 @@
+{
+  "titulo": "Luka volta com 40 pontos, e Lakers atropela o Rockets",
+  "subtitulo": "Lakers 131 a 113 Rockets, em Los Angeles",
+  "corpo": "Dois jogos fora por lesão, e Luka Doncic voltou assim: 40 pts, 3 reb, 10 ast. O Lakers venceu o Rockets por 131 a 113, em Los Angeles, num duelo entre dois times da parte de cima do Oeste.\n\nQuentin Grimes foi o parceiro perfeito. Tentou sete bolas de três e acertou as sete, para fechar com 21 pts, 6 reb, 3 ast. Austin Reaves somou 19 pts, 2 reb, 7 ast, e Walker Kessler dominou o garrafão com 13 pts, 14 reb.\n\nO Lakers tinha só um ponto de frente no intervalo, mas fez 71 a 54 no segundo tempo. Alperen Sengun liderou o Rockets com 28 pts, 8 reb, 6 ast. Kevin Durant ficou em 16 pts, com 4 de 13 nos arremessos.\n\n**E agora?** O Lakers lidera a Divisão Pacífico com 25-8. O Rockets cai para 22-10.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Lakers",
+    "Rockets"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Quentin Grimes",
+    "Austin Reaves",
+    "Walker Kessler",
+    "Alperen Sengun",
+    "Kevin Durant"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Lakers vai a 25-8 e deixa a série da temporada com o Rockets em 1 a 1.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 9.5,
+      "comentario": "40 pts e 10 ast na volta de lesão"
+    },
+    {
+      "jogador": "Quentin Grimes",
+      "nota": 9,
+      "comentario": "7 de 7 nas bolas de três. Perfeito"
+    },
+    {
+      "jogador": "Walker Kessler",
+      "nota": 8.5,
+      "comentario": "14 rebotes e 3 tocos"
+    },
+    {
+      "jogador": "Kevin Durant",
+      "nota": 5.5,
+      "comentario": "4 de 13 nos arremessos e zero de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910219",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.873Z"
+}

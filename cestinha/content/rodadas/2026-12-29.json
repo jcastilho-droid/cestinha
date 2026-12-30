@@ -1,0 +1,50 @@
+{
+  "titulo": "Flagg faz 39 com triplo-duplo em noite de grandes retornos",
+  "subtitulo": "Os 9 jogos da terça-feira, 29 de dezembro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "alertas": [],
+  "corpo": "E aí, aqui é o Cestinha. A terça foi a noite dos retornos: Luka, Shai, Wembanyama e Lillard voltaram, e os quatro venceram. Mas quem roubou a cena foi Cooper Flagg.\n\n- **Mavericks 115 a 99 Heat**: Flagg fez 39 pts, 11 reb, 10 ast. O Heat encostou no último quarto, mas perdeu a quarta seguida.\n- **Lakers 131 a 113 Rockets**: Luka Doncic voltou com 40 pts, 10 ast, e Quentin Grimes acertou 7 de 7 bolas de três.\n- **Thunder 116 a 104 Bucks**: Shai Gilgeous-Alexander também marcou 40 pts na volta. O Bucks já soma 11 derrotas seguidas.\n- **Spurs 123 a 104 Grizzlies**: Victor Wembanyama teve 25 pts e 7 tocos na sexta vitória seguida do time.\n- **Pacers 120 a 118 Clippers**: virada depois de perder por 23, com bola de três de Kelly Oubre Jr. a 7,7 segundos do fim.\n- **Hawks 112 a 111 Bulls**: Nickeil Alexander-Walker fez 28 pts e segurou a reação do Bulls na linha do lance livre.\n- **76ers 128 a 85 Kings**: LeBron James se despediu dos 41 anos com um triplo-duplo de 16 pts, 10 reb, 11 ast.\n- **Trail Blazers 132 a 118 Nets**: Deni Avdija fez 34 pts, e Damian Lillard voltou com 24 pts.\n- **Hornets 102 a 79 Magic**: Naz Reid fez 20 pts, 10 reb na quinta vitória seguida do time.\n\n**Destaque da noite:** Cooper Flagg, com 39 pts, 11 reb, 10 ast, 3 roubos e 3 tocos. Foi o segundo triplo-duplo da carreira dele. Foi brabo.",
+  "times": [
+    "Mavericks",
+    "Heat",
+    "Lakers",
+    "Rockets",
+    "Thunder",
+    "Bucks",
+    "Spurs",
+    "Grizzlies",
+    "Pacers",
+    "Clippers",
+    "Hawks",
+    "Bulls",
+    "76ers",
+    "Kings",
+    "Trail Blazers",
+    "Nets",
+    "Hornets",
+    "Magic"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Luka Doncic",
+    "Quentin Grimes",
+    "Shai Gilgeous-Alexander",
+    "Victor Wembanyama",
+    "Kelly Oubre Jr.",
+    "Nickeil Alexander-Walker",
+    "LeBron James",
+    "Deni Avdija",
+    "Damian Lillard",
+    "Naz Reid"
+  ],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.898Z"
+}

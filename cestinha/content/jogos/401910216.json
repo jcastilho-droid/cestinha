@@ -1,0 +1,53 @@
+{
+  "titulo": "Shai volta com 40 pontos, e Thunder vence o Bucks",
+  "subtitulo": "Thunder 116 a 104 Bucks, em Oklahoma City",
+  "corpo": "Shai Gilgeous-Alexander voltou da torção no tornozelo e já foi logo fazendo 40. Com 40 pts, 2 reb, 9 ast e 17 de 25 nos arremessos, ele comandou o Thunder na vitória por 116 a 104 sobre o Bucks, em Oklahoma City.\n\nO Thunder abriu vantagem no segundo quarto, vencido por 32 a 22, e chegou a ter 24 pontos de frente. Isaiah Hartenstein quase não errou e fez 16 pts, 8 reb, 4 ast. Jared McCain também marcou 16 pts, e Aday Mara contribuiu com 13 pts, 11 reb.\n\nPelo Bucks, Brayden Burries fez 24 pts, 5 reb, 4 ast, e Tyler Herro anotou 21 pts, com cinco bolas de três.\n\n**E agora?** O Thunder chega à quarta vitória seguida e vai a 19-14. O Bucks perdeu a 11ª consecutiva e tem 5-29.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Thunder",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Isaiah Hartenstein",
+    "Jared McCain",
+    "Aday Mara",
+    "Brayden Burries",
+    "Tyler Herro"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Thunder emenda quatro vitórias com Shai de volta; o Bucks já perdeu 11 seguidas.",
+  "notas": [
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 9.5,
+      "comentario": "40 pts errando só oito arremessos"
+    },
+    {
+      "jogador": "Isaiah Hartenstein",
+      "nota": 8.5,
+      "comentario": "7 de 8 nos arremessos e saldo de +22"
+    },
+    {
+      "jogador": "Aday Mara",
+      "nota": 8,
+      "comentario": "Duplo-duplo e 2 tocos"
+    },
+    {
+      "jogador": "Brayden Burries",
+      "nota": 7.5,
+      "comentario": "Lutou até o fim, com 24 pts"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910216",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.872Z"
+}

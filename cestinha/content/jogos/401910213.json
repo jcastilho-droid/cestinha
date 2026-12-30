@@ -1,0 +1,53 @@
+{
+  "titulo": "Oubre mata no fim, e Pacers vira jogo que perdia por 23",
+  "subtitulo": "Pacers 120 a 118 Clippers, em Indianápolis",
+  "corpo": "O Clippers chegou a abrir 23 pontos em Indianápolis. E perdeu. O Pacers fez 40 a 21 no último quarto e virou para 120 a 118.\n\nA seis pontos de distância com menos de dois minutos no relógio, Aaron Nesmith chamou a responsabilidade: bandeja e bola de três para deixar tudo em 118 a 117. Aí Kelly Oubre Jr. recebeu de Obi Toppin e acertou, de três, a cesta da vitória a 7,7 segundos do fim. Chuá!\n\nPascal Siakam foi o cestinha, com 26 pts, 3 reb, 3 ast. Oubre fez 19 pts, e Toppin somou 18 pts. No Clippers, Aaron Gordon teve 21 pts, 10 reb, e Keaton Wagler também marcou 21 pts.\n\n**E agora?** O Pacers vai a 15-18 e empata com o Cavaliers na Divisão Central. O Clippers, com três derrotas seguidas, cai para 6-26.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Pacers",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Aaron Nesmith",
+    "Kelly Oubre Jr.",
+    "Obi Toppin",
+    "Pascal Siakam",
+    "Aaron Gordon",
+    "Keaton Wagler"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pacers iguala a campanha do Cavaliers, enquanto o Clippers afunda para 6-26.",
+  "notas": [
+    {
+      "jogador": "Kelly Oubre Jr.",
+      "nota": 9,
+      "comentario": "A bola do jogo saiu da mão dele"
+    },
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 8.5,
+      "comentario": "Cestinha, com 11 de 16 nos arremessos"
+    },
+    {
+      "jogador": "Aaron Nesmith",
+      "nota": 8,
+      "comentario": "Cinco pontos seguidos que abriram caminho para a virada"
+    },
+    {
+      "jogador": "Keaton Wagler",
+      "nota": 7.5,
+      "comentario": "21 pts errando só três arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910213",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.870Z"
+}

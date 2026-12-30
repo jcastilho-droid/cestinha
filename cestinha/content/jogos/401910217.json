@@ -1,0 +1,52 @@
+{
+  "titulo": "Lillard volta com 24 pontos, e Avdija comanda vitória do Blazers",
+  "subtitulo": "Trail Blazers 132 a 118 Nets, em Portland",
+  "corpo": "Damian Lillard está de volta. Em 26 minutos, ele fez 24 pts, 2 reb, 3 ast e ainda fechou o placar com uma bola de três de longe na vitória do Trail Blazers por 132 a 118 sobre o Nets, em Portland.\n\nO cestinha foi Deni Avdija, que acertou 13 de 18 arremessos e somou 34 pts, 9 reb, 7 ast. Jrue Holiday colaborou com 23 pts, e Donovan Clingan mandou no garrafão: 13 pts, 16 reb.\n\nO Nets se manteve vivo na base do chute de fora, com 22 bolas de três, e encostou em 119 a 116 a menos de quatro minutos do fim. Só que o Blazers fez 13 a 2 dali em diante. Julius Randle liderou os visitantes, com 26 pts, 6 reb, 4 ast.\n\n**E agora?** O Trail Blazers vai a 18-15. O Nets fica com 12-21.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Trail Blazers",
+    "Nets"
+  ],
+  "jogadores": [
+    "Damian Lillard",
+    "Deni Avdija",
+    "Jrue Holiday",
+    "Donovan Clingan",
+    "Julius Randle"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Trail Blazers vai a 18-15 e ganha Lillard de volta.",
+  "notas": [
+    {
+      "jogador": "Deni Avdija",
+      "nota": 9.5,
+      "comentario": "34 pts, com 13 de 18 nos arremessos"
+    },
+    {
+      "jogador": "Donovan Clingan",
+      "nota": 8.5,
+      "comentario": "16 rebotes e só um arremesso errado"
+    },
+    {
+      "jogador": "Damian Lillard",
+      "nota": 8.5,
+      "comentario": "24 pts em 26 minutos na volta"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 7,
+      "comentario": "26 pts, mas saldo de -24"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910217",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.872Z"
+}

@@ -1,0 +1,53 @@
+{
+  "titulo": "LeBron se despede dos 41 anos com triplo-duplo em surra do 76ers",
+  "subtitulo": "76ers 128 a 85 Kings, em Sacramento",
+  "corpo": "No último jogo com 41 anos, LeBron James precisou de só 23 minutos para fazer um triplo-duplo: 16 pts, 10 reb, 11 ast. O 76ers atropelou o Kings por 128 a 85, em Sacramento, com vantagem que chegou a 51 pontos. Que isso.\n\nO estrago começou cedo: 33 a 11 no primeiro quarto. O cestinha foi Dominick Barlow, com 22 pts. Joel Embiid fez 18 pts, 11 reb, e Tyrese Maxey teve 18 pts, 2 reb, 9 ast.\n\nO Kings acertou só 32 dos 100 arremessos que tentou e cometeu 19 erros, contra 7 do adversário. Malik Monk e Darius Acuff Jr. lideraram o time, com 14 pts cada.\n\n**E agora?** O 76ers chega a três vitórias seguidas e tem 22-11. O Kings perdeu a quinta em sequência e está com 4-27.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "76ers",
+    "Kings"
+  ],
+  "jogadores": [
+    "LeBron James",
+    "Dominick Barlow",
+    "Joel Embiid",
+    "Tyrese Maxey",
+    "Malik Monk",
+    "Darius Acuff Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O 76ers vai a 22-11, com três vitórias seguidas; o Kings afunda para 4-27.",
+  "notas": [
+    {
+      "jogador": "LeBron James",
+      "nota": 9.5,
+      "comentario": "Triplo-duplo em 23 minutos, aos 41 anos"
+    },
+    {
+      "jogador": "Dominick Barlow",
+      "nota": 8.5,
+      "comentario": "Cestinha do jogo, com 10 de 15 nos arremessos"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 8.5,
+      "comentario": "18 pts, 9 ast e saldo de +36"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 4.5,
+      "comentario": "4 de 15 nos arremessos em noite pesada"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910218",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.873Z"
+}

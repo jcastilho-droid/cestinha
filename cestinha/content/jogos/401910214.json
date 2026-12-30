@@ -1,0 +1,52 @@
+{
+  "titulo": "Flagg faz 39 pontos com triplo-duplo, e Mavericks bate o Heat",
+  "subtitulo": "Mavericks 115 a 99 Heat, em Dallas",
+  "corpo": "Tá maluco, Cooper Flagg. Foram 39 pts, 11 reb, 10 ast, mais 3 roubos e 3 tocos, no segundo triplo-duplo da carreira. O Mavericks venceu o Heat por 115 a 99, em Dallas, e chegou a cinco vitórias seguidas.\n\nParecia fácil: 41 a 17 no primeiro quarto e vantagem que bateu em 28 pontos. Só que o Heat cortou para 100 a 97 a menos de seis minutos do fim. O Mavericks respondeu com 12 pontos seguidos e acabou com a graça.\n\nSanti Aldama ajudou muito, com 24 pts, 5 reb. No Heat, Bam Adebayo e Myron Gardner fizeram 17 pts cada, e Giannis Antetokounmpo ficou em 12 pts, 9 reb, com 4 de 15 nos arremessos.\n\n**E agora?** O Mavericks sobe para 20-11. O Heat perdeu a quarta seguida e está com 20-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Mavericks",
+    "Heat"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Santi Aldama",
+    "Bam Adebayo",
+    "Myron Gardner",
+    "Giannis Antetokounmpo"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Mavericks emenda a quinta vitória, e o Heat vê o Hawks a meio jogo na Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Cooper Flagg",
+      "nota": 10,
+      "comentario": "39 pts, 11 reb, 10 ast. Precisa explicar?"
+    },
+    {
+      "jogador": "Santi Aldama",
+      "nota": 8.5,
+      "comentario": "24 pts e 4 bolas de três"
+    },
+    {
+      "jogador": "Myron Gardner",
+      "nota": 8,
+      "comentario": "Cinco bolas de três na reação do Heat"
+    },
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 4.5,
+      "comentario": "4 de 15 nos arremessos e 4 de 10 na linha"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910214",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.870Z"
+}

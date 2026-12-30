@@ -1,0 +1,51 @@
+{
+  "titulo": "Hornets atropela o Magic e chega à quinta vitória seguida",
+  "subtitulo": "Hornets 102 a 79 Magic, em Charlotte",
+  "corpo": "O Hornets está voando. O time bateu o Magic por 102 a 79, em Charlotte, sem ficar atrás no placar em nenhum momento, e emendou a quinta vitória seguida.\n\nO dono da noite foi Naz Reid, com 20 pts, 10 reb, 5 ast e 3 tocos. Brandon Miller ajudou com 18 pts, 7 reb, 4 ast, e Christian Anderson também fez 18 pts e fechou o placar com uma bola de três.\n\nJá o Magic brigou com o aro: acertou só 4 de 32 bolas de três e desperdiçou 10 lances livres. Depois do intervalo, foram apenas 33 pontos. Kevin Porter Jr. foi quem mais produziu, com 19 pts.\n\n**E agora?** O Hornets sobe para 14-18 e abre 2 a 0 na série da temporada contra o Magic, que fica com 17-15.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Hornets",
+    "Magic"
+  ],
+  "jogadores": [
+    "Naz Reid",
+    "Brandon Miller",
+    "Christian Anderson",
+    "Kevin Porter Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hornets chega a cinco vitórias seguidas e vai a 14-18.",
+  "notas": [
+    {
+      "jogador": "Naz Reid",
+      "nota": 9,
+      "comentario": "Duplo-duplo, 3 tocos e 4 bolas de três"
+    },
+    {
+      "jogador": "Brandon Miller",
+      "nota": 8,
+      "comentario": "18 pts e saldo de +24 em quadra"
+    },
+    {
+      "jogador": "Kevin Porter Jr.",
+      "nota": 6.5,
+      "comentario": "O único do Magic que achou a cesta com frequência"
+    },
+    {
+      "jogador": "Jalen Suggs",
+      "nota": 4,
+      "comentario": "4 de 11 nos arremessos e saldo de -27"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910212",
+    "data_rodada": "2026-12-29"
+  },
+  "escrito_em": "2026-12-30T10:15:05.869Z"
+}

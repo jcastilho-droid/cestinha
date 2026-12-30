@@ -1,0 +1,32 @@
+{
+  "titulo": "Maxey e Booker duelam em Phoenix",
+  "subtitulo": "76ers x Suns, 23h00",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "alertas": [],
+  "corpo": "Se você só puder ver um jogo hoje, fique acordado para 76ers x Suns, às 23h00 de Brasília. É duelo de cestinhas: Tyrese Maxey tem médias de 24,7 pts e 5,1 ast, e Devin Booker responde com 26,8 pts e 4,9 ast por jogo.\n\nO 76ers (22-11) é o segundo do Leste e vem de três vitórias seguidas. O Suns (16-16) ocupa o décimo lugar do Oeste, mas ganhou 6 dos últimos 10 jogos e joga em casa.\n\nO desfalque é Dillon Brooks, fora por lesão, com seus 17,3 pts de média. Sobra mais bola para Booker, e a gente agradece.",
+  "times": [
+    "76ers",
+    "Suns"
+  ],
+  "jogadores": [
+    "Tyrese Maxey",
+    "Devin Booker",
+    "Dillon Brooks"
+  ],
+  "id_jogo": "401910223",
+  "motivos": [
+    "Duelo de estrelas",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Devin Booker, com 26,8 pts por jogo, tentando carregar o ataque do Suns sem Dillon Brooks.",
+  "ref": {
+    "tipo": "noite",
+    "data": "2026-12-30"
+  },
+  "escrito_em": "2026-12-30T10:15:05.896Z"
+}
