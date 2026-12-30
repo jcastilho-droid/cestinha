@@ -428,7 +428,10 @@
       "experiencia": 0,
       "universidade": "Tennessee",
       "pais": "Nigeria",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 5,
         "min": "2.0",
@@ -1824,5 +1827,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-30T07:56:17.836Z"
+  "atualizado_em": "2026-12-30T16:09:12.830Z"
 }

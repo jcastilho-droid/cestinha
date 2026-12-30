@@ -546,7 +546,10 @@
       "experiencia": 0,
       "universidade": "Virginia",
       "pais": "Nigeria",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": null
     }
   ],
@@ -1798,5 +1801,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/det",
-  "atualizado_em": "2026-12-30T07:56:06.200Z"
+  "atualizado_em": "2026-12-30T16:09:02.531Z"
 }
