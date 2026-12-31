@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Pritchard sai do banco, faz 27 e Celtics vence a 13ª seguida",
+  "subtitulo": "Celtics 115 a 100 Bulls, em Chicago",
+  "importancia": 3,
+  "corpo": "O Celtics esqueceu como se perde. Em Chicago, o time bateu o Bulls por 115 a 100 e chegou a 13 vitórias seguidas.\n\nPayton Pritchard saiu do banco para ser o cestinha: 27 pts, 5 reb, 3 ast, com cinco bolas de três. Paul George acompanhou com 25 pts, 5 reb, 3 ast, e Jayson Tatum completou o trio com 24 pts, 6 reb, 10 ast.\n\nO Bulls até incomodou: foram 12 trocas de liderança. Mas o Celtics fez 38 pontos no terceiro quarto e não olhou mais para trás. O ataque da casa travou, com 35% de acerto nos arremessos e só 17 pontos no último período. Norman Powell liderou o time com 17 pts, e Matas Buzelis fez 16 pts, 7 reb.\n\n**E agora?** O Celtics vai a 25-8, na ponta da Divisão do Atlântico. O Bulls cai para 13-20.",
+  "times": [
+    "Celtics",
+    "Bulls"
+  ],
+  "jogadores": [
+    "Payton Pritchard",
+    "Paul George",
+    "Jayson Tatum",
+    "Norman Powell",
+    "Matas Buzelis"
+  ],
+  "por_que_importa": "São 13 vitórias seguidas do Celtics, que abre 3,5 jogos sobre o 76ers na divisão.",
+  "notas": [
+    {
+      "jogador": "Payton Pritchard",
+      "nota": 9,
+      "comentario": "27 pts saindo do banco"
+    },
+    {
+      "jogador": "Paul George",
+      "nota": 8.5,
+      "comentario": "25 pts com 9 de 15 nos arremessos"
+    },
+    {
+      "jogador": "Jayson Tatum",
+      "nota": 8.5,
+      "comentario": "Duplo-duplo com 24 pts, 10 ast"
+    },
+    {
+      "jogador": "Buddy Hield",
+      "nota": 4.5,
+      "comentario": "2 de 9 nas bolas de três"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910222",
+    "data_rodada": "2026-12-30"
+  },
+  "escrito_em": "2026-12-31T10:06:43.053Z"
+}

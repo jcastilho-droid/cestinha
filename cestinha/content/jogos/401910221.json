@@ -1,0 +1,53 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "RJ Barrett faz 35, e Raptors passa pelo Wizards",
+  "subtitulo": "Raptors 113 a 100 Wizards, em Toronto",
+  "importancia": 2,
+  "corpo": "RJ Barrett acordou com fome de cesta. O ala fez 35 pts, 5 reb, 6 ast, sua maior pontuação na temporada, e comandou o Raptors na vitória por 113 a 100 sobre o Wizards, em Toronto.\n\nO jogo ainda estava aberto no intervalo, mas o Raptors fez 24 a 16 no terceiro quarto e abriu 14 pontos. O garrafão explica muita coisa: 60 a 36 em pontos na área pintada. Jakob Poeltl contribuiu com 19 pts, 9 reb, e Jamal Shead distribuiu o jogo com 17 pts, 10 ast.\n\nNo Wizards, Alex Sarr acertou 10 de 13 arremessos e terminou com 24 pts. AJ Dybantsa fez 19 pts, 7 reb, e Trae Young somou 17 pts, 9 ast.\n\n**E agora?** O Raptors vai a 14-19. O Wizards cai para 12-22.",
+  "times": [
+    "Raptors",
+    "Wizards"
+  ],
+  "jogadores": [
+    "RJ Barrett",
+    "Jakob Poeltl",
+    "Jamal Shead",
+    "Alex Sarr",
+    "AJ Dybantsa",
+    "Trae Young"
+  ],
+  "por_que_importa": "O Raptors emenda a segunda vitória seguida e empata em 2 a 2 a série com o Wizards na temporada.",
+  "notas": [
+    {
+      "jogador": "RJ Barrett",
+      "nota": 9.5,
+      "comentario": "35 pts, recorde pessoal na temporada"
+    },
+    {
+      "jogador": "Jamal Shead",
+      "nota": 8.5,
+      "comentario": "17 pts, 10 ast no comando do ataque"
+    },
+    {
+      "jogador": "Alex Sarr",
+      "nota": 8,
+      "comentario": "10 de 13 nos arremessos"
+    },
+    {
+      "jogador": "Trae Young",
+      "nota": 6,
+      "comentario": "9 ast, mas 4 de 11 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910221",
+    "data_rodada": "2026-12-30"
+  },
+  "escrito_em": "2026-12-31T10:06:43.053Z"
+}

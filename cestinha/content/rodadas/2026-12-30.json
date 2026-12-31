@@ -1,0 +1,42 @@
+{
+  "titulo": "Warriors vence por 1 com Gui Santos bem, e Celtics chega a 13 seguidas",
+  "subtitulo": "Os 6 jogos da quarta-feira, 30 de dezembro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "corpo": "E aí, aqui é o Cestinha. A quarta teve três jogos decididos no último minuto, brasileiro brilhando em San Francisco e um Celtics que não perde mais.\n\n- **Warriors 106 a 105 Rockets**: Gui Santos fez 16 pts, 5 reb, 3 ast na vitória no sufoco. Brandin Podziemski liderou com 26 pts, e o Rockets perdeu a terceira seguida.\n- **Suns 123 a 117 76ers**: Devin Booker e Collin Gillespie acertaram bolas de três no último minuto. O 76ers jogou sem LeBron James, no dia dos 42 anos dele.\n- **Celtics 115 a 100 Bulls**: Payton Pritchard saiu do banco para fazer 27 pts, e Jayson Tatum teve 24 pts, 10 ast na 13ª vitória seguida.\n- **Knicks 115 a 111 Jazz**: o Knicks abriu 20, levou a virada e buscou de novo no último quarto. OG Anunoby fez 25 pts, 8 reb.\n- **Pistons 115 a 97 Pelicans**: 34 a 14 no terceiro quarto resolveu a parada. Isaiah Joe fez 20 pts, e o Pelicans já soma nove derrotas seguidas.\n- **Raptors 113 a 100 Wizards**: RJ Barrett marcou 35 pts, sua maior pontuação na temporada.\n\n**Destaque da noite:** Devin Booker, com 36 pts, 6 ast e a bola de três que deu 4 pontos de vantagem ao Suns a 18,4 segundos do fim. Foi brabo.",
+  "times": [
+    "Warriors",
+    "Rockets",
+    "Suns",
+    "76ers",
+    "Celtics",
+    "Bulls",
+    "Knicks",
+    "Jazz",
+    "Pistons",
+    "Pelicans",
+    "Raptors",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Gui Santos",
+    "Brandin Podziemski",
+    "Devin Booker",
+    "Collin Gillespie",
+    "Payton Pritchard",
+    "Jayson Tatum",
+    "OG Anunoby",
+    "Isaiah Joe",
+    "RJ Barrett"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-30"
+  },
+  "escrito_em": "2026-12-31T10:06:43.083Z"
+}

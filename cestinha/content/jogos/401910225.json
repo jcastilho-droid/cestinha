@@ -1,0 +1,54 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Warriors segura o Rockets por 1 ponto, com 16 de Gui Santos",
+  "subtitulo": "Warriors 106 a 105 Rockets, em San Francisco",
+  "importancia": 4,
+  "corpo": "Teve brasileiro na festa, e foi no sufoco. O Warriors venceu o Rockets por 106 a 105, em San Francisco, com 16 trocas de liderança. Gui Santos ajudou com 16 pts, 5 reb, 3 ast e deu o passe para a última cesta do time.\n\nEla veio com Brandon Williams, que fez 18 pts e abriu 106 a 101 a 1min36 do fim. Reed Sheppard e Alperen Sengun encostaram, mas ninguém pontuou nos últimos 32 segundos.\n\nBrandin Podziemski liderou o Warriors com 26 pts e seis bolas de três, antes de deixar o jogo com um problema no quadril esquerdo. Yaxel Lendeborg somou 19 pts, 7 reb.\n\nNo Rockets, Jabari Smith Jr. foi o cestinha da partida, com 28 pts, e Sengun ficou a uma assistência do triplo-duplo: 17 pts, 10 reb, 9 ast.\n\n**E agora?** O Warriors vai a 17-17, e o Rockets cai para 22-11.",
+  "times": [
+    "Warriors",
+    "Rockets"
+  ],
+  "jogadores": [
+    "Gui Santos",
+    "Brandon Williams",
+    "Reed Sheppard",
+    "Alperen Sengun",
+    "Brandin Podziemski",
+    "Yaxel Lendeborg",
+    "Jabari Smith Jr."
+  ],
+  "por_que_importa": "O Warriors volta aos 50% de aproveitamento, e o Rockets sofre a terceira derrota seguida.",
+  "notas": [
+    {
+      "jogador": "Brandin Podziemski",
+      "nota": 9,
+      "comentario": "26 pts e seis bolas de três"
+    },
+    {
+      "jogador": "Gui Santos",
+      "nota": 8,
+      "comentario": "16 pts em 27 minutos e passe na última cesta"
+    },
+    {
+      "jogador": "Jabari Smith Jr.",
+      "nota": 8.5,
+      "comentario": "28 pts e 3 tocos na derrota"
+    },
+    {
+      "jogador": "Alperen Sengun",
+      "nota": 7.5,
+      "comentario": "Quase triplo-duplo, mas 8 de 20 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910225",
+    "data_rodada": "2026-12-30"
+  },
+  "escrito_em": "2026-12-31T10:06:43.056Z"
+}

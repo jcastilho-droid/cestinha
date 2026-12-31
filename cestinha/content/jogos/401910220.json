@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Pistons atropela no terceiro quarto e afunda o Pelicans",
+  "subtitulo": "Pistons 115 a 97 Pelicans, em Detroit",
+  "importancia": 2,
+  "corpo": "O Pelicans foi para o intervalo vencendo por 3 pontos. Durou pouco: o Pistons fez 34 a 14 no terceiro quarto, abriu até 23 de vantagem e fechou em 115 a 97, em Detroit.\n\nIsaiah Joe foi o cestinha do time, com 20 pts, 4 reb, 4 ast e 4 roubos, sem errar nenhum dos 9 lances livres. Daniss Jenkins ajudou com 15 pts, 7 ast, e Jalen Duren precisou de só 16 minutos para somar 12 pts, 11 reb.\n\nNo Pelicans, Bennedict Mathurin também fez 20 pts, e Derik Queen teve 15 pts, 10 reb, 6 ast. Mas não há milagre com 20 erros e 15 lances livres desperdiçados: foram 27 certos em 42 tentados. Que isso.\n\n**E agora?** O Pistons vai a 20-13, na ponta da Divisão Central. O Pelicans cai para 8-27.",
+  "times": [
+    "Pistons",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Isaiah Joe",
+    "Daniss Jenkins",
+    "Jalen Duren",
+    "Bennedict Mathurin",
+    "Derik Queen"
+  ],
+  "por_que_importa": "O Pistons chega a três vitórias seguidas, e o Pelicans já soma nove derrotas em sequência.",
+  "notas": [
+    {
+      "jogador": "Isaiah Joe",
+      "nota": 8.5,
+      "comentario": "20 pts, 4 roubos e 9 de 9 nos lances livres"
+    },
+    {
+      "jogador": "Jalen Duren",
+      "nota": 8,
+      "comentario": "Duplo-duplo em apenas 16 minutos"
+    },
+    {
+      "jogador": "Derik Queen",
+      "nota": 7.5,
+      "comentario": "15 pts, 10 reb, 6 ast na derrota"
+    },
+    {
+      "jogador": "Zion Williamson",
+      "nota": 5,
+      "comentario": "5 de 16 nos arremessos"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910220",
+    "data_rodada": "2026-12-30"
+  },
+  "escrito_em": "2026-12-31T10:06:43.050Z"
+}

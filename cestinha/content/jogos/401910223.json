@@ -1,0 +1,52 @@
+{
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "titulo": "Booker e Gillespie decidem no fim, e Suns bate o 76ers",
+  "subtitulo": "Suns 123 a 117 76ers, em Phoenix",
+  "importancia": 3,
+  "corpo": "Jogaço em Phoenix. O Suns venceu o 76ers por 123 a 117, com 16 trocas de liderança e final de tirar o sono.\n\nO 76ers vencia por 115 a 113 a pouco mais de um minuto do fim. Aí Collin Gillespie acertou de três, e Devin Booker meteu outra, com passo para trás, a 18,4 segundos do fim: 119 a 115. Chuá.\n\nBooker terminou com 36 pts, 6 ast. Miles Bridges foi quase perfeito: 33 pts, 6 reb, 6 ast, acertando 11 de 14 arremessos. Gillespie somou 19 pts.\n\nO 76ers não teve LeBron James, fora no dia em que completou 42 anos. Jaylen Brown segurou a bronca com 36 pts, 6 reb, e Tyrese Maxey fez 34 pts, 8 ast.\n\n**E agora?** O Suns vai a 17-16. O 76ers fica com 22-12.",
+  "times": [
+    "Suns",
+    "76ers"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "Miles Bridges",
+    "Collin Gillespie",
+    "Jaylen Brown",
+    "Tyrese Maxey"
+  ],
+  "por_que_importa": "O Suns volta a ter mais vitórias do que derrotas, e o 76ers fica 3,5 jogos atrás do Celtics.",
+  "notas": [
+    {
+      "jogador": "Miles Bridges",
+      "nota": 9.5,
+      "comentario": "33 pts com 11 de 14 nos arremessos"
+    },
+    {
+      "jogador": "Devin Booker",
+      "nota": 9,
+      "comentario": "36 pts e a bola de três decisiva"
+    },
+    {
+      "jogador": "Jaylen Brown",
+      "nota": 9,
+      "comentario": "36 pts, 6 reb e 3 roubos"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 8,
+      "comentario": "34 pts, mas 1 de 8 de três"
+    }
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910223",
+    "data_rodada": "2026-12-30"
+  },
+  "escrito_em": "2026-12-31T10:06:43.054Z"
+}
