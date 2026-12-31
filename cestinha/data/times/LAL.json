@@ -506,7 +506,10 @@
       "experiencia": 2,
       "universidade": "Vanderbilt",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 2,
         "min": "3.5",
@@ -1804,5 +1807,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-31T10:05:03.855Z"
+  "atualizado_em": "2026-12-31T18:48:50.661Z"
 }

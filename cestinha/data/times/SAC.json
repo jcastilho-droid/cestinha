@@ -140,7 +140,7 @@
       "universidade": "Virginia",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -170,10 +170,7 @@
       "experiencia": 5,
       "universidade": "Iowa",
       "pais": "USA",
-      "lesao": {
-        "status": "Out",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 17,
         "min": "30.6",
@@ -1754,5 +1751,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-31T10:05:09.324Z"
+  "atualizado_em": "2026-12-31T18:48:56.138Z"
 }
