@@ -15,16 +15,16 @@
     "sigla": "WSH",
     "posicao": 14,
     "v": 12,
-    "d": 21,
-    "pct": ".364",
-    "atras": "12.5",
-    "sequencia": "L1",
+    "d": 22,
+    "pct": ".353",
+    "atras": "13.5",
+    "sequencia": "L2",
     "casa": "7-9",
-    "fora": "5-12",
-    "ultimos10": "4-6",
-    "pontos_pro": "109.2",
+    "fora": "5-13",
+    "ultimos10": "3-7",
+    "pontos_pro": "108.9",
     "pontos_contra": "115.2",
-    "saldo": "-6.0"
+    "saldo": "-6.3"
   },
   "divisao": null,
   "tecnico": "Adam Caporn",
@@ -255,7 +255,7 @@
       "universidade": "Illinois",
       "pais": "Canada",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -304,7 +304,7 @@
     {
       "id": "6589",
       "nome": "Draymond Green",
-      "numero": "23",
+      "numero": null,
       "posicao": "Ala-pivô",
       "posicao_sigla": "PF",
       "idade": 36,
@@ -506,7 +506,7 @@
     {
       "id": "4432171",
       "nome": "Moses Moody",
-      "numero": "4",
+      "numero": null,
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 24,
@@ -1148,9 +1148,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 100,
+        "adversario": 113
+      },
+      "resultado": "D"
     },
     {
       "id": "401910235",
@@ -1827,5 +1830,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-31T02:45:38.414Z"
+  "atualizado_em": "2026-12-31T10:05:11.019Z"
 }

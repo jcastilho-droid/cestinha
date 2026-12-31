@@ -15,16 +15,16 @@
     "sigla": "UTAH",
     "posicao": 12,
     "v": 9,
-    "d": 24,
-    "pct": ".273",
-    "atras": "19",
-    "sequencia": "W1",
-    "casa": "3-13",
+    "d": 25,
+    "pct": ".265",
+    "atras": "19.5",
+    "sequencia": "L1",
+    "casa": "3-14",
     "fora": "6-11",
-    "ultimos10": "4-6",
-    "pontos_pro": "111.8",
+    "ultimos10": "3-7",
+    "pontos_pro": "111.7",
     "pontos_contra": "117.3",
-    "saldo": "-5.5"
+    "saldo": "-5.6"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -252,7 +252,7 @@
       "universidade": "Texas",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1116,9 +1116,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401910240",
@@ -1795,5 +1798,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-31T02:45:37.832Z"
+  "atualizado_em": "2026-12-31T10:05:10.594Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "PHI",
     "posicao": 2,
     "v": 22,
-    "d": 11,
-    "pct": ".667",
-    "atras": "2.5",
-    "sequencia": "W3",
+    "d": 12,
+    "pct": ".647",
+    "atras": "3.5",
+    "sequencia": "L1",
     "casa": "11-6",
-    "fora": "11-5",
+    "fora": "11-6",
     "ultimos10": "4-6",
-    "pontos_pro": "111.5",
-    "pontos_contra": "111.4",
-    "saldo": "+0.1"
+    "pontos_pro": "111.7",
+    "pontos_contra": "111.8",
+    "saldo": "-0.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -112,7 +112,7 @@
       "universidade": "Kansas",
       "pais": "Cameroon",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -143,7 +143,7 @@
       "universidade": null,
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -173,7 +173,10 @@
       "experiencia": 2,
       "universidade": "Baylor",
       "pais": "Bahamas",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 32,
         "min": "34.1",
@@ -1088,9 +1091,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 117,
+        "adversario": 123
+      },
+      "resultado": "D"
     },
     {
       "id": "401910238",
@@ -1767,5 +1773,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2026-12-31T02:45:34.959Z"
+  "atualizado_em": "2026-12-31T10:05:07.978Z"
 }

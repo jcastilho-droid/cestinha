@@ -14,17 +14,17 @@
     "id": "2",
     "sigla": "BOS",
     "posicao": 1,
-    "v": 24,
+    "v": 25,
     "d": 8,
-    "pct": ".750",
+    "pct": ".758",
     "atras": "-",
-    "sequencia": "W12",
+    "sequencia": "W13",
     "casa": "14-2",
-    "fora": "10-6",
+    "fora": "11-6",
     "ultimos10": "10-0",
     "pontos_pro": "114.8",
-    "pontos_contra": "104.4",
-    "saldo": "+10.4"
+    "pontos_contra": "104.2",
+    "saldo": "+10.6"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -476,7 +476,7 @@
       "universidade": "Providence",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1095,9 +1095,12 @@
         "sigla": "CHI",
         "nome_curto": "Bulls"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 100
+      },
+      "resultado": "V"
     },
     {
       "id": "401910240",
@@ -1788,5 +1791,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-31T02:45:23.862Z"
+  "atualizado_em": "2026-12-31T10:04:58.465Z"
 }

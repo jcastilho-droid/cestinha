@@ -15,16 +15,16 @@
     "sigla": "CHI",
     "posicao": 12,
     "v": 13,
-    "d": 19,
-    "pct": ".406",
-    "atras": "11",
-    "sequencia": "L2",
-    "casa": "6-10",
+    "d": 20,
+    "pct": ".394",
+    "atras": "12",
+    "sequencia": "L3",
+    "casa": "6-11",
     "fora": "7-9",
-    "ultimos10": "5-5",
-    "pontos_pro": "115.4",
-    "pontos_contra": "118.5",
-    "saldo": "-3.1"
+    "ultimos10": "4-6",
+    "pontos_pro": "114.9",
+    "pontos_contra": "118.4",
+    "saldo": "-3.5"
   },
   "divisao": {
     "nome": "Central",
@@ -1078,9 +1078,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 100,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401910246",
@@ -1771,5 +1774,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2026-12-31T02:45:25.523Z"
+  "atualizado_em": "2026-12-31T10:04:59.808Z"
 }

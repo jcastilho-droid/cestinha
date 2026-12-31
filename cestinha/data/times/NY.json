@@ -14,17 +14,17 @@
     "id": "18",
     "sigla": "NY",
     "posicao": 7,
-    "v": 16,
+    "v": 17,
     "d": 16,
-    "pct": ".500",
+    "pct": ".515",
     "atras": "8",
-    "sequencia": "W1",
+    "sequencia": "W2",
     "casa": "8-8",
-    "fora": "8-8",
-    "ultimos10": "4-6",
-    "pontos_pro": "108.8",
-    "pontos_contra": "106.8",
-    "saldo": "+2.0"
+    "fora": "9-8",
+    "ultimos10": "5-5",
+    "pontos_pro": "109.0",
+    "pontos_contra": "106.9",
+    "saldo": "+2.1"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1084,9 +1084,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 111
+      },
+      "resultado": "V"
     },
     {
       "id": "401910234",
@@ -1777,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-31T02:45:33.432Z"
+  "atualizado_em": "2026-12-31T10:05:06.613Z"
 }

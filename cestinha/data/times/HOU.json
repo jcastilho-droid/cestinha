@@ -15,16 +15,16 @@
     "sigla": "HOU",
     "posicao": 3,
     "v": 22,
-    "d": 10,
-    "pct": ".688",
-    "atras": "5.5",
-    "sequencia": "L2",
+    "d": 11,
+    "pct": ".667",
+    "atras": "6",
+    "sequencia": "L3",
     "casa": "14-3",
-    "fora": "8-7",
-    "ultimos10": "5-5",
-    "pontos_pro": "117.6",
-    "pontos_contra": "110.0",
-    "saldo": "+7.6"
+    "fora": "8-8",
+    "ultimos10": "4-6",
+    "pontos_pro": "117.2",
+    "pontos_contra": "109.9",
+    "saldo": "+7.3"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -81,7 +81,7 @@
       "universidade": "Texas",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -168,7 +168,7 @@
       "universidade": "Wichita State",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -199,7 +199,7 @@
       "universidade": "LSU",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1084,9 +1084,12 @@
         "sigla": "GS",
         "nome_curto": "Warriors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 106
+      },
+      "resultado": "D"
     },
     {
       "id": "401910239",
@@ -1777,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-31T02:45:28.521Z"
+  "atualizado_em": "2026-12-31T10:05:02.450Z"
 }

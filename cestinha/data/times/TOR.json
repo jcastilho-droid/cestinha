@@ -14,17 +14,17 @@
     "id": "28",
     "sigla": "TOR",
     "posicao": 11,
-    "v": 13,
+    "v": 14,
     "d": 19,
-    "pct": ".406",
+    "pct": ".424",
     "atras": "11",
-    "sequencia": "W1",
-    "casa": "8-8",
+    "sequencia": "W2",
+    "casa": "9-8",
     "fora": "5-11",
     "ultimos10": "4-6",
-    "pontos_pro": "110.3",
-    "pontos_contra": "111.3",
-    "saldo": "-1.0"
+    "pontos_pro": "110.4",
+    "pontos_contra": "110.9",
+    "saldo": "-0.5"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -146,7 +146,7 @@
       "universidade": "Kentucky",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1105,9 +1105,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 100
+      },
+      "resultado": "V"
     },
     {
       "id": "401910237",
@@ -1798,5 +1801,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-31T02:45:37.414Z"
+  "atualizado_em": "2026-12-31T10:05:10.123Z"
 }
