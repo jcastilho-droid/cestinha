@@ -224,7 +224,7 @@
       "universidade": "UNLV",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1774,5 +1774,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-30T16:09:02.028Z"
+  "atualizado_em": "2026-12-31T02:45:27.043Z"
 }

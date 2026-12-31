@@ -139,7 +139,10 @@
       "experiencia": 8,
       "universidade": "Virginia",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "33.8",
@@ -311,7 +314,7 @@
       "universidade": "UC Santa Barbara",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1751,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-30T16:09:10.869Z"
+  "atualizado_em": "2026-12-31T02:45:36.480Z"
 }

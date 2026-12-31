@@ -80,7 +80,10 @@
       "experiencia": 20,
       "universidade": "Texas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 32,
         "min": "33.2",
@@ -164,7 +167,10 @@
       "experiencia": 11,
       "universidade": "Wichita State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 27,
         "min": "29.4",
@@ -193,7 +199,7 @@
       "universidade": "LSU",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -363,7 +369,10 @@
       "experiencia": 4,
       "universidade": "Tennessee",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 1,
         "min": "3.0",
@@ -1768,5 +1777,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-30T16:09:03.500Z"
+  "atualizado_em": "2026-12-31T02:45:28.521Z"
 }

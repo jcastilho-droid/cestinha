@@ -167,10 +167,7 @@
       "experiencia": 9,
       "universidade": "Wichita State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 28,
         "min": "28.2",
@@ -1780,5 +1777,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-30T16:09:08.011Z"
+  "atualizado_em": "2026-12-31T02:45:33.432Z"
 }

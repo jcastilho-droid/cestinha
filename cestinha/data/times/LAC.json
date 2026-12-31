@@ -142,7 +142,10 @@
       "experiencia": 0,
       "universidade": "Illinois",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 31,
         "min": "21.8",
@@ -338,7 +341,10 @@
       "experiencia": 0,
       "universidade": "Cincinnati",
       "pais": "Spain",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "12.7",
@@ -1751,5 +1757,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2026-12-30T16:09:04.567Z"
+  "atualizado_em": "2026-12-31T02:45:29.862Z"
 }
