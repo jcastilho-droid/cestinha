@@ -170,7 +170,10 @@
       "experiencia": 6,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 35,
         "min": "28.5",
@@ -1814,5 +1817,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2027-01-01T17:27:58.292Z"
+  "atualizado_em": "2027-01-01T23:42:04.031Z"
 }

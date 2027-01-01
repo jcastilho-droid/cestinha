@@ -311,7 +311,7 @@
       "universidade": "Saint Mary's",
       "pais": "Australia",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1788,5 +1788,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2027-01-01T17:27:49.165Z"
+  "atualizado_em": "2027-01-01T23:41:55.628Z"
 }

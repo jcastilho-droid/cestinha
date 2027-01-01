@@ -226,7 +226,10 @@
       "experiencia": 6,
       "universidade": null,
       "pais": null,
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 31,
         "min": "28.5",
@@ -1777,5 +1780,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/chi",
-  "atualizado_em": "2027-01-01T17:27:51.416Z"
+  "atualizado_em": "2027-01-01T23:41:57.584Z"
 }

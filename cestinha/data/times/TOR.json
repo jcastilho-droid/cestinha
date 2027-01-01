@@ -145,10 +145,7 @@
       "experiencia": 7,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 29,
         "min": "32.1",
@@ -205,7 +202,7 @@
       "universidade": "Utah",
       "pais": "Austria",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1804,5 +1801,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2027-01-01T17:28:02.929Z"
+  "atualizado_em": "2027-01-01T23:42:08.255Z"
 }
