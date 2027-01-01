@@ -86,10 +86,7 @@
       "experiencia": 15,
       "universidade": "Kentucky",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "34.5",
@@ -1751,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2027-01-01T08:24:14.872Z"
+  "atualizado_em": "2027-01-01T17:27:53.870Z"
 }
