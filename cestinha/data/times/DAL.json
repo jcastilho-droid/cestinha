@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "6",
     "sigla": "DAL",
-    "posicao": 5,
+    "posicao": 4,
     "v": 20,
     "d": 11,
     "pct": ".645",
-    "atras": "7",
+    "atras": "7.5",
     "sequencia": "W5",
     "casa": "12-5",
     "fora": "8-6",
@@ -145,7 +145,10 @@
       "experiencia": 8,
       "universidade": "Arkansas",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 31,
         "min": "25.1",
@@ -257,7 +260,10 @@
       "experiencia": 8,
       "universidade": "Nevada",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 24,
         "min": "23.8",
@@ -1782,5 +1788,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2026-12-31T18:48:47.593Z"
+  "atualizado_em": "2027-01-01T08:24:13.526Z"
 }

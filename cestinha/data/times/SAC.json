@@ -15,16 +15,16 @@
     "sigla": "SAC",
     "posicao": 15,
     "v": 4,
-    "d": 27,
-    "pct": ".129",
-    "atras": "23",
-    "sequencia": "L5",
-    "casa": "2-16",
+    "d": 28,
+    "pct": ".125",
+    "atras": "24",
+    "sequencia": "L6",
+    "casa": "2-17",
     "fora": "2-11",
     "ultimos10": "2-8",
     "pontos_pro": "106.4",
-    "pontos_contra": "119.1",
-    "saldo": "-12.7"
+    "pontos_contra": "119.4",
+    "saldo": "-13.0"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -140,7 +140,7 @@
       "universidade": "Virginia",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1044,9 +1044,12 @@
         "sigla": "BKN",
         "nome_curto": "Nets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 105,
+        "adversario": 129
+      },
+      "resultado": "D"
     },
     {
       "id": "401910249",
@@ -1751,5 +1754,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sac",
-  "atualizado_em": "2026-12-31T18:48:56.138Z"
+  "atualizado_em": "2027-01-01T08:24:21.401Z"
 }

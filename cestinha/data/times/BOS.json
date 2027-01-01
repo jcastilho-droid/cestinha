@@ -55,7 +55,10 @@
       "experiencia": 10,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 30,
         "min": "35.0",
@@ -335,7 +338,10 @@
       "experiencia": 9,
       "universidade": null,
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 26,
         "min": "19.0",
@@ -1791,5 +1797,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2026-12-31T18:48:45.442Z"
+  "atualizado_em": "2027-01-01T08:24:10.949Z"
 }

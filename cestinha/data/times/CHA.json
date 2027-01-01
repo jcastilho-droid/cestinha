@@ -15,16 +15,16 @@
     "sigla": "CHA",
     "posicao": 10,
     "v": 14,
-    "d": 18,
-    "pct": ".438",
-    "atras": "10.5",
-    "sequencia": "W5",
-    "casa": "9-9",
+    "d": 19,
+    "pct": ".424",
+    "atras": "11",
+    "sequencia": "L1",
+    "casa": "9-10",
     "fora": "5-9",
-    "ultimos10": "9-1",
-    "pontos_pro": "105.7",
-    "pontos_contra": "108.1",
-    "saldo": "-2.4"
+    "ultimos10": "8-2",
+    "pontos_pro": "105.3",
+    "pontos_contra": "108.3",
+    "saldo": "-3.0"
   },
   "divisao": null,
   "tecnico": "Charles Lee",
@@ -224,7 +224,7 @@
       "universidade": "Tennessee",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1083,9 +1083,12 @@
         "sigla": "SA",
         "nome_curto": "Spurs"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 93,
+        "adversario": 115
+      },
+      "resultado": "D"
     },
     {
       "id": "401910241",
@@ -1776,5 +1779,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/cha",
-  "atualizado_em": "2026-12-31T18:48:46.284Z"
+  "atualizado_em": "2027-01-01T08:24:12.039Z"
 }

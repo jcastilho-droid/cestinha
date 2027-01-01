@@ -15,16 +15,16 @@
     "sigla": "NY",
     "posicao": 7,
     "v": 17,
-    "d": 16,
-    "pct": ".515",
-    "atras": "8",
-    "sequencia": "W2",
+    "d": 17,
+    "pct": ".500",
+    "atras": "8.5",
+    "sequencia": "L1",
     "casa": "8-8",
-    "fora": "9-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "109.0",
-    "pontos_contra": "106.9",
-    "saldo": "+2.1"
+    "fora": "9-9",
+    "ultimos10": "4-6",
+    "pontos_pro": "108.8",
+    "pontos_contra": "107.3",
+    "saldo": "+1.5"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -111,7 +111,10 @@
       "experiencia": 10,
       "universidade": "Indiana",
       "pais": "England",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 27,
         "min": "33.5",
@@ -167,7 +170,10 @@
       "experiencia": 9,
       "universidade": "Wichita State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 29,
         "min": "28.1",
@@ -254,7 +260,10 @@
       "experiencia": 13,
       "universidade": "Missouri",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 16,
         "min": "10.2",
@@ -1101,9 +1110,12 @@
         "sigla": "PHX",
         "nome_curto": "Suns"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 102,
+        "adversario": 121
+      },
+      "resultado": "D"
     },
     {
       "id": "401910242",
@@ -1780,5 +1792,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ny",
-  "atualizado_em": "2026-12-31T18:48:53.374Z"
+  "atualizado_em": "2027-01-01T08:24:18.888Z"
 }

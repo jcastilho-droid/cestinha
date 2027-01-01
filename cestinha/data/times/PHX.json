@@ -14,17 +14,17 @@
     "id": "21",
     "sigla": "PHX",
     "posicao": 10,
-    "v": 17,
+    "v": 18,
     "d": 16,
-    "pct": ".515",
+    "pct": ".529",
     "atras": "11",
-    "sequencia": "W2",
-    "casa": "9-9",
+    "sequencia": "W3",
+    "casa": "10-9",
     "fora": "8-7",
-    "ultimos10": "7-3",
-    "pontos_pro": "112.2",
-    "pontos_contra": "113.6",
-    "saldo": "-1.4"
+    "ultimos10": "8-2",
+    "pontos_pro": "112.5",
+    "pontos_contra": "113.3",
+    "saldo": "-0.8"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -142,7 +142,10 @@
       "experiencia": 10,
       "universidade": "Washington",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 20,
         "min": "27.1",
@@ -1088,9 +1091,12 @@
         "sigla": "NY",
         "nome_curto": "Knicks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 121,
+        "adversario": 102
+      },
+      "resultado": "V"
     },
     {
       "id": "401910249",
@@ -1767,5 +1773,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2026-12-31T18:48:55.289Z"
+  "atualizado_em": "2027-01-01T08:24:20.446Z"
 }

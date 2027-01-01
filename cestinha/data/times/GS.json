@@ -17,7 +17,7 @@
     "v": 17,
     "d": 17,
     "pct": ".500",
-    "atras": "11.5",
+    "atras": "12",
     "sequencia": "W1",
     "casa": "12-4",
     "fora": "5-13",
@@ -146,7 +146,7 @@
       "universidade": "Santa Clara",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1751,5 +1751,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2026-12-31T18:48:48.935Z"
+  "atualizado_em": "2027-01-01T08:24:14.872Z"
 }

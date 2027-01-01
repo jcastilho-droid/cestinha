@@ -14,17 +14,17 @@
     "id": "17",
     "sigla": "BKN",
     "posicao": 13,
-    "v": 12,
+    "v": 13,
     "d": 21,
-    "pct": ".364",
-    "atras": "13",
-    "sequencia": "L2",
+    "pct": ".382",
+    "atras": "12.5",
+    "sequencia": "W1",
     "casa": "5-11",
-    "fora": "7-10",
-    "ultimos10": "4-6",
-    "pontos_pro": "110.1",
-    "pontos_contra": "114.6",
-    "saldo": "-4.5"
+    "fora": "8-10",
+    "ultimos10": "5-5",
+    "pontos_pro": "110.6",
+    "pontos_contra": "114.3",
+    "saldo": "-3.7"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -1123,9 +1123,12 @@
         "sigla": "SAC",
         "nome_curto": "Kings"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 129,
+        "adversario": 105
+      },
+      "resultado": "V"
     },
     {
       "id": "401910248",
@@ -1802,5 +1805,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bkn",
-  "atualizado_em": "2026-12-31T18:48:45.859Z"
+  "atualizado_em": "2027-01-01T08:24:11.673Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 29,
-    "pct": ".147",
-    "atras": "20.5",
-    "sequencia": "L11",
+    "d": 30,
+    "pct": ".143",
+    "atras": "21",
+    "sequencia": "L12",
     "casa": "4-13",
-    "fora": "1-16",
+    "fora": "1-17",
     "ultimos10": "0-10",
-    "pontos_pro": "108.5",
-    "pontos_contra": "119.6",
-    "saldo": "-11.1"
+    "pontos_pro": "108.6",
+    "pontos_contra": "119.8",
+    "saldo": "-11.2"
   },
   "divisao": {
     "nome": "Central",
@@ -174,7 +174,7 @@
       "universidade": "Toledo",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1121,9 +1121,12 @@
         "sigla": "ATL",
         "nome_curto": "Hawks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 128
+      },
+      "resultado": "D"
     },
     {
       "id": "401910238",
@@ -1786,5 +1789,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2026-12-31T18:48:52.051Z"
+  "atualizado_em": "2027-01-01T08:24:17.785Z"
 }

@@ -139,7 +139,10 @@
       "experiencia": 3,
       "universidade": null,
       "pais": "France",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 33,
         "min": "26.9",
@@ -332,7 +335,7 @@
     {
       "id": "6589",
       "nome": "Draymond Green",
-      "numero": null,
+      "numero": "23",
       "posicao": "Ala-pivô",
       "posicao_sigla": "PF",
       "idade": 36,
@@ -503,7 +506,7 @@
     {
       "id": "4432171",
       "nome": "Moses Moody",
-      "numero": null,
+      "numero": "4",
       "posicao": "Armador",
       "posicao_sigla": "G",
       "idade": 24,
@@ -1827,5 +1830,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/wsh",
-  "atualizado_em": "2026-12-31T18:48:57.890Z"
+  "atualizado_em": "2027-01-01T08:24:23.073Z"
 }

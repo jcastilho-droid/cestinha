@@ -15,16 +15,16 @@
     "sigla": "NO",
     "posicao": 13,
     "v": 8,
-    "d": 27,
-    "pct": ".229",
-    "atras": "21",
-    "sequencia": "L9",
-    "casa": "4-15",
+    "d": 28,
+    "pct": ".222",
+    "atras": "22",
+    "sequencia": "L10",
+    "casa": "4-16",
     "fora": "4-12",
-    "ultimos10": "1-9",
+    "ultimos10": "0-10",
     "pontos_pro": "111.3",
-    "pontos_contra": "118.1",
-    "saldo": "-6.8"
+    "pontos_contra": "118.0",
+    "saldo": "-6.7"
   },
   "divisao": null,
   "tecnico": "Jamahl Mosley",
@@ -52,7 +52,10 @@
       "experiencia": 7,
       "universidade": "Duke",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 31,
         "min": "33.6",
@@ -139,10 +142,7 @@
       "experiencia": 6,
       "universidade": "Villanova",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 34,
         "min": "28.4",
@@ -310,7 +310,10 @@
       "experiencia": 6,
       "universidade": "Alabama",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 33,
         "min": "23.3",
@@ -1157,9 +1160,12 @@
         "sigla": "LAL",
         "nome_curto": "Lakers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 111,
+        "adversario": 116
+      },
+      "resultado": "D"
     },
     {
       "id": "401910244",
@@ -1808,5 +1814,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/no",
-  "atualizado_em": "2026-12-31T18:48:52.930Z"
+  "atualizado_em": "2027-01-01T08:24:18.524Z"
 }

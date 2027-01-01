@@ -17,7 +17,7 @@
     "v": 22,
     "d": 11,
     "pct": ".667",
-    "atras": "6",
+    "atras": "6.5",
     "sequencia": "L3",
     "casa": "14-3",
     "fora": "8-8",
@@ -80,10 +80,7 @@
       "experiencia": 20,
       "universidade": "Texas",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 32,
         "min": "33.2",
@@ -167,10 +164,7 @@
       "experiencia": 11,
       "universidade": "Wichita State",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 27,
         "min": "29.4",
@@ -1780,5 +1774,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2026-12-31T18:48:49.400Z"
+  "atualizado_em": "2027-01-01T08:24:15.239Z"
 }

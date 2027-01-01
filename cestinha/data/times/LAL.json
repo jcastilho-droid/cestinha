@@ -14,14 +14,14 @@
     "id": "13",
     "sigla": "LAL",
     "posicao": 2,
-    "v": 25,
+    "v": 26,
     "d": 8,
-    "pct": ".758",
+    "pct": ".765",
     "atras": "3",
-    "sequencia": "W2",
+    "sequencia": "W3",
     "casa": "12-5",
-    "fora": "13-3",
-    "ultimos10": "7-3",
+    "fora": "14-3",
+    "ultimos10": "8-2",
     "pontos_pro": "116.9",
     "pontos_contra": "112.4",
     "saldo": "+4.5"
@@ -139,7 +139,10 @@
       "experiencia": 5,
       "universidade": "Auburn",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 32,
         "min": "31.8",
@@ -307,10 +310,7 @@
       "experiencia": 0,
       "universidade": "Baylor",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 11,
         "min": "6.5",
@@ -1128,9 +1128,12 @@
         "sigla": "NO",
         "nome_curto": "Pelicans"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 116,
+        "adversario": 111
+      },
+      "resultado": "V"
     },
     {
       "id": "401910246",
@@ -1807,5 +1810,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lal",
-  "atualizado_em": "2026-12-31T18:48:50.661Z"
+  "atualizado_em": "2027-01-01T08:24:16.578Z"
 }

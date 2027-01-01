@@ -204,7 +204,10 @@
       "experiencia": 11,
       "universidade": "Utah",
       "pais": "Austria",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 28,
         "min": "26.1",
@@ -1801,5 +1804,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2026-12-31T18:48:57.015Z"
+  "atualizado_em": "2027-01-01T08:24:22.303Z"
 }

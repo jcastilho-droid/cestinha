@@ -14,12 +14,12 @@
     "id": "25",
     "sigla": "OKC",
     "posicao": 8,
-    "v": 19,
+    "v": 20,
     "d": 14,
-    "pct": ".576",
+    "pct": ".588",
     "atras": "9",
-    "sequencia": "W4",
-    "casa": "9-5",
+    "sequencia": "W5",
+    "casa": "10-5",
     "fora": "10-9",
     "ultimos10": "8-2",
     "pontos_pro": "113.5",
@@ -1119,9 +1119,12 @@
         "sigla": "MIA",
         "nome_curto": "Heat"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 109
+      },
+      "resultado": "V"
     },
     {
       "id": "401910247",
@@ -1798,5 +1801,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/okc",
-  "atualizado_em": "2026-12-31T18:48:53.907Z"
+  "atualizado_em": "2027-01-01T08:24:19.254Z"
 }

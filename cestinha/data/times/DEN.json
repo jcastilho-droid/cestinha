@@ -14,17 +14,17 @@
     "id": "7",
     "sigla": "DEN",
     "posicao": 7,
-    "v": 18,
+    "v": 19,
     "d": 13,
-    "pct": ".581",
+    "pct": ".594",
     "atras": "9",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "6-7",
-    "fora": "11-6",
-    "ultimos10": "6-4",
-    "pontos_pro": "115.9",
+    "fora": "12-6",
+    "ultimos10": "7-3",
+    "pontos_pro": "116.1",
     "pontos_contra": "114.2",
-    "saldo": "+1.7"
+    "saldo": "+1.9"
   },
   "divisao": null,
   "tecnico": "David Adelman",
@@ -224,7 +224,7 @@
       "universidade": "UNLV",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1067,9 +1067,12 @@
         "sigla": "MIN",
         "nome_curto": "Timberwolves"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 123,
+        "adversario": 114
+      },
+      "resultado": "V"
     },
     {
       "id": "401910242",
@@ -1774,5 +1777,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/den",
-  "atualizado_em": "2026-12-31T18:48:48.025Z"
+  "atualizado_em": "2027-01-01T08:24:14.064Z"
 }

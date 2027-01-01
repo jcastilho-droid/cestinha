@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "14",
     "sigla": "MIA",
-    "posicao": 3,
+    "posicao": 5,
     "v": 20,
-    "d": 13,
-    "pct": ".606",
-    "atras": "5",
-    "sequencia": "L4",
+    "d": 14,
+    "pct": ".588",
+    "atras": "5.5",
+    "sequencia": "L5",
     "casa": "13-5",
-    "fora": "7-8",
-    "ultimos10": "5-5",
-    "pontos_pro": "117.0",
-    "pontos_contra": "117.5",
-    "saldo": "-0.5"
+    "fora": "7-9",
+    "ultimos10": "4-6",
+    "pontos_pro": "116.8",
+    "pontos_contra": "117.4",
+    "saldo": "-0.6"
   },
   "divisao": null,
   "tecnico": "Erik Spoelstra",
@@ -1079,9 +1079,12 @@
         "sigla": "OKC",
         "nome_curto": "Thunder"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 109,
+        "adversario": 114
+      },
+      "resultado": "D"
     },
     {
       "id": "401910244",
@@ -1758,5 +1761,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mia",
-  "atualizado_em": "2026-12-31T18:48:51.558Z"
+  "atualizado_em": "2027-01-01T08:24:17.334Z"
 }

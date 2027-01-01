@@ -17,7 +17,7 @@
     "v": 9,
     "d": 25,
     "pct": ".265",
-    "atras": "19.5",
+    "atras": "20",
     "sequencia": "L1",
     "casa": "3-14",
     "fora": "6-11",
@@ -139,7 +139,10 @@
       "experiencia": 2,
       "universidade": "Rutgers",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Out",
+        "tipo": null
+      },
       "medias": {
         "jogos": 34,
         "min": "30.8",
@@ -252,7 +255,7 @@
       "universidade": "Texas",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1804,5 +1807,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2026-12-31T18:48:57.484Z"
+  "atualizado_em": "2027-01-01T08:24:22.693Z"
 }

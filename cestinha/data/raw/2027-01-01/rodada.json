@@ -1,0 +1,163 @@
+{
+  "data_rodada": "2027-01-01",
+  "coletado_em": "2027-01-01T08:24:09.873Z",
+  "fonte": "ESPN",
+  "jogos": [
+    {
+      "id": "401910235",
+      "inicio_utc": "2027-01-01T22:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "27",
+        "sigla": "WSH",
+        "nome": "Washington Wizards",
+        "nome_curto": "Wizards",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "cor": "#e31837",
+        "placar": 0,
+        "campanha": "12-22"
+      },
+      "visitante": {
+        "id": "24",
+        "sigla": "SA",
+        "nome": "San Antonio Spurs",
+        "nome_curto": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "cor": "#000000",
+        "placar": 0,
+        "campanha": "30-6"
+      }
+    },
+    {
+      "id": "401910236",
+      "inicio_utc": "2027-01-02T00:30Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "8",
+        "sigla": "DET",
+        "nome": "Detroit Pistons",
+        "nome_curto": "Pistons",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+        "cor": "#1d428a",
+        "placar": 0,
+        "campanha": "20-13"
+      },
+      "visitante": {
+        "id": "19",
+        "sigla": "ORL",
+        "nome": "Orlando Magic",
+        "nome_curto": "Magic",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "cor": "#0150b5",
+        "placar": 0,
+        "campanha": "18-15"
+      }
+    },
+    {
+      "id": "401910237",
+      "inicio_utc": "2027-01-02T00:30Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "28",
+        "sigla": "TOR",
+        "nome": "Toronto Raptors",
+        "nome_curto": "Raptors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "cor": "#d91244",
+        "placar": 0,
+        "campanha": "14-19"
+      },
+      "visitante": {
+        "id": "12",
+        "sigla": "LAC",
+        "nome": "LA Clippers",
+        "nome_curto": "Clippers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "cor": "#12173f",
+        "placar": 0,
+        "campanha": "6-27"
+      }
+    },
+    {
+      "id": "401910238",
+      "inicio_utc": "2027-01-02T01:00Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "15",
+        "sigla": "MIL",
+        "nome": "Milwaukee Bucks",
+        "nome_curto": "Bucks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "cor": "#00471b",
+        "placar": 0,
+        "campanha": "5-30"
+      },
+      "visitante": {
+        "id": "20",
+        "sigla": "PHI",
+        "nome": "Philadelphia 76ers",
+        "nome_curto": "76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "cor": "#1d428a",
+        "placar": 0,
+        "campanha": "22-12"
+      }
+    },
+    {
+      "id": "401910239",
+      "inicio_utc": "2027-01-02T01:30Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "10",
+        "sigla": "HOU",
+        "nome": "Houston Rockets",
+        "nome_curto": "Rockets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "cor": "#ce0e2d",
+        "placar": 0,
+        "campanha": "22-11"
+      },
+      "visitante": {
+        "id": "6",
+        "sigla": "DAL",
+        "nome": "Dallas Mavericks",
+        "nome_curto": "Mavericks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "cor": "#0064b1",
+        "placar": 0,
+        "campanha": "20-11"
+      }
+    },
+    {
+      "id": "401910240",
+      "inicio_utc": "2027-01-02T02:30Z",
+      "status": "agendado",
+      "periodo": 0,
+      "casa": {
+        "id": "26",
+        "sigla": "UTAH",
+        "nome": "Utah Jazz",
+        "nome_curto": "Jazz",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "cor": "#4e008e",
+        "placar": 0,
+        "campanha": "9-25"
+      },
+      "visitante": {
+        "id": "2",
+        "sigla": "BOS",
+        "nome": "Boston Celtics",
+        "nome_curto": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "cor": "#008348",
+        "placar": 0,
+        "campanha": "25-8"
+      }
+    }
+  ]
+}

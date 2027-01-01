@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 29,
+    "v": 30,
     "d": 6,
-    "pct": ".829",
+    "pct": ".833",
     "atras": "-",
-    "sequencia": "W6",
+    "sequencia": "W7",
     "casa": "13-4",
-    "fora": "16-2",
+    "fora": "17-2",
     "ultimos10": "9-1",
     "pontos_pro": "115.6",
-    "pontos_contra": "104.9",
-    "saldo": "+10.7"
+    "pontos_contra": "104.6",
+    "saldo": "+11.0"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -1139,9 +1139,12 @@
         "sigla": "CHA",
         "nome_curto": "Hornets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 115,
+        "adversario": 93
+      },
+      "resultado": "V"
     },
     {
       "id": "401910235",
@@ -1790,5 +1793,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2026-12-31T18:48:56.562Z"
+  "atualizado_em": "2027-01-01T08:24:21.921Z"
 }
