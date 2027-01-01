@@ -1,0 +1,50 @@
+{
+  "titulo": "Shai faz 40, decide no último quarto e Thunder vence a quinta seguida",
+  "subtitulo": "Thunder 114 a 109 Heat, em Oklahoma City",
+  "corpo": "O jogo da noite entregou. Com 23 trocas de liderança, o Thunder bateu o Heat por 114 a 109, em Oklahoma City, com 40 pts, 7 ast de Shai Gilgeous-Alexander. Foram 14 pontos só no último quarto.\n\nO Heat entrou no período final na frente, 87 a 86, e empatou em 104 com Giannis Antetokounmpo. Aí apareceu Jared McCain: duas bolas de três seguidas para abrir 110 a 104. O Heat ainda encostou em 110 a 109, mas Shai fez os últimos 4 pontos.\n\nMcCain terminou com 24 pts. Giannis teve 27 pts, 13 reb, 8 ast, e o Heat desperdiçou 10 lances livres.\n\n**E agora?** O Thunder vence a quinta seguida. O Heat perde a quinta em sequência. Os dois estão com 20-14.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Thunder",
+    "Heat"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Jared McCain",
+    "Giannis Antetokounmpo"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Thunder vence a quinta seguida, e o Heat, com cinco derrotas em sequência, perde a ponta da Divisão Sudeste para o Hawks.",
+  "notas": [
+    {
+      "jogador": "Shai Gilgeous-Alexander",
+      "nota": 9.5,
+      "comentario": "40 pts, 14 deles no último quarto"
+    },
+    {
+      "jogador": "Jared McCain",
+      "nota": 9,
+      "comentario": "24 pts e duas bolas de três decisivas"
+    },
+    {
+      "jogador": "Giannis Antetokounmpo",
+      "nota": 8.5,
+      "comentario": "27 pts, 13 reb e 8 ast"
+    },
+    {
+      "jogador": "Kenrich Williams",
+      "nota": 8,
+      "comentario": "14 pts, 8 reb e 4 de 4 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910233",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.853Z"
+}

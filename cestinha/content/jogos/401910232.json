@@ -1,0 +1,51 @@
+{
+  "titulo": "Doncic e Reaves somam 69 pontos, e Lakers segura o Pelicans",
+  "subtitulo": "Lakers 116 a 111 Pelicans, em Nova Orleans",
+  "corpo": "Luka Doncic fez 36 pts, 8 reb, 11 ast, Austin Reaves marcou 33 pts, 8 ast, e o Lakers venceu o Pelicans por 116 a 111, em Nova Orleans. A dupla respondeu por 69 dos 116 pontos do time.\n\nParecia tranquilo: o Lakers foi ao intervalo com 69 a 59 e chegou a abrir 19. O Pelicans cortou a diferença no fim, mas Reaves meteu a bola de três do 113 a 105 a 23,3 segundos do fim. Ele ainda acertou os 13 lances livres que cobrou.\n\nNo Pelicans, Jeremiah Fears fez 27 pts e 5 roubos de bola, e Derik Queen teve 20 pts, 10 reb.\n\n**E agora?** O Lakers chega a 26-8, com três vitórias seguidas. O Pelicans perde a décima em sequência e está em 8-28.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Lakers",
+    "Pelicans"
+  ],
+  "jogadores": [
+    "Luka Doncic",
+    "Austin Reaves",
+    "Jeremiah Fears",
+    "Derik Queen"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Lakers vai a 26-8 e segue líder da Divisão Pacífico; o Pelicans já perdeu dez seguidas.",
+  "notas": [
+    {
+      "jogador": "Luka Doncic",
+      "nota": 9.5,
+      "comentario": "36 pts, 8 reb e 11 ast"
+    },
+    {
+      "jogador": "Austin Reaves",
+      "nota": 9.5,
+      "comentario": "33 pts e 13 de 13 nos lances livres"
+    },
+    {
+      "jogador": "Jeremiah Fears",
+      "nota": 8,
+      "comentario": "27 pts e 5 roubos na derrota"
+    },
+    {
+      "jogador": "Derik Queen",
+      "nota": 7.5,
+      "comentario": "20 pts e 10 reb"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910232",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.852Z"
+}

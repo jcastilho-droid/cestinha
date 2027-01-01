@@ -1,0 +1,52 @@
+{
+  "titulo": "Donovan Mitchell faz 42, seu máximo na temporada, e Cavaliers vence",
+  "subtitulo": "Cavaliers 135 a 123 Clippers, em Cleveland",
+  "corpo": "Tá maluco, Donovan Mitchell. O armador fez 42 pts, 9 ast, sua maior pontuação na temporada, e levou o Cavaliers a 135 a 123 sobre o Clippers, em Cleveland.\n\nO Clippers chegou a encostar: venceu o segundo quarto por 39 a 30 e foi para o intervalo perdendo só por 65 a 63. No terceiro, o Cavaliers respondeu com 36 a 22 e resolveu a conversa.\n\nEvan Mobley foi outro destaque, com 21 pts, 10 reb e 3 tocos, acertando 10 de 13. James Harden somou 19 pts, 6 ast. No Clippers, Darius Garland fez 23 pts, e Yanic Konan Niederhauser teve 21 pts, 9 reb em 20 minutos.\n\n**E agora?** O Cavaliers vai a 16-18. O Clippers perde a quarta seguida e cai para 6-27.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Cavaliers",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Donovan Mitchell",
+    "Evan Mobley",
+    "James Harden",
+    "Darius Garland",
+    "Yanic Konan Niederhauser"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Cavaliers chega a 16-18 e ganha fôlego na Divisão Central; o Clippers perde a quarta seguida.",
+  "notas": [
+    {
+      "jogador": "Donovan Mitchell",
+      "nota": 10,
+      "comentario": "42 pts e 9 ast, máximo dele na temporada"
+    },
+    {
+      "jogador": "Evan Mobley",
+      "nota": 9,
+      "comentario": "21 pts, 10 reb e 10 de 13"
+    },
+    {
+      "jogador": "Yanic Konan Niederhauser",
+      "nota": 8,
+      "comentario": "21 pts e 9 reb em 20 minutos"
+    },
+    {
+      "jogador": "Brandon Ingram",
+      "nota": 4.5,
+      "comentario": "4 de 12, com -22 em quadra"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910228",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.849Z"
+}

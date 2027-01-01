@@ -1,0 +1,51 @@
+{
+  "titulo": "Booker faz 37, e Suns domina o Knicks em Phoenix",
+  "subtitulo": "Suns 121 a 102 Knicks, em Phoenix",
+  "corpo": "Devin Booker não para. Um dia depois de fazer 36 pontos contra o 76ers, ele marcou 37 pts, 6 reb, 9 ast na vitória do Suns por 121 a 102 sobre o Knicks desfalcado, em Phoenix.\n\nO estrago veio cedo: 71 a 52 no intervalo. O Knicks ganhou o terceiro quarto, 29 a 23, mas parou por aí.\n\nJamaree Bouyea saiu do banco e não errou: 6 de 6 nos arremessos, 4 de 4 de três e 16 pts, seu máximo na temporada.\n\nKarl-Anthony Towns fez 24 pts, 20 reb, um caminhão de rebotes. Jalen Brunson também marcou 24 pts, mas acertou só 8 de 23.\n\n**E agora?** O Suns emenda a terceira vitória e vai a 18-16. O Knicks fica com 17-17.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Suns",
+    "Knicks"
+  ],
+  "jogadores": [
+    "Devin Booker",
+    "Jamaree Bouyea",
+    "Karl-Anthony Towns",
+    "Jalen Brunson"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Suns vence a terceira seguida e chega a 18-16; o Knicks volta aos 50% de aproveitamento, com 17-17.",
+  "notas": [
+    {
+      "jogador": "Devin Booker",
+      "nota": 9.5,
+      "comentario": "37 pts, 6 reb e 9 ast"
+    },
+    {
+      "jogador": "Jamaree Bouyea",
+      "nota": 9,
+      "comentario": "16 pts sem errar um arremesso"
+    },
+    {
+      "jogador": "Karl-Anthony Towns",
+      "nota": 8.5,
+      "comentario": "24 pts e 20 reb na derrota"
+    },
+    {
+      "jogador": "Jalen Brunson",
+      "nota": 5.5,
+      "comentario": "24 pts, mas com 8 de 23"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910234",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.853Z"
+}

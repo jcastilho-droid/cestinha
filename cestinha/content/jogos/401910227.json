@@ -1,0 +1,52 @@
+{
+  "titulo": "Alexander-Walker acerta tudo de três, e Bucks perde a 12ª seguida",
+  "subtitulo": "Hawks 128 a 111 Bucks, em Atlanta",
+  "corpo": "Nickeil Alexander-Walker estava com a mão quente: 6 de 7 nas bolas de três e 32 pts, 5 reb, 9 ast na vitória do Hawks por 128 a 111 sobre o Bucks, em Atlanta.\n\nO Hawks abriu 56 a 46 no primeiro tempo e não deixou o rival voltar, mesmo com o ataque do Bucks melhorando depois do intervalo. Oito jogadores do time da casa passaram dos 10 pontos, e Onyeka Okongwu ajudou com 13 pts, 9 reb.\n\nDo outro lado, Kel'el Ware fez 29 pts, 13 reb, e Brayden Burries marcou 26 pts. Tyler Herro teve noite para esquecer: errou as sete bolas de três que tentou.\n\n**E agora?** O Hawks vai a 20-13. O Bucks amarga a 12ª derrota seguida e está em 5-30.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Hawks",
+    "Bucks"
+  ],
+  "jogadores": [
+    "Nickeil Alexander-Walker",
+    "Onyeka Okongwu",
+    "Kel'el Ware",
+    "Brayden Burries",
+    "Tyler Herro"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Hawks chega a 20-13 na briga pela ponta da Divisão Sudeste, e o Bucks já soma 12 derrotas seguidas.",
+  "notas": [
+    {
+      "jogador": "Nickeil Alexander-Walker",
+      "nota": 9.5,
+      "comentario": "32 pts, 9 ast e 6 de 7 de três"
+    },
+    {
+      "jogador": "Kel'el Ware",
+      "nota": 8.5,
+      "comentario": "29 pts e 13 reb na derrota"
+    },
+    {
+      "jogador": "Brayden Burries",
+      "nota": 8,
+      "comentario": "26 pts com 10 de 17 nos arremessos"
+    },
+    {
+      "jogador": "Tyler Herro",
+      "nota": 4,
+      "comentario": "0 de 7 nas bolas de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910227",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.849Z"
+}

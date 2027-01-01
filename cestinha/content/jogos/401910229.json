@@ -1,0 +1,52 @@
+{
+  "titulo": "Magic passeia em Indianápolis, com 40 assistências e 35 de vantagem",
+  "subtitulo": "Magic 135 a 110 Pacers, em Indianápolis",
+  "corpo": "Sem suspense: o Magic não ficou atrás no placar em nenhum momento e fez 135 a 110 no Pacers, em Indianápolis. A vantagem chegou a 35 pontos.\n\nA bola rodou bonito. Foram 40 assistências do time e 20 bolas de três. Desmond Bane puxou a fila com 22 pts em 25 minutos, Anthony Black fez 17 pts, 7 reb, e Kevin Porter Jr. distribuiu 8 ast, além de 15 pts. Seis jogadores do Magic passaram dos 10 pontos.\n\nNo Pacers, Aaron Nesmith salvou a noite: 20 pts, com 8 de 9 nos arremessos. Já Pascal Siakam ficou em 9 pts, acertando 2 de 11.\n\n**E agora?** O Magic vai a 18-15 e já joga de novo nesta sexta, contra o Pistons. O Pacers cai para 15-19.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Magic",
+    "Pacers"
+  ],
+  "jogadores": [
+    "Desmond Bane",
+    "Anthony Black",
+    "Kevin Porter Jr.",
+    "Aaron Nesmith",
+    "Pascal Siakam"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Magic chega a 18-15 e fica a duas partidas da ponta da Divisão Sudeste.",
+  "notas": [
+    {
+      "jogador": "Desmond Bane",
+      "nota": 8.5,
+      "comentario": "22 pts em só 25 minutos"
+    },
+    {
+      "jogador": "Kevin Porter Jr.",
+      "nota": 8,
+      "comentario": "15 pts e 8 ast"
+    },
+    {
+      "jogador": "Aaron Nesmith",
+      "nota": 7.5,
+      "comentario": "8 de 9 nos arremessos na derrota"
+    },
+    {
+      "jogador": "Pascal Siakam",
+      "nota": 3.5,
+      "comentario": "2 de 11 e -31 em quadra"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910229",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.850Z"
+}

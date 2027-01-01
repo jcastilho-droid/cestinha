@@ -1,0 +1,33 @@
+{
+  "titulo": "Cooper Flagg em alta contra um Rockets que precisa reagir",
+  "subtitulo": "Mavericks x Rockets, 22h30",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "corpo": "Se você só puder ver um jogo hoje, vá de Mavericks x Rockets, às 22h30 de Brasília. É briga direta no alto do Oeste: o Rockets (22-11) é o terceiro, e o Mavericks (20-11) vem logo atrás, em quarto.\n\nO momento é bem diferente. O Mavericks ganhou cinco seguidas e 8 dos últimos 10 jogos. O Rockets perdeu as últimas três.\n\nCooper Flagg tem médias de 28,0 pts, 7,0 reb e 8,2 ast e vai precisar carregar o time, já que Kyrie Irving e P.J. Washington estão fora por lesão. Do outro lado, Alperen Sengun entrega 23,0 pts, 9,2 reb e 7,3 ast por jogo.",
+  "times": [
+    "Mavericks",
+    "Rockets"
+  ],
+  "jogadores": [
+    "Cooper Flagg",
+    "Alperen Sengun",
+    "Kyrie Irving",
+    "P.J. Washington"
+  ],
+  "id_jogo": "401910239",
+  "motivos": [
+    "Briga na tabela",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Cooper Flagg e Alperen Sengun, duas estrelas que pontuam, pegam rebote e ainda armam o jogo.",
+  "alertas": [],
+  "ref": {
+    "tipo": "noite",
+    "data": "2027-01-01"
+  },
+  "escrito_em": "2027-01-01T10:15:00.877Z"
+}

@@ -1,0 +1,52 @@
+{
+  "titulo": "Nets acerta 22 bolas de três e aumenta a crise do Kings",
+  "subtitulo": "Nets 129 a 105 Kings, em Sacramento",
+  "corpo": "Choveu bola de três em Sacramento. O Nets acertou 22 e venceu o Kings por 129 a 105.\n\nO time da casa até começou melhor, 31 a 25 no primeiro quarto. Só que o segundo foi um desastre: 41 a 21 para o Nets, que levou 66 a 52 para o intervalo e não olhou mais para trás.\n\nTrey Murphy III liderou com 23 pts e 7 de 12 nas bolas de três. Julius Randle fez 19 pts, 5 reb, 5 ast, e Mikel Brown Jr. também marcou 19 pts.\n\nNo Kings, Zach LaVine foi o cestinha da partida, com 29 pts, acertando 11 de 16. Darius Acuff Jr. somou 25 pts, 5 ast.\n\n**E agora?** O Nets vai a 13-21. O Kings perde a sexta seguida e cai para 4-28.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Nets",
+    "Kings"
+  ],
+  "jogadores": [
+    "Trey Murphy III",
+    "Julius Randle",
+    "Mikel Brown Jr.",
+    "Zach LaVine",
+    "Darius Acuff Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Kings chega a seis derrotas seguidas e campanha de 4-28.",
+  "notas": [
+    {
+      "jogador": "Trey Murphy III",
+      "nota": 8.5,
+      "comentario": "23 pts e 7 bolas de três"
+    },
+    {
+      "jogador": "Julius Randle",
+      "nota": 8,
+      "comentario": "19 pts, 5 reb e 5 ast"
+    },
+    {
+      "jogador": "Zach LaVine",
+      "nota": 8,
+      "comentario": "29 pts com 11 de 16 na derrota"
+    },
+    {
+      "jogador": "Darius Acuff Jr.",
+      "nota": 6,
+      "comentario": "25 pts, mas 1 de 7 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910231",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.852Z"
+}

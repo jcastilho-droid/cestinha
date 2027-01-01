@@ -1,0 +1,51 @@
+{
+  "titulo": "Wembanyama faz 31, e Spurs atropela o Hornets depois do intervalo",
+  "subtitulo": "Spurs 115 a 93 Hornets, em Charlotte",
+  "corpo": "Por dois quartos, deu jogo: 21 trocas de liderança na partida e o Hornets na frente no intervalo, 58 a 55. Aí o Spurs acordou, fez 60 a 35 no segundo tempo e fechou em 115 a 93, em Charlotte.\n\nVictor Wembanyama precisou de só 28 minutos para somar 31 pts, 13 reb e 4 tocos. Stephon Castle foi o maestro: 28 pts, 14 ast, igualando o recorde da carreira em assistências.\n\nNo Hornets, que chegou a abrir 10 pontos, Grayson Allen liderou com 18 pts. Brandon Miller sofreu, com 4 de 15 nos arremessos.\n\n**E agora?** O Spurs chega a sete vitórias seguidas e 30-6 na temporada. O Hornets cai para 14-19.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Hornets"
+  ],
+  "jogadores": [
+    "Victor Wembanyama",
+    "Stephon Castle",
+    "Grayson Allen",
+    "Brandon Miller"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "É a sétima vitória seguida do Spurs, que chega a 30-6 e segue folgado na Divisão Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9.5,
+      "comentario": "31 pts, 13 reb e 4 tocos em 28 minutos"
+    },
+    {
+      "jogador": "Stephon Castle",
+      "nota": 9.5,
+      "comentario": "28 pts e 14 ast, recorde da carreira igualado"
+    },
+    {
+      "jogador": "Tobias Harris",
+      "nota": 7.5,
+      "comentario": "6 de 6 nos arremessos"
+    },
+    {
+      "jogador": "Brandon Miller",
+      "nota": 4,
+      "comentario": "4 de 15 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910226",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.847Z"
+}

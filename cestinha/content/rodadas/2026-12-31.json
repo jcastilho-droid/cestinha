@@ -1,0 +1,49 @@
+{
+  "titulo": "Shai e Mitchell fazem 40 ou mais, e Spurs fecha o ano com 30 vitórias",
+  "subtitulo": "Os 9 jogos da quinta-feira, 31 de dezembro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "corpo": "E aí, aqui é o Cestinha. Enquanto você estourava o espumante, a NBA fechava 2026 com nove jogos, dois jogadores na casa dos 40 pontos e um duelo de Shai contra Giannis decidido no fim.\n\n- **Thunder 114 a 109 Heat**: Shai Gilgeous-Alexander fez 40 pts, 7 ast, com 14 pontos no último quarto. Giannis Antetokounmpo teve 27 pts, 13 reb, mas o Heat perdeu a quinta seguida.\n- **Lakers 116 a 111 Pelicans**: Luka Doncic somou 36 pts, 8 reb, 11 ast, e Austin Reaves, 33 pts. Décima derrota seguida do Pelicans.\n- **Nuggets 123 a 114 Timberwolves**: Jamal Murray marcou 32 pts na casa do líder da Divisão Noroeste.\n- **Spurs 115 a 93 Hornets**: Victor Wembanyama fez 31 pts, 13 reb, e o Spurs chegou a 30-6.\n- **Suns 121 a 102 Knicks**: Devin Booker teve 37 pts, 9 ast. Karl-Anthony Towns pegou 20 reb na derrota.\n- **Cavaliers 135 a 123 Clippers**: noite de gala de Donovan Mitchell, que você lê logo abaixo.\n- **Hawks 128 a 111 Bucks**: Nickeil Alexander-Walker fez 32 pts com 6 de 7 de três. O Bucks já perdeu 12 seguidas.\n- **Magic 135 a 110 Pacers**: 40 assistências e nenhum minuto atrás no placar.\n- **Nets 129 a 105 Kings**: 22 bolas de três do Nets e sexta derrota seguida do Kings.\n\n**Destaque da noite:** Donovan Mitchell, com 42 pts, 9 ast e 16 de 26 nos arremessos, sua maior pontuação na temporada. Que isso!",
+  "times": [
+    "Thunder",
+    "Heat",
+    "Lakers",
+    "Pelicans",
+    "Nuggets",
+    "Timberwolves",
+    "Spurs",
+    "Hornets",
+    "Suns",
+    "Knicks",
+    "Cavaliers",
+    "Clippers",
+    "Hawks",
+    "Bucks",
+    "Magic",
+    "Pacers",
+    "Nets",
+    "Kings"
+  ],
+  "jogadores": [
+    "Shai Gilgeous-Alexander",
+    "Giannis Antetokounmpo",
+    "Luka Doncic",
+    "Austin Reaves",
+    "Jamal Murray",
+    "Victor Wembanyama",
+    "Devin Booker",
+    "Karl-Anthony Towns",
+    "Donovan Mitchell",
+    "Nickeil Alexander-Walker"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.879Z"
+}

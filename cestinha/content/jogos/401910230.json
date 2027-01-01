@@ -1,0 +1,52 @@
+{
+  "titulo": "Murray faz 32, e Nuggets vence o líder da divisão em Minneapolis",
+  "subtitulo": "Nuggets 123 a 114 Timberwolves, em Minneapolis",
+  "corpo": "O Nuggets foi a Minneapolis e derrubou o Timberwolves, líder da Divisão Noroeste, por 123 a 114. O intervalo chegou empatado em 53 a 53, mas um terceiro quarto de 38 a 30 abriu o caminho.\n\nJamal Murray comandou com 32 pts, 8 ast. Cameron Johnson fez 27 pts, seu máximo na temporada, e Nikola Jokic somou 19 pts, 10 reb.\n\nRudy Gobert foi um gigante no garrafão, com 20 pts, 16 reb e 4 tocos, e LaMelo Ball marcou 23 pts, mas com 8 de 24. O Timberwolves se complicou sozinho na linha do lance livre: acertou só 11 de 24. O Nuggets fez 26 de 33.\n\n**E agora?** O Nuggets vai a 19-13 e encosta no Timberwolves, que tem 22-13.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Nuggets",
+    "Timberwolves"
+  ],
+  "jogadores": [
+    "Jamal Murray",
+    "Cameron Johnson",
+    "Nikola Jokic",
+    "Rudy Gobert",
+    "LaMelo Ball"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Confronto direto na Divisão Noroeste: o Nuggets (19-13) encosta no líder Timberwolves (22-13).",
+  "notas": [
+    {
+      "jogador": "Jamal Murray",
+      "nota": 9,
+      "comentario": "32 pts e 8 ast para comandar a vitória"
+    },
+    {
+      "jogador": "Cameron Johnson",
+      "nota": 9,
+      "comentario": "27 pts, máximo dele na temporada"
+    },
+    {
+      "jogador": "Rudy Gobert",
+      "nota": 8.5,
+      "comentario": "20 pts, 16 reb e 4 tocos"
+    },
+    {
+      "jogador": "LaMelo Ball",
+      "nota": 5.5,
+      "comentario": "23 pts, mas com 8 de 24"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910230",
+    "data_rodada": "2026-12-31"
+  },
+  "escrito_em": "2027-01-01T10:15:00.851Z"
+}
