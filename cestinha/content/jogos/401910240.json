@@ -1,0 +1,52 @@
+{
+  "titulo": "Paul George faz 33, e Celtics chega a 14 vitórias seguidas sem Tatum",
+  "subtitulo": "Celtics 121 a 107 Jazz, em Salt Lake City",
+  "corpo": "O Celtics não sabe mais o que é perder. Mesmo sem Jayson Tatum, venceu o Jazz por 121 a 107, em Salt Lake City, e chegou a 14 vitórias seguidas.\n\nPaul George assumiu a bronca: 33 pts, 8 reb, 4 ast, com 10 de 16 nos arremessos. Derrick White foi o parceiro ideal, com 28 pts, 9 reb, 7 ast.\n\nO Jazz segurou bem o primeiro tempo, que terminou 74 a 64, e cortou para dez pontos no fim, em 113 a 103. Aí White meteu uma de três, Payton Pritchard fez outra logo depois, e acabou a conversa.\n\nCam Thomas liderou o Jazz com 17 pts. Lauri Markkanen acertou só 4 de 13.\n\n**E agora?** O Celtics vai a 26-8 e lidera a Divisão Atlântico. O Jazz cai para 9-26.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Celtics",
+    "Jazz"
+  ],
+  "jogadores": [
+    "Paul George",
+    "Derrick White",
+    "Cam Thomas",
+    "Lauri Markkanen",
+    "Payton Pritchard"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "São 14 vitórias seguidas do Celtics, que chega a 26-8 e lidera a Divisão Atlântico com folga.",
+  "notas": [
+    {
+      "jogador": "Paul George",
+      "nota": 9.5,
+      "comentario": "33 pts com 10 de 16 nos arremessos"
+    },
+    {
+      "jogador": "Derrick White",
+      "nota": 9,
+      "comentario": "28 pts, 9 reb e 7 ast"
+    },
+    {
+      "jogador": "Cam Thomas",
+      "nota": 7,
+      "comentario": "17 pts em 23 minutos"
+    },
+    {
+      "jogador": "Lauri Markkanen",
+      "nota": 4.5,
+      "comentario": "12 pts com 4 de 13 nos arremessos"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910240",
+    "data_rodada": "2027-01-01"
+  },
+  "escrito_em": "2027-01-02T10:15:13.350Z"
+}

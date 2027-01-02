@@ -1,0 +1,52 @@
+{
+  "titulo": "Sem nenhum titular habitual, Mavericks vence o Rockets em Houston",
+  "subtitulo": "Mavericks 114 a 104 Rockets, em Houston",
+  "corpo": "Tá maluco! O Mavericks entrou em quadra sem os cinco titulares habituais e, mesmo assim, ganhou do Rockets por 114 a 104, em Houston.\n\nSanti Aldama saiu do banco para ser o cestinha: 23 pts, 7 reb, 5 ast. Marcus Sasser fez 20 pts e roubou 5 bolas, e Zaccharie Risacher acertou 7 de 9 arremessos para somar 15 pts.\n\nO estrago foi no segundo quarto, vencido por 38 a 27. A vantagem chegou a 19 pontos. O Rockets ainda encostou em 110 a 102, mas parou por aí.\n\nAlperen Sengun liderou os donos da casa com 21 pts. Kevin Durant teve 18 pts, com 5 de 13 nos arremessos, e o time cometeu 18 erros.\n\n**E agora?** O Mavericks vai a 21-11, com seis vitórias seguidas. O Rockets perdeu a quarta em sequência e está 22-12.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "Mavericks",
+    "Rockets"
+  ],
+  "jogadores": [
+    "Santi Aldama",
+    "Marcus Sasser",
+    "Zaccharie Risacher",
+    "Kevin Durant",
+    "Alperen Sengun"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "Confronto direto na Divisão Sudoeste: o Mavericks vence a sexta seguida, e o Rockets perde a quarta.",
+  "notas": [
+    {
+      "jogador": "Santi Aldama",
+      "nota": 9,
+      "comentario": "23 pts, 7 reb e 5 ast saindo do banco"
+    },
+    {
+      "jogador": "Marcus Sasser",
+      "nota": 8.5,
+      "comentario": "20 pts e 5 roubos de bola"
+    },
+    {
+      "jogador": "Zaccharie Risacher",
+      "nota": 8,
+      "comentario": "15 pts com 7 de 9 nos arremessos"
+    },
+    {
+      "jogador": "Kevin Durant",
+      "nota": 5.5,
+      "comentario": "18 pts, mas 3 de 10 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910239",
+    "data_rodada": "2027-01-01"
+  },
+  "escrito_em": "2027-01-02T10:15:13.349Z"
+}

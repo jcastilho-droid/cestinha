@@ -1,0 +1,32 @@
+{
+  "titulo": "Brunson e Murray frente a frente em Denver",
+  "subtitulo": "Knicks x Nuggets, 19h00",
+  "tipo": "jogo_da_noite",
+  "status": "N/A",
+  "importancia": 3,
+  "fontes": [
+    "ESPN (agenda, classificação e médias da temporada)"
+  ],
+  "corpo": "Se você só puder ver um jogo hoje, vá de Knicks x Nuggets, às 19h00 de Brasília. Dá para assistir sem virar a madrugada, e o duelo de armadores é coisa fina.\n\nDe um lado, Jalen Brunson, com médias de 25,6 pts e 6,1 ast. Do outro, Jamal Murray, com 26,5 pts e 5,7 ast por jogo.\n\nO Nuggets (19-13) vive boa fase, com 7 vitórias nos últimos 10 jogos, mas não terá Rui Hachimura, fora por lesão. O Knicks (17-17) ganhou só 4 dos últimos 10 e precisa reagir. Os dois times ocupam o 7º lugar em suas conferências.",
+  "times": [
+    "Knicks",
+    "Nuggets"
+  ],
+  "jogadores": [
+    "Jalen Brunson",
+    "Jamal Murray",
+    "Rui Hachimura"
+  ],
+  "id_jogo": "401910242",
+  "motivos": [
+    "Duelo de estrelas",
+    "Boa fase"
+  ],
+  "ficar_de_olho": "Jalen Brunson contra Jamal Murray: dois armadores que pontuam muito e ainda criam para os companheiros.",
+  "alertas": [],
+  "ref": {
+    "tipo": "noite",
+    "data": "2027-01-02"
+  },
+  "escrito_em": "2027-01-02T10:15:13.377Z"
+}

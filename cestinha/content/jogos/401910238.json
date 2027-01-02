@@ -1,0 +1,52 @@
+{
+  "titulo": "LeBron estreia os 42 anos com triplo-duplo, e 76ers bate o Bucks",
+  "subtitulo": "76ers 113 a 101 Bucks, em Milwaukee",
+  "corpo": "Quarenta e dois anos e o homem segue nisso. No primeiro jogo com a nova idade, LeBron James fez 17 pts, 11 reb, 11 ast, o segundo triplo-duplo seguido dele, e o 76ers venceu o Bucks por 113 a 101, em Milwaukee.\n\nO cestinha do time foi Jaylen Brown, com 30 pts. Tyrese Maxey marcou 28 pts, com 9 de 9 nos lances livres, e Joel Embiid, 26 pts, 8 reb.\n\nO Bucks deu trabalho. Tyler Herro, com 35 pts, acertou uma de três e cortou para 104 a 101 a 2min54 do fim. Dali em diante, só deu 76ers: 9 a 0 até o fim.\n\n**E agora?** O 76ers vai a 23-12, em segundo na Divisão Atlântico. O Bucks perdeu a 13ª seguida e está 5-31.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "times": [
+    "76ers",
+    "Bucks"
+  ],
+  "jogadores": [
+    "LeBron James",
+    "Jaylen Brown",
+    "Tyrese Maxey",
+    "Tyler Herro",
+    "Joel Embiid"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O 76ers vai a 23-12 e segue em segundo na Divisão Atlântico; o Bucks perde a 13ª seguida.",
+  "notas": [
+    {
+      "jogador": "LeBron James",
+      "nota": 9,
+      "comentario": "Triplo-duplo no primeiro jogo aos 42 anos"
+    },
+    {
+      "jogador": "Jaylen Brown",
+      "nota": 9,
+      "comentario": "30 pts e 4 de 6 de três"
+    },
+    {
+      "jogador": "Tyrese Maxey",
+      "nota": 8.5,
+      "comentario": "28 pts e 9 de 9 nos lances livres"
+    },
+    {
+      "jogador": "Tyler Herro",
+      "nota": 8.5,
+      "comentario": "35 pts com 13 de 19, mas ficou sozinho"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910238",
+    "data_rodada": "2027-01-01"
+  },
+  "escrito_em": "2027-01-02T10:15:13.348Z"
+}

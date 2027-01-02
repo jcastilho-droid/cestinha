@@ -1,0 +1,42 @@
+{
+  "titulo": "Celtics vence a 14ª seguida, e LeBron faz triplo-duplo aos 42 anos",
+  "subtitulo": "Os 6 jogos da sexta-feira, 1º de janeiro",
+  "tipo": "resumo_rodada",
+  "status": "CONFIRMADO",
+  "importancia": 4,
+  "fontes": [
+    "ESPN (placares, box scores e resumos das partidas)"
+  ],
+  "corpo": "E aí, aqui é o Cestinha. O primeiro dia de 2027 teve seis jogos, um Celtics que esqueceu como se perde e um time reserva aprontando em Houston.\n\n- **Celtics 121 a 107 Jazz**: sem Jayson Tatum, Paul George fez 33 pts, 8 reb e levou o time à 14ª vitória seguida. Derrick White somou 28 pts, 9 reb, 7 ast.\n- **Mavericks 114 a 104 Rockets**: o Mavericks jogou sem os cinco titulares habituais e venceu a sexta seguida. Santi Aldama saiu do banco para marcar 23 pts.\n- **76ers 113 a 101 Bucks**: LeBron James teve 17 pts, 11 reb, 11 ast no primeiro jogo aos 42 anos. Jaylen Brown fez 30 pts. Os 35 pts de Tyler Herro não evitaram a 13ª derrota seguida do Bucks.\n- **Spurs 120 a 101 Wizards**: Dylan Harper ficou a um rebote do triplo-duplo, com 21 pts, 9 reb, 12 ast. Oitava vitória em sequência do Spurs, agora 31-6.\n- **Raptors 130 a 95 Clippers**: atropelo por 35 pontos, com uma noite histórica na carreira de um jogador que você vê logo abaixo.\n- **Pistons 119 a 104 Magic**: Daniss Jenkins fez 25 pts, e o Pistons venceu a quarta seguida.\n\n**Destaque da noite:** Collin Murray-Boyles, do Raptors, com 28 pts e 9 roubos de bola, seus maiores números na carreira nos dois quesitos. Que isso!",
+  "times": [
+    "Celtics",
+    "Jazz",
+    "Mavericks",
+    "Rockets",
+    "76ers",
+    "Bucks",
+    "Spurs",
+    "Wizards",
+    "Raptors",
+    "Clippers",
+    "Pistons",
+    "Magic"
+  ],
+  "jogadores": [
+    "Paul George",
+    "Derrick White",
+    "Santi Aldama",
+    "LeBron James",
+    "Jaylen Brown",
+    "Tyler Herro",
+    "Dylan Harper",
+    "Daniss Jenkins",
+    "Collin Murray-Boyles"
+  ],
+  "alertas": [],
+  "ref": {
+    "tipo": "rodada",
+    "data_rodada": "2027-01-01"
+  },
+  "escrito_em": "2027-01-02T10:15:13.378Z"
+}

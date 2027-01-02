@@ -1,0 +1,51 @@
+{
+  "titulo": "Murray-Boyles rouba nove bolas, faz 28 pontos e Raptors atropela o Clippers",
+  "subtitulo": "Raptors 130 a 95 Clippers, em Toronto",
+  "corpo": "Nove roubos de bola. Isso mesmo, nove. Collin Murray-Boyles teve a noite da carreira e o Raptors amassou o Clippers por 130 a 95, em Toronto.\n\nEle fez 28 pts acertando 11 de 15 arremessos. Tanto os pontos quanto os roubos são os maiores números da carreira dele. RJ Barrett ajudou com 25 pts, 5 reb, 5 ast, e Immanuel Quickley teve 19 pts, 8 ast.\n\nO Raptors vencia por 60 a 47 no intervalo e fez a festa no último quarto: 42 a 23. A vantagem chegou a 41 pontos. O Clippers cometeu 20 erros, e quem se salvou foi Keaton Wagler, com 27 pts e seis bolas de três.\n\n**E agora?** O Raptors vai a 15-19 e vence três seguidas pela primeira vez na temporada. O Clippers perdeu a quinta em sequência e está 6-28.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Raptors",
+    "Clippers"
+  ],
+  "jogadores": [
+    "Collin Murray-Boyles",
+    "RJ Barrett",
+    "Immanuel Quickley",
+    "Keaton Wagler"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Raptors emenda três vitórias pela primeira vez na temporada e chega a 15-19.",
+  "notas": [
+    {
+      "jogador": "Collin Murray-Boyles",
+      "nota": 10,
+      "comentario": "28 pts e 9 roubos, os maiores números da carreira"
+    },
+    {
+      "jogador": "RJ Barrett",
+      "nota": 8.5,
+      "comentario": "25 pts, 5 reb e 5 ast em 26 minutos"
+    },
+    {
+      "jogador": "Immanuel Quickley",
+      "nota": 8,
+      "comentario": "19 pts, 8 ast e 3 roubos"
+    },
+    {
+      "jogador": "Keaton Wagler",
+      "nota": 7.5,
+      "comentario": "27 pts e 6 de 11 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910237",
+    "data_rodada": "2027-01-01"
+  },
+  "escrito_em": "2027-01-02T10:15:13.348Z"
+}

@@ -1,0 +1,53 @@
+{
+  "titulo": "Daniss Jenkins comanda, e Pistons emenda a quarta vitória seguida",
+  "subtitulo": "Pistons 119 a 104 Magic, em Detroit",
+  "corpo": "O Pistons começou 2027 do jeito que terminou 2026: ganhando. Fez 119 a 104 no Magic, em Detroit, e chegou à quarta vitória seguida.\n\nA vantagem veio cedo, com 34 a 23 no primeiro quarto, e bateu em 21 pontos. Cuidar da bola ajudou: foram 34 assistências e só 7 erros do time.\n\nDaniss Jenkins foi o cestinha, com 25 pts e cinco bolas de três. Ausar Thompson somou 14 pts, 10 reb, 6 ast, e Jalen Duren deu 4 tocos em apenas 17 minutos.\n\nNo Magic, Desmond Bane, Wendell Carter Jr. e Kevin Porter Jr. fizeram 20 pts cada. Só que Bane errou oito das nove tentativas de três.\n\n**E agora?** O Pistons lidera a Divisão Central com 21-13. O Magic fica com 18-16.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 2,
+  "times": [
+    "Pistons",
+    "Magic"
+  ],
+  "jogadores": [
+    "Daniss Jenkins",
+    "Ausar Thompson",
+    "Jalen Duren",
+    "Desmond Bane",
+    "Wendell Carter Jr.",
+    "Kevin Porter Jr."
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "O Pistons chega a 21-13 e abre cinco jogos sobre o Cavaliers na Divisão Central.",
+  "notas": [
+    {
+      "jogador": "Daniss Jenkins",
+      "nota": 9,
+      "comentario": "25 pts e 5 de 9 de três"
+    },
+    {
+      "jogador": "Ausar Thompson",
+      "nota": 8.5,
+      "comentario": "14 pts, 10 reb e 6 ast"
+    },
+    {
+      "jogador": "Jalen Duren",
+      "nota": 8,
+      "comentario": "13 pts, 7 reb e 4 tocos em 17 minutos"
+    },
+    {
+      "jogador": "Desmond Bane",
+      "nota": 6,
+      "comentario": "20 pts, mas 1 de 9 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910236",
+    "data_rodada": "2027-01-01"
+  },
+  "escrito_em": "2027-01-02T10:15:13.347Z"
+}

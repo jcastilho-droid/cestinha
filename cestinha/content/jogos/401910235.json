@@ -1,0 +1,51 @@
+{
+  "titulo": "Harper fica a um rebote do triplo-duplo, e Spurs vence a oitava seguida",
+  "subtitulo": "Spurs 120 a 101 Wizards, em Washington",
+  "corpo": "O Spurs não quis saber de ressaca de Ano-Novo. Passou por cima do Wizards por 120 a 101, em Washington, e chegou a abrir 34 pontos de vantagem.\n\nO jogo acabou no terceiro quarto: 37 a 20 para os visitantes, que já venciam por 62 a 53 no intervalo.\n\nDylan Harper foi o dono da noite, com 21 pts, 9 reb, 12 ast. Faltou um rebote para o triplo-duplo, mas ele igualou o recorde da carreira em assistências. Victor Wembanyama fez 24 pts, 10 reb em só 28 minutos.\n\nNo Wizards, AJ Dybantsa liderou com 23 pts, 8 reb. Trae Young deu 8 ast, mas acertou só 1 de 9 nas bolas de três.\n\n**E agora?** O Spurs vai a 31-6, com oito vitórias seguidas. O Wizards perdeu a terceira em sequência e caiu para 12-23.",
+  "tipo": "resumo_jogo",
+  "status": "CONFIRMADO",
+  "importancia": 3,
+  "times": [
+    "Spurs",
+    "Wizards"
+  ],
+  "jogadores": [
+    "Dylan Harper",
+    "Victor Wembanyama",
+    "AJ Dybantsa",
+    "Trae Young"
+  ],
+  "fontes": [
+    "ESPN (placar, box score e resumo da partida)"
+  ],
+  "alertas": [],
+  "por_que_importa": "É a oitava vitória seguida do Spurs, que chega a 31-6 e sobra na Divisão Sudoeste.",
+  "notas": [
+    {
+      "jogador": "Dylan Harper",
+      "nota": 9.5,
+      "comentario": "21 pts, 9 reb e 12 ast, quase um triplo-duplo"
+    },
+    {
+      "jogador": "Victor Wembanyama",
+      "nota": 9,
+      "comentario": "24 pts e 10 reb em 28 minutos"
+    },
+    {
+      "jogador": "AJ Dybantsa",
+      "nota": 7.5,
+      "comentario": "23 pts, com 11 de 12 nos lances livres"
+    },
+    {
+      "jogador": "Trae Young",
+      "nota": 4.5,
+      "comentario": "8 ast, mas 1 de 9 de três"
+    }
+  ],
+  "ref": {
+    "tipo": "jogo",
+    "id_jogo": "401910235",
+    "data_rodada": "2027-01-01"
+  },
+  "escrito_em": "2027-01-02T10:15:13.345Z"
+}
