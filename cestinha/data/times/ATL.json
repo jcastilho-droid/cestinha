@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "1",
     "sigla": "ATL",
-    "posicao": 3,
+    "posicao": 4,
     "v": 20,
     "d": 13,
     "pct": ".606",
-    "atras": "5",
+    "atras": "5.5",
     "sequencia": "W2",
     "casa": "10-7",
     "fora": "10-6",
@@ -1788,5 +1788,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2027-01-01T23:41:55.628Z"
+  "atualizado_em": "2027-01-02T06:24:04.942Z"
 }

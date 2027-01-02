@@ -14,17 +14,17 @@
     "id": "24",
     "sigla": "SA",
     "posicao": 1,
-    "v": 30,
+    "v": 31,
     "d": 6,
-    "pct": ".833",
+    "pct": ".838",
     "atras": "-",
-    "sequencia": "W7",
+    "sequencia": "W8",
     "casa": "13-4",
-    "fora": "17-2",
+    "fora": "18-2",
     "ultimos10": "9-1",
-    "pontos_pro": "115.6",
-    "pontos_contra": "104.6",
-    "saldo": "+11.0"
+    "pontos_pro": "115.7",
+    "pontos_contra": "104.5",
+    "saldo": "+11.2"
   },
   "divisao": null,
   "tecnico": "Mitch Johnson",
@@ -109,7 +109,7 @@
       "universidade": "UConn",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -199,7 +199,7 @@
       "universidade": "St. John's",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1162,9 +1162,12 @@
         "sigla": "WSH",
         "nome_curto": "Wizards"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 120,
+        "adversario": 101
+      },
+      "resultado": "V"
     },
     {
       "id": "401910257",
@@ -1799,5 +1802,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/sa",
-  "atualizado_em": "2027-01-01T23:42:07.696Z"
+  "atualizado_em": "2027-01-02T06:24:15.129Z"
 }

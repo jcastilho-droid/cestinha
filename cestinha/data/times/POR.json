@@ -17,7 +17,7 @@
     "v": 18,
     "d": 15,
     "pct": ".545",
-    "atras": "10.5",
+    "atras": "11",
     "sequencia": "W1",
     "casa": "8-6",
     "fora": "10-9",
@@ -108,7 +108,10 @@
       "experiencia": 8,
       "universidade": "Murray State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 17,
         "min": "30.8",
@@ -1792,5 +1795,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/por",
-  "atualizado_em": "2027-01-01T23:42:06.726Z"
+  "atualizado_em": "2027-01-02T06:24:14.450Z"
 }

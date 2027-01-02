@@ -13,11 +13,11 @@
   "classificacao": {
     "id": "11",
     "sigla": "IND",
-    "posicao": 9,
+    "posicao": 10,
     "v": 15,
     "d": 19,
     "pct": ".441",
-    "atras": "10.5",
+    "atras": "11",
     "sequencia": "L1",
     "casa": "7-8",
     "fora": "8-10",
@@ -1811,5 +1811,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2027-01-01T23:42:00.927Z"
+  "atualizado_em": "2027-01-02T06:24:09.219Z"
 }

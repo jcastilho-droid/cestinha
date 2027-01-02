@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "28",
     "sigla": "TOR",
-    "posicao": 11,
-    "v": 14,
+    "posicao": 9,
+    "v": 15,
     "d": 19,
-    "pct": ".424",
+    "pct": ".441",
     "atras": "11",
-    "sequencia": "W2",
-    "casa": "9-8",
+    "sequencia": "W3",
+    "casa": "10-8",
     "fora": "5-11",
-    "ultimos10": "4-6",
-    "pontos_pro": "110.4",
-    "pontos_contra": "110.9",
-    "saldo": "-0.5"
+    "ultimos10": "5-5",
+    "pontos_pro": "111.0",
+    "pontos_contra": "110.5",
+    "saldo": "+0.5"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -202,7 +202,7 @@
       "universidade": "Utah",
       "pais": "Austria",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1122,9 +1122,12 @@
         "sigla": "LAC",
         "nome_curto": "Clippers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 130,
+        "adversario": 95
+      },
+      "resultado": "V"
     },
     {
       "id": "401910254",
@@ -1801,5 +1804,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/tor",
-  "atualizado_em": "2027-01-01T23:42:08.255Z"
+  "atualizado_em": "2027-01-02T06:24:15.464Z"
 }

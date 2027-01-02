@@ -15,15 +15,15 @@
     "sigla": "MIL",
     "posicao": 15,
     "v": 5,
-    "d": 30,
-    "pct": ".143",
-    "atras": "21",
-    "sequencia": "L12",
-    "casa": "4-13",
+    "d": 31,
+    "pct": ".139",
+    "atras": "22",
+    "sequencia": "L13",
+    "casa": "4-14",
     "fora": "1-17",
     "ultimos10": "0-10",
-    "pontos_pro": "108.6",
-    "pontos_contra": "119.8",
+    "pontos_pro": "108.4",
+    "pontos_contra": "119.6",
     "saldo": "-11.2"
   },
   "divisao": {
@@ -1138,9 +1138,12 @@
         "sigla": "PHI",
         "nome_curto": "76ers"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 101,
+        "adversario": 113
+      },
+      "resultado": "D"
     },
     {
       "id": "401910252",
@@ -1789,5 +1792,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/mil",
-  "atualizado_em": "2027-01-01T23:42:03.202Z"
+  "atualizado_em": "2027-01-02T06:24:11.007Z"
 }

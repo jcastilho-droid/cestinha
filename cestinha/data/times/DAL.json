@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "6",
     "sigla": "DAL",
-    "posicao": 4,
-    "v": 20,
+    "posicao": 3,
+    "v": 21,
     "d": 11,
-    "pct": ".645",
+    "pct": ".656",
     "atras": "7.5",
-    "sequencia": "W5",
+    "sequencia": "W6",
     "casa": "12-5",
-    "fora": "8-6",
-    "ultimos10": "8-2",
-    "pontos_pro": "114.5",
-    "pontos_contra": "111.4",
-    "saldo": "+3.1"
+    "fora": "9-6",
+    "ultimos10": "9-1",
+    "pontos_pro": "114.4",
+    "pontos_contra": "111.1",
+    "saldo": "+3.3"
   },
   "divisao": null,
   "tecnico": "Dusty May",
@@ -1081,9 +1081,12 @@
         "sigla": "HOU",
         "nome_curto": "Rockets"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 114,
+        "adversario": 104
+      },
+      "resultado": "V"
     },
     {
       "id": "401910245",
@@ -1788,5 +1791,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/dal",
-  "atualizado_em": "2027-01-01T23:41:58.397Z"
+  "atualizado_em": "2027-01-02T06:24:07.374Z"
 }

@@ -15,16 +15,16 @@
     "sigla": "UTAH",
     "posicao": 12,
     "v": 9,
-    "d": 25,
-    "pct": ".265",
-    "atras": "20",
-    "sequencia": "L1",
-    "casa": "3-14",
+    "d": 26,
+    "pct": ".257",
+    "atras": "21",
+    "sequencia": "L2",
+    "casa": "3-15",
     "fora": "6-11",
-    "ultimos10": "3-7",
-    "pontos_pro": "111.7",
-    "pontos_contra": "117.3",
-    "saldo": "-5.6"
+    "ultimos10": "2-8",
+    "pontos_pro": "111.6",
+    "pontos_contra": "117.4",
+    "saldo": "-5.8"
   },
   "divisao": null,
   "tecnico": "Will Hardy",
@@ -140,7 +140,7 @@
       "universidade": "Rutgers",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -255,7 +255,7 @@
       "universidade": "Texas",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1142,9 +1142,12 @@
         "sigla": "BOS",
         "nome_curto": "Celtics"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 107,
+        "adversario": 121
+      },
+      "resultado": "D"
     },
     {
       "id": "401910247",
@@ -1807,5 +1810,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/utah",
-  "atualizado_em": "2027-01-01T23:42:08.697Z"
+  "atualizado_em": "2027-01-02T06:24:15.817Z"
 }

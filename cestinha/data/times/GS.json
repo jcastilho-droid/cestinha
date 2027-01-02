@@ -17,7 +17,7 @@
     "v": 17,
     "d": 17,
     "pct": ".500",
-    "atras": "12",
+    "atras": "12.5",
     "sequencia": "W1",
     "casa": "12-4",
     "fora": "5-13",
@@ -373,7 +373,7 @@
       "universidade": "Oregon State",
       "pais": "USA",
       "lesao": {
-        "status": "Day-To-Day",
+        "status": "Out",
         "tipo": null
       },
       "medias": {
@@ -1748,5 +1748,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/gs",
-  "atualizado_em": "2027-01-01T23:41:59.845Z"
+  "atualizado_em": "2027-01-02T06:24:08.465Z"
 }

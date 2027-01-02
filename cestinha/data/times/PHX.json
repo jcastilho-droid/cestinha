@@ -17,7 +17,7 @@
     "v": 18,
     "d": 16,
     "pct": ".529",
-    "atras": "11",
+    "atras": "11.5",
     "sequencia": "W3",
     "casa": "10-9",
     "fora": "8-7",
@@ -142,10 +142,7 @@
       "experiencia": 10,
       "universidade": "Washington",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 20,
         "min": "27.1",
@@ -1773,5 +1770,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phx",
-  "atualizado_em": "2027-01-01T23:42:06.221Z"
+  "atualizado_em": "2027-01-02T06:24:14.089Z"
 }

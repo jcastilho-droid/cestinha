@@ -15,16 +15,16 @@
     "sigla": "LAC",
     "posicao": 14,
     "v": 6,
-    "d": 27,
-    "pct": ".182",
-    "atras": "22.5",
-    "sequencia": "L4",
+    "d": 28,
+    "pct": ".176",
+    "atras": "23.5",
+    "sequencia": "L5",
     "casa": "5-11",
-    "fora": "1-16",
+    "fora": "1-17",
     "ultimos10": "1-9",
-    "pontos_pro": "109.1",
-    "pontos_contra": "116.8",
-    "saldo": "-7.7"
+    "pontos_pro": "108.7",
+    "pontos_contra": "117.2",
+    "saldo": "-8.5"
   },
   "divisao": {
     "nome": "Pacífico",
@@ -339,7 +339,7 @@
       "universidade": "Cincinnati",
       "pais": "Spain",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -369,7 +369,10 @@
       "experiencia": 4,
       "universidade": "Penn State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 13,
         "min": "11.8",
@@ -1078,9 +1081,12 @@
         "sigla": "TOR",
         "nome_curto": "Raptors"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 95,
+        "adversario": 130
+      },
+      "resultado": "D"
     },
     {
       "id": "401910255",
@@ -1757,5 +1763,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/lac",
-  "atualizado_em": "2027-01-01T23:42:01.418Z"
+  "atualizado_em": "2027-01-02T06:24:09.594Z"
 }

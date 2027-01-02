@@ -14,17 +14,17 @@
     "id": "20",
     "sigla": "PHI",
     "posicao": 2,
-    "v": 22,
+    "v": 23,
     "d": 12,
-    "pct": ".647",
+    "pct": ".657",
     "atras": "3.5",
-    "sequencia": "L1",
+    "sequencia": "W1",
     "casa": "11-6",
-    "fora": "11-6",
-    "ultimos10": "4-6",
+    "fora": "12-6",
+    "ultimos10": "5-5",
     "pontos_pro": "111.7",
-    "pontos_contra": "111.8",
-    "saldo": "-0.1"
+    "pontos_contra": "111.5",
+    "saldo": "+0.2"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -168,7 +168,7 @@
       "universidade": "Baylor",
       "pais": "Bahamas",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -255,7 +255,7 @@
       "universidade": "Georgia",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1105,9 +1105,12 @@
         "sigla": "MIL",
         "nome_curto": "Bucks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 113,
+        "adversario": 101
+      },
+      "resultado": "V"
     },
     {
       "id": "401910260",
@@ -1770,5 +1773,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/phi",
-  "atualizado_em": "2027-01-01T23:42:05.706Z"
+  "atualizado_em": "2027-01-02T06:24:13.723Z"
 }

@@ -13,18 +13,18 @@
   "classificacao": {
     "id": "10",
     "sigla": "HOU",
-    "posicao": 3,
+    "posicao": 4,
     "v": 22,
-    "d": 11,
-    "pct": ".667",
-    "atras": "6.5",
-    "sequencia": "L3",
-    "casa": "14-3",
+    "d": 12,
+    "pct": ".647",
+    "atras": "7.5",
+    "sequencia": "L4",
+    "casa": "14-4",
     "fora": "8-8",
-    "ultimos10": "4-6",
-    "pontos_pro": "117.2",
-    "pontos_contra": "109.9",
-    "saldo": "+7.3"
+    "ultimos10": "3-7",
+    "pontos_pro": "116.8",
+    "pontos_contra": "110.0",
+    "saldo": "+6.8"
   },
   "divisao": null,
   "tecnico": "Ime Udoka",
@@ -192,10 +192,7 @@
       "experiencia": 5,
       "universidade": "LSU",
       "pais": "USA",
-      "lesao": {
-        "status": "Day-To-Day",
-        "tipo": null
-      },
+      "lesao": null,
       "medias": {
         "jogos": 31,
         "min": "24.3",
@@ -1098,9 +1095,12 @@
         "sigla": "DAL",
         "nome_curto": "Mavericks"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 104,
+        "adversario": 114
+      },
+      "resultado": "D"
     },
     {
       "id": "401910256",
@@ -1777,5 +1777,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/hou",
-  "atualizado_em": "2027-01-01T23:42:00.460Z"
+  "atualizado_em": "2027-01-02T06:24:08.826Z"
 }

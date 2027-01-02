@@ -14,17 +14,17 @@
     "id": "2",
     "sigla": "BOS",
     "posicao": 1,
-    "v": 25,
+    "v": 26,
     "d": 8,
-    "pct": ".758",
+    "pct": ".765",
     "atras": "-",
-    "sequencia": "W13",
+    "sequencia": "W14",
     "casa": "14-2",
-    "fora": "11-6",
+    "fora": "12-6",
     "ultimos10": "10-0",
-    "pontos_pro": "114.8",
-    "pontos_contra": "104.2",
-    "saldo": "+10.6"
+    "pontos_pro": "115.0",
+    "pontos_contra": "104.3",
+    "saldo": "+10.7"
   },
   "divisao": {
     "nome": "Atlântico",
@@ -56,7 +56,7 @@
       "universidade": "Duke",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -86,7 +86,10 @@
       "experiencia": 17,
       "universidade": "Fresno State",
       "pais": "USA",
-      "lesao": null,
+      "lesao": {
+        "status": "Day-To-Day",
+        "tipo": null
+      },
       "medias": {
         "jogos": 27,
         "min": "30.6",
@@ -339,7 +342,7 @@
       "universidade": null,
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -482,7 +485,7 @@
       "universidade": "Providence",
       "pais": "USA",
       "lesao": {
-        "status": "Out",
+        "status": "Day-To-Day",
         "tipo": null
       },
       "medias": {
@@ -1118,9 +1121,12 @@
         "sigla": "UTAH",
         "nome_curto": "Jazz"
       },
-      "finalizado": false,
-      "placar": null,
-      "resultado": null
+      "finalizado": true,
+      "placar": {
+        "time": 121,
+        "adversario": 107
+      },
+      "resultado": "V"
     },
     {
       "id": "401910250",
@@ -1797,5 +1803,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/bos",
-  "atualizado_em": "2027-01-01T23:41:56.165Z"
+  "atualizado_em": "2027-01-02T06:24:05.298Z"
 }

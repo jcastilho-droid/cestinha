@@ -1,13 +1,13 @@
 {
   "data_rodada": "2027-01-01",
-  "coletado_em": "2027-01-01T23:41:54.434Z",
+  "coletado_em": "2027-01-02T06:24:04.431Z",
   "fonte": "ESPN",
   "jogos": [
     {
       "id": "401910235",
       "inicio_utc": "2027-01-01T22:00Z",
-      "status": "em_andamento",
-      "periodo": 3,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "27",
         "sigla": "WSH",
@@ -15,8 +15,8 @@
         "nome_curto": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "cor": "#e31837",
-        "placar": 62,
-        "campanha": "12-22"
+        "placar": 101,
+        "campanha": "12-23"
       },
       "visitante": {
         "id": "24",
@@ -25,15 +25,15 @@
         "nome_curto": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "cor": "#000000",
-        "placar": 83,
-        "campanha": "30-6"
+        "placar": 120,
+        "campanha": "31-6"
       }
     },
     {
       "id": "401910236",
       "inicio_utc": "2027-01-02T00:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "8",
         "sigla": "DET",
@@ -41,8 +41,8 @@
         "nome_curto": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
         "cor": "#1d428a",
-        "placar": 0,
-        "campanha": "20-13"
+        "placar": 119,
+        "campanha": "21-13"
       },
       "visitante": {
         "id": "19",
@@ -51,15 +51,15 @@
         "nome_curto": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
         "cor": "#0150b5",
-        "placar": 0,
-        "campanha": "18-15"
+        "placar": 104,
+        "campanha": "18-16"
       }
     },
     {
       "id": "401910237",
       "inicio_utc": "2027-01-02T00:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "28",
         "sigla": "TOR",
@@ -67,8 +67,8 @@
         "nome_curto": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "cor": "#d91244",
-        "placar": 0,
-        "campanha": "14-19"
+        "placar": 130,
+        "campanha": "15-19"
       },
       "visitante": {
         "id": "12",
@@ -77,15 +77,15 @@
         "nome_curto": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
         "cor": "#12173f",
-        "placar": 0,
-        "campanha": "6-27"
+        "placar": 95,
+        "campanha": "6-28"
       }
     },
     {
       "id": "401910238",
       "inicio_utc": "2027-01-02T01:00Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "15",
         "sigla": "MIL",
@@ -93,8 +93,8 @@
         "nome_curto": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
         "cor": "#00471b",
-        "placar": 0,
-        "campanha": "5-30"
+        "placar": 101,
+        "campanha": "5-31"
       },
       "visitante": {
         "id": "20",
@@ -103,15 +103,15 @@
         "nome_curto": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "cor": "#1d428a",
-        "placar": 0,
-        "campanha": "22-12"
+        "placar": 113,
+        "campanha": "23-12"
       }
     },
     {
       "id": "401910239",
       "inicio_utc": "2027-01-02T01:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "10",
         "sigla": "HOU",
@@ -119,8 +119,8 @@
         "nome_curto": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "cor": "#ce0e2d",
-        "placar": 0,
-        "campanha": "22-11"
+        "placar": 104,
+        "campanha": "22-12"
       },
       "visitante": {
         "id": "6",
@@ -129,15 +129,15 @@
         "nome_curto": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
         "cor": "#0064b1",
-        "placar": 0,
-        "campanha": "20-11"
+        "placar": 114,
+        "campanha": "21-11"
       }
     },
     {
       "id": "401910240",
       "inicio_utc": "2027-01-02T02:30Z",
-      "status": "agendado",
-      "periodo": 0,
+      "status": "final",
+      "periodo": 4,
       "casa": {
         "id": "26",
         "sigla": "UTAH",
@@ -145,8 +145,8 @@
         "nome_curto": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "cor": "#4e008e",
-        "placar": 0,
-        "campanha": "9-25"
+        "placar": 107,
+        "campanha": "9-26"
       },
       "visitante": {
         "id": "2",
@@ -155,8 +155,8 @@
         "nome_curto": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "cor": "#008348",
-        "placar": 0,
-        "campanha": "25-8"
+        "placar": 121,
+        "campanha": "26-8"
       }
     }
   ]
