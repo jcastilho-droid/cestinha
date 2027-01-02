@@ -419,7 +419,7 @@
       "numero": "22",
       "posicao": "Ala",
       "posicao_sigla": "F",
-      "idade": 33,
+      "idade": 34,
       "altura_m": "1.98",
       "peso_kg": 111,
       "experiencia": 12,
@@ -1811,5 +1811,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/ind",
-  "atualizado_em": "2027-01-02T06:24:09.219Z"
+  "atualizado_em": "2027-01-02T14:31:08.910Z"
 }

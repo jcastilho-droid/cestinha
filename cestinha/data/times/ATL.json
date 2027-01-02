@@ -133,7 +133,7 @@
       "numero": "2",
       "posicao": "Armador",
       "posicao_sigla": "G",
-      "idade": 27,
+      "idade": 28,
       "altura_m": "1.96",
       "peso_kg": 86,
       "experiencia": 6,
@@ -1788,5 +1788,5 @@
   ],
   "fonte": "ESPN",
   "link_fonte": "https://www.espn.com/nba/team/_/name/atl",
-  "atualizado_em": "2027-01-02T06:24:04.942Z"
+  "atualizado_em": "2027-01-02T14:31:02.812Z"
 }
